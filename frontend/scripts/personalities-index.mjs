@@ -6,7 +6,7 @@ import { siteHeader } from './site-header.mjs';
 import { iconLinks } from './cdn.mjs';
 import { ARROW, IDEOLOGIES_CSS, dna, dnaLegend } from './ideologies-index.mjs';
 import { poleSprite } from './pole-icons.mjs';
-import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript } from './catalogue-filters.mjs';
+import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript, renderSortControl, renderRecentSection, addedIndex } from './catalogue-filters.mjs';
 import { ES } from './locales/es.mjs';
 import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
@@ -178,6 +178,7 @@ export function catalogHead(L, { site, basePath, title, description, ogType, ogI
 }
 
 export function personalitiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profiles, title, description }) {
+  const added = addedIndex(L.personalities);
   const t = STR[locale];
   const labels = AREA_LABELS[locale];
   const prefix = L.s.prefix;
@@ -211,7 +212,7 @@ export function personalitiesIndexPage(L, { locale, site, gaSnippet, escapeHtml,
     const vec = profiles.get(p.id);
     const poles = buildCardPoles(L.axes, vec);
     const rels = (p.religions || []).join(' ');
-    return `<li class="pc" data-text="${escapeHtml(text)}" data-poles="${escapeHtml(poles)}" data-religions="${escapeHtml(rels)}"><a href="${prefix}/personalities/${p.id}"><span class="pc-top"><span class="ph" data-i="${escapeHtml(initials(p.name))}"><img src="${p.imagePath}" alt="${escapeHtml(t.portraitAlt(p.name))}" width="72" height="72" loading="lazy" decoding="async"></span><span class="pc-id"><h3>${escapeHtml(p.name)}</h3><span class="meta">${escapeHtml(p.role)}</span>${p.lifespan ? `<span class="life">${escapeHtml(p.lifespan)}</span>` : ''}</span></span><p>${escapeHtml(p.description)}</p><span class="ic-foot">${dna(L.axes, vec, escapeHtml)}<span class="go">${escapeHtml(t.viewProfile)} ${ARROW}</span></span></a></li>`;
+    return `<li class="pc" data-added="${added.get(p.id)}" data-text="${escapeHtml(text)}" data-poles="${escapeHtml(poles)}" data-religions="${escapeHtml(rels)}"><a href="${prefix}/personalities/${p.id}"><span class="pc-top"><span class="ph" data-i="${escapeHtml(initials(p.name))}"><img src="${p.imagePath}" alt="${escapeHtml(t.portraitAlt(p.name))}" width="72" height="72" loading="lazy" decoding="async"></span><span class="pc-id"><h3>${escapeHtml(p.name)}</h3><span class="meta">${escapeHtml(p.role)}</span>${p.lifespan ? `<span class="life">${escapeHtml(p.lifespan)}</span>` : ''}</span></span><p>${escapeHtml(p.description)}</p><span class="ic-foot">${dna(L.axes, vec, escapeHtml)}<span class="go">${escapeHtml(t.viewProfile)} ${ARROW}</span></span></a></li>`;
   };
 
   const sections = groups
@@ -254,6 +255,7 @@ ${siteHeader({ L, basePath, current: 'personalities', webView: '/tree/personalit
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="${escapeHtml(t.searchPlaceholder)}" autocomplete="off"></label>
   ${renderFilterButton(locale)}
+  ${renderSortControl(locale, escapeHtml)}
   <div class="chips" role="group" aria-label="${escapeHtml(t.filterAria)}">${chips}</div>
 </div></div>
 ${drawerHtml}
@@ -263,6 +265,7 @@ ${drawerHtml}
   <p class="result-info" id="info" aria-live="polite"></p>
   <p class="dna-note">${t.dnaNote}</p>
   <ul class="legend" aria-label="${escapeHtml(t.legendAria)}">${legend}</ul>
+  ${renderRecentSection(locale, escapeHtml)}
   ${sections}
   <div class="empty" id="empty"><h2>${escapeHtml(t.emptyTitle)}</h2><p>${escapeHtml(t.emptyText)}</p></div>
   <p class="credit">${escapeHtml(t.credit)}</p>

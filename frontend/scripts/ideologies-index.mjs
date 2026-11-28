@@ -6,7 +6,7 @@ import { pluralIndex } from './plural.mjs';
 import { siteHeader } from './site-header.mjs';
 import { iconLinks } from './cdn.mjs';
 import { poleSprite, poleUse } from './pole-icons.mjs';
-import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript, FILTERS_CSS } from './catalogue-filters.mjs';
+import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFilterScript, renderSortControl, renderRecentSection, addedIndex, FILTERS_CSS } from './catalogue-filters.mjs';
 import { ES } from './locales/es.mjs';
 import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
@@ -192,6 +192,7 @@ export function dnaLegend(axes, escapeHtml) {
 }
 
 export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profiles, title, description }) {
+  const added = addedIndex(L.ideologies);
   const t = STR[locale];
   const prefix = L.s.prefix;
   const n = L.ideologies.length;
@@ -239,7 +240,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
             const emblem = i.imagePath
               ? `<img class="ic-img" src="${escapeHtml(i.imagePath)}" alt="${escapeHtml(i.name)}" width="44" height="44" loading="lazy" decoding="async">`
               : '';
-            return `<li class="ic" data-text="${escapeHtml(`${i.name} ${i.description}`.toLowerCase())}" data-poles="${escapeHtml(poles)}"><a href="${prefix}/ideologies/${i.id}">${emblem}<h3>${escapeHtml(i.name)}</h3><p>${escapeHtml(i.description)}</p><span class="ic-foot">${dna(L.axes, vec, escapeHtml)}<span class="go">${escapeHtml(t.viewProfile)} ${ARROW}</span></span></a></li>`;
+            return `<li class="ic" data-added="${added.get(i.id)}" data-text="${escapeHtml(`${i.name} ${i.description}`.toLowerCase())}" data-poles="${escapeHtml(poles)}"><a href="${prefix}/ideologies/${i.id}">${emblem}<h3>${escapeHtml(i.name)}</h3><p>${escapeHtml(i.description)}</p><span class="ic-foot">${dna(L.axes, vec, escapeHtml)}<span class="go">${escapeHtml(t.viewProfile)} ${ARROW}</span></span></a></li>`;
           }
         )
         .join('');
@@ -316,6 +317,7 @@ ${siteHeader({ L, basePath, current: 'ideologies', webView: '/tree/ideologies' }
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="${escapeHtml(t.searchPlaceholder)}" autocomplete="off"></label>
   ${renderFilterButton(locale)}
+  ${renderSortControl(locale, escapeHtml)}
   <div class="chips" role="group" aria-label="${escapeHtml(t.filterAria)}">${chips}</div>
 </div></div>
 ${drawerHtml}
@@ -325,6 +327,7 @@ ${drawerHtml}
   <p class="result-info" id="info" aria-live="polite"></p>
   <p class="dna-note">${t.dnaNote}</p>
   <ul class="legend" aria-label="${escapeHtml(t.legendAria)}">${legend}</ul>
+  ${renderRecentSection(locale, escapeHtml)}
   ${sections}
   <div class="empty" id="empty"><h2>${escapeHtml(t.emptyTitle)}</h2><p>${escapeHtml(t.emptyText)}</p></div>
   <aside class="cta"><div><h2>${escapeHtml(t.ctaTitle)}</h2><p>${escapeHtml(t.ctaText(n))}</p></div><a class="btn" href="${prefix || '/'}">${escapeHtml(t.takeTheTest)} ${ARROW}</a></aside>

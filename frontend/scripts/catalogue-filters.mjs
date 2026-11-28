@@ -91,6 +91,38 @@ FILTER_STR.it = { ...FILTER_STR.en, ...IT.filters };
 FILTER_STR.ru = { ...FILTER_STR.en, ...RU.filters };
 FILTER_STR.fr = { ...FILTER_STR.en, ...FR.filters };
 
+// Ordenação da lista: A–Z (agrupada por categoria, padrão) ou "Adicionados recentemente".
+// Não há data de inclusão nos JSONs; perfis novos entram sempre no fim do array (NEW_PROFILE.md),
+// então a posição no array é a ordem de inclusão (data-added nos cartões).
+export const SORT_STR = {
+  pt: { label: 'Ordenar', az: 'A–Z', recent: 'Adicionados recentemente', recentTitle: 'Adicionados recentemente', recentDesc: 'Do mais novo ao mais antigo no catálogo.' },
+  en: { label: 'Sort', az: 'A–Z', recent: 'Recently added', recentTitle: 'Recently added', recentDesc: 'Newest additions to the catalog first.' },
+  es: { label: 'Ordenar', az: 'A–Z', recent: 'Añadidos recientemente', recentTitle: 'Añadidos recientemente', recentDesc: 'Las incorporaciones más nuevas primero.' },
+  de: { label: 'Sortieren', az: 'A–Z', recent: 'Zuletzt hinzugefügt', recentTitle: 'Zuletzt hinzugefügt', recentDesc: 'Die neuesten Einträge zuerst.' },
+  it: { label: 'Ordina', az: 'A–Z', recent: 'Aggiunti di recente', recentTitle: 'Aggiunti di recente', recentDesc: 'Le aggiunte più recenti per prime.' },
+  ru: { label: 'Сортировка', az: 'А–Я', recent: 'Недавно добавленные', recentTitle: 'Недавно добавленные', recentDesc: 'Сначала самые новые профили каталога.' },
+  fr: { label: 'Trier', az: 'A–Z', recent: 'Ajoutés récemment', recentTitle: 'Ajoutés récemment', recentDesc: 'Les ajouts les plus récents en premier.' }
+};
+
+/** Mapa id → posição no array de origem (ordem de inclusão no catálogo). */
+export function addedIndex(list) {
+  return new Map(list.map((item, index) => [item.id, index]));
+}
+
+// Seletor de ordenação na barra .tools
+export function renderSortControl(locale, escapeHtml) {
+  const s = SORT_STR[locale] ?? SORT_STR.en;
+  return `<label class="sort-pick"><span class="sr">${escapeHtml(s.label)}</span>
+    <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg>
+    <select id="sort" aria-label="${escapeHtml(s.label)}"><option value="az">${escapeHtml(s.az)}</option><option value="recent">${escapeHtml(s.recent)}</option></select></label>`;
+}
+
+// Seção única que recebe todos os cartões no modo "Adicionados recentemente" (vazia e oculta no modo A–Z)
+export function renderRecentSection(locale, escapeHtml) {
+  const s = SORT_STR[locale] ?? SORT_STR.en;
+  return `<section class="cat cat-recent" id="recentes" data-cat="recent" aria-labelledby="h-recentes" hidden><header class="cat-head"><div class="cat-title"><span class="cat-mark" aria-hidden="true"></span><div><h2 id="h-recentes">${escapeHtml(s.recentTitle)}</h2><p>${escapeHtml(s.recentDesc)}</p></div></div><span class="cat-count"><b class="cc">0</b></span></header><ul class="grid" id="recent-grid"></ul></section>`;
+}
+
 // Gera a string compacta de polos para busca instantânea no client-side.
 // Formato: "estrutura:l representacao:r:s poder:r ..." onde :s indica posição forte (>= 60 ou <= 40).
 export function buildCardPoles(axes, vector) {
@@ -257,8 +289,37 @@ const cards = [...document.querySelectorAll('${cardSelector}')].map(li => ({
   name: li.querySelector('h3') ? li.querySelector('h3').textContent : '',
   cat: li.dataset.cat || (li.closest('.cat') ? li.closest('.cat').dataset.cat : ''),
   poles: li.dataset.poles ? li.dataset.poles.split(' ') : [],
-  religions: li.dataset.religions ? li.dataset.religions.split(' ').filter(Boolean) : []
+  religions: li.dataset.religions ? li.dataset.religions.split(' ').filter(Boolean) : [],
+  added: Number(li.dataset.added || 0),
+  home: li.parentElement
 }));
+
+// Ordenação: no modo "recent" os cartões saem das seções de categoria para uma lista única (do mais novo ao mais antigo).
+const sortSel = document.getElementById('sort');
+const recentSec = document.getElementById('recentes');
+const recentGrid = document.getElementById('recent-grid');
+let sortMode = 'az';
+// A cor de cada cartão vem da seção dele; ao mudar de seção ela é fixada no próprio cartão.
+cards.forEach(c => {
+  const cs = getComputedStyle(c.li);
+  ['--c', '--cb'].forEach(v => { const val = cs.getPropertyValue(v).trim(); if (val) c.li.style.setProperty(v, val); });
+});
+function applySort(mode, updateUrl) {
+  sortMode = mode === 'recent' && recentGrid ? 'recent' : 'az';
+  if (sortSel) sortSel.value = sortMode;
+  if (sortMode === 'recent') {
+    [...cards].sort((a, b) => b.added - a.added).forEach(c => recentGrid.appendChild(c.li));
+  } else {
+    cards.forEach(c => c.home.appendChild(c.li));
+  }
+  if (updateUrl) {
+    const u = new URL(window.location.href);
+    if (sortMode === 'recent') u.searchParams.set('sort', 'recent'); else u.searchParams.delete('sort');
+    history.replaceState(null, '', u);
+  }
+  applyFilters();
+}
+if (sortSel) sortSel.addEventListener('change', () => applySort(sortSel.value, true));
 
 let activeCat = null;
 let activePoles = {};
@@ -324,7 +385,7 @@ chips.forEach(ch => ch.addEventListener('click', () => {
   activeCat = activeCat === ch.dataset.cat ? null : ch.dataset.cat;
   chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.cat === activeCat)));
   applyFilters();
-  if (activeCat) {
+  if (activeCat && sortMode === 'az') {
     const target = document.getElementById(activeCat);
     if (target) target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
@@ -402,7 +463,7 @@ function applyFilters() {
         clEl.textContent = cc.dataset.few ? [cc.dataset.one, cc.dataset.few, cc.dataset.many][(n % 10 === 1 && n % 100 !== 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2)] : (n === 1 ? cc.dataset.one : cc.dataset.many);
       }
     }
-    if (s.dataset.cat !== 'atuais') histShown += n;
+    if (s.dataset.cat !== 'atuais' && s.dataset.cat !== 'recent') histShown += n;
   });
 
   if (histT) histT.hidden = (histShown === 0);
@@ -528,7 +589,7 @@ document.addEventListener('keydown', e => {
       changed = true;
     });
   }
-  applyFilters();
+  applySort(sp.get('sort') === 'recent' ? 'recent' : 'az', false);
 })();
 `;
 }
@@ -544,6 +605,13 @@ export const FILTERS_CSS = `
 .btn-filter[aria-expanded=true] svg{color:var(--papel)}
 .filter-count{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--carmim);color:#fff;font-size:11px;font-weight:700;line-height:1}
 .btn-filter[aria-expanded=true] .filter-count{background:var(--papel);color:var(--floresta)}
+
+/* ─── Seletor de ordenação ───────────────────────────────────────────────────── */
+.sort-pick{position:relative;display:inline-flex;align-items:center;flex:none}
+.sort-pick svg{position:absolute;left:13px;width:15px;height:15px;fill:none;stroke:var(--suave);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.sort-pick select{appearance:none;-webkit-appearance:none;font:600 13.5px var(--body);padding:8px 30px 8px 36px;border-radius:999px;border:1.5px solid var(--borda);background:var(--sup) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235B5A55' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center/13px;color:var(--tinta);cursor:pointer;transition:border-color .15s ease;max-width:220px}
+.sort-pick select:hover{border-color:var(--floresta)}
+.cat-recent{--c:var(--floresta);--cb:#DCE6E0}
 
 /* ─── Gaveta de Filtros Avançados ───────────────────────────────────────────── */
 .filter-drawer{background:var(--sup);border-bottom:2px solid var(--borda);box-shadow:0 18px 36px rgba(16,16,16,.08);position:relative;z-index:19;animation:fdSlide .2s cubic-bezier(0.16,1,0.3,1)}
