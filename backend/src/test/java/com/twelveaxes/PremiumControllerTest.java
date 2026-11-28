@@ -190,14 +190,17 @@ class PremiumControllerTest {
     }
 
     @Test
-    void rejectsAnswersThatDoNotProduceTheGivenVector() throws Exception {
+    void answersThatDoNotProduceTheGivenVectorAreIgnored() throws Exception {
         String token = entitlementToken.issue(hashOf(mixed()), PAYMENT, Duration.ofDays(365));
         java.util.Map<String, Object> mismatch = new java.util.LinkedHashMap<>();
         mismatch.put("v", scoringService.score(mixed(), "pt").stream().map(axis -> String.valueOf(axis.leftPercent()))
                 .collect(java.util.stream.Collectors.joining(",")));
         mismatch.put("answers", neutral().answers());
 
-        reportWith(objectMapper.writeValueAsString(mismatch), token).andExpect(status().isBadRequest());
+        // Respostas de outro resultado (ou de antes de uma mudança no quiz) não pesam no relatório, mas ele abre pelos valores.
+        reportWith(objectMapper.writeValueAsString(mismatch), token)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.axisAnalysis[0].impacts.length()").value(0));
     }
 
     @Test
