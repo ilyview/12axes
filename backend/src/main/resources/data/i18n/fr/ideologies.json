@@ -1929,70 +1929,80 @@
     "name": "Néolibéralisme conservateur",
     "description": "Synthèse de marchés libres, de privatisation et de discipline budgétaire avec des valeurs traditionnelles, la loi et l’ordre et la fierté nationale, sous démocratie parlementaire. Associé à Thatcher et à Aznar, il affronte les syndicats et l’État-providence.",
     "phrase": "Je veux des marchés libres, des privatisations et des impôts bas, avec des syndicats affaiblis, la loi et l’ordre, la famille et la fierté nationale sous un Parlement souverain.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens veulent que l'État dépense peu, vende les entreprises qu'il possède et laisse le marché fonctionner librement. En même temps, ils veulent des règles fermes, une police forte, des familles traditionnelles et beaucoup de fierté pour leur pays. Margaret Thatcher, au Royaume-Uni, en est l'exemple le plus connu."
   },
   {
     "id": "nacionalismo-gaullista",
     "name": "Nationalisme gaulliste",
     "description": "Doctrine de Charles de Gaulle qui allie grandeur nationale, indépendance à l’égard des blocs, dissuasion nucléaire propre, présidence forte avec plébiscites et dirigisme économique avec participation des travailleurs.",
     "phrase": "Je veux une nation grande et indépendante des blocs, avec un président fort, des plébiscites, sa propre force nucléaire et une économie dirigée par l’État.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Charles de Gaulle voulait que la France soit grande et n'obéisse ni aux États-Unis ni à l'Union soviétique. La France a donc eu ses propres bombes atomiques, un président fort qui interrogeait directement le peuple par des votes, et un gouvernement qui aidait à planifier l'économie."
   },
   {
     "id": "legionarismo",
     "name": "Légionnarisme",
     "description": "Doctrine de la Garde de fer roumaine de Codreanu : ultranationalisme, antisémitisme, mysticisme chrétien orthodoxe et culte du martyre, en quête d’un homme nouveau et d’une communauté paysanne sous un Capitaine.",
     "phrase": "Je veux une communauté paysanne renouvelée par la foi orthodoxe et le sacrifice, sans partis, guidée par un Capitaine, avec une économie coopérative nationale.",
-    "category": "Troisième position"
+    "category": "Troisième position",
+    "eli5": "C'était un mouvement de Roumanie dans les années 1930, appelé la Garde de fer, dirigé par un homme qu'on appelait le Capitaine. Ses membres mêlaient un nationalisme extrême à la foi chrétienne orthodoxe et admiraient ceux qui mouraient pour la cause. Ils haïssaient les Juifs et ont commis des assassinats et des massacres."
   },
   {
     "id": "nacionalismo-brasileiro",
     "name": "Nationalisme brésilien",
     "description": "Courant qui affirme la nation métisse et syncrétique, l’unité territoriale contre les régionalismes, la souveraineté sur l’Amazonie et les ressources naturelles, l’industrie nationale et une politique étrangère sans alignement automatique.",
     "phrase": "Je veux une nation métisse et souveraine, unie contre les régionalismes, maîtresse de ses ressources naturelles, avec une industrie nationale protégée et sans alignement automatique.",
-    "category": "Centre"
+    "category": "Centre",
+    "eli5": "Ces gens pensent que le Brésil est spécial parce que son peuple est né du mélange de nombreux peuples. Ils veulent un pays uni, une Amazonie et des richesses naturelles gérées par les Brésiliens eux-mêmes, des usines nationales fortes et un Brésil qui ne suit automatiquement aucun autre pays."
   },
   {
     "id": "socialismo-brasileiro",
     "name": "Socialisme brésilien",
     "description": "Tradition socialiste brésilienne qui réunit travaillisme, communisme, socialisme démocratique et écosocialisme autour de la réforme agraire, de la protection sociale universelle, du contrôle public des secteurs stratégiques, de la justice fiscale et d’un État moteur du développement.",
     "phrase": "Je veux une économie planifiée au service du peuple travailleur, avec des secteurs stratégiques aux mains du public, une réforme agraire, une protection sociale universelle et des impôts sur les plus riches.",
-    "category": "Gauche"
+    "category": "Gauche",
+    "eli5": "C'est la gauche du Brésil, qui rassemble plusieurs idées proches. Elle veut partager les grandes terres entre ceux qui les travaillent, la santé et l'école pour tous, que l'État s'occupe de choses importantes comme le pétrole et l'énergie, et que les riches paient plus d'impôts."
   },
   {
     "id": "nacionalismo-messianico",
     "name": "Nationalisme messianique",
     "description": "Nationalisme qui voit la nation comme un peuple élu, investi d’une mission historique et religieuse de guider les autres peuples, et qui unit foi, État fort, assimilation culturelle, expansion de l’influence et économie dirigée vers le destin national.",
     "phrase": "Je veux une nation qui se sente élue pour une mission historique et de foi, avec un État fort, une assimilation culturelle, une influence croissante et une économie dirigée.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens pensent que leur pays a été choisi par Dieu ou par l'histoire pour une mission spéciale : guider et instruire les autres peuples. Ils veulent donc un gouvernement fort, que tout le monde partage la même culture et la même foi, et que le pays étende son influence dans le monde."
   },
   {
     "id": "capitalismo-dinastico",
     "name": "Capitalisme dynastique",
     "description": "Ordre dans lequel une maison ou une dynastie gouverne avec autorité et ouvre l’économie au marché et au capital mondial, appuyé sur la tradition, la religion et la modernisation technologique, avec la stabilité et la prospérité comme fondement de la loyauté.",
     "phrase": "Je veux une dynastie aux commandes, avec une économie ouverte au capital mondial, la tradition et la foi pour fondement, et la prospérité en échange de la loyauté.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Une famille royale dirige le pays et transmet le pouvoir des parents aux enfants, sans élections. Mais elle laisse des entreprises du monde entier faire des affaires sur place et construit des villes modernes. En échange de la sécurité et de la richesse, les gens acceptent de ne pas choisir qui gouverne. Les Émirats arabes unis en sont un exemple."
   },
   {
     "id": "liberalismo-civico",
     "name": "Libéralisme civique",
     "description": "Libéralisme qui défend la démocratie, le marché libre, l’État laïque et les libertés individuelles comme valeurs civiques communes, exigeant que l’immigration s’y assimile, avec une nation définie par la citoyenneté plutôt que par l’ethnie ou la religion.",
     "phrase": "Je veux une démocratie libérale, un marché libre et un État laïque, avec des valeurs civiques communes adoptées par tous et une citoyenneté au-dessus de l’ethnie et de la religion.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens pensent que ce qui unit un pays, ce n'est ni la couleur de peau ni la religion, mais des règles que tout le monde accepte : voter, être libre, dire ce qu'on pense et un État sans religion officielle. Les nouveaux venus sont les bienvenus, à condition d'accepter eux aussi ces règles."
   },
   {
     "id": "conservadorismo-tecnocratico",
     "name": "Conservatisme technocratique",
     "description": "Conservatisme qui confie la gestion de l’État à des experts et à une administration méritocratique, préservant l’ordre, la famille et la foi traditionnelle, avec un marché régulé, une sécurité forte et une modernisation technique sans rupture.",
     "phrase": "Je veux un État géré par des experts et par le mérite, qui préserve l’ordre, la famille et la foi, avec un marché régulé et une modernisation sans rupture.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens veulent que le pays soit dirigé par des experts qui ont beaucoup étudié, et non par des politiciens populaires. Ils veulent l'ordre, la famille et la religion comme ils ont toujours été, et changer les choses lentement, en utilisant la technologie pour améliorer sans tout chambouler."
   },
   {
     "id": "dirigismo",
     "name": "Dirigisme",
     "description": "Doctrine selon laquelle l’État dirige l’économie de marché par la planification, les grands projets, les champions nationaux et la protection de l’industrie, sous la conduite d’une haute administration technique au service de l’intérêt national.",
     "phrase": "Je veux un État qui oriente le marché par des plans, de grands projets et des champions nationaux, en protégeant l’industrie grâce à une élite technique.",
-    "category": "Centre"
+    "category": "Centre",
+    "eli5": "Les entreprises appartiennent toujours aux gens, mais l'État joue le rôle d'un entraîneur : il dit où l'économie doit aller, lance de grands chantiers comme des trains et des centrales électriques et aide certaines entreprises du pays à devenir des géants. La France l'a beaucoup fait après la Seconde Guerre mondiale."
   },
   {
     "id": "anarco-transumanismo",
@@ -2007,69 +2017,79 @@
     "name": "Néofascisme",
     "description": "Héritier du fascisme adapté aux démocraties : ultranationalisme régénérateur, ethnopluralisme et xénophobie, antimondialisme, chef fort et bataille culturelle, avec protectionnisme et protection sociale réservée aux natifs.",
     "phrase": "Je veux la nation régénérée sous un chef fort, chaque peuple sur sa terre, à bas le mondialisme, avec protectionnisme et protection sociale réservée aux natifs.",
-    "category": "Troisième position"
+    "category": "Troisième position",
+    "eli5": "Ce sont des groupes apparus après la Seconde Guerre mondiale qui veulent faire revenir des idées du fascisme, mais en se présentant aux élections. Ils veulent un chef fort, pensent que chaque peuple doit rester à sa place, ne veulent pas d'immigrés et pensent que l'aide de l'État doit aller seulement aux personnes nées dans le pays."
   },
   {
     "id": "neonazismo",
     "name": "Néonazisme",
     "description": "Mouvements et cellules apparus après 1945 pour faire revivre le national-socialisme, avec racisme biologique et antisémitisme conspirationniste, ethnonationalisme blanc transnational, rejet de la démocratie libérale et, en partie, action sans chef.",
     "phrase": "Je veux des ethno-États blancs de pureté raciale, sous un chef absolu et un État totalitaire, sans démocratie, avec autarcie et protection sociale seulement pour la race.",
-    "category": "Troisième position"
+    "category": "Troisième position",
+    "eli5": "Ce sont des gens qui, après la défaite d'Hitler, veulent faire revenir le nazisme. Ils pensent que les Blancs sont supérieurs aux autres, haïssent les Juifs et croient à des théories du complot à leur sujet. Certains groupes ont commis des attaques violentes."
   },
   {
     "id": "tecno-neoliberalismo",
     "name": "Techno-néolibéralisme",
     "description": "Combine gouvernement d’experts, marché libre sans intervention, commerce et frontières ouverts et cosmopolitisme, avec une économie postindustrielle portée par les logiciels et les plateformes et une méfiance envers les passions des masses.",
     "phrase": "Je veux un gouvernement d’experts, avec marché libre, frontières ouvertes et commerce mondial, dans une économie portée par les logiciels et les plateformes.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens pensent que le monde doit être guidé par des personnes très intelligentes et par la technologie. Ils veulent un marché libre, des frontières ouvertes et des pays connectés, avec une économie qui tourne autour des applis, d'internet et des ordinateurs. Ils se méfient des décisions prises seulement sous le coup de l'émotion de la foule."
   },
   {
     "id": "nacional-distributismo",
     "name": "Distributisme national",
     "description": "Fusion du distributisme et du nationalisme : défend la petite propriété familiale et les coopératives ouvrières, réunies en corporations qui régulent le marché et bloquent les monopoles, contre capitalisme financier et communisme, avec identité nationale et foi chrétienne.",
     "phrase": "Je veux une nation de familles propriétaires et de communautés enracinées, de foi chrétienne et d’ordre corporatif, contre le grand capital et le communisme.",
-    "category": "Troisième position"
+    "category": "Troisième position",
+    "eli5": "Ces gens veulent que beaucoup de familles possèdent leur petit bout à elles, comme une boutique, une ferme ou un atelier, au lieu que quelques riches possèdent tout. Les travailleurs de chaque métier se regroupent pour fixer ensemble les règles. Et tout cela avec un grand amour de la patrie et de la foi chrétienne."
   },
   {
     "id": "social-distributismo",
     "name": "Distributisme social",
     "description": "Courant de gauche du distributisme, inspiré de la doctrine sociale de l’Église, qui défend une propriété répartie entre coopératives ouvrières, syndicats et communautés, avec démocratie, État-providence et contrôle des monopoles.",
     "phrase": "Je veux que les ateliers, la terre et les coopératives soient entre les mains de ceux qui travaillent, avec des syndicats, une démocratie locale et une protection sociale contre les monopoles et les grands domaines.",
-    "category": "Centre"
+    "category": "Centre",
+    "eli5": "Inspirés par l'enseignement de l'Église catholique, ces gens veulent que les choses appartiennent à beaucoup de monde ensemble : des travailleurs propriétaires de leur entreprise, des coopératives et des communautés. Ils veulent aussi des élections, des syndicats forts, l'aide de l'État pour ceux qui en ont besoin et aucune entreprise trop grande."
   },
   {
     "id": "monarco-distributismo",
     "name": "Monarcho-distributisme",
     "description": "Synthèse du monarchisme et du distributisme qui défend un roi chrétien protecteur des familles propriétaires, corporations et communautés autonomes, alliant royauté sociale et subsidiarité à une propriété largement répartie, contre le grand capital et l’État socialiste.",
     "phrase": "Je veux un roi chrétien, père de son peuple, protégeant familles propriétaires, corporations et communautés autonomes contre le grand capital et l’État bureaucratique.",
-    "category": "Droite"
+    "category": "Droite",
+    "eli5": "Ces gens veulent un roi chrétien qui protège les familles, pour que chacune ait sa maison, sa terre ou son commerce. Les villages et les groupes d'artisans règlent presque tout eux-mêmes, et le roi empêche les grandes entreprises ou l'État de posséder tout."
   },
   {
     "id": "comunismo-tan-malakista",
     "name": "Communisme tan-malakiste",
     "description": "Communisme national de l’Indonésien Tan Malaka : marxisme et matérialisme rationnel (Madilog) au service de l’indépendance totale et d’une république d’ouvriers et de paysans, libre de la tutelle de Moscou, avec une alliance tactique avec l’islam anticolonial.",
     "phrase": "Je veux une république d’ouvriers et de paysans indépendante de l’impérialisme et de Moscou, le matérialisme contre la superstition et l’islam anticolonial en allié.",
-    "category": "Gauche radicale"
+    "category": "Gauche radicale",
+    "eli5": "Tan Malaka était un communiste indonésien qui voulait libérer son pays des Néerlandais qui le dirigeaient. Il voulait un pays gouverné par les ouvriers et les paysans, mais sans obéir à l'Union soviétique, et pensait que communistes et musulmans pouvaient s'unir contre les colonisateurs."
   },
   {
     "id": "pancasila",
     "name": "Pancasila",
     "description": "Philosophie officielle de l’État indonésien (1945), fondée sur cinq principes : croyance en un Dieu unique, humanité juste, unité nationale, démocratie délibérative et justice sociale, voie médiane entre capitalisme libéral et communisme athée.",
     "phrase": "Je veux une nation unie dans la diversité, avec foi en un Dieu unique, démocratie consensuelle et justice sociale, sans capitalisme libéral ni communisme athée.",
-    "category": "Centre"
+    "category": "Centre",
+    "eli5": "Ce sont les cinq règles que l'Indonésie a choisies pour former un seul pays, malgré ses nombreuses îles, peuples et religions : croire en Dieu, traiter tout le monde avec justice, rester unis, décider en discutant ensemble et partager de façon juste."
   },
   {
     "id": "nasakomismo",
     "name": "Nasakomisme",
     "description": "Doctrine de la démocratie dirigée de Sukarno (années 1960) unissant nationalisme, religion et communisme dans un front anti-impérialiste sous un président à vie, avec une économie étatisée et la confrontation avec l’Occident libéral.",
     "phrase": "Je veux unir nationalistes, religieux et communistes sous un chef révolutionnaire, dans un État anti-impérialiste qui chasse le capital étranger et défie l’Occident.",
-    "category": "Troisième position"
+    "category": "Troisième position",
+    "eli5": "Sukarno, le premier président de l'Indonésie, a voulu réunir trois groupes qui se disputaient d'habitude : les nationalistes, les religieux et les communistes. Il est devenu président à vie, l'État a pris le contrôle de l'économie et le pays s'est opposé aux pays riches de l'Occident."
   },
   {
     "id": "nacionalismo-putinista",
     "name": "Nationalisme poutiniste",
     "description": "Courant lié à Vladimir Poutine qui associe pouvoir centralisé et opposition contenue, capitalisme dirigé par l’État, valeurs traditionnelles avec l’Église orthodoxe, souveraineté face à l’Occident et influence sur l’ancien espace impérial.",
     "phrase": "Je veux un État-civilisation fort sous un seul chef, fidèle à la tradition orthodoxe, avec un capitalisme dirigé par l’État et la souveraineté face à l’Occident.",
-    "category": "Extrême droite"
+    "category": "Extrême droite",
+    "eli5": "C'est la façon dont Vladimir Poutine dirige la Russie. Presque tout le pouvoir reste entre ses mains, l'opposition a peu de place, les grandes entreprises travaillent main dans la main avec l'État et l'Église orthodoxe est très importante. Il veut une Russie forte face à l'Occident et qui commande aux pays voisins qui en faisaient autrefois partie."
   }
 ]
