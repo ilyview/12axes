@@ -2204,70 +2204,80 @@
     "name": "Konservativer Neoliberalismus",
     "description": "Synthese aus freiem Markt, Privatisierung und Haushaltsdisziplin mit traditionellen Werten, Recht und Ordnung und Nationalstolz unter parlamentarischer Demokratie. Mit Thatcher und Aznar verbunden, stellt sie sich gegen Gewerkschaften und den Wohlfahrtsstaat.",
     "phrase": "Ich will freie Märkte, Privatisierung und niedrige Steuern, mit geschwächten Gewerkschaften, Recht und Ordnung, Familie und Nationalstolz unter einem souveränen Parlament.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute wollen, dass der Staat wenig ausgibt, seine eigenen Firmen verkauft und den Markt frei laufen lässt. Gleichzeitig wollen sie feste Regeln, eine starke Polizei, traditionelle Familien und viel Stolz auf das eigene Land. Margaret Thatcher in Großbritannien ist das bekannteste Beispiel."
   },
   {
     "id": "nacionalismo-gaullista",
     "name": "Gaullistischer Nationalismus",
     "description": "Doktrin Charles de Gaulles, die nationale Größe, Unabhängigkeit von den Blöcken, eine eigene nukleare Abschreckung, eine starke Präsidentschaft mit Plebisziten und staatliche Lenkung der Wirtschaft mit Arbeiterbeteiligung verbindet.",
     "phrase": "Ich will eine große, von den Blöcken unabhängige Nation mit starkem Präsidenten, Plebisziten, eigener Atomstreitmacht und einer vom Staat gelenkten Wirtschaft.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Charles de Gaulle wollte, dass Frankreich groß ist und weder den USA noch der Sowjetunion gehorcht. Deshalb bekam Frankreich eigene Atombomben, einen starken Präsidenten, der das Volk in Abstimmungen direkt fragte, und eine Regierung, die half, die Wirtschaft zu planen."
   },
   {
     "id": "legionarismo",
     "name": "Legionarismus",
     "description": "Doktrin der rumänischen Eisernen Garde Codreanus: Ultranationalismus, Antisemitismus, orthodox-christliche Mystik und Märtyrerkult, auf der Suche nach einem neuen Menschen und einer bäuerlichen Gemeinschaft unter einem Hauptmann.",
     "phrase": "Ich will eine bäuerliche Gemeinschaft, erneuert durch orthodoxen Glauben und Opfer, ohne Parteien, von einem Hauptmann geführt, mit nationaler Genossenschaftswirtschaft.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Es war eine Bewegung in Rumänien in den 1930er-Jahren, die Eiserne Garde, angeführt von einem Mann, den sie den Kapitän nannten. Sie verbanden extremen Nationalismus mit orthodoxem christlichem Glauben und bewunderten Menschen, die für die Sache starben. Sie hassten Juden und begingen Morde und Massaker."
   },
   {
     "id": "nacionalismo-brasileiro",
     "name": "Brasilianischer Nationalismus",
     "description": "Strömung, die die gemischte, synkretische Nation, die territoriale Einheit gegen den Regionalismus, die Souveränität über Amazonien und die natürlichen Ressourcen, die nationale Industrie und eine Außenpolitik ohne automatische Bündnisbindung betont.",
     "phrase": "Ich will eine gemischte, souveräne Nation, geeint gegen den Regionalismus, Herrin ihrer natürlichen Ressourcen, mit geschützter nationaler Industrie und ohne automatische Bündnisbindung.",
-    "category": "Mitte"
+    "category": "Mitte",
+    "eli5": "Diese Leute finden, dass Brasilien besonders ist, weil sein Volk aus der Mischung vieler Völker entstanden ist. Sie wollen ein geeintes Land, den Amazonas und die Naturschätze in den Händen der Brasilianer selbst, starke eigene Fabriken und ein Brasilien, das keinem anderen Land automatisch folgt."
   },
   {
     "id": "socialismo-brasileiro",
     "name": "Brasilianischer Sozialismus",
     "description": "Brasilianische sozialistische Tradition, die Laborismus, Kommunismus, demokratischen Sozialismus und Ökosozialismus um Landreform, universelle Wohlfahrt, öffentliche Kontrolle strategischer Sektoren, Steuergerechtigkeit und einen entwicklungsfördernden Staat vereint.",
     "phrase": "Ich will eine geplante Wirtschaft im Dienst des arbeitenden Volkes, mit strategischen Sektoren in öffentlicher Hand, Landreform, universeller Wohlfahrt und Steuern auf die Reichsten.",
-    "category": "Linke"
+    "category": "Linke",
+    "eli5": "Das ist die Linke in Brasilien, die mehrere ähnliche Ideen vereint. Sie wollen große Ländereien unter den Menschen aufteilen, die sie bearbeiten, Gesundheitsversorgung und Schule für alle, den Staat zuständig für Wichtiges wie Öl und Energie, und dass Reiche mehr Steuern zahlen."
   },
   {
     "id": "nacionalismo-messianico",
     "name": "Messianischer Nationalismus",
     "description": "Nationalismus, der die Nation als auserwähltes Volk mit einer historischen und religiösen Mission sieht, andere Völker zu führen, und Glauben, starken Staat, kulturelle Assimilation, wachsenden Einfluss und eine auf das nationale Schicksal ausgerichtete Wirtschaft vereint.",
     "phrase": "Ich will eine Nation, die sich zu einer historischen und gläubigen Mission auserwählt fühlt, mit starkem Staat, kultureller Assimilation, wachsendem Einfluss und gelenkter Wirtschaft.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute glauben, dass ihr Land von Gott oder von der Geschichte für eine besondere Aufgabe auserwählt wurde: andere Völker zu führen und zu lehren. Deshalb wollen sie eine starke Regierung, eine gemeinsame Kultur und einen gemeinsamen Glauben für alle und dass das Land seinen Einfluss in der Welt ausbreitet."
   },
   {
     "id": "capitalismo-dinastico",
     "name": "Dynastischer Kapitalismus",
     "description": "Ordnung, in der ein Haus oder eine Dynastie mit Autorität regiert und die Wirtschaft für Markt und globales Kapital öffnet, gestützt auf Tradition, Religion und technologische Modernisierung, mit Stabilität und Wohlstand als Grundlage der Loyalität.",
     "phrase": "Ich will eine Dynastie an der Spitze, mit einer für globales Kapital offenen Wirtschaft, Tradition und Glauben als Fundament und Wohlstand im Austausch für Loyalität.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Eine Königsfamilie regiert das Land und gibt die Macht von den Eltern an die Kinder weiter, ohne Wahlen. Aber sie lässt Firmen aus der ganzen Welt dort Geschäfte machen und baut moderne Städte. Für Sicherheit und Wohlstand nehmen die Menschen hin, dass sie nicht wählen, wer regiert. Die Vereinigten Arabischen Emirate sind ein Beispiel."
   },
   {
     "id": "liberalismo-civico",
     "name": "Staatsbürgerlicher Liberalismus",
     "description": "Liberalismus, der Demokratie, freien Markt, laizistischen Staat und individuelle Freiheiten als gemeinsame staatsbürgerliche Werte verteidigt, von der Einwanderung deren Übernahme verlangt und die Nation über Staatsbürgerschaft statt über Ethnie oder Religion definiert.",
     "phrase": "Ich will liberale Demokratie, freien Markt und einen laizistischen Staat, mit gemeinsamen bürgerlichen Werten, die alle übernehmen, und Staatsbürgerschaft über Ethnie und Religion.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute finden, dass ein Land nicht durch Hautfarbe oder Religion zusammengehalten wird, sondern durch Regeln, die alle akzeptieren: wählen, frei sein, sagen, was man denkt, und ein Staat ohne offizielle Religion. Wer neu dazukommt, ist willkommen, solange er diese Regeln auch akzeptiert."
   },
   {
     "id": "conservadorismo-tecnocratico",
     "name": "Technokratischer Konservatismus",
     "description": "Konservatismus, der die Führung des Staates Experten und einer meritokratischen Verwaltung anvertraut und Ordnung, Familie und traditionellen Glauben bewahrt, mit reguliertem Markt, starker Sicherheit und technischer Modernisierung ohne Bruch.",
     "phrase": "Ich will einen von Experten und Leistung geführten Staat, der Ordnung, Familie und Glauben bewahrt, mit reguliertem Markt und Modernisierung ohne Bruch.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute wollen, dass das Land von Fachleuten regiert wird, die viel gelernt haben, und nicht von beliebten Politikern. Sie wollen Ordnung, Familie und Religion so, wie sie immer waren, und Dinge langsam ändern, mit Technik verbessern, ohne etwas durcheinanderzubringen."
   },
   {
     "id": "dirigismo",
     "name": "Dirigismus",
     "description": "Doktrin, in der der Staat die Marktwirtschaft durch Planung, Großprojekte, nationale Champions und Industrieschutz lenkt, geführt von einer hohen technischen Verwaltung im Dienst des nationalen Interesses.",
     "phrase": "Ich will einen Staat, der den Markt mit Plänen, Großprojekten und nationalen Champions lenkt und die Industrie mit einer technischen Elite schützt.",
-    "category": "Mitte"
+    "category": "Mitte",
+    "eli5": "Die Firmen gehören weiter den Menschen, aber der Staat ist wie ein Trainer: Er sagt, wohin die Wirtschaft gehen soll, baut große Projekte wie Bahnen und Kraftwerke und hilft einigen Firmen des Landes, zu Riesen zu werden. Frankreich hat das nach dem Zweiten Weltkrieg oft gemacht."
   },
   {
     "id": "ecologia-social",
@@ -2354,90 +2364,103 @@
     "name": "Neofaschismus",
     "description": "Erbe des Faschismus, angepasst an Demokratien: regenerativer Ultranationalismus, Ethnopluralismus und Xenophobie, Antiglobalismus, starker Führer und Kulturkampf, mit Protektionismus und Sozialleistungen nur für Einheimische.",
     "phrase": "Ich will die Nation unter einem starken Führer erneuert, jedes Volk in seinem eigenen Land, ohne Globalismus, mit Protektionismus und Sozialleistungen nur für Einheimische.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Das sind Gruppen, die nach dem Zweiten Weltkrieg entstanden sind und Ideen des Faschismus zurückbringen wollen, aber über Wahlen. Sie wollen einen starken Anführer, finden, dass jedes Volk an seinem Platz bleiben soll, wollen keine Einwanderer und meinen, staatliche Hilfe solle nur für Menschen sein, die im Land geboren sind."
   },
   {
     "id": "neonazismo",
     "name": "Neonazismus",
     "description": "Bewegungen und Zellen, die nach 1945 entstanden, um den Nationalsozialismus wiederzubeleben, mit biologischem Rassismus und verschwörerischem Antisemitismus, transnationalem weißem Ethnonationalismus, Ablehnung der liberalen Demokratie und teils führerloser Aktion.",
     "phrase": "Ich will weiße Ethnostaaten rassischer Reinheit unter einem absoluten Führer und einem totalitären Staat, ohne Demokratie, mit Autarkie und Sozialleistungen nur für die Rasse.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Das sind Menschen, die den Nationalsozialismus zurückbringen wollen, nachdem Hitler den Krieg verloren hat. Sie glauben, dass Weiße besser sind als alle anderen, hassen Juden und glauben Verschwörungstheorien über sie. Einige Gruppen haben gewaltsame Anschläge verübt."
   },
   {
     "id": "tecno-neoliberalismo",
     "name": "Techno-Neoliberalismus",
     "description": "Verbindet Expertenherrschaft, freie Märkte ohne Eingriffe, offenen Handel und offene Grenzen sowie Kosmopolitismus mit einer postindustriellen, von Software und Plattformen getriebenen Wirtschaft und Misstrauen gegenüber Massenleidenschaften.",
     "phrase": "Ich will eine Regierung von Experten, mit freien Märkten, offenen Grenzen und globalem Handel, in einer von Software und Plattformen getriebenen Wirtschaft.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute finden, dass die Welt von sehr klugen Menschen und von Technik gelenkt werden sollte. Sie wollen freie Märkte, offene Grenzen und vernetzte Länder, mit einer Wirtschaft, die auf Apps, Internet und Computern läuft. Entscheidungen, die nur aus den Gefühlen der Masse kommen, trauen sie nicht."
   },
   {
     "id": "nacional-distributismo",
     "name": "Nationaler Distributismus",
     "description": "Verbindung aus Distributismus und Nationalismus: verteidigt kleines Familieneigentum und Arbeitergenossenschaften, in Zünften organisiert, die den Markt regulieren und Monopole bremsen, gegen Finanzkapitalismus und Kommunismus, mit nationaler Identität und christlichem Glauben.",
     "phrase": "Ich will eine Nation von Familien mit Eigentum und verwurzelten Gemeinschaften, mit christlichem Glauben und korporativer Ordnung, gegen Großkapital und Kommunismus.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Diese Leute wollen, dass viele Familien ihr eigenes kleines Stück besitzen, etwa einen Laden, einen Bauernhof oder eine Werkstatt, statt dass wenige Reiche alles besitzen. Die Arbeiter jedes Berufs schließen sich zu Gruppen zusammen, die die Regeln absprechen. Und all das mit viel Liebe zur Heimat und zum christlichen Glauben."
   },
   {
     "id": "social-distributismo",
     "name": "Sozialer Distributismus",
     "description": "Linke Strömung des Distributismus, inspiriert von der katholischen Soziallehre. Sie fordert Eigentum in der Hand von Arbeitergenossenschaften, Gewerkschaften und Gemeinschaften, mit Demokratie, Sozialstaat und Kontrolle von Monopolen.",
     "phrase": "Ich will Werkstätten, Land und Genossenschaften in den Händen derer, die arbeiten, mit Gewerkschaften, lokaler Demokratie und sozialem Schutz vor Monopolen und Großgrundbesitz.",
-    "category": "Mitte"
+    "category": "Mitte",
+    "eli5": "Inspiriert von der Lehre der katholischen Kirche wollen diese Leute, dass vielen Menschen gemeinsam etwas gehört: Arbeiter, denen ihre Firma gehört, Genossenschaften und Gemeinschaften. Sie wollen auch Wahlen, starke Gewerkschaften, staatliche Hilfe für Bedürftige und keine Firma, die zu groß wird."
   },
   {
     "id": "monarco-distributismo",
     "name": "Monarcho-Distributismus",
     "description": "Synthese aus Monarchismus und Distributismus: Ein christlicher König schützt Familien mit Eigentum, Zünfte und autonome Gemeinschaften. Soziales Königtum und Subsidiarität verbinden sich mit breit gestreutem Eigentum, gegen Großkapital und sozialistischen Staat.",
     "phrase": "Ich will einen christlichen König als Vater seines Volkes, der Familien mit Eigentum, Zünfte und selbstverwaltete Gemeinschaften vor Großkapital und bürokratischem Staat schützt.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Diese Leute wollen einen christlichen König, der die Familien schützt, damit jede ihr eigenes Haus, Land oder Geschäft hat. Dörfer und Handwerkergruppen regeln fast alles selbst, und der König verhindert, dass große Firmen oder der Staat alles besitzen."
   },
   {
     "id": "comunismo-tan-malakista",
     "name": "Tan-Malakistischer Kommunismus",
     "description": "Nationaler Kommunismus des Indonesiers Tan Malaka: Marxismus und rationaler Materialismus (Madilog) im Dienst völliger Unabhängigkeit und einer Republik der Arbeiter und Bauern, frei von Moskaus Bevormundung, mit taktischem Bündnis mit dem antikolonialen Islam.",
     "phrase": "Ich will eine Arbeiter- und Bauernrepublik, völlig unabhängig von Imperialismus und Moskau, mit Materialismus gegen Aberglauben und Bündnis mit antikolonialem Islam.",
-    "category": "Radikale Linke"
+    "category": "Radikale Linke",
+    "eli5": "Tan Malaka war ein Kommunist aus Indonesien, der sein Land von den Niederländern befreien wollte, die dort herrschten. Er wollte ein Land, das von Arbeitern und Bauern regiert wird, aber ohne der Sowjetunion zu gehorchen, und glaubte, dass Kommunisten und Muslime sich gegen die Kolonialherren verbünden könnten."
   },
   {
     "id": "pancasila",
     "name": "Pancasila",
     "description": "Offizielle Staatsphilosophie Indonesiens (1945) mit fünf Prinzipien: Glaube an einen Gott, gerechte Menschlichkeit, nationale Einheit, deliberative Demokratie und soziale Gerechtigkeit, ein Mittelweg zwischen liberalem Kapitalismus und atheistischem Kommunismus.",
     "phrase": "Ich will Einheit in Vielfalt, mit Glauben an einen Gott, Konsensdemokratie und sozialer Gerechtigkeit, weder liberalen Kapitalismus noch atheistischen Kommunismus.",
-    "category": "Mitte"
+    "category": "Mitte",
+    "eli5": "Das sind die fünf Regeln, die Indonesien gewählt hat, um ein einziges Land zu sein, obwohl es viele Inseln, Völker und Religionen hat: an Gott glauben, alle gerecht behandeln, zusammenhalten, Dinge im Gespräch entscheiden und gerecht teilen."
   },
   {
     "id": "nasakomismo",
     "name": "Nasakomismus",
     "description": "Sukarnos Doktrin der Gelenkten Demokratie (1960er): Nationalismus, Religion und Kommunismus vereint in einer antiimperialistischen Front unter einem Präsidenten auf Lebenszeit, mit Staatswirtschaft und Konfrontation mit dem liberalen Westen.",
     "phrase": "Ich will Nationalisten, Religiöse und Kommunisten unter einem Revolutionsführer vereinen: antiimperialistisch, ohne ausländisches Kapital, im Konflikt mit dem Westen.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Sukarno, der erste Präsident Indonesiens, wollte drei Gruppen zusammenbringen, die sich sonst stritten: die Nationalisten, die Religiösen und die Kommunisten. Er wurde Präsident auf Lebenszeit, der Staat übernahm die Kontrolle über die Wirtschaft, und das Land stellte sich gegen die reichen Länder des Westens."
   },
   {
     "id": "nacionalismo-putinista",
     "name": "Putinistischer Nationalismus",
     "description": "Mit Wladimir Putin verbundene Strömung, die zentralisierte Macht und eingedämmte Opposition, staatlich gelenkten Kapitalismus, traditionelle Werte mit der orthodoxen Kirche, Souveränität gegenüber dem Westen und Einfluss auf den früheren imperialen Raum verbindet.",
     "phrase": "Ich will einen starken Zivilisationsstaat unter einem Führer, der orthodoxen Tradition treu, mit staatlich gelenktem Kapitalismus und Souveränität gegenüber dem Westen.",
-    "category": "Extreme Rechte"
+    "category": "Extreme Rechte",
+    "eli5": "So regiert Wladimir Putin Russland. Fast die ganze Macht liegt bei ihm, die Opposition hat wenig Raum, große Firmen arbeiten eng mit dem Staat zusammen, und die orthodoxe Kirche ist sehr wichtig. Er will ein starkes Russland gegen den Westen, das über die Nachbarländer bestimmt, die früher zu ihm gehörten."
   },
   {
     "id": "capitalismo-agrario",
     "name": "Agrarkapitalismus",
     "description": "Strömung und System, das das Land als Geschäft organisiert: privater Boden, Lohnarbeit oder Pacht und Produktion für Markt und Export. Sie reicht bis ins spätmittelalterliche England zurück und neigt zum ländlichen Konservatismus.",
     "phrase": "Ich will ein Land voller Familie und Glauben, wo das Gesetz das Eigentum schützt und Höfe für den Markt produzieren und frei exportieren.",
-    "category": "Rechte"
+    "category": "Rechte",
+    "eli5": "Den Bauernhof wie eine Firma führen: Das Land gehört jemandem, die Leute arbeiten für Lohn und fast alles, was angebaut wird, wird verkauft."
   },
   {
     "id": "socialismo-fabiano",
     "name": "Fabianischer Sozialismus",
     "description": "Britische Strömung der Fabian Society (1884) um Sidney und Beatrice Webb und Bernard Shaw: schrittweiser Sozialismus ohne Revolution durch Reformen, öffentliches Eigentum, Wohlfahrt und fachkundige Verwaltung. Sie prägte die Labour Party.",
     "phrase": "Ich will eine gebildete Gesellschaft, die ohne Revolution zum Sozialismus gelangt: per Wahl, schrittweise Reformen, Fachleute und Gemeineigentum.",
-    "category": "Linke"
+    "category": "Linke",
+    "eli5": "Die Gesellschaft Schritt für Schritt verändern, mit Gesetzen und guten Ideen von Fachleuten, bis die wichtigen Dinge allen gehören, ohne Revolution."
   },
   {
     "id": "pan-eslavismo",
     "name": "Panslawismus",
     "description": "Strömung des 19. Jahrhunderts für die Einheit der slawischen Völker und die Befreiung jener unter österreichischer und osmanischer Herrschaft. Ihr stärkster Flügel forderte die Führung des zaristischen Russlands, mit der Orthodoxie als Band.",
     "phrase": "Ich will die slawischen Völker vereint und frei von fremden Reichen, verbunden durch Sprache, Glauben und Tradition, mit Russland an der Spitze.",
-    "category": "Dritte Position"
+    "category": "Dritte Position",
+    "eli5": "Die Idee, dass alle slawischen Völker, wie Russen, Polen und Serben, eine große Familie sind und zusammenhalten sollten."
   }
 ]

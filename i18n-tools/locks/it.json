@@ -5789,52 +5789,62 @@
     "neoliberalismo-conservador": {
       "name": "3126a8c96f7c",
       "description": "24056cb628b2",
-      "phrase": "273fc32399f0"
+      "phrase": "273fc32399f0",
+      "eli5": "cacf00ca66a7"
     },
     "nacionalismo-gaullista": {
       "name": "099512f067f5",
       "description": "5896dfa6cfb6",
-      "phrase": "65230684896e"
+      "phrase": "65230684896e",
+      "eli5": "777d24cf0f25"
     },
     "legionarismo": {
       "name": "03ed0f5cfae7",
       "description": "06ec98c18bc4",
-      "phrase": "b1e7e54bb2c1"
+      "phrase": "b1e7e54bb2c1",
+      "eli5": "04191b4c9b37"
     },
     "nacionalismo-brasileiro": {
       "name": "8f16ce549290",
       "description": "ca6ec4aaa605",
-      "phrase": "45600ca628c7"
+      "phrase": "45600ca628c7",
+      "eli5": "9bd2c5a514a3"
     },
     "socialismo-brasileiro": {
       "name": "aac70bfceb5d",
       "description": "52e4d359138b",
-      "phrase": "4cb9777c1c12"
+      "phrase": "4cb9777c1c12",
+      "eli5": "b9049275fdf6"
     },
     "nacionalismo-messianico": {
       "name": "a893907d22fe",
       "description": "4f5085f18381",
-      "phrase": "14653c11c99a"
+      "phrase": "14653c11c99a",
+      "eli5": "044ac63a6140"
     },
     "liberalismo-civico": {
       "name": "c6c8c84fdb1b",
       "description": "4cf672ad3dfc",
-      "phrase": "b9e158e56869"
+      "phrase": "b9e158e56869",
+      "eli5": "8f1155652519"
     },
     "capitalismo-dinastico": {
       "name": "75c49e2897ee",
       "description": "b7aa09f59408",
-      "phrase": "50f38ad9a478"
+      "phrase": "50f38ad9a478",
+      "eli5": "2a953ec52bdc"
     },
     "conservadorismo-tecnocratico": {
       "name": "8d7bda47ef1a",
       "description": "51ea435452ed",
-      "phrase": "221c79f2f089"
+      "phrase": "221c79f2f089",
+      "eli5": "e64582254cca"
     },
     "dirigismo": {
       "name": "ac33b2453cf1",
       "description": "782adf23c0f0",
-      "phrase": "749ec8e142ec"
+      "phrase": "749ec8e142ec",
+      "eli5": "79605ba8a6ca"
     },
     "anarco-transumanismo": {
       "name": "58329eef30a0",
@@ -5845,67 +5855,80 @@
     "neofascismo": {
       "name": "1b0e80480d05",
       "description": "56cbb3c5fac0",
-      "phrase": "40128a6ec052"
+      "phrase": "40128a6ec052",
+      "eli5": "7c6a37cbf33a"
     },
     "neonazismo": {
       "name": "c0ec546b2c31",
       "description": "55d7167e85a1",
-      "phrase": "f5fb220572ea"
+      "phrase": "f5fb220572ea",
+      "eli5": "324149407b9c"
     },
     "tecno-neoliberalismo": {
       "name": "95a61bd81779",
       "description": "6f9900a3770c",
-      "phrase": "df8bf7701e3e"
+      "phrase": "df8bf7701e3e",
+      "eli5": "a55e0fe3234b"
     },
     "nacional-distributismo": {
       "name": "a43305a31919",
       "description": "66ea4d30338b",
-      "phrase": "821106054d58"
+      "phrase": "821106054d58",
+      "eli5": "887b5df55f64"
     },
     "social-distributismo": {
       "name": "1ef0b382b119",
       "description": "68b100ff6c28",
-      "phrase": "db1d8ffe08d3"
+      "phrase": "db1d8ffe08d3",
+      "eli5": "4b3e964974e0"
     },
     "monarco-distributismo": {
       "name": "c04e6a4a04a5",
       "description": "fd013b88a07c",
-      "phrase": "d2eb21980413"
+      "phrase": "d2eb21980413",
+      "eli5": "c2d4f7ba05a2"
     },
     "comunismo-tan-malakista": {
       "name": "646f8364c9d3",
       "description": "33fb183a6741",
-      "phrase": "9d95bdfda7df"
+      "phrase": "9d95bdfda7df",
+      "eli5": "01f01ec9b7ce"
     },
     "pancasila": {
       "name": "baffba876532",
       "description": "8db968f5f919",
-      "phrase": "456625e55993"
+      "phrase": "456625e55993",
+      "eli5": "5ddef3f2d0d7"
     },
     "nasakomismo": {
       "name": "1c118c2bc7e6",
       "description": "4c0f8325f45c",
-      "phrase": "9012fa4252a1"
+      "phrase": "9012fa4252a1",
+      "eli5": "be3b73fb5705"
     },
     "nacionalismo-putinista": {
       "name": "015a366a244d",
       "description": "a85552a7f82d",
-      "phrase": "be8116e2990e"
+      "phrase": "be8116e2990e",
+      "eli5": "b2db8c36807c"
     },
     "capitalismo-agrario": {
       "name": "356b40fd6669",
       "description": "846cb494e944",
-      "phrase": "bb37475775a9"
+      "phrase": "bb37475775a9",
+      "eli5": "562c527fb3c9"
     },
     "socialismo-fabiano": {
       "name": "702e9c9a7247",
       "description": "13ebd887afeb",
-      "phrase": "1b511b0669c2"
+      "phrase": "1b511b0669c2",
+      "eli5": "f1fa79c51b43"
     },
     "pan-eslavismo": {
       "name": "582a755a841b",
       "description": "088868e96969",
-      "phrase": "9b291cf67d11"
+      "phrase": "9b291cf67d11",
+      "eli5": "2e5508d8c21b"
     }
   },
   "countries": {

@@ -3837,6 +3837,7 @@
     "category": "Direita",
     "description": "Síntese de livre mercado, privatizações e disciplina fiscal com valores tradicionais, lei e ordem e orgulho nacional, sob democracia parlamentar. Associada a Thatcher e Aznar, enfrenta sindicatos e o Estado de bem-estar.",
     "phrase": "Quero mercado livre, privatizações e impostos baixos, com sindicatos enfraquecidos, lei e ordem, família e orgulho nacional sob um Parlamento soberano.",
+    "eli5": "Essas pessoas querem que o governo gaste pouco, venda as empresas que tem e deixe o mercado funcionar livre. Ao mesmo tempo, querem regras firmes, polícia forte, família tradicional e muito orgulho do país. Margaret Thatcher, no Reino Unido, é o exemplo mais famoso.",
     "countryId": "reino-unido",
     "personalityId": "jose-maria-aznar",
     "religions": [
@@ -3856,6 +3857,7 @@
     "category": "Direita",
     "description": "Doutrina de Charles de Gaulle que une grandeza nacional, independência frente aos blocos, dissuasão nuclear própria, presidencialismo forte com plebiscitos e dirigismo econômico com participação dos trabalhadores.",
     "phrase": "Quero uma nação grande e independente dos blocos, com presidente forte consultando o povo por plebiscito, força nuclear própria e economia dirigida pelo Estado.",
+    "eli5": "Charles de Gaulle queria que a França fosse grande e não obedecesse nem aos Estados Unidos nem à União Soviética. Por isso ela teve suas próprias bombas atômicas, um presidente forte que perguntava direto ao povo em votações, e um governo que ajudava a planejar a economia.",
     "countryId": "franca-de-gaulle",
     "personalityId": "charles-de-gaulle",
     "religions": []
@@ -3866,6 +3868,7 @@
     "category": "Terceira Posição",
     "description": "Doutrina da Guarda de Ferro romena de Codreanu: ultranacionalismo, antissemitismo, misticismo cristão ortodoxo e culto ao martírio, em busca de um homem novo e de uma comunidade camponesa sob um Capitão.",
     "phrase": "Quero uma comunidade camponesa regenerada pela fé ortodoxa e pelo sacrifício, sem partidos, guiada por um Capitão, com economia cooperativa nacional.",
+    "eli5": "Foi um movimento da Romênia nos anos 1930, chamado Guarda de Ferro, liderado por um homem que chamavam de Capitão. Eles misturavam nacionalismo extremo com fé cristã ortodoxa e admiravam quem morria pela causa. Odiavam os judeus e cometeram assassinatos e massacres.",
     "countryId": "romenia-legionaria",
     "personalityId": "corneliu-zelea-codreanu",
     "religions": [
@@ -3879,6 +3882,7 @@
     "category": "Centro",
     "description": "Corrente que afirma a nação mestiça e sincrética, a unidade territorial contra os regionalismos, a soberania sobre a Amazônia e os recursos naturais, a indústria nacional e a política externa sem alinhamento automático.",
     "phrase": "Quero uma nação mestiça e soberana, unida contra regionalismos, dona de seus recursos naturais, com indústria nacional protegida e sem alinhamento automático.",
+    "eli5": "Essas pessoas acham que o Brasil é especial porque seu povo nasceu da mistura de muitos povos. Querem o país unido, a Amazônia e as riquezas naturais cuidadas pelos próprios brasileiros, fábricas nacionais fortes e um Brasil que não segue nenhum outro país automaticamente.",
     "countryId": "brasil",
     "personalityId": "aldo-rebelo",
     "religions": []
@@ -3889,6 +3893,7 @@
     "category": "Esquerda",
     "description": "Tradição socialista brasileira que reúne trabalhismo, comunismo, socialismo democrático e ecossocialismo em torno da reforma agrária, do bem-estar universal, do controle público de setores estratégicos, da justiça fiscal e do Estado indutor do desenvolvimento.",
     "phrase": "Quero uma economia planejada a serviço do povo trabalhador, com setores estratégicos em mãos públicas, reforma agrária, bem-estar universal e tributação dos mais ricos.",
+    "eli5": "É a esquerda do Brasil, que junta várias ideias parecidas. Eles querem dividir terras grandes entre quem trabalha nelas, saúde e escola para todos, que o governo cuide de coisas importantes como petróleo e energia, e que quem é rico pague mais impostos.",
     "countryId": "brasil",
     "personalityId": "carlos-marighella",
     "religions": []
@@ -3899,6 +3904,7 @@
     "category": "Direita",
     "description": "Nacionalismo que vê a nação como povo eleito, com missão histórica e religiosa de guiar outros povos, unindo fé, Estado forte, assimilação cultural, expansão de influência e economia dirigida ao destino nacional.",
     "phrase": "Quero uma nação que se sinta escolhida para uma missão histórica e de fé, com Estado forte, assimilação cultural, influência crescente e economia dirigida.",
+    "eli5": "Essas pessoas acham que seu país foi escolhido por Deus ou pela história para uma missão especial: guiar e ensinar os outros povos. Por isso querem um governo forte, todos com a mesma cultura e fé, e o país espalhando sua influência pelo mundo.",
     "countryId": "japao-meiji",
     "personalityId": "theodore-roosevelt",
     "religions": [
@@ -3918,6 +3924,7 @@
     "category": "Direita",
     "description": "Ordem em que uma casa ou dinastia governa com autoridade e abre a economia ao mercado e ao capital global, apoiada na tradição, na religião e na modernização tecnológica, com estabilidade e prosperidade como base da lealdade.",
     "phrase": "Quero uma dinastia no comando, com economia aberta ao capital global, tradição e fé como alicerce e prosperidade em troca de lealdade.",
+    "eli5": "Uma família real manda no país e passa o poder de pai para filho, sem eleições. Mas ela deixa empresas do mundo todo fazerem negócios ali e constrói cidades modernas. Em troca de segurança e riqueza, o povo aceita não escolher quem governa. Os Emirados Árabes Unidos são um exemplo.",
     "countryId": "emirados-arabes-unidos",
     "personalityId": "mohamed-bin-zayed-al-nahyan",
     "religions": [
@@ -3937,6 +3944,7 @@
     "category": "Direita",
     "description": "Liberalismo que defende a democracia, o mercado livre, o Estado laico e as liberdades individuais como valores cívicos comuns, exigindo que a imigração se assimile a eles, com nação definida pela cidadania e não pela etnia ou pela religião.",
     "phrase": "Quero democracia liberal, mercado livre e Estado laico, com valores cívicos comuns assimilados por todos e cidadania acima de etnia e religião.",
+    "eli5": "Essas pessoas acham que o que une um país não é a cor da pele nem a religião, mas regras que todos aceitam: votar, ser livre, falar o que pensa e um governo sem religião oficial. Quem chega de fora é bem-vindo, desde que aceite essas regras também.",
     "countryId": "estonia",
     "personalityId": "pim-fortuyn",
     "religions": []
@@ -3947,6 +3955,7 @@
     "category": "Direita",
     "description": "Conservadorismo que confia a gestão do Estado a especialistas e a uma administração meritocrática, preservando ordem, família e fé tradicional, com mercado regulado, segurança forte e modernização técnica sem ruptura.",
     "phrase": "Quero um Estado gerido por especialistas e mérito, que preserve ordem, família e fé, com mercado regulado e modernização sem ruptura.",
+    "eli5": "Essas pessoas querem que o país seja governado por especialistas que estudaram muito, e não por políticos populares. Querem ordem, família e religião como sempre foram, e mudar as coisas devagar, usando a tecnologia para melhorar sem bagunçar nada.",
     "countryId": "jordania",
     "personalityId": "castelo-branco",
     "religions": [
@@ -3966,6 +3975,7 @@
     "category": "Centro",
     "description": "Doutrina em que o Estado dirige a economia de mercado por planejamento, grandes projetos, campeões nacionais e proteção da indústria, conduzido por uma alta burocracia técnica a serviço do interesse nacional.",
     "phrase": "Quero um Estado que oriente o mercado com planos, grandes projetos e campeões nacionais, protegendo a indústria com uma elite técnica.",
+    "eli5": "As empresas continuam sendo das pessoas, mas o governo age como um técnico de time: diz para onde a economia deve ir, faz grandes obras como trens e usinas e ajuda algumas empresas do país a virarem gigantes. A França fez muito isso depois da Segunda Guerra.",
     "countryId": "franca",
     "personalityId": "friedrich-list",
     "religions": []
@@ -4096,6 +4106,7 @@
     "category": "Terceira Posição",
     "description": "Herdeiro do fascismo adaptado às democracias: ultranacionalismo regenerador, etnopluralismo e xenofobia, antiglobalismo, líder forte e disputa cultural, com protecionismo e bem-estar só para nativos.",
     "phrase": "Quero a nação regenerada sob um líder forte, cada povo em sua terra, fora o globalismo, com protecionismo e bem-estar só para nativos.",
+    "eli5": "São grupos que surgiram depois da Segunda Guerra e querem trazer de volta ideias do fascismo, mas disputando eleições. Querem um líder forte, acham que cada povo deve ficar no seu lugar, não querem imigrantes e acham que a ajuda do governo deve ir só para quem nasceu no país.",
     "countryId": "italia",
     "personalityId": "julius-evola",
     "religions": [
@@ -4115,6 +4126,7 @@
     "category": "Terceira Posição",
     "description": "Movimentos e células surgidos após 1945 para reviver o nacional-socialismo, com racismo biológico e antissemitismo conspiratório, etnonacionalismo branco transnacional, rejeição da democracia liberal e, em parte, ação sem líder.",
     "phrase": "Quero etnoestados brancos de pureza racial, sob um líder absoluto e um Estado totalitário, sem democracia, com autarquia e bem-estar só para a raça.",
+    "eli5": "São pessoas que, depois que Hitler perdeu a guerra, querem trazer o nazismo de volta. Elas acham que os brancos são melhores que os outros, odeiam os judeus e acreditam em teorias de conspiração sobre eles. Alguns grupos já cometeram ataques violentos.",
     "countryId": "alemanha",
     "personalityId": "hitler",
     "religions": []
@@ -4125,6 +4137,7 @@
     "category": "Direita",
     "description": "Combina governo de especialistas, livre mercado sem intervenção, comércio e fronteiras abertos e cosmopolitismo, com uma economia pós-industrial movida por software e plataformas e desconfiança das paixões das massas.",
     "phrase": "Quero um governo de especialistas, com mercado livre, fronteiras abertas e comércio global, numa economia movida por software e plataformas.",
+    "eli5": "Essas pessoas acham que o mundo deve ser guiado por gente muito inteligente e pela tecnologia. Querem mercado livre, fronteiras abertas e países conectados, com a economia girando em torno de aplicativos, internet e computadores. Desconfiam de decisões tomadas só pela emoção da multidão.",
     "countryId": "eua-california",
     "personalityId": "ray-kurzweil",
     "religions": []
@@ -4135,6 +4148,7 @@
     "category": "Terceira Posição",
     "description": "Fusão de distributismo e nacionalismo que defende pequenas propriedades familiares e cooperativas de trabalhadores, reunidas em corporações de ofício que regulam o mercado e barram monopólios, contra o capitalismo financeiro e o comunismo, com identidade nacional e fé cristã.",
     "phrase": "Quero uma nação de famílias proprietárias e comunidades enraizadas, de fé cristã e ordem corporativa, contra o grande capital e o comunismo.",
+    "eli5": "Essas pessoas querem que muitas famílias tenham seu próprio pedacinho, como uma loja, uma fazenda ou uma oficina, em vez de poucos ricos serem donos de tudo. Os trabalhadores de cada profissão se juntam em grupos que combinam as regras. E tudo isso com muito amor à pátria e à fé cristã.",
     "countryId": "austria-corporativista",
     "personalityId": "engelbert-dollfuss",
     "religions": [
@@ -4149,6 +4163,7 @@
     "category": "Centro",
     "description": "Vertente de esquerda do distributismo, inspirada na doutrina social da Igreja, que defende a propriedade distribuída entre cooperativas de trabalhadores, sindicatos e comunidades, com democracia, Estado de bem-estar e freio aos monopólios.",
     "phrase": "Quero oficinas, terras e cooperativas nas mãos de quem trabalha, com sindicatos, democracia local e proteção social contra monopólios e latifúndios.",
+    "eli5": "Inspiradas nos ensinamentos da Igreja Católica, essas pessoas querem que as coisas sejam de muita gente junta: trabalhadores donos da empresa onde trabalham, cooperativas e comunidades. Também querem voto, sindicatos fortes, ajuda do governo para quem precisa e nenhuma empresa grande demais.",
     "countryId": "pais-basco",
     "personalityId": "peter-maurin",
     "religions": [
@@ -4163,6 +4178,7 @@
     "category": "Direita",
     "description": "Síntese de monarquismo e distributismo que defende um rei cristão como protetor de famílias proprietárias, guildas e comunidades autônomas, unindo realeza social e subsidiariedade à ampla distribuição da propriedade contra o grande capital e o Estado socialista.",
     "phrase": "Quero um rei cristão, pai do povo, protegendo famílias proprietárias, guildas e comunidades autônomas contra o grande capital e a burocracia do Estado.",
+    "eli5": "Essas pessoas querem um rei cristão que proteja as famílias, para que cada uma tenha sua casa, sua terra ou seu negócio. As vilas e os grupos de artesãos resolvem quase tudo sozinhos, e o rei impede que grandes empresas ou o governo fiquem donos de tudo.",
     "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "gk-chesterton",
     "religions": [
@@ -4178,6 +4194,7 @@
     "category": "Esquerda Radical",
     "description": "Comunismo nacional do indonésio Tan Malaka: marxismo e materialismo racional (Madilog) a serviço da independência total e de uma república de operários e camponeses, sem tutela de Moscou e com aliança tática com o islã anticolonial.",
     "phrase": "Quero uma república de operários e camponeses 100% independente do imperialismo e de Moscou, com materialismo contra a superstição e aliança com o islã anticolonial.",
+    "eli5": "Tan Malaka foi um comunista da Indonésia que queria o país livre dos holandeses que mandavam lá. Ele queria um país governado por operários e camponeses, mas sem obedecer à União Soviética, e achava que comunistas e muçulmanos podiam se unir contra os colonizadores.",
     "countryId": "indonesia",
     "personalityId": "tan-malaka",
     "religions": []
@@ -4188,6 +4205,7 @@
     "category": "Centro",
     "description": "Filosofia oficial do Estado indonésio (1945), de cinco princípios: crença em um só Deus, humanidade justa, unidade nacional, democracia deliberativa e justiça social, como caminho do meio entre o capitalismo liberal e o comunismo ateu.",
     "phrase": "Quero uma nação unida na diversidade, de fé em um só Deus, democracia por consenso e justiça social, nem capitalismo liberal nem comunismo ateu.",
+    "eli5": "São as cinco regras que a Indonésia escolheu para ser um país só, mesmo tendo muitas ilhas, povos e religiões: acreditar em Deus, tratar todos com justiça, ficar unidos, decidir as coisas conversando e dividir as coisas de forma justa.",
     "countryId": "indonesia",
     "personalityId": "sukarno",
     "religions": [
@@ -4205,6 +4223,7 @@
     "category": "Terceira Posição",
     "description": "Doutrina de Sukarno na Democracia Guiada (anos 1960) que une nacionalismo, religião e comunismo numa frente antiimperialista sob um presidente vitalício, com economia estatizada e confronto com o Ocidente liberal.",
     "phrase": "Quero unir nacionalistas, religiosos e comunistas sob um líder revolucionário, num Estado antiimperialista que expulsa o capital estrangeiro e enfrenta o Ocidente.",
+    "eli5": "Sukarno, o primeiro presidente da Indonésia, quis juntar três grupos que normalmente brigavam: os nacionalistas, os religiosos e os comunistas. Ele virou presidente para sempre, o governo passou a controlar a economia e o país enfrentou os países ricos do Ocidente.",
     "countryId": "indonesia",
     "personalityId": "sukarno",
     "religions": [
@@ -4217,6 +4236,7 @@
     "category": "Extrema Direita",
     "description": "Corrente ligada a Vladimir Putin que une poder centralizado e oposição contida, capitalismo dirigido pelo Estado, valores tradicionais com a Igreja Ortodoxa, soberania contra o Ocidente e influência sobre o antigo espaço imperial.",
     "phrase": "Quero uma civilização-Estado forte sob um líder, fiel à tradição ortodoxa, com capitalismo dirigido pelo Estado e soberana contra o Ocidente.",
+    "eli5": "É o jeito como Vladimir Putin governa a Rússia. Quase todo o poder fica com ele, quem faz oposição tem pouco espaço, as grandes empresas trabalham junto com o governo e a Igreja Ortodoxa é muito importante. Ele quer a Rússia forte contra o Ocidente e mandando nos países vizinhos que já fizeram parte dela.",
     "countryId": "russia",
     "personalityId": "putin",
     "religions": [
@@ -4240,7 +4260,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "eli5": "Tratar a fazenda como uma empresa: a terra tem dono, as pessoas trabalham por salário e quase tudo o que se planta é para vender."
   },
   {
     "id": "socialismo-fabiano",
@@ -4250,7 +4271,8 @@
     "phrase": "Quero uma sociedade instruída que chegue ao socialismo sem revolução, pelo voto, com reformas graduais, especialistas e propriedade pública.",
     "countryId": "reino-unido",
     "personalityId": "sidney-webb",
-    "religions": []
+    "religions": [],
+    "eli5": "Ir mudando a sociedade aos poucos, com leis e boas ideias de especialistas, até que as coisas importantes sejam de todos, sem revolução."
   },
   {
     "id": "pan-eslavismo",
@@ -4262,6 +4284,7 @@
     "personalityId": "dostoievski",
     "religions": [
       "orthodox"
-    ]
+    ],
+    "eli5": "A ideia de que todos os povos eslavos, como russos, poloneses e sérvios, são uma grande família e deveriam ficar unidos."
   }
 ]
