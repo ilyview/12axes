@@ -11,6 +11,10 @@ import { AxesSection } from '../results/AxesSection';
 import { CompareSection } from '../results/CompareSection';
 import { ComparePersonSection } from '../results/ComparePersonSection';
 import { CountriesSection } from '../results/CountriesSection';
+import { CountryMapSection } from '../results/CountryMapSection';
+import { resolveIdeologyColor } from '../../utils/ideologyColors';
+import { loadAllRegions, type MapRegion, type MapRegionData } from '../../utils/countryMapData';
+import { fetchCountriesMap, type CountryScore } from '../../services/quizApi';
 import { ElectionPicker, ElectionsSection } from '../results/ElectionsSection';
 import { IdeologiesSection } from '../results/IdeologiesSection';
 import { PartiesSection } from '../results/PartiesSection';
@@ -110,6 +114,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   // Cartão de compartilhamento de uma seção (países, personalidades, partidos ou valores e bússola). O módulo do cartão (e o
   // html-to-image) só carrega no clique.
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
+  // Região aberta no mapa: é a que o cartão do mapa mostra.
+  const mapRegion = useRef<MapRegion>('world');
   const [shareError, setShareError] = useState<{ kind: ShareKind; message: string } | null>(null);
   const shareSection = async (kind: ShareKind) => {
     if (sharingKind) return;
@@ -123,6 +129,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(result, sharedReligion);
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
       else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
+      else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
       else if (shownReport) {
         // As seções do relatório pago usam o relatório que já está carregado na página, com as trocas do governo ideal que o usuário fez.
         if (kind === 'government') await (await import('../../utils/governmentShareCard')).exportGovernmentShare(result, shownReport, sharedReligion);
@@ -227,10 +234,28 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     else setPrintingPdf(true);
   };
 
+  // O mapa do PDF vem de fora (notas dos países e contornos): o relatório só é montado depois que ele chega. `null` = não
+  // deu para carregar, e o PDF sai sem a seção.
+  const [pdfMap, setPdfMap] = useState<MapRegionData<CountryScore>[] | null | undefined>(undefined);
+  useEffect(() => {
+    if (!printingPdf) {
+      return;
+    }
+    let cancelled = false;
+    fetchCountriesMap(result.axes.map((axis) => axis.leftPercent), religion ?? null)
+      .then((list) => loadAllRegions(list))
+      .then((regions) => !cancelled && setPdfMap(regions))
+      .catch(() => !cancelled && setPdfMap(null));
+    return () => {
+      cancelled = true;
+      setPdfMap(undefined);
+    };
+  }, [printingPdf, result, religion]);
+
   // O relatório é montado fora da tela; quando imagens e fontes carregam, o diálogo de
   // impressão do navegador gera o PDF. O título da aba vira o nome sugerido do arquivo.
   useEffect(() => {
-    if (!printingPdf) {
+    if (!printingPdf || pdfMap === undefined) {
       return;
     }
     let cancelled = false;
@@ -262,7 +287,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       cancelled = true;
       window.removeEventListener('afterprint', finish);
     };
-  }, [printingPdf]);
+  }, [printingPdf, pdfMap]);
 
   // Compartilhar, baixar o PDF e exportar a planilha: logo depois do cartão do resultado e, com acesso, de novo no fim.
   const actions = (
@@ -314,15 +339,15 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
-          <CountriesSection
-            current={result.topCountryMatch}
-            historical={result.topHistoricalCountryMatch}
-            dimensions={result.countryDimensionMatches}
-            distant={result.bottomCountryMatches}
-            axes={axes}
-            results={axisResults}
-            footer={shareButton('countries')}
-          />
+          {compass && (
+            <PoliticalCompassSection
+              position={compass}
+              category={top.category}
+              ideologyId={top.ideologyId}
+              moralAxis={axes.find((axis) => axis.id === 'moral')}
+              footer={shareButton('compass')}
+            />
+          )}
 
           <PersonalitiesSection
             footer={shareButton('personalities')}
@@ -333,18 +358,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             results={axisResults}
           />
 
-          {shownElection && (
-            <ElectionsSection
-              election={shownElection}
-              footer={shareButton(
-                'elections',
-                elections.length > 1 && (
-                  <ElectionPicker elections={elections} index={electionIndex % elections.length} onSelect={setElectionIndex} />
-                )
-              )}
-            />
-          )}
-
           <AreasSection
             generalMatches={result.personalityMatches}
             areaMatches={shownReport?.personalitiesByArea ?? []}
@@ -354,13 +367,31 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             onUnlock={SALES_OPEN ? () => openPaywall('areas') : undefined}
           />
 
-          <BooksSection books={result.bookRecommendations} />
+          <CountriesSection
+            current={result.topCountryMatch}
+            historical={result.topHistoricalCountryMatch}
+            dimensions={result.countryDimensionMatches}
+            distant={result.bottomCountryMatches}
+            axes={axes}
+            results={axisResults}
+            footer={shareButton('countries')}
+          />
 
-          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos livros. */}
+          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos países. */}
           <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
 
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}
+
+          <CountryMapSection
+            results={result.axes}
+            color={resolveIdeologyColor(top.category, top.ideologyId)}
+            religion={religion}
+            onRegionChange={(region) => (mapRegion.current = region)}
+            footer={shareButton('map')}
+          />
+
+          <BooksSection books={result.bookRecommendations} />
 
           {showParties && (
             <PartiesSection
@@ -375,19 +406,21 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             />
           )}
 
+          {shownElection && (
+            <ElectionsSection
+              election={shownElection}
+              footer={shareButton(
+                'elections',
+                elections.length > 1 && (
+                  <ElectionPicker elections={elections} index={electionIndex % elections.length} onSelect={setElectionIndex} />
+                )
+              )}
+            />
+          )}
+
           <PoliticalValuesSection values={politicalValues} category={top.category} ideologyId={top.ideologyId} religion={religion} footer={shareButton('compass')} />
 
           <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
-
-          {compass && (
-            <PoliticalCompassSection
-              position={compass}
-              category={top.category}
-              ideologyId={top.ideologyId}
-              moralAxis={axes.find((axis) => axis.id === 'moral')}
-              footer={shareButton('compass')}
-            />
-          )}
 
           {hasPremium ? (
             <Suspense fallback={null}>
@@ -445,7 +478,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} />
         </aside>
       </div>
-      {printingPdf && pdfButtonAction(SALES_OPEN, hasPremium) === 'print' &&
+      {printingPdf && pdfMap !== undefined && pdfButtonAction(SALES_OPEN, hasPremium) === 'print' &&
         createPortal(
           <div className="rp-root" aria-hidden="true">
             <PdfReport
@@ -455,6 +488,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               answeredCount={quiz ? quiz.questions.length : null}
               religion={religion}
               premium={hasPremium ? shownReport : null}
+              mapRegions={pdfMap}
             />
           </div>,
           document.body

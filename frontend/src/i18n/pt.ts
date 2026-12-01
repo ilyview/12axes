@@ -329,14 +329,14 @@ export const pt: Strings = {
       label: 'Extrema direita',
       tone: 'navy',
       description:
-        'Fascismo, nacionalismo racial e teocracias opressivas, com rejeição explícita da democracia e concentração autoritária do poder.'
+        'Reacionarismo, nacionalismo étnico, monarquismo absoluto, teocracias e autoritarismos de direita, que defendem hierarquias rígidas e rejeitam a democracia liberal ou desconfiam dela.'
     },
     {
       id: 'third-position',
       label: 'Terceira posição',
       tone: 'purple',
       description:
-        'Síntese nacionalista e corporativista que rejeita tanto o capitalismo liberal quanto o marxismo, fora do eixo tradicional esquerda-direita.'
+        'Nem capitalismo liberal nem comunismo marxista: reúne fascismos, nacional-socialismos, socialismos nacionais, corporativismos e outras vias próprias, fora do eixo tradicional esquerda-direita.'
     },
     {
       id: 'libertarian',
@@ -519,6 +519,14 @@ export const pt: Strings = {
   resultsNavAxes: '12 eixos',
   resultsNavSignature: 'Distinção',
   resultsNavCountries: 'Países',
+  resultsNavMap: 'Mapa',
+  mapTitle: 'Mapa de compatibilidade',
+  mapRegions: { world: 'Mundo', 'south-america': 'América do Sul', 'north-america': 'América do Norte', europe: 'Europa', asia: 'Ásia', 'middle-east': 'Oriente Médio', africa: 'África', oceania: 'Oceania' },
+  mapNoProfile: 'sem perfil no catálogo',
+  mapLead: 'Na região {region}, o país mais próximo de você é {country}, com {pct}% de compatibilidade.',
+  mapLeadWorld: 'No mundo, o país atual mais próximo de você é {country}, com {pct}% de compatibilidade.',
+  mapLegendLess: 'Menos',
+  mapLegendMore: 'Mais compatível',
   resultsNavPersonalities: 'Personalidades',
   resultsNavElections: 'Eleições',
   resultsNavAreas: 'Áreas',
@@ -796,6 +804,10 @@ export const pt: Strings = {
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% de compatibilidade comigo. Faça o teste e descubra o seu: 12axes.vercel.app`,
   sharePartiesCta: 'Compartilhar partidos próximos',
   shareCompassCta: 'Compartilhar valores e bússola',
+  shareMapCta: 'Compartilhar mapa',
+  shareMapFilePrefix: '12axes-mapa',
+  shareMapTitle: 'Meu mapa de compatibilidade | 12axes.vercel.app',
+  shareMapMessage: (country, pct) => `O país mais compatível comigo nesta região é ${country}, com ${pct}%. Descubra o seu em 12axes.vercel.app`,
   shareGovernmentCta: 'Compartilhar governo ideal',
   shareAreasCta: 'Compartilhar países por área',
   shareAreasHeader: 'Países por área',

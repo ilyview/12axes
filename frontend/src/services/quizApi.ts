@@ -87,13 +87,31 @@ export function submitResults(
 // o mesmo link não ficar com uma versão antiga (sem os valores políticos, por exemplo). 3: saiu a lista de áreas de atuação,
 // que agora é do Relatório completo.
 // 4: os valores políticos viraram oito categorias, com nomes novos.
-const SHARED_RESULT_VERSION = 15;
+const SHARED_RESULT_VERSION = 17;
 
 export function fetchSharedResult(leftPercents: number[], religion: string | null = null): Promise<QuizResult> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
   return request<QuizResult>(`/api/results/by-axes?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}&rv=${SHARED_RESULT_VERSION}`);
 }
 
+
+export interface CountryScore {
+  countryId: string;
+  name: string;
+  category: string;
+  flagPath: string;
+  compatibility: number;
+  /** A religião escolhida permite o país no top; sem permissão ele só aparece pintado no mapa. */
+  inTop: boolean;
+}
+
+// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`.
+const COUNTRIES_MAP_VERSION = 3;
+
+export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
+  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}&rv=${COUNTRIES_MAP_VERSION}`);
+}
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo. `rv` troca a URL em cache de uma hora.

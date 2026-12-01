@@ -893,7 +893,7 @@
     "name": "Teocratismo cristiano",
     "description": "Dottrina teocratica cristiana che subordina il potere politico all'autorità religiosa, sostenendo che la legge divina e la Chiesa debbano governare lo Stato e i costumi, dall'ultramontanismo medievale e papale ai moderni progetti ricostruzionisti.",
     "phrase": "Voglio una società governata dalla legge divina, con la Chiesa sopra lo Stato e i costumi subordinati all'autorità religiosa.",
-    "category": "Terza posizione"
+    "category": "Estrema destra"
   },
   {
     "id": "socialismo-titoista",
@@ -1635,7 +1635,7 @@
     "name": "Teocratismo islamico",
     "description": "Dottrina che affida lo Stato al clero islamico e fa della sharia la legge suprema, al di sopra della sovranità popolare, come nella tutela del giurista (velayat-e faqih) di Khomeini in Iran e nell'emirato dei talebani in Afghanistan.",
     "phrase": "Voglio la sovranità di Dio al di sopra del voto, con il giurista religioso al comando, la sharia come unica legge e un'economia libera dall'usura.",
-    "category": "Terza posizione"
+    "category": "Estrema destra"
   },
   {
     "id": "socialismo-blanquista",
@@ -1752,7 +1752,7 @@
   {
     "id": "nacionalismo-de-esquerda",
     "name": "Nazionalismo di sinistra",
-    "description": "Unisce autodeterminazione nazionale e sovranità popolare a uguaglianza sociale e politiche economiche di sinistra. Le sue espressioni storiche vanno dai movimenti anticoloniali e socialisti a quelli sviluppisti, senza un unico programma economico o istituzionale.",
+    "description": "Unisce sovranità nazionale e uguaglianza sociale: Stato sviluppista, controllo pubblico di risorse e servizi strategici, protezione dell’industria e mobilitazione popolare contro neoliberismo e imperialismo.",
     "phrase": "Voglio unire autodeterminazione nazionale e uguaglianza sociale, usare lo Stato per sviluppare l'economia e garantire partecipazione popolare e diritti sociali.",
     "category": "Sinistra"
   },
@@ -2063,5 +2063,26 @@
     "description": "Corrente legata a Vladimir Putin che unisce potere centralizzato e opposizione contenuta, capitalismo diretto dallo Stato, valori tradizionali con la Chiesa ortodossa, sovranità contro l'Occidente e influenza sull'antico spazio imperiale.",
     "phrase": "Voglio uno Stato-civiltà forte sotto un solo leader, fedele alla tradizione ortodossa, con capitalismo diretto dallo Stato e sovranità contro l'Occidente.",
     "category": "Estrema destra"
+  },
+  {
+    "id": "capitalismo-agrario",
+    "name": "Capitalismo agrario",
+    "description": "Corrente e sistema che organizza la campagna come un'impresa: terra privata, lavoro salariato o affitto e produzione per il mercato e l'esportazione. Risale all'Inghilterra del tardo Medioevo e tende al conservatorismo rurale.",
+    "phrase": "Voglio una campagna di famiglia e fede, con la proprietà protetta dalla legge e aziende agricole che producano per il mercato ed esportino senza vincoli.",
+    "category": "Destra"
+  },
+  {
+    "id": "socialismo-fabiano",
+    "name": "Socialismo fabiano",
+    "description": "Corrente britannica della Società Fabiana (1884), di Sidney e Beatrice Webb e Bernard Shaw: socialismo graduale senza rivoluzione, tramite riforme, proprietà pubblica, welfare e amministrazione di esperti. Plasmò il Partito Laburista.",
+    "phrase": "Voglio una società istruita che arrivi al socialismo senza rivoluzione, con il voto, riforme graduali, esperti e proprietà pubblica.",
+    "category": "Sinistra"
+  },
+  {
+    "id": "pan-eslavismo",
+    "name": "Panslavismo",
+    "description": "Corrente dell’Ottocento per l’unione dei popoli slavi e la liberazione di quelli sotto gli imperi austriaco e ottomano. La sua componente più forte propose la guida della Russia zarista, con l’Ortodossia come legame comune.",
+    "phrase": "Voglio i popoli slavi uniti e liberi dagli imperi stranieri, legati da lingua, fede e tradizione, con la Russia alla guida.",
+    "category": "Terza posizione"
   }
 ]

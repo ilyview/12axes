@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-26T17:42:28Z",
+  "lastUpdated": "2026-11-30T01:31:57Z",
   "personality": {
-    "totalProfiles": 734,
+    "totalProfiles": 742,
     "pending": [],
     "done": [
       "lenin",
@@ -738,14 +738,22 @@
       "franjo-tudjman",
       "alija-izetbegovic",
       "tan-malaka",
-      "franco-freda"
+      "franco-freda",
+      "josiah-warren",
+      "john-mackey",
+      "alfried-krupp",
+      "henry-clay-frick",
+      "andrew-carnegie",
+      "kazuo-inamori",
+      "adriano-olivetti",
+      "robert-owen"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 292,
+    "totalProfiles": 298,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -803,7 +811,6 @@
       "distributismo",
       "tecnocracia",
       "comunitarismo",
-      "meritocracia",
       "liberalismo",
       "liberalismo-classico",
       "libertarianismo",
@@ -1044,7 +1051,10 @@
       "comunismo-tan-malakista",
       "pancasila",
       "nasakomismo",
-      "nacionalismo-putinista"
+      "nacionalismo-putinista",
+      "capitalismo-agrario",
+      "socialismo-fabiano",
+      "pan-eslavismo"
     ]
   },
   "country": {
@@ -1190,7 +1200,6 @@
       "suica-zug",
       "chiapas",
       "baviera",
-      "sul-do-brasil",
       "porto-rico",
       "eua-wyoming",
       "peru-fujimorista",
@@ -1379,7 +1388,8 @@
       "baden-wurttemberg",
       "sicilia",
       "londres",
-      "lombardia"
+      "lombardia",
+      "russia-de-yeltsin"
     ]
   },
   "totalProfiles": 1205,

@@ -340,14 +340,14 @@ export const en: Strings = {
       label: 'Far-right',
       tone: 'navy',
       description:
-        'Fascism, racial nationalism, and oppressive theocracies, with explicit rejection of democracy and authoritarian concentration of power.'
+        'Reactionary thought, ethnic nationalism, absolute monarchy, theocracies and right-wing authoritarianism, defending rigid hierarchies and rejecting or distrusting liberal democracy.'
     },
     {
       id: 'third-position',
       label: 'Third position',
       tone: 'purple',
       description:
-        'A nationalist, corporatist synthesis that rejects both liberal capitalism and Marxism, outside the traditional left-right axis.'
+        'Neither liberal capitalism nor Marxist communism: it brings together fascisms, national socialisms, national forms of socialism, corporatisms and other paths of their own, outside the traditional left-right axis.'
     },
     {
       id: 'libertarian',
@@ -530,6 +530,14 @@ export const en: Strings = {
   resultsNavAxes: '12 axes',
   resultsNavSignature: 'Distinction',
   resultsNavCountries: 'Countries',
+  resultsNavMap: 'Map',
+  mapTitle: 'Compatibility map',
+  mapRegions: { world: 'World', 'south-america': 'South America', 'north-america': 'North America', europe: 'Europe', asia: 'Asia', 'middle-east': 'Middle East', africa: 'Africa', oceania: 'Oceania' },
+  mapNoProfile: 'no profile in the catalog',
+  mapLead: 'In the {region} region, the country closest to you is {country}, with {pct}% compatibility.',
+  mapLeadWorld: 'Worldwide, the present-day country closest to you is {country}, with {pct}% compatibility.',
+  mapLegendLess: 'Less',
+  mapLegendMore: 'Most compatible',
   resultsNavPersonalities: 'Personalities',
   resultsNavElections: 'Elections',
   resultsNavAreas: 'Areas',
@@ -807,6 +815,10 @@ export const en: Strings = {
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% match with me. Take the quiz and find yours: 12axes.vercel.app`,
   sharePartiesCta: 'Share nearby parties',
   shareCompassCta: 'Share values and compass',
+  shareMapCta: 'Share map',
+  shareMapFilePrefix: '12axes-map',
+  shareMapTitle: 'My compatibility map | 12axes.vercel.app',
+  shareMapMessage: (country, pct) => `The country closest to me in this region is ${country}, at ${pct}%. Find yours at 12axes.vercel.app`,
   shareGovernmentCta: 'Share ideal government',
   shareAreasCta: 'Share countries by area',
   shareAreasHeader: 'Countries by area',

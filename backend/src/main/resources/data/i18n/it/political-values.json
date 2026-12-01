@@ -128,8 +128,8 @@
   },
   {
     "id": "monarquismo-absoluto",
-    "name": "Monarchia assoluta",
-    "description": "Un monarca con potere totale ed ereditario e senza limiti costituzionali."
+    "name": "Assolutismo",
+    "description": "Potere totale nelle mani di un unico governante, re o dittatore, senza elezioni, limiti costituzionali né contrappesi."
   },
   {
     "id": "tecnocracia",
@@ -417,9 +417,9 @@
     "description": "La nazione si afferma contro il dominio straniero: liberazione, sovranità e sviluppo proprio."
   },
   {
-    "id": "nacional-desenvolvimentismo",
-    "name": "Nazional-sviluppismo",
-    "description": "La nazione si afferma con lo sviluppo: Stato forte nell'economia, industria protetta e progresso tecnologico proprio."
+    "id": "nacionalismo-modernizador",
+    "name": "Nazionalismo modernizzatore",
+    "description": "La nazione si afferma con la modernizzazione: Stato forte, industria propria e progresso tecnico, per eguagliare o superare le potenze."
   },
   {
     "id": "socialismo",

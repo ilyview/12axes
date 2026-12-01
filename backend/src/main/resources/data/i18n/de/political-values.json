@@ -128,8 +128,8 @@
   },
   {
     "id": "monarquismo-absoluto",
-    "name": "Absolute Monarchie",
-    "description": "Ein Monarch mit uneingeschränkter, vererbter Macht und ohne verfassungsmäßige Grenzen."
+    "name": "Absolutismus",
+    "description": "Uneingeschränkte Macht in der Hand eines einzigen Herrschers, König oder Diktator, ohne Wahlen, verfassungsmäßige Grenzen oder Gegengewichte."
   },
   {
     "id": "tecnocracia",
@@ -417,9 +417,9 @@
     "description": "Die Nation behauptet sich gegen Fremdherrschaft: Befreiung, Souveränität und eigene Entwicklung."
   },
   {
-    "id": "nacional-desenvolvimentismo",
-    "name": "Nationaler Developmentalismus",
-    "description": "Die Nation behauptet sich durch Entwicklung: ein starker Staat in der Wirtschaft, geschützte Industrie und eigener technischer Fortschritt."
+    "id": "nacionalismo-modernizador",
+    "name": "Modernisierungsnationalismus",
+    "description": "Die Nation behauptet sich durch Modernisierung: starker Staat, eigene Industrie und technischer Fortschritt, um die Großmächte einzuholen oder zu übertreffen."
   },
   {
     "id": "socialismo",
