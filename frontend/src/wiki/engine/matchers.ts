@@ -101,7 +101,7 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
   return out;
 }
 
-/** DimensionMatcherService.findAll: personalidades por área, nos 12 eixos. */
+/** DimensionMatcherService.findAll: personalidades por área, nos 14 eixos. */
 export function personalityDimensions<T extends CatalogItem & { category?: string }>(
   user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeId: string | null
 ) {

@@ -75,7 +75,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   pt: (n, k) => ({
     areasGeneralTitle: 'Compatibilidade geral',
     resultsNavAreas: 'Compatibilidade',
-    axesSectionTitle: 'Perfil nos 12 eixos',
+    axesSectionTitle: 'Perfil nos 14 eixos',
     signatureTitle: `O que distingue ${n}`,
     signatureUnusualLabel: 'Posição mais incomum',
     signatureCommonLabel: 'Posição mais comum',
@@ -100,7 +100,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   en: (n, k) => ({
     areasGeneralTitle: 'Overall compatibility',
     resultsNavAreas: 'Compatibility',
-    axesSectionTitle: 'Profile on the 12 axes',
+    axesSectionTitle: 'Profile on the 14 axes',
     signatureTitle: `What sets ${n} apart`,
     signatureUnusualLabel: 'Most unusual position',
     signatureCommonLabel: 'Most typical position',
@@ -125,7 +125,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   es: (n, k) => ({
     areasGeneralTitle: 'Compatibilidad general',
     resultsNavAreas: 'Compatibilidad',
-    axesSectionTitle: 'Perfil en los 12 ejes',
+    axesSectionTitle: 'Perfil en los 14 ejes',
     signatureTitle: `Lo que distingue a ${n}`,
     signatureUnusualLabel: 'Posición más inusual',
     signatureCommonLabel: 'Posición más común',
@@ -150,7 +150,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   de: (n, k) => ({
     areasGeneralTitle: 'Gesamtübereinstimmung',
     resultsNavAreas: 'Übereinstimmung',
-    axesSectionTitle: 'Profil auf den 12 Achsen',
+    axesSectionTitle: 'Profil auf den 14 Achsen',
     signatureTitle: `Was ${n} auszeichnet`,
     signatureUnusualLabel: 'Ungewöhnlichste Position',
     signatureCommonLabel: 'Typischste Position',
@@ -175,7 +175,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   it: (n, k) => ({
     areasGeneralTitle: 'Compatibilità generale',
     resultsNavAreas: 'Compatibilità',
-    axesSectionTitle: 'Profilo sui 12 assi',
+    axesSectionTitle: 'Profilo sui 14 assi',
     signatureTitle: `Cosa distingue ${n}`,
     signatureUnusualLabel: 'Posizione più insolita',
     signatureCommonLabel: 'Posizione più comune',
@@ -200,7 +200,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   fr: (n, k) => ({
     areasGeneralTitle: 'Compatibilité générale',
     resultsNavAreas: 'Compatibilité',
-    axesSectionTitle: 'Profil sur les 12 axes',
+    axesSectionTitle: 'Profil sur les 14 axes',
     signatureTitle: `Ce qui distingue ${n}`,
     signatureUnusualLabel: 'Position la plus inhabituelle',
     signatureCommonLabel: 'Position la plus courante',
@@ -225,7 +225,7 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
   ru: (n, k) => ({
     areasGeneralTitle: 'Общая совместимость',
     resultsNavAreas: 'Совместимость',
-    axesSectionTitle: 'Профиль по 12 осям',
+    axesSectionTitle: 'Профиль по 14 осям',
     signatureTitle: `Чем выделяется ${n}`,
     signatureUnusualLabel: 'Самая необычная позиция',
     signatureCommonLabel: 'Самая типичная позиция',
@@ -295,50 +295,54 @@ export interface WikiText {
   all: string;
   showing: (shown: number, total: number) => string;
   more: string;
+  /** Ordenação da lista (fork): A–Z ou adicionados recentemente. */
+  sortLabel: string;
+  sortAz: string;
+  sortRecent: string;
 }
 
 export const WIKI_TEXT: Record<WikiLang, WikiText> = {
   pt: {
     nearestSpectrum: 'Espectro mais próximo', nearestIdeology: 'Ideologia mais próxima', nearestPerson: 'Personalidade mais próxima',
     nearestCountry: 'País mais próximo', compare: 'Comparar com…', ctaTitle: 'E você, com quem se parece?',
-    ctaText: (n) => `Responda ao quiz e veja sua compatibilidade com ${n}, ideologias, países e personalidades nos 12 eixos.`,
-    ctaButton: 'Fazer o teste', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar mais'
+    ctaText: (n) => `Responda ao quiz e veja sua compatibilidade com ${n}, ideologias, países e personalidades nos 14 eixos.`,
+    ctaButton: 'Fazer o teste', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar mais', sortLabel: 'Ordenar', sortAz: 'A–Z', sortRecent: 'Adicionados recentemente'
   },
   en: {
     nearestSpectrum: 'Closest spectrum', nearestIdeology: 'Closest ideology', nearestPerson: 'Closest figure',
     nearestCountry: 'Closest country', compare: 'Compare with…', ctaTitle: 'And you, who are you like?',
-    ctaText: (n) => `Take the quiz and see how you match ${n}, ideologies, countries and figures on the 12 axes.`,
-    ctaButton: 'Take the test', all: 'All', showing: (s, t) => `Showing ${s} of ${t}`, more: 'Show more'
+    ctaText: (n) => `Take the quiz and see how you match ${n}, ideologies, countries and figures on the 14 axes.`,
+    ctaButton: 'Take the test', all: 'All', showing: (s, t) => `Showing ${s} of ${t}`, more: 'Show more', sortLabel: 'Sort', sortAz: 'A–Z', sortRecent: 'Recently added'
   },
   es: {
     nearestSpectrum: 'Espectro más cercano', nearestIdeology: 'Ideología más cercana', nearestPerson: 'Personalidad más cercana',
     nearestCountry: 'País más cercano', compare: 'Comparar con…', ctaTitle: 'Y tú, ¿a quién te pareces?',
-    ctaText: (n) => `Responde el test y ve tu compatibilidad con ${n}, ideologías, países y personalidades en los 12 ejes.`,
-    ctaButton: 'Hacer el test', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar más'
+    ctaText: (n) => `Responde el test y ve tu compatibilidad con ${n}, ideologías, países y personalidades en los 14 ejes.`,
+    ctaButton: 'Hacer el test', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar más', sortLabel: 'Ordenar', sortAz: 'A–Z', sortRecent: 'Añadidos recientemente'
   },
   de: {
     nearestSpectrum: 'Nächstes Spektrum', nearestIdeology: 'Nächste Ideologie', nearestPerson: 'Nächste Persönlichkeit',
     nearestCountry: 'Nächstes Land', compare: 'Vergleichen mit…', ctaTitle: 'Und wem ähnelst du?',
-    ctaText: (n) => `Mach das Quiz und sieh deine Übereinstimmung mit ${n}, Ideologien, Ländern und Persönlichkeiten auf den 12 Achsen.`,
-    ctaButton: 'Zum Test', all: 'Alle', showing: (s, t) => `${s} von ${t}`, more: 'Mehr anzeigen'
+    ctaText: (n) => `Mach das Quiz und sieh deine Übereinstimmung mit ${n}, Ideologien, Ländern und Persönlichkeiten auf den 14 Achsen.`,
+    ctaButton: 'Zum Test', all: 'Alle', showing: (s, t) => `${s} von ${t}`, more: 'Mehr anzeigen', sortLabel: 'Sortieren', sortAz: 'A–Z', sortRecent: 'Zuletzt hinzugefügt'
   },
   it: {
     nearestSpectrum: 'Spettro più vicino', nearestIdeology: 'Ideologia più vicina', nearestPerson: 'Personalità più vicina',
     nearestCountry: 'Paese più vicino', compare: 'Confronta con…', ctaTitle: 'E tu, a chi somigli?',
-    ctaText: (n) => `Fai il quiz e scopri la tua compatibilità con ${n}, ideologie, paesi e personalità sui 12 assi.`,
-    ctaButton: 'Fai il test', all: 'Tutti', showing: (s, t) => `${s} di ${t}`, more: 'Mostra altri'
+    ctaText: (n) => `Fai il quiz e scopri la tua compatibilità con ${n}, ideologie, paesi e personalità sui 14 assi.`,
+    ctaButton: 'Fai il test', all: 'Tutti', showing: (s, t) => `${s} di ${t}`, more: 'Mostra altri', sortLabel: 'Ordina', sortAz: 'A–Z', sortRecent: 'Aggiunti di recente'
   },
   fr: {
     nearestSpectrum: 'Spectre le plus proche', nearestIdeology: 'Idéologie la plus proche', nearestPerson: 'Personnalité la plus proche',
     nearestCountry: 'Pays le plus proche', compare: 'Comparer avec…', ctaTitle: 'Et vous, à qui ressemblez-vous ?',
-    ctaText: (n) => `Répondez au quiz et voyez votre compatibilité avec ${n}, des idéologies, des pays et des personnalités sur les 12 axes.`,
-    ctaButton: 'Faire le test', all: 'Tous', showing: (s, t) => `${s} sur ${t}`, more: 'Afficher plus'
+    ctaText: (n) => `Répondez au quiz et voyez votre compatibilité avec ${n}, des idéologies, des pays et des personnalités sur les 14 axes.`,
+    ctaButton: 'Faire le test', all: 'Tous', showing: (s, t) => `${s} sur ${t}`, more: 'Afficher plus', sortLabel: 'Trier', sortAz: 'A–Z', sortRecent: 'Ajoutés récemment'
   },
   ru: {
     nearestSpectrum: 'Ближайший спектр', nearestIdeology: 'Ближайшая идеология', nearestPerson: 'Ближайшая личность',
     nearestCountry: 'Ближайшая страна', compare: 'Сравнить с…', ctaTitle: 'А на кого похожи вы?',
-    ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 12 осям.`,
-    ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё'
+    ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 14 осям.`,
+    ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё', sortLabel: 'Сортировка', sortAz: 'А–Я', sortRecent: 'Недавно добавленные'
   }
 };
 
@@ -353,45 +357,45 @@ export interface WikiListText {
 
 export const WIKI_LIST_TEXT: Record<WikiLang, Record<WikiKind, WikiListText>> = {
   pt: {
-    personality: { title: 'Personalidades políticas', lead: (c) => `${c} líderes, pensadores e ativistas, cada um com perfil completo nos 12 eixos.`, search: 'Buscar nome ou cargo', panel: 'Todas as personalidades', empty: 'Nenhuma personalidade encontrada.' },
-    ideology: { title: 'Ideologias políticas', lead: (c) => `${c} correntes políticas, cada uma com perfil completo nos 12 eixos.`, search: 'Buscar ideologia', panel: 'Todas as ideologias', empty: 'Nenhuma ideologia encontrada.' },
-    country: { title: 'Países e regimes', lead: (c) => `${c} países, regiões e regimes históricos, cada um com perfil completo nos 12 eixos.`, search: 'Buscar país ou regime', panel: 'Todos os países', empty: 'Nenhum país encontrado.' },
-    party: { title: 'Partidos e organizações', lead: (c) => `${c} partidos, movimentos e organizações, cada um com perfil completo nos 12 eixos.`, search: 'Buscar partido ou país', panel: 'Todos os partidos', empty: 'Nenhum partido encontrado.' }
+    personality: { title: 'Personalidades políticas', lead: (c) => `${c} líderes, pensadores e ativistas, cada um com perfil completo nos 14 eixos.`, search: 'Buscar nome ou cargo', panel: 'Todas as personalidades', empty: 'Nenhuma personalidade encontrada.' },
+    ideology: { title: 'Ideologias políticas', lead: (c) => `${c} correntes políticas, cada uma com perfil completo nos 14 eixos.`, search: 'Buscar ideologia', panel: 'Todas as ideologias', empty: 'Nenhuma ideologia encontrada.' },
+    country: { title: 'Países e regimes', lead: (c) => `${c} países, regiões e regimes históricos, cada um com perfil completo nos 14 eixos.`, search: 'Buscar país ou regime', panel: 'Todos os países', empty: 'Nenhum país encontrado.' },
+    party: { title: 'Partidos e organizações', lead: (c) => `${c} partidos, movimentos e organizações, cada um com perfil completo nos 14 eixos.`, search: 'Buscar partido ou país', panel: 'Todos os partidos', empty: 'Nenhum partido encontrado.' }
   },
   en: {
-    personality: { title: 'Political figures', lead: (c) => `${c} leaders, thinkers and activists, each with a full profile on the 12 axes.`, search: 'Search name or role', panel: 'All figures', empty: 'No figure found.' },
-    ideology: { title: 'Political ideologies', lead: (c) => `${c} political currents, each with a full profile on the 12 axes.`, search: 'Search ideology', panel: 'All ideologies', empty: 'No ideology found.' },
-    country: { title: 'Countries and regimes', lead: (c) => `${c} countries, regions and historical regimes, each with a full profile on the 12 axes.`, search: 'Search country or regime', panel: 'All countries', empty: 'No country found.' },
-    party: { title: 'Parties and organizations', lead: (c) => `${c} parties, movements and organizations, each with a full profile on the 12 axes.`, search: 'Search party or country', panel: 'All parties', empty: 'No party found.' }
+    personality: { title: 'Political figures', lead: (c) => `${c} leaders, thinkers and activists, each with a full profile on the 14 axes.`, search: 'Search name or role', panel: 'All figures', empty: 'No figure found.' },
+    ideology: { title: 'Political ideologies', lead: (c) => `${c} political currents, each with a full profile on the 14 axes.`, search: 'Search ideology', panel: 'All ideologies', empty: 'No ideology found.' },
+    country: { title: 'Countries and regimes', lead: (c) => `${c} countries, regions and historical regimes, each with a full profile on the 14 axes.`, search: 'Search country or regime', panel: 'All countries', empty: 'No country found.' },
+    party: { title: 'Parties and organizations', lead: (c) => `${c} parties, movements and organizations, each with a full profile on the 14 axes.`, search: 'Search party or country', panel: 'All parties', empty: 'No party found.' }
   },
   es: {
-    personality: { title: 'Personalidades políticas', lead: (c) => `${c} líderes, pensadores y activistas, cada uno con perfil completo en los 12 ejes.`, search: 'Buscar nombre o cargo', panel: 'Todas las personalidades', empty: 'No se encontró ninguna personalidad.' },
-    ideology: { title: 'Ideologías políticas', lead: (c) => `${c} corrientes políticas, cada una con perfil completo en los 12 ejes.`, search: 'Buscar ideología', panel: 'Todas las ideologías', empty: 'No se encontró ninguna ideología.' },
-    country: { title: 'Países y regímenes', lead: (c) => `${c} países, regiones y regímenes históricos, cada uno con perfil completo en los 12 ejes.`, search: 'Buscar país o régimen', panel: 'Todos los países', empty: 'No se encontró ningún país.' },
-    party: { title: 'Partidos y organizaciones', lead: (c) => `${c} partidos, movimientos y organizaciones, cada uno con perfil completo en los 12 ejes.`, search: 'Buscar partido o país', panel: 'Todos los partidos', empty: 'No se encontró ningún partido.' }
+    personality: { title: 'Personalidades políticas', lead: (c) => `${c} líderes, pensadores y activistas, cada uno con perfil completo en los 14 ejes.`, search: 'Buscar nombre o cargo', panel: 'Todas las personalidades', empty: 'No se encontró ninguna personalidad.' },
+    ideology: { title: 'Ideologías políticas', lead: (c) => `${c} corrientes políticas, cada una con perfil completo en los 14 ejes.`, search: 'Buscar ideología', panel: 'Todas las ideologías', empty: 'No se encontró ninguna ideología.' },
+    country: { title: 'Países y regímenes', lead: (c) => `${c} países, regiones y regímenes históricos, cada uno con perfil completo en los 14 ejes.`, search: 'Buscar país o régimen', panel: 'Todos los países', empty: 'No se encontró ningún país.' },
+    party: { title: 'Partidos y organizaciones', lead: (c) => `${c} partidos, movimientos y organizaciones, cada uno con perfil completo en los 14 ejes.`, search: 'Buscar partido o país', panel: 'Todos los partidos', empty: 'No se encontró ningún partido.' }
   },
   de: {
-    personality: { title: 'Politische Persönlichkeiten', lead: (c) => `${c} Anführer, Denker und Aktivisten, jeweils mit vollständigem Profil auf den 12 Achsen.`, search: 'Name oder Amt suchen', panel: 'Alle Persönlichkeiten', empty: 'Keine Persönlichkeit gefunden.' },
-    ideology: { title: 'Politische Ideologien', lead: (c) => `${c} politische Strömungen, jeweils mit vollständigem Profil auf den 12 Achsen.`, search: 'Ideologie suchen', panel: 'Alle Ideologien', empty: 'Keine Ideologie gefunden.' },
-    country: { title: 'Länder und Regime', lead: (c) => `${c} Länder, Regionen und historische Regime, jeweils mit vollständigem Profil auf den 12 Achsen.`, search: 'Land oder Regime suchen', panel: 'Alle Länder', empty: 'Kein Land gefunden.' },
-    party: { title: 'Parteien und Organisationen', lead: (c) => `${c} Parteien, Bewegungen und Organisationen, jeweils mit vollständigem Profil auf den 12 Achsen.`, search: 'Partei oder Land suchen', panel: 'Alle Parteien', empty: 'Keine Partei gefunden.' }
+    personality: { title: 'Politische Persönlichkeiten', lead: (c) => `${c} Anführer, Denker und Aktivisten, jeweils mit vollständigem Profil auf den 14 Achsen.`, search: 'Name oder Amt suchen', panel: 'Alle Persönlichkeiten', empty: 'Keine Persönlichkeit gefunden.' },
+    ideology: { title: 'Politische Ideologien', lead: (c) => `${c} politische Strömungen, jeweils mit vollständigem Profil auf den 14 Achsen.`, search: 'Ideologie suchen', panel: 'Alle Ideologien', empty: 'Keine Ideologie gefunden.' },
+    country: { title: 'Länder und Regime', lead: (c) => `${c} Länder, Regionen und historische Regime, jeweils mit vollständigem Profil auf den 14 Achsen.`, search: 'Land oder Regime suchen', panel: 'Alle Länder', empty: 'Kein Land gefunden.' },
+    party: { title: 'Parteien und Organisationen', lead: (c) => `${c} Parteien, Bewegungen und Organisationen, jeweils mit vollständigem Profil auf den 14 Achsen.`, search: 'Partei oder Land suchen', panel: 'Alle Parteien', empty: 'Keine Partei gefunden.' }
   },
   it: {
-    personality: { title: 'Personalità politiche', lead: (c) => `${c} leader, pensatori e attivisti, ciascuno con profilo completo sui 12 assi.`, search: 'Cerca nome o carica', panel: 'Tutte le personalità', empty: 'Nessuna personalità trovata.' },
-    ideology: { title: 'Ideologie politiche', lead: (c) => `${c} correnti politiche, ciascuna con profilo completo sui 12 assi.`, search: 'Cerca ideologia', panel: 'Tutte le ideologie', empty: 'Nessuna ideologia trovata.' },
-    country: { title: 'Paesi e regimi', lead: (c) => `${c} paesi, regioni e regimi storici, ciascuno con profilo completo sui 12 assi.`, search: 'Cerca paese o regime', panel: 'Tutti i paesi', empty: 'Nessun paese trovato.' },
-    party: { title: 'Partiti e organizzazioni', lead: (c) => `${c} partiti, movimenti e organizzazioni, ciascuno con profilo completo sui 12 assi.`, search: 'Cerca partito o paese', panel: 'Tutti i partiti', empty: 'Nessun partito trovato.' }
+    personality: { title: 'Personalità politiche', lead: (c) => `${c} leader, pensatori e attivisti, ciascuno con profilo completo sui 14 assi.`, search: 'Cerca nome o carica', panel: 'Tutte le personalità', empty: 'Nessuna personalità trovata.' },
+    ideology: { title: 'Ideologie politiche', lead: (c) => `${c} correnti politiche, ciascuna con profilo completo sui 14 assi.`, search: 'Cerca ideologia', panel: 'Tutte le ideologie', empty: 'Nessuna ideologia trovata.' },
+    country: { title: 'Paesi e regimi', lead: (c) => `${c} paesi, regioni e regimi storici, ciascuno con profilo completo sui 14 assi.`, search: 'Cerca paese o regime', panel: 'Tutti i paesi', empty: 'Nessun paese trovato.' },
+    party: { title: 'Partiti e organizzazioni', lead: (c) => `${c} partiti, movimenti e organizzazioni, ciascuno con profilo completo sui 14 assi.`, search: 'Cerca partito o paese', panel: 'Tutti i partiti', empty: 'Nessun partito trovato.' }
   },
   fr: {
-    personality: { title: 'Personnalités politiques', lead: (c) => `${c} dirigeants, penseurs et militants, chacun avec un profil complet sur les 12 axes.`, search: 'Chercher un nom ou une fonction', panel: 'Toutes les personnalités', empty: 'Aucune personnalité trouvée.' },
-    ideology: { title: 'Idéologies politiques', lead: (c) => `${c} courants politiques, chacun avec un profil complet sur les 12 axes.`, search: 'Chercher une idéologie', panel: 'Toutes les idéologies', empty: 'Aucune idéologie trouvée.' },
-    country: { title: 'Pays et régimes', lead: (c) => `${c} pays, régions et régimes historiques, chacun avec un profil complet sur les 12 axes.`, search: 'Chercher un pays ou un régime', panel: 'Tous les pays', empty: 'Aucun pays trouvé.' },
-    party: { title: 'Partis et organisations', lead: (c) => `${c} partis, mouvements et organisations, chacun avec un profil complet sur les 12 axes.`, search: 'Chercher un parti ou un pays', panel: 'Tous les partis', empty: 'Aucun parti trouvé.' }
+    personality: { title: 'Personnalités politiques', lead: (c) => `${c} dirigeants, penseurs et militants, chacun avec un profil complet sur les 14 axes.`, search: 'Chercher un nom ou une fonction', panel: 'Toutes les personnalités', empty: 'Aucune personnalité trouvée.' },
+    ideology: { title: 'Idéologies politiques', lead: (c) => `${c} courants politiques, chacun avec un profil complet sur les 14 axes.`, search: 'Chercher une idéologie', panel: 'Toutes les idéologies', empty: 'Aucune idéologie trouvée.' },
+    country: { title: 'Pays et régimes', lead: (c) => `${c} pays, régions et régimes historiques, chacun avec un profil complet sur les 14 axes.`, search: 'Chercher un pays ou un régime', panel: 'Tous les pays', empty: 'Aucun pays trouvé.' },
+    party: { title: 'Partis et organisations', lead: (c) => `${c} partis, mouvements et organisations, chacun avec un profil complet sur les 14 axes.`, search: 'Chercher un parti ou un pays', panel: 'Tous les partis', empty: 'Aucun parti trouvé.' }
   },
   ru: {
-    personality: { title: 'Политические личности', lead: (c) => `${c} лидеров, мыслителей и активистов, у каждого полный профиль по 12 осям.`, search: 'Искать имя или должность', panel: 'Все личности', empty: 'Ничего не найдено.' },
-    ideology: { title: 'Политические идеологии', lead: (c) => `${c} политических течений, у каждого полный профиль по 12 осям.`, search: 'Искать идеологию', panel: 'Все идеологии', empty: 'Ничего не найдено.' },
-    country: { title: 'Страны и режимы', lead: (c) => `${c} стран, регионов и исторических режимов, у каждого полный профиль по 12 осям.`, search: 'Искать страну или режим', panel: 'Все страны', empty: 'Ничего не найдено.' },
-    party: { title: 'Партии и организации', lead: (c) => `${c} партий, движений и организаций, у каждой полный профиль по 12 осям.`, search: 'Искать партию или страну', panel: 'Все партии', empty: 'Ничего не найдено.' }
+    personality: { title: 'Политические личности', lead: (c) => `${c} лидеров, мыслителей и активистов, у каждого полный профиль по 14 осям.`, search: 'Искать имя или должность', panel: 'Все личности', empty: 'Ничего не найдено.' },
+    ideology: { title: 'Политические идеологии', lead: (c) => `${c} политических течений, у каждого полный профиль по 14 осям.`, search: 'Искать идеологию', panel: 'Все идеологии', empty: 'Ничего не найдено.' },
+    country: { title: 'Страны и режимы', lead: (c) => `${c} стран, регионов и исторических режимов, у каждого полный профиль по 14 осям.`, search: 'Искать страну или режим', panel: 'Все страны', empty: 'Ничего не найдено.' },
+    party: { title: 'Партии и организации', lead: (c) => `${c} партий, движений и организаций, у каждой полный профиль по 14 осям.`, search: 'Искать партию или страну', panel: 'Все партии', empty: 'Ничего не найдено.' }
   }
 };

@@ -215,8 +215,10 @@ function listOf(kind, L, catalogs) {
     const labels = AREA_LABELS[L.locale];
     const unmapped = catalogs.personalities.filter((p) => !AREA_ORDER.includes(p.category));
     if (unmapped.length > 0) throw new Error(`personalities: área desconhecida: ${unmapped.map((p) => `${p.id} (${p.category})`).join(', ')}`);
+    const addedAt = new Map(catalogs.personalities.map((entry, index) => [entry.id, index]));
     const items = [...catalogs.personalities].sort(byName).map((p) => ({
       id: p.id,
+      added: addedAt.get(p.id),
       name: p.name,
       subtitle: p.role ?? '',
       group: p.category,
@@ -229,8 +231,10 @@ function listOf(kind, L, catalogs) {
     return { items, groups };
   }
   if (kind === 'ideology') {
+    const addedAt = new Map(catalogs.ideologies.map((entry, index) => [entry.id, index]));
     const items = [...catalogs.ideologies].sort(byName).map((i) => ({
       id: i.id,
+      added: addedAt.get(i.id),
       name: i.name,
       subtitle: i.category,
       group: resolveIdeologyColor(i.category).key,
@@ -247,8 +251,10 @@ function listOf(kind, L, catalogs) {
   }
   if (kind === 'country') {
     const k = COUNTRY_KIND[L.locale];
+    const addedAt = new Map(catalogs.countries.map((entry, index) => [entry.id, index]));
     const items = [...catalogs.countries].sort(byName).map((c) => ({
       id: c.id,
+      added: addedAt.get(c.id),
       name: c.name,
       subtitle: [c.category, c.historical ? c.period : ''].filter(Boolean).join(' · '),
       group: c.historical ? 'historical' : 'current',
@@ -264,8 +270,10 @@ function listOf(kind, L, catalogs) {
     return { items, groups };
   }
   const countryName = new Map(catalogs.countries.map((c) => [c.id, c.name]));
+  const addedAt = new Map(catalogs.parties.map((entry, index) => [entry.id, index]));
   const items = [...catalogs.parties].sort(byName).map((p) => ({
     id: p.id,
+    added: addedAt.get(p.id),
     name: p.name,
     subtitle: [countryName.get(p.countryId), p.historical ? p.period : ''].filter(Boolean).join(' · '),
     group: p.category,

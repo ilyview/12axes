@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { SafeImg } from '../components/editorial/primitives';
 import { localCatStyle } from '../utils/ideologyColors';
 import { personalityInitials } from '../utils/personalityImage';
@@ -18,7 +18,11 @@ export interface WikiListItem {
   imageShape?: 'round' | 'flag' | 'logo';
   /** Categoria e id da ideologia, para a cor do cartão. */
   category?: string;
+  /** Posição no JSON do catálogo (perfis novos entram no fim): ordem de "adicionados recentemente". */
+  added?: number;
 }
+
+export type WikiSort = 'az' | 'recent';
 
 export interface WikiCatalogIndexProps {
   items: WikiListItem[];
@@ -40,12 +44,32 @@ export function filterItems(items: WikiListItem[], group: string | null, query: 
   return items.filter((item) => (!group || item.group === group) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
 }
 
+/** A–Z mantém a ordem recebida (já por nome); "recent" põe os adicionados por último no topo. */
+export function sortItems(items: WikiListItem[], sort: WikiSort): WikiListItem[] {
+  return sort === 'recent' ? [...items].sort((a, b) => (b.added ?? -1) - (a.added ?? -1)) : items;
+}
+
 export function WikiCatalogIndex({ items, groups, groupColors, text, list }: WikiCatalogIndexProps) {
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(PAGE_SIZE);
+  const [sort, setSort] = useState<WikiSort>('az');
 
-  const filtered = useMemo(() => filterItems(items, group, query), [items, group, query]);
+  // ?sort=recent na URL (a página é estática: lê depois de hidratar).
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('sort') === 'recent') setSort('recent');
+  }, []);
+
+  const changeSort = (next: WikiSort) => {
+    setSort(next);
+    setLimit(PAGE_SIZE);
+    const url = new URL(window.location.href);
+    if (next === 'recent') url.searchParams.set('sort', 'recent');
+    else url.searchParams.delete('sort');
+    window.history.replaceState(null, '', url);
+  };
+
+  const filtered = useMemo(() => sortItems(filterItems(items, group, query), sort), [items, group, query, sort]);
   const shown = filtered.slice(0, limit);
 
   const pick = (next: string | null) => {
@@ -71,6 +95,13 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list }: Wik
                 setLimit(PAGE_SIZE);
               }}
             />
+            <label className="e-wiki-sort">
+              <span>{text.sortLabel}</span>
+              <select value={sort} aria-label={text.sortLabel} onChange={(event) => changeSort(event.target.value as WikiSort)}>
+                <option value="az">{text.sortAz}</option>
+                <option value="recent">{text.sortRecent}</option>
+              </select>
+            </label>
             <div className="e-wiki-chips" role="group">
               <button type="button" aria-pressed={group === null} onClick={() => pick(null)}>
                 {text.all}
