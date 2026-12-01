@@ -893,7 +893,7 @@
     "name": "Théocratisme chrétien",
     "description": "Doctrine théocratiste chrétienne qui subordonne le pouvoir politique à l’autorité religieuse, estimant que la loi divine et l’Église devraient gouverner l’État et les mœurs, de l’ultramontanisme médiéval et papal aux projets reconstructionnistes modernes.",
     "phrase": "Je veux une société gouvernée par la loi divine, avec l’Église au-dessus de l’État et des mœurs subordonnées à l’autorité religieuse.",
-    "category": "Troisième position"
+    "category": "Extrême droite"
   },
   {
     "id": "socialismo-titoista",
@@ -1635,7 +1635,7 @@
     "name": "Théocratisme islamique",
     "description": "Doctrine qui remet l’État au clergé islamique et fait de la charia la loi suprême, au-dessus de la souveraineté populaire, comme dans la tutelle du juriste (velayat-e faqih) de Khomeiny en Iran et l’émirat taliban en Afghanistan.",
     "phrase": "Je veux la souveraineté de Dieu au-dessus du vote, avec le juriste religieux au commandement, la charia comme seule loi et une économie libre d’usure.",
-    "category": "Troisième position"
+    "category": "Extrême droite"
   },
   {
     "id": "socialismo-blanquista",
@@ -1752,7 +1752,7 @@
   {
     "id": "nacionalismo-de-esquerda",
     "name": "Nationalisme de gauche",
-    "description": "Combine l’autodétermination nationale et la souveraineté populaire avec l’égalité sociale et des politiques économiques de gauche. Ses expressions historiques vont des mouvements anticoloniaux et socialistes aux mouvements développementistes, sans programme économique ou institutionnel unique.",
+    "description": "Il unit souveraineté nationale et égalité sociale : État développementiste, contrôle public des ressources et services stratégiques, protection de l’industrie et mobilisation populaire contre néolibéralisme et impérialisme.",
     "phrase": "Je veux unir l’autodétermination nationale à l’égalité sociale, utiliser l’État pour développer l’économie et assurer la participation populaire et les droits sociaux.",
     "category": "Gauche"
   },
@@ -2071,5 +2071,26 @@
     "description": "Courant lié à Vladimir Poutine qui associe pouvoir centralisé et opposition contenue, capitalisme dirigé par l’État, valeurs traditionnelles avec l’Église orthodoxe, souveraineté face à l’Occident et influence sur l’ancien espace impérial.",
     "phrase": "Je veux un État-civilisation fort sous un seul chef, fidèle à la tradition orthodoxe, avec un capitalisme dirigé par l’État et la souveraineté face à l’Occident.",
     "category": "Extrême droite"
+  },
+  {
+    "id": "capitalismo-agrario",
+    "name": "Capitalisme agraire",
+    "description": "Courant et système qui organise la campagne comme une affaire : terre privée, travail salarié ou fermage et production pour le marché et l'exportation. Né dans l'Angleterre de la fin du Moyen Âge, il penche vers le conservatisme rural.",
+    "phrase": "Je veux une campagne de famille et de foi, où la loi protège la propriété et où les fermes produisent pour le marché et exportent sans entraves.",
+    "category": "Droite"
+  },
+  {
+    "id": "socialismo-fabiano",
+    "name": "Socialisme fabien",
+    "description": "Courant britannique de la Société fabienne (1884), de Sidney et Beatrice Webb et Bernard Shaw : un socialisme graduel sans révolution, par les réformes, la propriété publique, la protection sociale et des experts. Il a marqué le Labour.",
+    "phrase": "Je veux une société instruite qui parvienne au socialisme sans révolution, par les urnes, des réformes graduelles, des experts et la propriété publique.",
+    "category": "Gauche"
+  },
+  {
+    "id": "pan-eslavismo",
+    "name": "Panslavisme",
+    "description": "Courant du XIXe siècle pour l’union des peuples slaves et la libération de ceux soumis aux empires autrichien et ottoman. Sa branche la plus forte prôna la direction de la Russie tsariste, avec l’orthodoxie pour lien commun.",
+    "phrase": "Je veux les peuples slaves unis et libres des empires étrangers, liés par la langue, la foi et la tradition, avec la Russie à leur tête.",
+    "category": "Troisième position"
   }
 ]

@@ -2002,5 +2002,11 @@
     "name": "DB-Staat II",
     "description": "Sucesor oficial del DB-Staat original, fundado tras el colapso del primero, cuando el tren que llevaba la constitución llegó 4 horas tarde. Los trenes siguen llegando tarde. El Estado te asegura que la próxima salida sí viene.",
     "category": "DB-Fascismo"
+  },
+  {
+    "id": "russia-de-yeltsin",
+    "name": "Rusia de Yeltsin",
+    "description": "La Federación Rusa bajo Borís Yeltsin tras la caída de la URSS: terapia de choque y privatizaciones que crearon oligarcas, profunda crisis económica, presidencia reforzada tras el asalto al Parlamento en 1993 y guerra en Chechenia.",
+    "category": "República presidencialista de choque de mercado"
   }
 ]

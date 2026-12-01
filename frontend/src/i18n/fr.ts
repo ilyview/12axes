@@ -340,14 +340,14 @@ export const fr: DeepPartial<Strings> = {
       label: 'Extrême droite',
       tone: 'navy',
       description:
-        'Fascisme, nationalisme racial et théocraties oppressives, avec un rejet explicite de la démocratie et une concentration autoritaire du pouvoir.'
+        'Pensée réactionnaire, nationalisme ethnique, monarchie absolue, théocraties et autoritarismes de droite, qui défendent des hiérarchies rigides et rejettent la démocratie libérale ou s’en méfient.'
     },
     {
       id: 'third-position',
       label: 'Troisième position',
       tone: 'purple',
       description:
-        'Une synthèse nationaliste et corporatiste qui rejette à la fois le capitalisme libéral et le marxisme, en dehors de l’axe traditionnel gauche-droite.'
+        'Ni capitalisme libéral ni communisme marxiste : fascismes, national-socialismes, socialismes nationaux, corporatismes et autres voies propres, en dehors de l’axe traditionnel gauche-droite.'
     },
     {
       id: 'libertarian',
@@ -553,6 +553,14 @@ export const fr: DeepPartial<Strings> = {
   resultsNavAxes: '14 axes',
   resultsNavSignature: 'Distinction',
   resultsNavCountries: 'Pays',
+  resultsNavMap: 'Carte',
+  mapTitle: 'Carte de compatibilité',
+  mapRegions: { world: 'Monde', 'south-america': 'Amérique du Sud', 'north-america': 'Amérique du Nord', europe: 'Europe', asia: 'Asie', 'middle-east': 'Moyen-Orient', africa: 'Afrique', oceania: 'Océanie' },
+  mapNoProfile: 'aucun profil dans le catalogue',
+  mapLead: 'Dans la région {region}, le pays le plus proche de vous est {country}, avec {pct} % de compatibilité.',
+  mapLeadWorld: 'Dans le monde, le pays actuel le plus proche de vous est {country}, avec {pct} % de compatibilité.',
+  mapLegendLess: 'Moins',
+  mapLegendMore: 'Plus compatible',
   resultsNavPersonalities: 'Personnalités',
   resultsNavElections: 'Élections',
   resultsNavAreas: 'Domaines',
@@ -844,6 +852,10 @@ export const fr: DeepPartial<Strings> = {
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''} : ${percent} % d’affinité avec moi. Faites le test et trouvez le vôtre : 12axes.vercel.app`,
   sharePartiesCta: 'Partager les partis proches',
   shareCompassCta: 'Partager les valeurs et la boussole',
+  shareMapCta: 'Partager la carte',
+  shareMapFilePrefix: '12axes-carte',
+  shareMapTitle: 'Ma carte de compatibilité | 12axes.vercel.app',
+  shareMapMessage: (country, pct) => `Dans cette région, le pays le plus proche de moi est ${country}, à ${pct} %. Découvrez le vôtre sur 12axes.vercel.app`,
   shareGovernmentCta: 'Partager le gouvernement idéal',
   shareAreasCta: 'Partager les pays par domaine',
   shareAreasHeader: 'Pays par domaine',

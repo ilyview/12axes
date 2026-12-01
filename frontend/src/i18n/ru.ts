@@ -351,14 +351,14 @@ export const ru: Strings = {
       label: 'Крайне правые',
       tone: 'navy',
       description:
-        'Фашизм, расовый национализм и угнетающие теократии, с явным отказом от демократии и авторитарной концентрацией власти.'
+        'Реакционная мысль, этнический национализм, абсолютная монархия, теократии и правый авторитаризм: защита жестких иерархий и неприятие либеральной демократии или недоверие к ней.'
     },
     {
       id: 'third-position',
       label: 'Третья позиция',
       tone: 'purple',
       description:
-        'Националистический, корпоративистский синтез, отвергающий как либеральный капитализм, так и марксизм, вне традиционной оси «левые — правые».'
+        'Ни либеральный капитализм, ни марксистский коммунизм: фашизмы, национал-социализмы, национальные социализмы, корпоративизмы и другие собственные пути вне традиционной оси «левые — правые».'
     },
     {
       id: 'libertarian',
@@ -564,6 +564,14 @@ export const ru: Strings = {
   resultsNavAxes: '14 осей',
   resultsNavSignature: 'Различия',
   resultsNavCountries: 'Страны',
+  resultsNavMap: 'Карта',
+  mapTitle: 'Карта совместимости',
+  mapRegions: { world: 'Мир', 'south-america': 'Южная Америка', 'north-america': 'Северная Америка', europe: 'Европа', asia: 'Азия', 'middle-east': 'Ближний Восток', africa: 'Африка', oceania: 'Океания' },
+  mapNoProfile: 'нет профиля в каталоге',
+  mapLead: 'В регионе «{region}» ближе всего к вам {country}: совместимость {pct}%.',
+  mapLeadWorld: 'В мире из современных государств вам ближе всего {country}: совместимость {pct}%.',
+  mapLegendLess: 'Меньше',
+  mapLegendMore: 'Самые близкие',
   resultsNavPersonalities: 'Личности',
   resultsNavElections: 'Выборы',
   resultsNavAreas: 'Области',
@@ -856,6 +864,10 @@ export const ru: Strings = {
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% совпадения со мной. Пройдите тест и узнайте своего: 12axes.vercel.app`,
   sharePartiesCta: 'Поделиться ближайшими партиями',
   shareCompassCta: 'Поделиться ценностями и компасом',
+  shareMapCta: 'Поделиться картой',
+  shareMapFilePrefix: '12axes-karta',
+  shareMapTitle: 'Моя карта совместимости | 12axes.vercel.app',
+  shareMapMessage: (country, pct) => `В этом регионе мне ближе всего ${country}: ${pct}%. Узнайте свой результат на 12axes.vercel.app`,
   shareGovernmentCta: 'Поделиться идеальным правительством',
   shareAreasCta: 'Поделиться странами по сферам',
   shareAreasHeader: 'Страны по сферам',

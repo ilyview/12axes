@@ -744,14 +744,22 @@
       "franjo-tudjman",
       "alija-izetbegovic",
       "tan-malaka",
-      "franco-freda"
+      "franco-freda",
+      "josiah-warren",
+      "john-mackey",
+      "alfried-krupp",
+      "henry-clay-frick",
+      "andrew-carnegie",
+      "kazuo-inamori",
+      "adriano-olivetti",
+      "robert-owen"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 305,
+    "totalProfiles": 308,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -809,7 +817,6 @@
       "distributismo",
       "tecnocracia",
       "comunitarismo",
-      "meritocracia",
       "liberalismo",
       "liberalismo-classico",
       "libertarianismo",
@@ -1052,12 +1059,15 @@
       "comunismo-tan-malakista",
       "pancasila",
       "nasakomismo",
-      "nacionalismo-putinista"
+      "nacionalismo-putinista",
+      "capitalismo-agrario",
+      "socialismo-fabiano",
+      "pan-eslavismo"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 334,
+    "totalProfiles": 335,
     "pending": [],
     "done": [
       "brasil",
@@ -1199,7 +1209,6 @@
       "suica-zug",
       "chiapas",
       "baviera",
-      "sul-do-brasil",
       "porto-rico",
       "eua-wyoming",
       "peru-fujimorista",
@@ -1388,7 +1397,8 @@
       "baden-wurttemberg",
       "sicilia",
       "londres",
-      "lombardia"
+      "lombardia",
+      "russia-de-yeltsin"
     ]
   },
   "totalProfiles": 1205,

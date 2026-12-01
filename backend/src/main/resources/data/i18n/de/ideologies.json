@@ -1020,7 +1020,7 @@
     "name": "Christlicher Theokratismus",
     "description": "Christliche theokratische Doktrin, die politische Macht der religiösen Autorität unterordnet und meint, göttliches Recht und Kirche sollten Staat und Sitten regieren, vom mittelalterlichen und päpstlichen Ultramontanismus bis zu modernen rekonstruktionistischen Projekten.",
     "phrase": "Ich will eine Gesellschaft unter göttlichem Recht, mit der Kirche über dem Staat und Sitten, die der religiösen Autorität untergeordnet sind.",
-    "category": "Dritte Position",
+    "category": "Extreme Rechte",
     "eli5": "Das ist ein Land, in dem die Regeln aus der Bibel kommen und die Kirche beim Regieren hilft. Die Gesetze folgen dem, was christliche Anführer als Gottes Willen bezeichnen, für alle."
   },
   {
@@ -1868,7 +1868,7 @@
     "name": "Islamischer Theokratismus",
     "description": "Doktrin, die den Staat dem islamischen Klerus übergibt und die Scharia über die Volkssouveränität stellt, wie in Khomeinis Herrschaft des Rechtsgelehrten (Welajat-e Faqih) im Iran und im Taliban-Emirat in Afghanistan.",
     "phrase": "Ich will die Souveränität Gottes über der Wahl, den religiösen Rechtsgelehrten an der Spitze, die Scharia als einziges Gesetz und eine Wirtschaft ohne Wucher.",
-    "category": "Dritte Position",
+    "category": "Extreme Rechte",
     "eli5": "Das ist ein Land, in dem islamische Geistliche die Regierung führen und die Gesetze aus den religiösen Regeln, der Scharia, stammen. Iran ist das bekannteste Beispiel."
   },
   {
@@ -2002,7 +2002,7 @@
   {
     "id": "nacionalismo-de-esquerda",
     "name": "Linker Nationalismus",
-    "description": "Verbindet nationale Selbstbestimmung und Volkssouveränität mit sozialer Gleichheit und linker Wirtschaftspolitik. Seine historischen Ausprägungen reichen von antikolonialen und sozialistischen bis zu entwicklungsorientierten Bewegungen, ohne einheitliches wirtschaftliches oder institutionelles Programm.",
+    "description": "Er verbindet nationale Souveränität und soziale Gleichheit: Entwicklungsstaat, öffentliche Kontrolle strategischer Ressourcen und Dienste, Schutz der Industrie und Volksmobilisierung gegen Neoliberalismus und Imperialismus.",
     "phrase": "Ich will nationale Selbstbestimmung mit sozialer Gleichheit verbinden, den Staat zur wirtschaftlichen Entwicklung nutzen und Volksbeteiligung und soziale Rechte sichern.",
     "category": "Linke",
     "eli5": "Das Volk soll sein eigenes Land führen, ohne stärkeren Ländern zu gehorchen, und der Reichtum des Landes soll gerecht unter allen geteilt werden."
@@ -2418,5 +2418,26 @@
     "description": "Mit Wladimir Putin verbundene Strömung, die zentralisierte Macht und eingedämmte Opposition, staatlich gelenkten Kapitalismus, traditionelle Werte mit der orthodoxen Kirche, Souveränität gegenüber dem Westen und Einfluss auf den früheren imperialen Raum verbindet.",
     "phrase": "Ich will einen starken Zivilisationsstaat unter einem Führer, der orthodoxen Tradition treu, mit staatlich gelenktem Kapitalismus und Souveränität gegenüber dem Westen.",
     "category": "Extreme Rechte"
+  },
+  {
+    "id": "capitalismo-agrario",
+    "name": "Agrarkapitalismus",
+    "description": "Strömung und System, das das Land als Geschäft organisiert: privater Boden, Lohnarbeit oder Pacht und Produktion für Markt und Export. Sie reicht bis ins spätmittelalterliche England zurück und neigt zum ländlichen Konservatismus.",
+    "phrase": "Ich will ein Land voller Familie und Glauben, wo das Gesetz das Eigentum schützt und Höfe für den Markt produzieren und frei exportieren.",
+    "category": "Rechte"
+  },
+  {
+    "id": "socialismo-fabiano",
+    "name": "Fabianischer Sozialismus",
+    "description": "Britische Strömung der Fabian Society (1884) um Sidney und Beatrice Webb und Bernard Shaw: schrittweiser Sozialismus ohne Revolution durch Reformen, öffentliches Eigentum, Wohlfahrt und fachkundige Verwaltung. Sie prägte die Labour Party.",
+    "phrase": "Ich will eine gebildete Gesellschaft, die ohne Revolution zum Sozialismus gelangt: per Wahl, schrittweise Reformen, Fachleute und Gemeineigentum.",
+    "category": "Linke"
+  },
+  {
+    "id": "pan-eslavismo",
+    "name": "Panslawismus",
+    "description": "Strömung des 19. Jahrhunderts für die Einheit der slawischen Völker und die Befreiung jener unter österreichischer und osmanischer Herrschaft. Ihr stärkster Flügel forderte die Führung des zaristischen Russlands, mit der Orthodoxie als Band.",
+    "phrase": "Ich will die slawischen Völker vereint und frei von fremden Reichen, verbunden durch Sprache, Glauben und Tradition, mit Russland an der Spitze.",
+    "category": "Dritte Position"
   }
 ]

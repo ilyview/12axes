@@ -348,14 +348,14 @@ export const de: DeepPartial<Strings> = {
       label: 'Extreme Rechte',
       tone: 'navy',
       description:
-        'Faschismus, rassischer Nationalismus und unterdrückerische Theokratien, mit ausdrücklicher Ablehnung der Demokratie und autoritärer Machtkonzentration.'
+        'Reaktionäres Denken, ethnischer Nationalismus, absolute Monarchie, Theokratien und rechter Autoritarismus, die starre Hierarchien verteidigen und die liberale Demokratie ablehnen oder ihr misstrauen.'
     },
     {
       id: 'third-position',
       label: 'Dritte Position',
       tone: 'purple',
       description:
-        'Eine nationalistische, korporatistische Synthese, die sowohl den liberalen Kapitalismus als auch den Marxismus ablehnt und außerhalb der klassischen Links-Rechts-Achse steht.'
+        'Weder liberaler Kapitalismus noch marxistischer Kommunismus: Faschismen, Nationalsozialismen, nationale Sozialismen, Korporatismen und andere eigene Wege außerhalb der klassischen Links-Rechts-Achse.'
     },
     {
       id: 'libertarian',
@@ -573,6 +573,14 @@ export const de: DeepPartial<Strings> = {
   resultsNavAxes: '14 Achsen',
   resultsNavSignature: 'Unterschied',
   resultsNavCountries: 'Länder',
+  resultsNavMap: 'Karte',
+  mapTitle: 'Übereinstimmungskarte',
+  mapRegions: { world: 'Welt', 'south-america': 'Südamerika', 'north-america': 'Nordamerika', europe: 'Europa', asia: 'Asien', 'middle-east': 'Naher Osten', africa: 'Afrika', oceania: 'Ozeanien' },
+  mapNoProfile: 'kein Profil im Katalog',
+  mapLead: 'In der Region {region} ist dir {country} am nächsten, mit {pct} % Übereinstimmung.',
+  mapLeadWorld: 'Weltweit ist dir unter den heutigen Staaten {country} am nächsten, mit {pct} % Übereinstimmung.',
+  mapLegendLess: 'Weniger',
+  mapLegendMore: 'Am ähnlichsten',
   resultsNavPersonalities: 'Persönlichkeiten',
   resultsNavElections: 'Wahlen',
   resultsNavAreas: 'Bereiche',
@@ -852,6 +860,10 @@ export const de: DeepPartial<Strings> = {
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? ` (${party})` : ''}: ${percent}% Übereinstimmung mit mir. Mach den Test und finde deinen: 12axes.vercel.app`,
   sharePartiesCta: 'Nahe Parteien teilen',
   shareCompassCta: 'Werte und Kompass teilen',
+  shareMapCta: 'Karte teilen',
+  shareMapFilePrefix: '12axes-karte',
+  shareMapTitle: 'Meine Übereinstimmungskarte | 12axes.vercel.app',
+  shareMapMessage: (country, pct) => `In dieser Region ist mir ${country} am nächsten, mit ${pct} %. Finde deins auf 12axes.vercel.app`,
   shareGovernmentCta: 'Idealregierung teilen',
   shareAreasCta: 'Länder nach Bereich teilen',
   shareAreasHeader: 'Länder nach Bereich',

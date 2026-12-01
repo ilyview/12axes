@@ -1020,7 +1020,7 @@
     "name": "Teocratismo cristiano",
     "description": "Doctrina teocratista cristiana que subordina el poder político a la autoridad religiosa y sostiene que la ley divina y la Iglesia deben gobernar el Estado y las costumbres, desde el ultramontanismo medieval y papal hasta los proyectos reconstruccionistas modernos.",
     "phrase": "Quiero una sociedad regida por la ley divina, con la Iglesia por encima del Estado y las costumbres subordinadas a la autoridad religiosa.",
-    "category": "Tercera posición",
+    "category": "Extrema derecha",
     "eli5": "Es un país donde las reglas vienen de la Biblia y la Iglesia ayuda a gobernar. Las leyes siguen lo que los líderes cristianos dicen que Dios quiere, para todos."
   },
   {
@@ -1868,7 +1868,7 @@
     "name": "Teocratismo islámico",
     "description": "Doctrina que entrega el Estado al clero islámico y convierte la sharía en ley suprema, por encima de la soberanía popular, como en la tutela del jurista (velayat-e faqih) de Jomeini en Irán y el emirato talibán en Afganistán.",
     "phrase": "Quiero la soberanía de Dios por encima del voto, con el jurista religioso al mando, la sharía como única ley y una economía libre de usura.",
-    "category": "Tercera posición",
+    "category": "Extrema derecha",
     "eli5": "Es un país donde los líderes religiosos islámicos dirigen el gobierno, y las leyes vienen de las reglas religiosas llamadas sharía. Irán es el ejemplo más conocido."
   },
   {
@@ -2002,7 +2002,7 @@
   {
     "id": "nacionalismo-de-esquerda",
     "name": "Nacionalismo de izquierda",
-    "description": "Combina autodeterminación nacional y soberanía popular con igualdad social y políticas económicas de izquierda. Sus expresiones históricas van de movimientos anticoloniales y socialistas a desarrollistas, sin un programa económico o institucional único.",
+    "description": "Une soberanía nacional e igualdad social: Estado desarrollista, control público de recursos y servicios estratégicos, protección de la industria y movilización popular contra el neoliberalismo y el imperialismo.",
     "phrase": "Quiero unir autodeterminación nacional e igualdad social, usar el Estado para desarrollar la economía y asegurar la participación popular y los derechos sociales.",
     "category": "Izquierda",
     "eli5": "El pueblo debe dirigir su propio país sin obedecer a países más fuertes, y la riqueza del país debe repartirse de forma justa entre todos."
@@ -2418,5 +2418,26 @@
     "description": "Corriente ligada a Vladímir Putin que une poder centralizado y oposición contenida, capitalismo dirigido por el Estado, valores tradicionales con la Iglesia ortodoxa, soberanía frente a Occidente e influencia sobre el antiguo espacio imperial.",
     "phrase": "Quiero un Estado-civilización fuerte bajo un solo líder, fiel a la tradición ortodoxa, con capitalismo dirigido por el Estado y soberanía frente a Occidente.",
     "category": "Extrema derecha"
+  },
+  {
+    "id": "capitalismo-agrario",
+    "name": "Capitalismo agrario",
+    "description": "Corriente y sistema que organiza el campo como un negocio: tierra privada, trabajo asalariado o arrendamiento y producción para el mercado y la exportación. Se remonta a la Inglaterra de fines de la Edad Media y tiende al conservadurismo rural.",
+    "phrase": "Quiero un campo de familia y fe, con la propiedad protegida por la ley y fincas que produzcan para el mercado y exporten sin trabas.",
+    "category": "Derecha"
+  },
+  {
+    "id": "socialismo-fabiano",
+    "name": "Socialismo fabiano",
+    "description": "Corriente británica de la Sociedad Fabiana (1884), de Sidney y Beatrice Webb y Bernard Shaw: socialismo gradual sin revolución, mediante reformas, propiedad pública, bienestar y administración experta. Influyó en el Partido Laborista.",
+    "phrase": "Quiero una sociedad instruida que llegue al socialismo sin revolución, por las urnas, con reformas graduales, expertos y propiedad pública.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "pan-eslavismo",
+    "name": "Paneslavismo",
+    "description": "Corriente del siglo XIX por la unión de los pueblos eslavos y la liberación de quienes vivían bajo los imperios austriaco y otomano. Su vertiente más fuerte propuso el liderazgo de la Rusia zarista, con la ortodoxia como lazo común.",
+    "phrase": "Quiero a los pueblos eslavos unidos y libres de imperios extranjeros, hermanados por la lengua, la fe y la tradición, con Rusia al frente.",
+    "category": "Tercera posición"
   }
 ]

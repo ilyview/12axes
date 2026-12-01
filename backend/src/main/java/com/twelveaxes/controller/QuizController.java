@@ -4,6 +4,7 @@ import com.twelveaxes.exception.ResourceNotFoundException;
 import com.twelveaxes.model.AnswerValue;
 import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Country;
+import com.twelveaxes.model.CountryScore;
 import com.twelveaxes.model.Ideology;
 import com.twelveaxes.model.IdeologyMatch;
 import com.twelveaxes.model.Party;
@@ -131,6 +132,17 @@ public class QuizController {
     ) {
         return buildResult(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
                 ReligionFilter.normalize(religion), QuizDataService.HATRED_EASTER_EGG_ID.equalsIgnoreCase(egg));
+    }
+
+    // Mapa dos resultados: a compatibilidade com cada pais atual (sem regioes).
+    @GetMapping("/api/results/countries-map")
+    public List<CountryScore> countriesMap(
+            @RequestParam("v") String values,
+            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
+            @RequestParam(required = false) String religion
+    ) {
+        return countryMatcherService.scoreAll(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
+                ReligionFilter.normalize(religion));
     }
 
     private QuizResult buildResult(List<AxisResult> axes, String lang, String religion, boolean hatredEgg) {

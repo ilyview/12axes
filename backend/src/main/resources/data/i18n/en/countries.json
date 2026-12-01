@@ -2002,5 +2002,11 @@
     "name": "DB-Staat II",
     "category": "DB-Fascism",
     "description": "Official successor to the original DB-Staat, founded after the first collapsed when the train carrying the constitution arrived 4 hours late. The trains are still late. The state assures you the next departure is definitely coming."
+  },
+  {
+    "id": "russia-de-yeltsin",
+    "name": "Yeltsin's Russia",
+    "category": "Market shock-therapy presidential republic",
+    "description": "The Russian Federation under Boris Yeltsin after the USSR fell: shock therapy and privatisations that created oligarchs, a deep economic crisis, a presidency strengthened after the 1993 assault on Parliament and war in Chechnya."
   }
 ]

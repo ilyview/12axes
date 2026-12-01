@@ -2002,5 +2002,11 @@
     "name": "DB-Staat II",
     "description": "Successore ufficiale del DB-Staat originale, fondato dopo il crollo del primo, quando il treno che portava la costituzione arrivò con 4 ore di ritardo. I treni sono ancora in ritardo. Lo Stato assicura che la prossima partenza arriverà di sicuro.",
     "category": "DB-Fascismo"
+  },
+  {
+    "id": "russia-de-yeltsin",
+    "name": "Russia di Eltsin",
+    "description": "La Federazione Russa sotto Boris Eltsin dopo la fine dell’URSS: terapia d’urto e privatizzazioni che crearono oligarchi, profonda crisi economica, presidenza rafforzata dopo l’assalto al Parlamento nel 1993 e guerra in Cecenia.",
+    "category": "Repubblica presidenziale della terapia d’urto di mercato"
   }
 ]
