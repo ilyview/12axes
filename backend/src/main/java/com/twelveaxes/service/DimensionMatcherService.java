@@ -25,7 +25,7 @@ import org.springframework.stereotype.Service;
  * na social nao se repete nas seguintes.
  *
  * Os grupos de eixos de {@link #POLITICAL_AXES}, {@link #SOCIAL_AXES} e
- * {@link #ECONOMIC_AXES} seguem valendo para paises e partidos.
+ * {@link #ECONOMIC_AXES} seguem valendo para paises e partidos (a economica, com {@link #economicWeights()}).
  */
 @Service
 public class DimensionMatcherService {
@@ -43,6 +43,21 @@ public class DimensionMatcherService {
 
     /** Propriedade, coordenacao da producao, abertura comercial e distribuicao da renda. */
     public static final List<String> ECONOMIC_AXES = List.of("economia", "controle", "comercio", "distribuicao");
+
+    /**
+     * Pesos da dimensao economica de paises e partidos: os eixos de {@link #ECONOMIC_AXES} somam 0,5 e os outros eixos (dos 14)
+     * somam 0,5. Com so os eixos economicos, um perfil que repete os numeros economicos de outro (um partido pequeno de um pais
+     * bem diferente) chegava a 99% mesmo discordando em tudo o resto. No fork entram os 14 eixos (com distribuicao entre os
+     * economicos); eixo que um dos vetores nao tem fica fora da conta (ProfileMatchScorer).
+     */
+    public static java.util.Map<String, Double> economicWeights() {
+        java.util.Map<String, Double> weights = new java.util.LinkedHashMap<>();
+        int others = POLITICAL_AXES.size() - ECONOMIC_AXES.size();
+        for (String axis : POLITICAL_AXES) {
+            weights.put(axis, ECONOMIC_AXES.contains(axis) ? 0.5 / ECONOMIC_AXES.size() : 0.5 / others);
+        }
+        return weights;
+    }
 
     /**
      * Quem atua na politica: governantes, estadistas, formuladores de doutrina e

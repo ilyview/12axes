@@ -5693,5 +5693,294 @@
       "moral": 37.9,
       "tecnologia": 68.9
     }
+  },
+  {
+    "countryId": "nicaragua",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 22.1,
+      "poder": 81.4,
+      "imigracao": 48.0,
+      "diplomacia": 40.2,
+      "intervencao": 68.1,
+      "economia": 58.6,
+      "controle": 57.6,
+      "comercio": 38.3,
+      "religiao": 28.3,
+      "moral": 17.3,
+      "tecnologia": 66.5
+    }
+  },
+  {
+    "countryId": "libia",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 29.3,
+      "poder": 82.6,
+      "imigracao": 88.4,
+      "diplomacia": 74.3,
+      "intervencao": 41.2,
+      "economia": 70.4,
+      "controle": 70.7,
+      "comercio": 36.0,
+      "religiao": 5.7,
+      "moral": 6.2,
+      "tecnologia": 60.6
+    }
+  },
+  {
+    "countryId": "bahamas",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 79.9,
+      "poder": 61.5,
+      "imigracao": 80.2,
+      "diplomacia": 23.1,
+      "intervencao": 55.5,
+      "economia": 34.8,
+      "controle": 49.2,
+      "comercio": 35.1,
+      "religiao": 17.5,
+      "moral": 19.9,
+      "tecnologia": 40.5
+    }
+  },
+  {
+    "countryId": "alberta",
+    "vector": {
+      "estrutura": 83.1,
+      "representacao": 87.0,
+      "poder": 30.6,
+      "imigracao": 43.3,
+      "diplomacia": 43.3,
+      "intervencao": 36.4,
+      "economia": 31.2,
+      "controle": 27.1,
+      "comercio": 28.2,
+      "religiao": 48.4,
+      "moral": 49.0,
+      "tecnologia": 73.7
+    }
+  },
+  {
+    "countryId": "cidade-do-mexico",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 88.2,
+      "poder": 46.0,
+      "imigracao": 34.3,
+      "diplomacia": 28.8,
+      "intervencao": 74.4,
+      "economia": 82.9,
+      "controle": 78.1,
+      "comercio": 72.9,
+      "religiao": 60.7,
+      "moral": 82.2,
+      "tecnologia": 48.8
+    }
+  },
+  {
+    "countryId": "tchetchenia",
+    "vector": {
+      "estrutura": 52.0,
+      "representacao": 15.0,
+      "poder": 95.7,
+      "imigracao": 89.6,
+      "diplomacia": 89.8,
+      "intervencao": 6.7,
+      "economia": 63.9,
+      "controle": 80.2,
+      "comercio": 74.0,
+      "religiao": 4.5,
+      "moral": 2.0,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "countryId": "eua-colorado",
+    "vector": {
+      "estrutura": 74.8,
+      "representacao": 93.0,
+      "poder": 21.0,
+      "imigracao": 26.9,
+      "diplomacia": 49.3,
+      "intervencao": 36.4,
+      "economia": 32.5,
+      "controle": 42.6,
+      "comercio": 30.6,
+      "religiao": 64.8,
+      "moral": 79.5,
+      "tecnologia": 70.2
+    }
+  },
+  {
+    "countryId": "santa-cruz-bolivia",
+    "vector": {
+      "estrutura": 78.3,
+      "representacao": 85.9,
+      "poder": 54.4,
+      "imigracao": 60.0,
+      "diplomacia": 43.3,
+      "intervencao": 57.9,
+      "economia": 16.7,
+      "controle": 23.5,
+      "comercio": 21.0,
+      "religiao": 23.4,
+      "moral": 15.7,
+      "tecnologia": 64.1
+    }
+  },
+  {
+    "countryId": "buenos-aires",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 81.1,
+      "poder": 50.8,
+      "imigracao": 41.2,
+      "diplomacia": 28.8,
+      "intervencao": 57.7,
+      "economia": 43.0,
+      "controle": 29.5,
+      "comercio": 30.6,
+      "religiao": 66.0,
+      "moral": 68.4,
+      "tecnologia": 77.2
+    }
+  },
+  {
+    "countryId": "patagonia-argentina",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 84.7,
+      "poder": 44.9,
+      "imigracao": 68.3,
+      "diplomacia": 41.0,
+      "intervencao": 50.7,
+      "economia": 62.6,
+      "controle": 67.1,
+      "comercio": 65.7,
+      "religiao": 61.5,
+      "moral": 46.2,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "countryId": "guiana-francesa",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 83.5,
+      "poder": 60.3,
+      "imigracao": 54.0,
+      "diplomacia": 48.1,
+      "intervencao": 37.6,
+      "economia": 76.4,
+      "controle": 71.0,
+      "comercio": 72.9,
+      "religiao": 52.0,
+      "moral": 50.4,
+      "tecnologia": 45.2
+    }
+  },
+  {
+    "countryId": "guatemala",
+    "vector": {
+      "estrutura": 26.0,
+      "representacao": 83.5,
+      "poder": 55.6,
+      "imigracao": 52.7,
+      "diplomacia": 32.6,
+      "intervencao": 62.6,
+      "economia": 30.9,
+      "controle": 27.8,
+      "comercio": 14.9,
+      "religiao": 12.9,
+      "moral": 7.6,
+      "tecnologia": 48.7
+    }
+  },
+  {
+    "countryId": "honduras",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 54.9,
+      "poder": 72.2,
+      "imigracao": 50.3,
+      "diplomacia": 38.6,
+      "intervencao": 50.7,
+      "economia": 30.9,
+      "controle": 32.5,
+      "comercio": 20.8,
+      "religiao": 23.6,
+      "moral": 15.9,
+      "tecnologia": 53.4
+    }
+  },
+  {
+    "countryId": "ira-sassanida",
+    "vector": {
+      "estrutura": 24.4,
+      "representacao": 9.0,
+      "poder": 80.5,
+      "imigracao": 56.3,
+      "diplomacia": 79.0,
+      "intervencao": 11.4,
+      "economia": 61.3,
+      "controle": 73.0,
+      "comercio": 64.9,
+      "religiao": 5.7,
+      "moral": 7.6,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "countryId": "imperio-safavida",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 5.5,
+      "poder": 83.8,
+      "imigracao": 61.0,
+      "diplomacia": 81.4,
+      "intervencao": 15.0,
+      "economia": 59.9,
+      "controle": 70.7,
+      "comercio": 43.1,
+      "religiao": 1.0,
+      "moral": 6.2,
+      "tecnologia": 52.4
+    }
+  },
+  {
+    "countryId": "califado-de-cordoba",
+    "vector": {
+      "estrutura": 27.0,
+      "representacao": 13.8,
+      "poder": 74.3,
+      "imigracao": 52.9,
+      "diplomacia": 68.3,
+      "intervencao": 22.1,
+      "economia": 48.3,
+      "controle": 52.1,
+      "comercio": 37.7,
+      "religiao": 10.3,
+      "moral": 14.3,
+      "tecnologia": 59.4
+    }
+  },
+  {
+    "countryId": "reino-do-afeganistao",
+    "vector": {
+      "estrutura": 29.2,
+      "representacao": 28.1,
+      "poder": 72.1,
+      "imigracao": 52.9,
+      "diplomacia": 41.4,
+      "intervencao": 58.6,
+      "economia": 61.2,
+      "controle": 79.0,
+      "comercio": 65.7,
+      "religiao": 27.0,
+      "moral": 15.7,
+      "tecnologia": 57.0
+    }
   }
 ]

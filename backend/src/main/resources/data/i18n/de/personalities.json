@@ -4943,5 +4943,29 @@
     "name": "Franco Freda",
     "role": "Theoretiker des Nazi-Maoismus",
     "description": "Der italienische Neonazi-Verleger schlug 1969 vor, beide Extreme gegen den bürgerlichen Staat zu vereinen. Verurteilt wegen subversiver Vereinigung und Rassenhetze; zur Piazza Fontana freigesprochen, doch das höchste Gericht hielt ihn später für verantwortlich."
+  },
+  {
+    "id": "boris-yeltsin",
+    "name": "Boris Jelzin",
+    "role": "Erster Präsident Russlands",
+    "description": "Erster Präsident des postsowjetischen Russlands, brach mit der Kommunistischen Partei, führte den Widerstand gegen den Putsch von 1991 an und löste die UdSSR auf. Er setzte Schocktherapie durch, ließ 1993 das Parlament beschießen und startete den ersten Tschetschenienkrieg."
+  },
+  {
+    "id": "balaji-srinivasan",
+    "name": "Balaji Srinivasan",
+    "role": "Autor von The Network State",
+    "description": "Technologieunternehmer und Investor, früherer Coinbase-CTO und a16z-Partner. Er vertritt den Netzwerkstaat: Online-Gemeinschaften, die Territorium kaufen und diplomatische Anerkennung suchen, mit Bitcoin, Ausstieg aus traditionellen Institutionen und Streit mit der Presse."
+  },
+  {
+    "id": "marc-andreessen",
+    "name": "Marc Andreessen",
+    "role": "Mitgründer von Netscape",
+    "description": "Technologieunternehmer und Investor, entwickelte den Mosaic-Browser mit und gründete Netscape und Andreessen Horowitz mit. Autor des Techno-Optimist Manifesto, fordert schnellere KI und Technologie, weniger Regulierung und unterstützte 2024 Trump."
+  },
+  {
+    "id": "afonso-goncalves",
+    "name": "Afonso Gonçalves",
+    "role": "Gründer von Reconquista",
+    "description": "Portugiesischer nationalistischer Aktivist, Gründer von Reconquista (2023). Er verficht Remigration und Straßenaktionen, organisierte den Remigration Summit 2026 mit, nennt sich katholisch und wird wegen mutmaßlicher Hassdelikte untersucht, ohne Anklage."
   }
 ]

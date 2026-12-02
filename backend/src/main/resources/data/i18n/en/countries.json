@@ -2008,5 +2008,107 @@
     "name": "Yeltsin's Russia",
     "category": "Market shock-therapy presidential republic",
     "description": "The Russian Federation under Boris Yeltsin after the USSR fell: shock therapy and privatisations that created oligarchs, a deep economic crisis, a presidency strengthened after the 1993 assault on Parliament and war in Chechnya."
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "category": "Sandinista autocratic republic",
+    "description": "Central American republic ruled since 2007 by Daniel Ortega and Rosario Murillo, co-presidents since 2025. Dominant Sandinista party, elections without real opposition, opponents jailed or exiled, the Catholic Church persecuted, social programmes and Chinese and Russian ties."
+  },
+  {
+    "id": "libia",
+    "name": "Libya",
+    "category": "Divided post-Gaddafi state",
+    "description": "North African country split since Gaddafi's fall in 2011 between the UN-recognised government in Tripoli and the east controlled by Khalifa Haftar. Armed militias, an oil-dependent economy, postponed elections and a migration route to Europe."
+  },
+  {
+    "id": "bahamas",
+    "name": "The Bahamas",
+    "category": "Tourism-and-finance parliamentary monarchy",
+    "description": "Caribbean archipelago independent since 1973, a Commonwealth parliamentary monarchy with stable democracy and alternation between two main parties. It lives on tourism and offshore financial services, levies no income tax and is highly exposed to hurricanes."
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Canada)",
+    "category": "Oil-rich conservative region",
+    "description": "Western Canadian province and home of the oil sands, governed by conservatives since 1971 except in 2015–2019, now by Danielle Smith's UCP. It levies no provincial sales tax and clashes with Ottawa over climate, equalization and autonomy, with a separatist debate."
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Mexico City (Mexico)",
+    "category": "Progressive social region",
+    "description": "Capital and federal entity of Mexico, governed by the left since 1997, now by Clara Brugada of Morena. A pioneer in legalising abortion (2007) and same-sex marriage (2009), with social programmes and great urban, state and cultural weight."
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Chechnya (Russia)",
+    "category": "Muslim personalist region",
+    "description": "Muslim republic of the North Caucasus in Russia, the stage of two wars against Moscow (1994–1996 and 1999–2009). Ruled since 2007 by Ramzan Kadyrov, loyal to Putin, with personal control, informal sharia, persecution of opponents and LGBT people, and federal subsidies."
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (United States)",
+    "category": "Liberal-libertarian region",
+    "description": "US state in the Rocky Mountains, governed by Democrats since 2019, with a divided electorate and many independents. It legalised recreational marijuana in 2012, caps taxes by constitutional amendment (TABOR) and protects abortion by law, with technology and aerospace hubs."
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolivia)",
+    "category": "Agro-export autonomist region",
+    "description": "The most populous and richest department of Bolivia, an engine of agribusiness (soy, cattle) and gas. It has led the autonomist movement against the La Paz government since 2008, with local business elites, an influential civic committee and strong regional conservatism."
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentina)",
+    "category": "Liberal-secular metropolitan region",
+    "description": "Autonomous capital of Argentina since the 1994 constitution, governed by the PRO since 2007, now by Jorge Macri, in dispute with Milei's La Libertad Avanza. A rich, secular metropolis, liberal on social issues, with public universities, its own police and a service economy."
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonia (Argentina)",
+    "category": "Peripheral energy region",
+    "description": "Southern Argentina, with Neuquén, Río Negro, Chubut, Santa Cruz and Tierra del Fuego, sparsely populated and based on oil, gas (Vaca Muerta), fishing, sheep and tourism. Governed by provincial, Peronist and liberal parties, with a federalist tradition and Mapuche land disputes."
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "French Guiana (France)",
+    "category": "Dependent overseas region",
+    "description": "French overseas territory in South America, with French and European citizenship, the Kourou space centre, gold mining and Amazon rainforest. It has high unemployment and poverty, intense immigration, dependence on Paris and debates about autonomy."
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "category": "Oligarchic presidential republic",
+    "description": "Central American republic with a Maya and mestizo majority, governed since 2024 by Bernardo Arévalo, elected on an anti-corruption platform and targeted by judicial attempts to block him. Weak state, inequality, gangs, remittances and strong Catholic and evangelical churches."
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "category": "Unstable presidential republic",
+    "description": "Central American republic among the poorest in the region, with remittances, maquiladoras and coffee in its economy. It had the 2009 coup, long National Party rule, Xiomara Castro's left-wing government (2022–2026) and a state of exception against gangs; Nasry Asfura now governs."
+  },
+  {
+    "id": "ira-sassanida",
+    "name": "Sasanian Iran",
+    "category": "Zoroastrian imperial monarchy",
+    "description": "Persian empire founded by Ardashir I in 224, rival of Rome and Byzantium, ruled by the King of Kings with the landed nobility and a powerful Zoroastrian clergy. Centralised bureaucracy, castes, Silk Road trade and persecution of Christians and Manichaeans until the Arab conquest."
+  },
+  {
+    "id": "imperio-safavida",
+    "name": "Safavid Empire",
+    "category": "Shia imperial monarchy",
+    "description": "Dynasty founded by Ismail I that unified Persia and imposed Twelver Shiism as the state religion. The shahs ruled with absolute power, backed by the clergy and a Persian bureaucracy, peaking under Abbas I, with Isfahan as capital, silk trade and wars against the Ottomans."
+  },
+  {
+    "id": "califado-de-cordoba",
+    "name": "Caliphate of Córdoba",
+    "category": "Cosmopolitan dynastic caliphate",
+    "description": "Umayyad state of Al-Andalus proclaimed by Abd al-Rahman III in 929, with Córdoba as a metropolis of science, trade and relative tolerance of Christians and Jews. Ruled by caliphs and the vizier Almanzor, with a mercenary army, it collapsed into civil war and the taifas."
+  },
+  {
+    "id": "reino-do-afeganistao",
+    "name": "Kingdom of Afghanistan",
+    "category": "Modernising tribal monarchy",
+    "description": "Pashtun monarchy modernised under Amanullah, Nadir Shah and Zahir Shah, neutral in the Cold War and aided by the US and the USSR. The 1964 constitution created a parliament and limited elections, but tribes, clergy and the Kabul elite stayed strong until Daoud's 1973 coup."
   }
 ]

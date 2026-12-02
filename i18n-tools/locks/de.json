@@ -7271,6 +7271,74 @@
     "russia-de-yeltsin": {
       "name": "c559ce2108c6",
       "description": "3f1f8677d88c"
+    },
+    "nicaragua": {
+      "name": "c86b86a9ba9d",
+      "description": "ed4d3b82e779"
+    },
+    "libia": {
+      "name": "25aaedcf0992",
+      "description": "86200a3c5326"
+    },
+    "bahamas": {
+      "name": "0c3fce68367e",
+      "description": "99b695ba2408"
+    },
+    "alberta": {
+      "name": "f14821e3e7e4",
+      "description": "6049467d8ef9"
+    },
+    "cidade-do-mexico": {
+      "name": "364b79814121",
+      "description": "7f4e833f97c9"
+    },
+    "tchetchenia": {
+      "name": "191438c3aabf",
+      "description": "5102d13ced36"
+    },
+    "eua-colorado": {
+      "name": "f44db1e4f4ac",
+      "description": "282eb1f266b8"
+    },
+    "santa-cruz-bolivia": {
+      "name": "9b6654726838",
+      "description": "d01c130eef51"
+    },
+    "buenos-aires": {
+      "name": "f68b0b905a3f",
+      "description": "3ecc528b90ec"
+    },
+    "patagonia-argentina": {
+      "name": "e6d139dd7bec",
+      "description": "b9972d46c9db"
+    },
+    "guiana-francesa": {
+      "name": "b2f60257c8d4",
+      "description": "f4760a2c7e3d"
+    },
+    "guatemala": {
+      "name": "74b8b9a42824",
+      "description": "d8d808ffc2c9"
+    },
+    "honduras": {
+      "name": "ce27b7cd8104",
+      "description": "a263f8f0a3c8"
+    },
+    "ira-sassanida": {
+      "name": "7b86c3a2ae06",
+      "description": "4ea5b57a72b6"
+    },
+    "imperio-safavida": {
+      "name": "6d9e03cf8900",
+      "description": "f2d11de9ab76"
+    },
+    "califado-de-cordoba": {
+      "name": "f853c2a080a1",
+      "description": "fac1bab58965"
+    },
+    "reino-do-afeganistao": {
+      "name": "76b8ec92ea68",
+      "description": "4f47720c247a"
     }
   },
   "parties": {
@@ -8173,6 +8241,18 @@
     "partido-do-movimento-nacionalista": {
       "name": "d42714288fc2",
       "description": "c437fbbeee7e"
+    },
+    "falange-espanola-de-las-jons": {
+      "name": "a3e3ea97ec61",
+      "description": "1b062f399cdb"
+    },
+    "se-acabo-la-fiesta": {
+      "name": "6784bf728ec7",
+      "description": "f3c98b76deb7"
+    },
+    "reconquista-portugal": {
+      "name": "ab9ba2f82740",
+      "description": "2dc05410137e"
     }
   },
   "personalities": {
@@ -12258,6 +12338,26 @@
       "name": "f073e4fd65ea",
       "role": "f72aafad2011",
       "description": "948a119edb13"
+    },
+    "boris-yeltsin": {
+      "name": "6b7c4daf11a4",
+      "role": "f53494a91030",
+      "description": "262994aa0eda"
+    },
+    "balaji-srinivasan": {
+      "name": "8a3920e7977a",
+      "role": "d626f025e1a0",
+      "description": "62ef9f009cb7"
+    },
+    "marc-andreessen": {
+      "name": "2a43637e7046",
+      "role": "70358f1303f2",
+      "description": "cea397d2fa5c"
+    },
+    "afonso-goncalves": {
+      "name": "389a1d8568f6",
+      "role": "3d1b411d2b57",
+      "description": "575f1f86ce9d"
     }
   }
 }

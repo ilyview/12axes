@@ -13147,5 +13147,56 @@
       "moral": 32.3,
       "tecnologia": 67.7
     }
+  },
+  {
+    "personalityId": "balaji-srinivasan",
+    "vector": {
+      "estrutura": 85.5,
+      "representacao": 67.4,
+      "poder": 17.0,
+      "imigracao": 72.1,
+      "diplomacia": 55.2,
+      "intervencao": 48.3,
+      "economia": 16.5,
+      "controle": 30.1,
+      "comercio": 42.2,
+      "religiao": 62.4,
+      "moral": 60.0,
+      "tecnologia": 94.9
+    }
+  },
+  {
+    "personalityId": "marc-andreessen",
+    "vector": {
+      "estrutura": 60.5,
+      "representacao": 76.3,
+      "poder": 25.8,
+      "imigracao": 35.2,
+      "diplomacia": 68.3,
+      "intervencao": 30.5,
+      "economia": 21.7,
+      "controle": 24.2,
+      "comercio": 33.9,
+      "religiao": 75.5,
+      "moral": 60.0,
+      "tecnologia": 91.3
+    }
+  },
+  {
+    "personalityId": "afonso-goncalves",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 31.7,
+      "poder": 67.1,
+      "imigracao": 99.1,
+      "diplomacia": 56.9,
+      "intervencao": 47.9,
+      "economia": 57.3,
+      "controle": 48.1,
+      "comercio": 68.1,
+      "religiao": 5.7,
+      "moral": 2.0,
+      "tecnologia": 50.0
+    }
   }
 ]
