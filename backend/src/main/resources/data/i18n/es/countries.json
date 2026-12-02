@@ -1972,5 +1972,107 @@
     "name": "Rusia de Yeltsin",
     "description": "La Federación Rusa bajo Borís Yeltsin tras la caída de la URSS: terapia de choque y privatizaciones que crearon oligarcas, profunda crisis económica, presidencia reforzada tras el asalto al Parlamento en 1993 y guerra en Chechenia.",
     "category": "República presidencialista de choque de mercado"
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "description": "República centroamericana gobernada desde 2007 por Daniel Ortega y Rosario Murillo, copresidentes desde 2025. Partido sandinista dominante, elecciones sin oposición real, opositores presos o exiliados, Iglesia católica perseguida, programas sociales y lazos con China y Rusia.",
+    "category": "República autocrática sandinista"
+  },
+  {
+    "id": "libia",
+    "name": "Libia",
+    "description": "País norafricano dividido desde la caída de Gadafi en 2011 entre el gobierno reconocido por la ONU en Trípoli y el este, controlado por Khalifa Haftar. Milicias armadas, economía dependiente del petróleo, elecciones aplazadas y ruta migratoria hacia Europa.",
+    "category": "Estado dividido tras Gadafi"
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "description": "Archipiélago caribeño independiente desde 1973, monarquía parlamentaria de la Commonwealth con democracia estable y alternancia entre dos partidos principales. Vive del turismo y de los servicios financieros extraterritoriales, no cobra impuesto sobre la renta y está muy expuesto a los huracanes.",
+    "category": "Monarquía parlamentaria turística y financiera"
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Canadá)",
+    "description": "Provincia del oeste de Canadá y centro de las arenas bituminosas, gobernada por conservadores desde 1971 salvo en 2015–2019, hoy por la UCP de Danielle Smith. No cobra impuesto provincial a las ventas y choca con Ottawa por clima, equiparación y autonomía, con debate separatista.",
+    "category": "Región petrolera y conservadora"
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Ciudad de México (México)",
+    "description": "Capital y entidad federativa de México, gobernada por la izquierda desde 1997 y hoy por Clara Brugada, de Morena. Pionera en legalizar el aborto (2007) y el matrimonio igualitario (2009), con programas sociales y gran peso urbano, estatal y cultural.",
+    "category": "Región progresista y social"
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Chechenia (Rusia)",
+    "description": "República musulmana del Cáucaso Norte en Rusia, escenario de dos guerras contra Moscú (1994–1996 y 1999–2009). Gobernada desde 2007 por Ramzán Kadírov, leal a Putin, con control personal, sharía informal, persecución de opositores y de personas LGBT y subsidios federales.",
+    "category": "Región musulmana personalista"
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (Estados Unidos)",
+    "description": "Estado de EE. UU. en las Montañas Rocosas, gobernado por los demócratas desde 2019, con un electorado dividido y muchos independientes. Legalizó la marihuana recreativa en 2012, limita los impuestos por enmienda constitucional (TABOR) y protege el aborto por ley, con polos de tecnología y aeroespacial.",
+    "category": "Región liberal-libertaria"
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolivia)",
+    "description": "El departamento más poblado y rico de Bolivia, motor del agronegocio (soja, ganado) y del gas. Lidera desde 2008 el movimiento autonomista frente al gobierno de La Paz, con élites empresariales locales, un comité cívico influyente y fuerte conservadurismo regional.",
+    "category": "Región agroexportadora y autonomista"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentina)",
+    "description": "Capital autónoma de Argentina desde la constitución de 1994, gobernada por el PRO desde 2007, hoy por Jorge Macri, en disputa con La Libertad Avanza de Milei. Metrópoli rica y secular, liberal en lo social, con universidades públicas, policía propia y una economía de servicios.",
+    "category": "Región metropolitana liberal y secular"
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonia (Argentina)",
+    "description": "Sur de Argentina, con Neuquén, Río Negro, Chubut, Santa Cruz y Tierra del Fuego, de baja densidad y basada en petróleo, gas (Vaca Muerta), pesca, ovinos y turismo. Gobernada por partidos provinciales, peronistas y liberales, con tradición federalista y disputas por tierras mapuche.",
+    "category": "Región energética periférica"
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Guayana Francesa (Francia)",
+    "description": "Territorio de ultramar francés en Sudamérica, con ciudadanía francesa y europea, el centro espacial de Kourou, minería de oro y selva amazónica. Tiene alto desempleo y pobreza, inmigración intensa, dependencia de París y debates sobre la autonomía.",
+    "category": "Región ultramarina dependiente"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "description": "República centroamericana de mayoría maya y mestiza, gobernada desde 2024 por Bernardo Arévalo, elegido con una agenda anticorrupción y blanco de intentos judiciales de impedírselo. Estado débil, desigualdad, pandillas, remesas y fuerte peso de las Iglesias católica y evangélica.",
+    "category": "República presidencial oligárquica"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "description": "República centroamericana entre las más pobres de la región, con remesas, maquilas y café en su economía. Tuvo el golpe de 2009, un largo dominio del Partido Nacional, el gobierno de izquierda de Xiomara Castro (2022–2026) y un estado de excepción contra las pandillas; hoy gobierna Nasry Asfura.",
+    "category": "República presidencialista inestable"
+  },
+  {
+    "id": "ira-sassanida",
+    "name": "Irán sasánida",
+    "description": "Imperio persa fundado por Ardashir I en 224, rival de Roma y Bizancio, gobernado por el Rey de Reyes con la nobleza terrateniente y un poderoso clero zoroástrico. Burocracia centralizada, castas, comercio de la Ruta de la Seda y persecución de cristianos y maniqueos hasta la conquista árabe.",
+    "category": "Monarquía imperial zoroástrica"
+  },
+  {
+    "id": "imperio-safavida",
+    "name": "Imperio safávida",
+    "description": "Dinastía fundada por Ismail I que unificó Persia e impuso el chiismo duodecimano como religión de Estado. Los sah gobernaban con poder absoluto, apoyados en el clero y en una burocracia persa, con apogeo bajo Abbas I, capital en Isfahán, comercio de seda y guerras contra los otomanos.",
+    "category": "Monarquía imperial chií"
+  },
+  {
+    "id": "califado-de-cordoba",
+    "name": "Califato de Córdoba",
+    "description": "Estado omeya de Al-Ándalus proclamado por Abderramán III en 929, con Córdoba como metrópoli de ciencia, comercio y tolerancia relativa hacia cristianos y judíos. Gobernado por califas y por el visir Almanzor, con ejército de mercenarios, se hundió en guerra civil y en las taifas.",
+    "category": "Califato dinástico cosmopolita"
+  },
+  {
+    "id": "reino-do-afeganistao",
+    "name": "Reino de Afganistán",
+    "description": "Monarquía pastún modernizada bajo Amanulá, Nadir Sah y Zahir Sah, neutral en la Guerra Fría y ayudada por EE. UU. y la URSS. La constitución de 1964 creó un parlamento y elecciones limitadas, pero tribus, clero y élite de Kabul siguieron fuertes hasta el golpe de Daud en 1973.",
+    "category": "Monarquía tribal modernizadora"
   }
 ]

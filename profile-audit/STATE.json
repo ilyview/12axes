@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-02T09:55:58Z",
+  "lastUpdated": "2026-12-02T15:12:12Z",
   "personality": {
-    "totalProfiles": 743,
+    "totalProfiles": 746,
     "pending": [],
     "done": [
       "lenin",
@@ -747,7 +747,10 @@
       "kazuo-inamori",
       "adriano-olivetti",
       "robert-owen",
-      "boris-yeltsin"
+      "boris-yeltsin",
+      "balaji-srinivasan",
+      "marc-andreessen",
+      "afonso-goncalves"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1059,7 +1062,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 329,
+    "totalProfiles": 346,
     "pending": [],
     "done": [
       "brasil",
@@ -1390,12 +1393,29 @@
       "sicilia",
       "londres",
       "lombardia",
-      "russia-de-yeltsin"
+      "russia-de-yeltsin",
+      "nicaragua",
+      "libia",
+      "bahamas",
+      "alberta",
+      "cidade-do-mexico",
+      "tchetchenia",
+      "eua-colorado",
+      "santa-cruz-bolivia",
+      "buenos-aires",
+      "patagonia-argentina",
+      "guiana-francesa",
+      "guatemala",
+      "honduras",
+      "ira-sassanida",
+      "imperio-safavida",
+      "califado-de-cordoba",
+      "reino-do-afeganistao"
     ]
   },
   "totalProfiles": 1206,
   "party": {
-    "totalProfiles": 217,
+    "totalProfiles": 220,
     "pending": [],
     "done": [
       "nsdap",
@@ -1614,7 +1634,10 @@
       "bbb",
       "partij-voor-de-dieren",
       "partido-nacional-bolchevique",
-      "partido-do-movimento-nacionalista"
+      "partido-do-movimento-nacionalista",
+      "falange-espanola-de-las-jons",
+      "se-acabo-la-fiesta",
+      "reconquista-portugal"
     ]
   }
 }

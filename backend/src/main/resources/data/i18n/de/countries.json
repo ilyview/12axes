@@ -1972,5 +1972,107 @@
     "name": "Jelzins Russland",
     "description": "Die Russische Föderation unter Boris Jelzin nach dem Ende der UdSSR: Schocktherapie und Privatisierungen, die Oligarchen schufen, tiefe Wirtschaftskrise, gestärktes Präsidentenamt nach dem Sturm auf das Parlament 1993 und Krieg in Tschetschenien.",
     "category": "Präsidialrepublik der Markt-Schocktherapie"
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "description": "Mittelamerikanische Republik, seit 2007 von Daniel Ortega und Rosario Murillo regiert, seit 2025 Co-Präsidenten. Dominante sandinistische Partei, Wahlen ohne echte Opposition, Gegner inhaftiert oder im Exil, verfolgte katholische Kirche, Sozialprogramme und Bindungen an China und Russland.",
+    "category": "Sandinistische autokratische Republik"
+  },
+  {
+    "id": "libia",
+    "name": "Libyen",
+    "description": "Nordafrikanisches Land, seit Gaddafis Sturz 2011 gespalten zwischen der von der UNO anerkannten Regierung in Tripolis und dem von Khalifa Haftar kontrollierten Osten. Bewaffnete Milizen, ölabhängige Wirtschaft, verschobene Wahlen und eine Migrationsroute nach Europa.",
+    "category": "Gespaltener Staat nach Gaddafi"
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "description": "Seit 1973 unabhängiger karibischer Archipel, parlamentarische Monarchie im Commonwealth mit stabiler Demokratie und Machtwechseln zwischen zwei großen Parteien. Er lebt von Tourismus und Offshore-Finanzdiensten, erhebt keine Einkommensteuer und ist stark Hurrikanen ausgesetzt.",
+    "category": "Parlamentarische Monarchie von Tourismus und Finanzen"
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Kanada)",
+    "description": "Westkanadische Provinz und Heimat der Ölsande, seit 1971 von Konservativen regiert, außer 2015–2019, heute von Danielle Smiths UCP. Sie erhebt keine provinziale Verkaufssteuer und streitet mit Ottawa über Klima, Finanzausgleich und Autonomie, mit einer Separatismus-Debatte.",
+    "category": "Ölreiche konservative Region"
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Mexiko-Stadt (Mexiko)",
+    "description": "Hauptstadt und Bundesentität Mexikos, seit 1997 von der Linken regiert, heute von Clara Brugada von der Morena. Vorreiterin bei der Legalisierung von Abtreibung (2007) und gleichgeschlechtlicher Ehe (2009), mit Sozialprogrammen und großem städtischem, staatlichem und kulturellem Gewicht.",
+    "category": "Progressive Sozialregion"
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Tschetschenien (Russland)",
+    "description": "Muslimische Republik im Nordkaukasus in Russland, Schauplatz zweier Kriege gegen Moskau (1994–1996 und 1999–2009). Seit 2007 von Ramsan Kadyrow regiert, Putin treu, mit persönlicher Kontrolle, informeller Scharia, Verfolgung von Gegnern und LGBT-Personen sowie Bundessubventionen.",
+    "category": "Muslimische personalistische Region"
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (Vereinigte Staaten)",
+    "description": "US-Bundesstaat in den Rocky Mountains, seit 2019 von den Demokraten regiert, mit gespaltener Wählerschaft und vielen Unabhängigen. Legalisierte 2012 Freizeitmarihuana, begrenzt Steuern per Verfassungszusatz (TABOR) und schützt Abtreibung per Gesetz, mit Technologie- und Luftfahrtzentren.",
+    "category": "Liberal-libertäre Region"
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolivien)",
+    "description": "Das bevölkerungsreichste und reichste Departamento Boliviens, Motor von Agrarwirtschaft (Soja, Rinder) und Gas. Führt seit 2008 die Autonomiebewegung gegen die Regierung in La Paz an, mit lokalen Wirtschaftseliten, einem einflussreichen Bürgerkomitee und starkem regionalem Konservatismus.",
+    "category": "Agrarexportorientierte Autonomieregion"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentinien)",
+    "description": "Autonome Hauptstadt Argentiniens seit der Verfassung von 1994, seit 2007 vom PRO regiert, heute von Jorge Macri, im Streit mit Mileis La Libertad Avanza. Reiche, säkulare Metropole, gesellschaftlich liberal, mit öffentlichen Universitäten, eigener Polizei und Dienstleistungswirtschaft.",
+    "category": "Liberal-säkulare Metropolregion"
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonien (Argentinien)",
+    "description": "Süden Argentiniens mit Neuquén, Río Negro, Chubut, Santa Cruz und Feuerland, dünn besiedelt und von Öl, Gas (Vaca Muerta), Fischerei, Schafen und Tourismus geprägt. Von Provinzparteien, Peronisten und Liberalen regiert, mit föderalistischer Tradition und Landkonflikten mit den Mapuche.",
+    "category": "Periphere Energieregion"
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Französisch-Guayana (Frankreich)",
+    "description": "Französisches Überseegebiet in Südamerika mit französischer und europäischer Staatsbürgerschaft, dem Weltraumbahnhof Kourou, Goldabbau und Amazonas-Regenwald. Es hat hohe Arbeitslosigkeit und Armut, starke Einwanderung, Abhängigkeit von Paris und Debatten über Autonomie.",
+    "category": "Abhängige Überseeregion"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "description": "Mittelamerikanische Republik mit Maya- und Mestizenmehrheit, seit 2024 von Bernardo Arévalo regiert, der mit Antikorruptionsprogramm gewählt wurde und Ziel juristischer Versuche war, ihn zu blockieren. Schwacher Staat, Ungleichheit, Banden, Rücküberweisungen und starke katholische und evangelikale Kirchen.",
+    "category": "Oligarchische Präsidialrepublik"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "description": "Mittelamerikanische Republik, eine der ärmsten der Region, mit Rücküberweisungen, Maquilas und Kaffee in der Wirtschaft. Es erlebte den Putsch von 2009, die lange Herrschaft der Nationalen Partei, die linke Regierung von Xiomara Castro (2022–2026) und einen Ausnahmezustand gegen Banden; heute regiert Nasry Asfura.",
+    "category": "Instabile Präsidialrepublik"
+  },
+  {
+    "id": "ira-sassanida",
+    "name": "Sassanidisches Iran",
+    "description": "Persisches Reich, 224 von Ardaschir I. gegründet, Rivale Roms und Byzanz', vom König der Könige mit dem Grundadel und einem mächtigen zoroastrischen Klerus regiert. Zentralisierte Bürokratie, Kasten, Seidenstraßenhandel und Verfolgung von Christen und Manichäern bis zur arabischen Eroberung.",
+    "category": "Zoroastrische imperiale Monarchie"
+  },
+  {
+    "id": "imperio-safavida",
+    "name": "Safawidenreich",
+    "description": "Von Ismail I. gegründete Dynastie, die Persien einte und den zwölferschiitischen Islam zur Staatsreligion machte. Die Schahs herrschten absolut, gestützt auf den Klerus und eine persische Bürokratie, mit Höhepunkt unter Abbas I., Isfahan als Hauptstadt, Seidenhandel und Kriegen gegen die Osmanen.",
+    "category": "Schiitische imperiale Monarchie"
+  },
+  {
+    "id": "califado-de-cordoba",
+    "name": "Kalifat von Córdoba",
+    "description": "Omaijadischer Staat von Al-Andalus, 929 von Abd ar-Rahman III. ausgerufen, mit Córdoba als Metropole von Wissenschaft, Handel und relativer Toleranz gegenüber Christen und Juden. Von Kalifen und dem Wesir Almansor regiert, mit einem Söldnerheer, zerfiel es im Bürgerkrieg und in die Taifas.",
+    "category": "Kosmopolitisches dynastisches Kalifat"
+  },
+  {
+    "id": "reino-do-afeganistao",
+    "name": "Königreich Afghanistan",
+    "description": "Paschtunische Monarchie, modernisiert unter Amanullah, Nadir Schah und Zahir Schah, neutral im Kalten Krieg und von den USA und der UdSSR unterstützt. Die Verfassung von 1964 schuf ein Parlament und begrenzte Wahlen, doch Stämme, Klerus und Kabuler Elite blieben stark, bis Daouds Putsch 1973.",
+    "category": "Modernisierende Stammesmonarchie"
   }
 ]
