@@ -5505,5 +5505,20 @@
     "religions": [
       "islam"
     ]
+  },
+  {
+    "id": "republica-social-italiana",
+    "name": "República Social Italiana",
+    "category": "Ditadura fascista-colaboracionista",
+    "description": "Estado fantoche nazista no norte da Itália, criado por Mussolini após o armistício de 1943 e sob ocupação alemã. Regime fascista republicano e de \"socialização\" da economia, em guerra civil contra os partisans, até 1945.",
+    "flagPath": "/countries/flags/republica-social-italiana.png",
+    "historical": true,
+    "period": "1943–1945",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:War_flag_of_the_Italian_Social_Republic.svg",
+    "flagNote": "Bandeira de guerra da República Social Italiana (tricolor com a águia republicana).",
+    "religions": []
   }
 ]

@@ -1071,7 +1071,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 352,
+    "totalProfiles": 353,
     "pending": [],
     "done": [
       "brasil",
@@ -1419,10 +1419,11 @@
       "ira-sassanida",
       "imperio-safavida",
       "califado-de-cordoba",
-      "reino-do-afeganistao"
+      "reino-do-afeganistao",
+      "republica-social-italiana"
     ]
   },
-  "totalProfiles": 1206,
+  "totalProfiles": 1207,
   "party": {
     "totalProfiles": 228,
     "pending": [],
