@@ -2115,5 +2115,13 @@
     "phrase": "Je veux les peuples slaves unis et libres des empires étrangers, liés par la langue, la foi et la tradition, avec la Russie à leur tête.",
     "category": "Troisième position",
     "eli5": "L'idée que tous les peuples slaves, comme les Russes, les Polonais et les Serbes, forment une grande famille et devraient rester unis."
+  },
+  {
+    "id": "castilhismo",
+    "name": "Castilhisme",
+    "description": "Courant politique du sud du Brésil, inspiré du positivisme comtien, qui défend un exécutif républicain très fort, avec un président rééligible et une assemblée limitée au budget, pour l’ordre et le progrès. Laïque et développementiste, il est né avec Júlio de Castilhos.",
+    "phrase": "Je veux une république laïque sous un exécutif fort et rééligible, avec une assemblée budgétaire seulement, l’ordre et le progrès scientifiques et un État développementiste.",
+    "eli5": "Un homme politique du sud du Brésil nommé Júlio de Castilhos aimait les idées de Comte. Il voulait un gouverneur très fort, réélu encore et encore, et une assemblée qui ne s'occupe que du budget. Selon lui, cela apporterait l'ordre et le progrès, avec l'Église tenue à l'écart du gouvernement.",
+    "category": "Troisième position"
   }
 ]

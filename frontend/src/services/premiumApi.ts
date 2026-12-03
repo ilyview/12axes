@@ -3,6 +3,7 @@ import type { PremiumReport, ReportPreview } from '../types/quiz';
 import type { SavedAnswers } from '../utils/quizProgress';
 import { request } from './quizApi';
 import { serializeVector, type ResultVector } from '../utils/peopleCompare';
+import { RELIGION_STEP_IDS } from '../utils/religion';
 
 /**
  * Relatório Completo. O resultado é definido pelos 12 valores dos eixos (ordem de axes.json); as respostas são
@@ -11,7 +12,7 @@ import { serializeVector, type ResultVector } from '../utils/peopleCompare';
  */
 // As escolhas de religião ficam junto das de arquétipo no progresso salvo, mas não são perguntas de arquétipo: o
 // servidor recusa o pedido (400) se elas forem junto. O envio do resultado também as tira.
-const NON_ARCHETYPE_STEP_IDS = ['religiao', 'denominacao'];
+const NON_ARCHETYPE_STEP_IDS = RELIGION_STEP_IDS;
 
 export function archetypeOnly(choices: Record<string, string>): Record<string, string> {
   return Object.fromEntries(Object.entries(choices).filter(([id]) => !NON_ARCHETYPE_STEP_IDS.includes(id)));

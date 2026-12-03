@@ -2462,5 +2462,13 @@
     "phrase": "Quiero a los pueblos eslavos unidos y libres de imperios extranjeros, hermanados por la lengua, la fe y la tradición, con Rusia al frente.",
     "category": "Tercera posición",
     "eli5": "La idea de que todos los pueblos eslavos, como rusos, polacos y serbios, son una gran familia y deberían estar unidos."
+  },
+  {
+    "id": "castilhismo",
+    "name": "Castilhismo",
+    "description": "Corriente política del sur de Brasil, inspirada en el positivismo comtiano, que defiende un Ejecutivo republicano muy fuerte, con presidente reelegible y una asamblea limitada al presupuesto, por el orden y el progreso. Laica y desarrollista, nació con Júlio de Castilhos.",
+    "phrase": "Quiero una república laica bajo un Ejecutivo fuerte y reelegible, con una asamblea solo presupuestaria, orden y progreso científicos y un Estado desarrollista.",
+    "eli5": "Un político del sur de Brasil llamado Júlio de Castilhos admiraba las ideas de Comte. Quería un gobernador muy fuerte, que pudiera ser reelegido una y otra vez, y una asamblea que solo se ocupara del presupuesto. Decía que así habría orden y progreso, con la Iglesia fuera del gobierno.",
+    "category": "Tercera posición"
   }
 ]

@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 776,
+    "totalProfiles": 777,
     "pending": [],
     "done": [
       "lenin",
@@ -756,14 +756,15 @@
       "boris-yeltsin",
       "balaji-srinivasan",
       "marc-andreessen",
-      "afonso-goncalves"
+      "afonso-goncalves",
+      "julio-de-castilhos"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 308,
+    "totalProfiles": 309,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1066,7 +1067,8 @@
       "nacionalismo-putinista",
       "capitalismo-agrario",
       "socialismo-fabiano",
-      "pan-eslavismo"
+      "pan-eslavismo",
+      "castilhismo"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },

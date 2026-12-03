@@ -5929,6 +5929,12 @@
       "description": "088868e96969",
       "phrase": "9b291cf67d11",
       "eli5": "2e5508d8c21b"
+    },
+    "castilhismo": {
+      "name": "c13f8948e272",
+      "description": "d83f13357237",
+      "phrase": "57ceb88cf9d6",
+      "eli5": "748733efd706"
     }
   },
   "countries": {
@@ -12362,6 +12368,11 @@
       "name": "389a1d8568f6",
       "role": "3d1b411d2b57",
       "description": "575f1f86ce9d"
+    },
+    "julio-de-castilhos": {
+      "name": "59f363885e97",
+      "role": "9625696ac34a",
+      "description": "60936a5f78b7"
     }
   }
 }
