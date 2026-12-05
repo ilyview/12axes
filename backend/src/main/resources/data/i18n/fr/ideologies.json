@@ -113,7 +113,7 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "National-socialisme",
+    "name": "Nazisme",
     "description": "Variante allemande du fascisme fondée sur le racisme, l’antisémitisme et l’expansionnisme, qui a uni totalitarisme, culte d’Hitler et idée de race supérieure, culminant dans la Seconde Guerre mondiale et la Shoah.",
     "phrase": "Je veux une société fondée sur la race aryenne, politiquement hiérarchisée et autoritaire, avec un capitalisme d’État fort et protectionniste.",
     "category": "Troisième position"
@@ -2098,5 +2098,47 @@
     "description": "Idéologie nationaliste et autoritaire du Régime du 4 août en Grèce (1936–1941), qui proclamait une Troisième Civilisation hellénique unissant l’Antiquité et Byzance. Anticommuniste et antilibérale, elle subordonnait l’individu à la nation, appuyée sur la monarchie, l’armée, l’Église et la jeunesse EON.",
     "phrase": "Je veux une nation orthodoxe et disciplinée sous un roi et une armée, sans partis ni grèves, avec un État paternaliste et autarcique et une jeunesse mobilisée.",
     "category": "Troisième position"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorisme",
+    "description": "Courant libertarien créé par Samuel Edward Konkin III dans le Manifeste néolibertarien (1980), qui propose de vider l'État par la contre-économie : marchés noirs et gris, sans impôts, sans partis et sans élections.",
+    "phrase": "Je veux vider l'État par des marchés noirs et gris, sans impôts, partis ni élections, en vivant la contre-économie qui le rend inutile.",
+    "category": "Libertarien"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Volontaryisme",
+    "description": "Doctrine d'Auberon Herbert qui rejette la contrainte étatique : impôts, école et assistance deviennent volontaires, et la force n'est admise que pour défendre la liberté et la propriété de chacun.",
+    "phrase": "Je veux une société de pure coopération volontaire, sans impôts, école ni assistance obligatoires, et une force qui ne protège que la liberté et la propriété.",
+    "category": "Libertarien"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarchisme individualiste",
+    "description": "Anarchisme américain de Josiah Warren, Lysander Spooner et Benjamin Tucker, qui défend la souveraineté individuelle, le marché libre sans monopoles, le crédit et la monnaie mutuels, et la propriété par l'occupation et le travail, sans État.",
+    "phrase": "Je veux des individus souverains sans État, un marché libre sans monopoles, crédit et monnaie mutuels, et la terre à qui l'occupe et la travaille.",
+    "category": "Anarchiste"
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Nazisme ésotérique",
+    "description": "Nazisme mystique de la SS de Himmler : il allie racisme aryen et antisémitisme à l'occultisme, à l'ariosophie et au néopaganisme germanique, avec la SS comme ordre initiatique, culte du sang et du sol, recherches de l'Ahnenerbe et hostilité au christianisme.",
+    "phrase": "Je veux une race consacrée par le sang et le sol, des mythes germaniques à la place de la croix et un Reich sous un ordre noir d'initiés.",
+    "category": "Troisième position"
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Nationalisme franquiste",
+    "description": "Doctrine de Francisco Franco en Espagne (1939–1975) : national-catholicisme, État unitaire sous le Caudillo, parti unique (FET y de las JONS), armée et Église pour piliers, anticommunisme, autarcie initiale puis technocratie de l'Opus Dei.",
+    "phrase": "Je veux une Espagne une et catholique sous le Caudillo, avec l'armée et l'Église pour piliers, parti unique, syndicat vertical et fin des nationalismes régionaux.",
+    "category": "Extrême droite"
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Nationalisme salazariste",
+    "description": "Doctrine d'António de Oliveira Salazar dans l'Estado Novo portugais (1933–1974) : État corporatiste, catholique et autoritaire, parti unique, police politique PIDE, empire colonial, ruralisme, budgets équilibrés et devise Dieu, Patrie et Famille.",
+    "phrase": "Je veux un Estado Novo corporatiste et catholique, avec un chef discret, parti unique, police politique, empire colonial et finances publiques en ordre.",
+    "category": "Extrême droite"
   }
 ]

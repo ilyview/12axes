@@ -221,7 +221,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
     "imageNote": "Retrato de Adolf Hitler via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "engelbert-dollfuss",
@@ -307,7 +311,12 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Richard_B._Spencer",
     "imageNote": "Retrato de Richard Spencer via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "orthodox",
+      "other"
+    ]
   },
   {
     "id": "steve-bannon",
@@ -2120,7 +2129,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Julius_Evola",
     "imageNote": "Retrato de Julius Evola via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -3194,7 +3204,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Guillaume_Faye",
     "imageNote": "Retrato de Guillaume Faye via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -3859,7 +3870,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0821-502,_Joseph_Goebbels.jpg",
     "imageNote": "Retrato de Joseph Goebbels via Wikipédia/Wikimedia Commons (Bundesarchiv).",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "martin-heidegger",
@@ -6298,8 +6313,8 @@
     "description": "Fundador da Guarda de Ferro romena, Codreanu combinou fascismo, antissemitismo violento e misticismo cristão ortodoxo. Defendeu liderança autoritária, regeneração nacional e organização comunitária de camponeses e trabalhadores.",
     "imagePath": "/personalities/portraits/corneliu-zelea-codreanu.jpg",
     "imageSourceName": "Wikimedia Commons",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corneliu_Zelea_Codreanu_1925.jpg",
-    "imageNote": "Retrato de Corneliu Zelea Codreanu publicado em 1925, autor desconhecido; domínio público, via Wikimedia Commons.",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corneliu_Zelea_Codreanu.jpg",
+    "imageNote": "Retrato de Corneliu Zelea Codreanu via Wikimedia Commons.",
     "religions": [
       "orthodox"
     ]
@@ -6315,7 +6330,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Oswald_Mosley.jpg",
     "imageNote": "Retrato de Oswald Mosley em 1922, por Bassano Ltd, via Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "michel-aflaq",
@@ -6371,7 +6390,8 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Alain_de_Benoist_(3x4_cropped).png",
     "imageNote": "Retrato extraído do documentário Alain de Benoist. Réponses, de Simone Olla (2012), CC BY 3.0.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -8937,7 +8957,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Heinrich_Himmler",
     "imageNote": "Retrato de Heinrich Himmler via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -10116,7 +10137,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gottfried_Feder",
     "imageNote": "Retrato de Gottfried Feder via Wikipédia/Wikimedia Commons; redimensionado e recomprimido.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "bertolt-brecht",
@@ -10358,7 +10383,10 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Franco_Freda",
     "imageNote": "Retrato de Franco Freda via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "other",
+      "only"
+    ]
   },
   {
     "id": "boris-yeltsin",
@@ -10440,6 +10468,120 @@
     "imageNote": "Retrato de Ioannis Metaxas via Wikipédia/Wikimedia Commons.",
     "religions": [
       "orthodox"
+    ]
+  },
+  {
+    "id": "darcy-ribeiro",
+    "name": "Darcy Ribeiro",
+    "role": "Autor de O Povo Brasileiro",
+    "category": "intelectual",
+    "lifespan": "1922–1997",
+    "description": "Antropólogo e educador mineiro, fundou a UnB e foi ministro da Educação e chefe da Casa Civil de Jango. Exilado em 1964, criou os CIEPs como vice-governador do Rio com Brizola. Senador pelo PDT, escreveu O Povo Brasileiro.",
+    "imagePath": "/personalities/portraits/darcy-ribeiro.jpg",
+    "imageSourceName": "Correio IMS",
+    "imageSourceUrl": "https://correio.ims.com.br/wp-content/uploads/2017/08/Darcy-Ribeiro-2.jpg",
+    "imageNote": "Retrato de Darcy Ribeiro via Correio IMS.",
+    "religions": []
+  },
+  {
+    "id": "auberon-herbert",
+    "name": "Auberon Herbert",
+    "role": "Pai do voluntarismo",
+    "category": "teorico",
+    "lifespan": "1838–1906",
+    "description": "Político e filósofo britânico, filho de conde e deputado radical por Nottingham, declarou-se republicano e apoiou o voto feminino. Criou o voluntarismo: governo de financiamento voluntário, força só em defesa da liberdade. Escreveu The Right and Wrong of Compulsion by the State.",
+    "imagePath": "/personalities/portraits/auberon-herbert.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Auberon_Herbert",
+    "imageNote": "Retrato de Auberon Herbert via Wikipédia/Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "palmer-luckey",
+    "name": "Palmer Luckey",
+    "role": "Fundador da Anduril",
+    "category": "empresario",
+    "lifespan": "1992–",
+    "description": "Empresário e inventor americano, criou o Oculus Rift e cofundou a Anduril, de drones e armas autônomas. Doador de Trump que se diz republicano libertário, defende rearmar-se contra a China e apoiar Taiwan, e se declara sionista radical.",
+    "imagePath": "/personalities/portraits/palmer-luckey.jpg",
+    "imageSourceName": "Google Imagens",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU4RQHtsGsz5tZndEXRtx-7QaVlc9-5VshGg70a7z3AMPBgj4I6b4CymeW&s=10",
+    "imageNote": "Retrato de Palmer Luckey via Google Imagens.",
+    "religions": []
+  },
+  {
+    "id": "georgios-papadopoulos",
+    "name": "Georgios Papadopoulos",
+    "role": "Líder da Junta Grega",
+    "category": "politico",
+    "lifespan": "1919–1999",
+    "description": "Coronel do Exército grego, liderou o golpe de 1967 e governou como chefe da junta militar até 1973, com lei marcial, censura e perseguição de opositores. Anticomunista, pregava uma civilização helenocristã e aboliu a monarquia em 1973.",
+    "imagePath": "/personalities/portraits/georgios-papadopoulos.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Georgios_Papadopoulos",
+    "imageNote": "Retrato de Georgios Papadopoulos via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "viktor-yanukovych",
+    "name": "Viktor Yanukovych",
+    "role": "Ex-presidente da Ucrânia",
+    "category": "politico",
+    "lifespan": "1950–",
+    "description": "Político ucraniano do Partido das Regiões, foi primeiro-ministro e presidente (2010–14). Suspendeu o acordo com a UE em 2013, o que desencadeou o Euromaidan, e fugiu para a Rússia em 2014, onde vive exilado e foi condenado por traição à revelia.",
+    "imagePath": "/personalities/portraits/viktor-yanukovych.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Viktor_Yanukovych",
+    "imageNote": "Retrato de Viktor Yanukovych via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "grzegorz-braun",
+    "name": "Grzegorz Braun",
+    "role": "Fundador da KKP",
+    "category": "politico",
+    "lifespan": "1967–",
+    "description": "Cineasta e político polonês de ultradireita, eurodeputado e fundador da Confederação da Coroa Polonesa. Católico tradicionalista e monarquista, é eurocético radical, contra a ajuda à Ucrânia e réu por discurso de ódio; teve 6,3% na eleição presidencial de 2025.",
+    "imagePath": "/personalities/portraits/grzegorz-braun.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Grzegorz_Braun",
+    "imageNote": "Retrato de Grzegorz Braun via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "jozef-tiso",
+    "name": "Jozef Tiso",
+    "role": "Padre e Presidente eslovaco",
+    "category": "politico",
+    "lifespan": "1887–1947",
+    "description": "Padre católico e líder do Partido Popular Eslovaco, presidiu o Estado Eslovaco (1939–1945), regime clerical aliado de Hitler que aprovou leis antijudaicas e deportou judeus. Foi enforcado por traição em 1947.",
+    "imagePath": "/personalities/portraits/jozef-tiso.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Jozef_Tiso",
+    "imageNote": "Retrato de Jozef Tiso via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "ante-pavelic",
+    "name": "Ante Pavelić",
+    "role": "Poglavnik do Estado Croata",
+    "category": "politico",
+    "lifespan": "1889–1959",
+    "description": "Fundador da Ustaše e Poglavnik do Estado Independente da Croácia (1941–1945), regime fascista aliado de Hitler e Mussolini que perseguiu e massacrou sérvios, judeus e ciganos. Fugiu para a Argentina e morreu na Espanha em 1959.",
+    "imagePath": "/personalities/portraits/ante-pavelic.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Ante_Paveli%C4%87",
+    "imageNote": "Retrato de Ante Pavelić via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
     ]
   }
 ]

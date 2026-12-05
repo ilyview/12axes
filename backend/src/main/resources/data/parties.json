@@ -11,7 +11,11 @@
     "countryId": "alemanha-nazista-terceiro-reich",
     "historical": true,
     "period": "1920–1945",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "partido-republicano-eua",
@@ -1385,7 +1389,10 @@
     "countryId": "franca",
     "historical": false,
     "period": "",
-    "religions": []
+    "religions": [
+      "catholic",
+      "other"
+    ]
   },
   {
     "id": "action-francaise",
@@ -2046,7 +2053,11 @@
     "countryId": "reino-unido",
     "historical": true,
     "period": "1932–1940",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "ss",
@@ -2060,7 +2071,10 @@
     "countryId": "alemanha-nazista-terceiro-reich",
     "historical": true,
     "period": "1925–1945",
-    "religions": []
+    "religions": [
+      "other",
+      "only"
+    ]
   },
   {
     "id": "les-republicains",
@@ -2267,6 +2281,7 @@
     "historical": true,
     "period": "1940–1945",
     "religions": [
+      "buddhism",
       "other"
     ]
   },
@@ -3285,6 +3300,22 @@
     "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Reconquista_Party_logo.svg",
     "logoNote": "Logotipo do Reconquista (Portugal) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
     "countryId": "portugal",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "confederacao-da-coroa-polonesa",
+    "name": "Confederação da Coroa Polonesa (KKP)",
+    "category": "Partido",
+    "description": "Partido polonês de ultradireita fundado em 2023 por Grzegorz Braun, nacionalista, católico tradicionalista e monarquista, que defende a intronização de Cristo como Rei da Polônia, é eurocético radical e quer encerrar a ajuda à Ucrânia.",
+    "logoPath": "/parties/logos/confederacao-da-coroa-polonesa.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Confederation_of_the_Polish_Crown_logo.png",
+    "logoNote": "Símbolo oficial da Confederação da Coroa Polonesa (KKP, Polônia) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "polonia",
     "historical": false,
     "period": "",
     "religions": [

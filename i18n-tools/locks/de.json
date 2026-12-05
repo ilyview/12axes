@@ -3831,7 +3831,7 @@
       "phrase": "dfe7675150b2"
     },
     "nacional-socialismo": {
-      "name": "29924b743dc7",
+      "name": "4f490da47850",
       "description": "23970fcdc172",
       "phrase": "4059896b09a3"
     },
@@ -5249,6 +5249,36 @@
       "name": "4bb7406e63bb",
       "description": "d34ba718dc6c",
       "phrase": "2d21500debfc"
+    },
+    "agorismo": {
+      "name": "752f0464e909",
+      "description": "6c3eaeb63c4b",
+      "phrase": "591c86d2127b"
+    },
+    "voluntarismo": {
+      "name": "de9ac62cef83",
+      "description": "26999951fba6",
+      "phrase": "cd47849e71d0"
+    },
+    "anarquismo-individualista": {
+      "name": "95723c8153d7",
+      "description": "081204a65548",
+      "phrase": "1234e2e9aa55"
+    },
+    "nazismo-esoterico": {
+      "name": "0e2af39c9cdc",
+      "description": "0458d6dc8127",
+      "phrase": "1b4f3c13fca5"
+    },
+    "nacionalismo-franquista": {
+      "name": "5101753c8556",
+      "description": "29fb638c7e95",
+      "phrase": "a2deb3b71331"
+    },
+    "nacionalismo-salazarista": {
+      "name": "23c5e0446c3e",
+      "description": "23671c61bf01",
+      "phrase": "9e82501eb71e"
     }
   },
   "countries": {
@@ -7521,6 +7551,10 @@
     "reconquista-portugal": {
       "name": "ab9ba2f82740",
       "description": "2dc05410137e"
+    },
+    "confederacao-da-coroa-polonesa": {
+      "name": "bee5177d2a83",
+      "description": "cb956d382c9c"
     }
   },
   "personalities": {
@@ -11560,6 +11594,46 @@
       "name": "acc60045843c",
       "role": "fc2315bd59f2",
       "description": "6b7955aee47a"
+    },
+    "darcy-ribeiro": {
+      "name": "398047854e32",
+      "role": "62eb5c6fd906",
+      "description": "3264d5eff7c3"
+    },
+    "auberon-herbert": {
+      "name": "46578559aadf",
+      "role": "7fc7d911a29d",
+      "description": "56e83dd3d89e"
+    },
+    "palmer-luckey": {
+      "name": "d4c1f2b369b8",
+      "role": "9609986491f6",
+      "description": "3097b7a39627"
+    },
+    "georgios-papadopoulos": {
+      "name": "9d6764448bce",
+      "role": "4a5f2ee24841",
+      "description": "fcfeba3da1f9"
+    },
+    "viktor-yanukovych": {
+      "name": "5468a24bad0c",
+      "role": "609dc39f21f9",
+      "description": "f41bee74db45"
+    },
+    "grzegorz-braun": {
+      "name": "063c88dda9d3",
+      "role": "f5021e779166",
+      "description": "a42cb6cb631f"
+    },
+    "ante-pavelic": {
+      "name": "3ad5353aa648",
+      "role": "97a8e5a57bdd",
+      "description": "dcac492b59dc"
+    },
+    "jozef-tiso": {
+      "name": "f9386c9c9fca",
+      "role": "e229b0a0f515",
+      "description": "15573a412657"
     }
   }
 }

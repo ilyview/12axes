@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-04T11:21:29Z",
+  "lastUpdated": "2026-12-05T15:24:25Z",
   "personality": {
-    "totalProfiles": 748,
+    "totalProfiles": 756,
     "pending": [],
     "done": [
       "lenin",
@@ -752,14 +752,22 @@
       "marc-andreessen",
       "afonso-goncalves",
       "julio-de-castilhos",
-      "ioannis-metaxas"
+      "ioannis-metaxas",
+      "darcy-ribeiro",
+      "auberon-herbert",
+      "palmer-luckey",
+      "georgios-papadopoulos",
+      "viktor-yanukovych",
+      "grzegorz-braun",
+      "jozef-tiso",
+      "ante-pavelic"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 300,
+    "totalProfiles": 306,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1062,7 +1070,13 @@
       "socialismo-fabiano",
       "pan-eslavismo",
       "castilhismo",
-      "nacionalismo-metaxista"
+      "nacionalismo-metaxista",
+      "agorismo",
+      "voluntarismo",
+      "anarquismo-individualista",
+      "nazismo-esoterico",
+      "nacionalismo-franquista",
+      "nacionalismo-salazarista"
     ]
   },
   "country": {
@@ -1420,7 +1434,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 220,
+    "totalProfiles": 221,
     "pending": [],
     "done": [
       "nsdap",
@@ -1642,7 +1656,8 @@
       "partido-do-movimento-nacionalista",
       "falange-espanola-de-las-jons",
       "se-acabo-la-fiesta",
-      "reconquista-portugal"
+      "reconquista-portugal",
+      "confederacao-da-coroa-polonesa"
     ]
   }
 }

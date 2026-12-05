@@ -113,7 +113,7 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "National Socialism",
+    "name": "Nazism",
     "category": "Third Position",
     "description": "German variant of fascism based on racism, antisemitism, and expansionism, which united totalitarianism, the cult of Hitler, and the idea of a superior race, culminating in World War II and the Holocaust.",
     "phrase": "I want a society based on the Aryan race, politically hierarchical and authoritarian, with a strong, protectionist state capitalism."
@@ -2104,5 +2104,47 @@
     "category": "Third Position",
     "description": "Nationalist authoritarian ideology of Greece's 4th of August Regime (1936–1941), a Third Hellenic Civilization joining antiquity and Byzantium. Anticommunist and antiliberal, it subordinated the individual to the nation, backed by monarchy, army, Church and EON youth.",
     "phrase": "I want a disciplined Orthodox nation under king and army, without parties or strikes, with a paternalist, self-sufficient state and a mobilized youth."
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorism",
+    "category": "Libertarian",
+    "description": "Libertarian current created by Samuel Edward Konkin III in the New Libertarian Manifesto (1980), which proposes hollowing out the state through counter-economics: black and gray markets, untaxed, with no parties and no elections.",
+    "phrase": "I want to hollow out the state through black and gray markets, with no taxes, parties or elections, living the counter-economy that makes it irrelevant."
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntaryism",
+    "category": "Libertarian",
+    "description": "Doctrine of Auberon Herbert that rejects state coercion: taxes, schooling and welfare become voluntary, and force is allowed only to defend each person's liberty and property.",
+    "phrase": "I want a society of purely voluntary cooperation, with no compulsory taxes, schooling or welfare, and force used only to protect liberty and property."
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Individualist Anarchism",
+    "category": "Anarchist",
+    "description": "American anarchism of Josiah Warren, Lysander Spooner and Benjamin Tucker, defending individual sovereignty, free markets without monopolies, mutual credit and currency, and property by occupancy and labor, with no state.",
+    "phrase": "I want sovereign individuals with no state, a free market without monopolies, mutual credit and currency, and land belonging to whoever occupies and works it."
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Esoteric Nazism",
+    "category": "Third Position",
+    "description": "Mystical Nazism of Himmler's SS: fuses Aryan racism and antisemitism with occultism, Ariosophy and Germanic neopaganism, with the SS as an initiatory order, a cult of blood and soil, Ahnenerbe research and hostility to Christianity.",
+    "phrase": "I want a race hallowed by blood and soil, Germanic myths instead of the cross, and a Reich under a black order of initiates."
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Francoist Nationalism",
+    "category": "Far-Right",
+    "description": "Doctrine of Francisco Franco in Spain (1939–1975): National Catholicism, a unitary state under the Caudillo, a single party (FET y de las JONS), Army and Church as pillars, anticommunism, early autarky and later Opus Dei technocracy.",
+    "phrase": "I want a united Catholic Spain under the Caudillo, with Army and Church as pillars, a single party, vertical unions and no regional nationalisms."
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Salazarist Nationalism",
+    "category": "Far-Right",
+    "description": "Doctrine of António de Oliveira Salazar in Portugal's Estado Novo (1933–1974): a corporatist, Catholic and authoritarian state, a single party, the PIDE secret police, a colonial empire, ruralism, balanced budgets and the motto God, Fatherland and Family.",
+    "phrase": "I want a corporatist Catholic New State under a discreet strongman, with a single party, secret police, a colonial empire and balanced books."
   }
 ]
