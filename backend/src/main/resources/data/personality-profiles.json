@@ -480,13 +480,13 @@
     "vector": {
       "estrutura": 7.5,
       "representacao": 3.8,
-      "poder": 92.5,
-      "imigracao": 87.5,
-      "diplomacia": 71.3,
-      "intervencao": 27.5,
-      "economia": 47.5,
-      "controle": 75,
-      "comercio": 86.3,
+      "poder": 84.6,
+      "imigracao": 77.3,
+      "diplomacia": 58.5,
+      "intervencao": 40.8,
+      "economia": 50.4,
+      "controle": 66.7,
+      "comercio": 84.8,
       "religiao": 3.8,
       "moral": 3.8,
       "tecnologia": 27.5
@@ -13231,6 +13231,142 @@
       "religiao": 6.9,
       "moral": 6.2,
       "tecnologia": 64.1
+    }
+  },
+  {
+    "personalityId": "darcy-ribeiro",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 82.4,
+      "poder": 35.1,
+      "imigracao": 25.6,
+      "diplomacia": 30.0,
+      "intervencao": 60.3,
+      "economia": 91.7,
+      "controle": 83.1,
+      "comercio": 77.0,
+      "religiao": 80.7,
+      "moral": 73.0,
+      "tecnologia": 64.2
+    }
+  },
+  {
+    "personalityId": "auberon-herbert",
+    "vector": {
+      "estrutura": 84.5,
+      "representacao": 87.0,
+      "poder": 8.3,
+      "imigracao": 14.8,
+      "diplomacia": 15.7,
+      "intervencao": 84.2,
+      "economia": 14.4,
+      "controle": 8.4,
+      "comercio": 4.7,
+      "religiao": 60.2,
+      "moral": 57.9,
+      "tecnologia": 62.3
+    }
+  },
+  {
+    "personalityId": "palmer-luckey",
+    "vector": {
+      "estrutura": 66.3,
+      "representacao": 76.0,
+      "poder": 33.1,
+      "imigracao": 54.9,
+      "diplomacia": 76.4,
+      "intervencao": 12.5,
+      "economia": 19.6,
+      "controle": 27.2,
+      "comercio": 47.9,
+      "religiao": 52.9,
+      "moral": 44.0,
+      "tecnologia": 88.8
+    }
+  },
+  {
+    "personalityId": "georgios-papadopoulos",
+    "vector": {
+      "estrutura": 8.3,
+      "representacao": 8.3,
+      "poder": 94.1,
+      "imigracao": 87.0,
+      "diplomacia": 83.5,
+      "intervencao": 16.0,
+      "economia": 47.2,
+      "controle": 71.0,
+      "comercio": 59.8,
+      "religiao": 8.6,
+      "moral": 3.3,
+      "tecnologia": 64.2
+    }
+  },
+  {
+    "personalityId": "viktor-yanukovych",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 30.5,
+      "poder": 87.9,
+      "imigracao": 50.0,
+      "diplomacia": 36.8,
+      "intervencao": 54.5,
+      "economia": 35.4,
+      "controle": 63.8,
+      "comercio": 68.1,
+      "religiao": 22.5,
+      "moral": 22.3,
+      "tecnologia": 61.9
+    }
+  },
+  {
+    "personalityId": "grzegorz-braun",
+    "vector": {
+      "estrutura": 40.7,
+      "representacao": 49.8,
+      "poder": 36.1,
+      "imigracao": 97.7,
+      "diplomacia": 49.0,
+      "intervencao": 61.0,
+      "economia": 32.0,
+      "controle": 25.6,
+      "comercio": 75.9,
+      "religiao": 0.3,
+      "moral": 2.0,
+      "tecnologia": 35.9
+    }
+  },
+  {
+    "personalityId": "jozef-tiso",
+    "vector": {
+      "estrutura": 28.4,
+      "representacao": 22.8,
+      "poder": 87.0,
+      "imigracao": 95.3,
+      "diplomacia": 70.2,
+      "intervencao": 30.0,
+      "economia": 67.5,
+      "controle": 75.0,
+      "comercio": 75.2,
+      "religiao": 0.3,
+      "moral": 4.7,
+      "tecnologia": 38.2
+    }
+  },
+  {
+    "personalityId": "ante-pavelic",
+    "vector": {
+      "estrutura": 9.3,
+      "representacao": 9.7,
+      "poder": 85.8,
+      "imigracao": 97.6,
+      "diplomacia": 92.8,
+      "intervencao": 7.4,
+      "economia": 58.4,
+      "controle": 86.9,
+      "comercio": 84.8,
+      "religiao": 12.5,
+      "moral": 8.1,
+      "tecnologia": 66.6
     }
   }
 ]

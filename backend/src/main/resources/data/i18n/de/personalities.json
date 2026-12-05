@@ -4979,5 +4979,53 @@
     "name": "Ioannis Metaxas",
     "role": "Begründer des Metaxismus",
     "description": "Griechischer General, 1936–1941 Ministerpräsident. Mit Unterstützung von König Georg II. putschte er sich selbst an die Macht und errichtete das nationalistische, antikommunistische Regime des 4. August, mit Zensur und der Jugend EON. 1940 wies er Mussolinis Ultimatum zurück."
+  },
+  {
+    "id": "darcy-ribeiro",
+    "name": "Darcy Ribeiro",
+    "role": "Anthropologe und UnB-Gründer",
+    "description": "Brasilianischer Anthropologe und Pädagoge, gründete die Universität Brasília und war unter Goulart Bildungsminister und Stabschef. 1964 ins Exil getrieben, schuf er später als Vizegouverneur von Rio Ganztagsschulen, wurde Senator und schrieb Das brasilianische Volk."
+  },
+  {
+    "id": "auberon-herbert",
+    "name": "Auberon Herbert",
+    "role": "Vater des Voluntarismus",
+    "description": "Britischer Politiker und Philosoph, Grafensohn und radikaler Abgeordneter für Nottingham, der sich zum Republikaner erklärte und das Frauenwahlrecht unterstützte. Er begründete den Voluntarismus: freiwillig finanzierte Regierung, Gewalt nur zur Verteidigung der Freiheit."
+  },
+  {
+    "id": "palmer-luckey",
+    "name": "Palmer Luckey",
+    "role": "Gründer von Anduril",
+    "description": "US-Unternehmer und Erfinder, der die Oculus Rift schuf und Anduril mitgründete, Hersteller von Drohnen und autonomen Waffen. Trump-Spender, der sich als libertären Republikaner bezeichnet, fordert Aufrüstung gegen China und Unterstützung Taiwans und ist radikaler Zionist."
+  },
+  {
+    "id": "georgios-papadopoulos",
+    "name": "Georgios Papadopoulos",
+    "role": "Führer der Obristenjunta",
+    "description": "Oberst der griechischen Armee, führte 1967 den Putsch an und herrschte bis 1973 als Chef der Militärjunta, mit Kriegsrecht, Zensur und Verfolgung Andersdenkender. Antikommunist, predigte eine hellenisch-christliche Zivilisation und schaffte 1973 die Monarchie ab."
+  },
+  {
+    "id": "viktor-yanukovych",
+    "name": "Viktor Yanukovych",
+    "role": "Ex-Präsident der Ukraine",
+    "description": "Ukrainischer Politiker der Partei der Regionen, Ministerpräsident und dann Präsident (2010–14). Er setzte 2013 das EU-Assoziierungsabkommen aus, was den Euromaidan auslöste, und floh 2014 nach Russland, wo er im Exil lebt und in Abwesenheit wegen Hochverrats verurteilt wurde."
+  },
+  {
+    "id": "grzegorz-braun",
+    "name": "Grzegorz Braun",
+    "role": "Gründer der KKP",
+    "description": "Polnischer Filmemacher und rechtsextremer Politiker, Europaabgeordneter und Gründer der Konföderation der Polnischen Krone. Als traditionalistischer Katholik und Monarchist ist er radikaler Euroskeptiker, lehnt Hilfe für die Ukraine ab und ist wegen Volksverhetzung angeklagt."
+  },
+  {
+    "id": "jozef-tiso",
+    "name": "Jozef Tiso",
+    "role": "Slowakischer Präsident",
+    "description": "Katholischer Priester und Führer der Slowakischen Volkspartei, stand dem Slowakischen Staat (1939–1945) vor, einem mit Hitler verbündeten klerikalen Regime, das antijüdische Gesetze erließ und Juden deportierte. 1947 wegen Verrats gehängt."
+  },
+  {
+    "id": "ante-pavelic",
+    "name": "Ante Pavelić",
+    "role": "Poglavnik von Kroatien",
+    "description": "Gründer der Ustascha und Poglavnik des Unabhängigen Staates Kroatien (1941–1945), eines mit Hitler und Mussolini verbündeten faschistischen Regimes, das Serben, Juden und Roma verfolgte und massakrierte. Floh nach Argentinien, starb 1959 in Spanien."
   }
 ]

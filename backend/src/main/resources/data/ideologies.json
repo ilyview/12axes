@@ -180,12 +180,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -203,7 +197,7 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "Nacional-Socialismo",
+    "name": "Nazismo",
     "category": "Terceira Posição",
     "description": "Variante alemã do fascismo baseada no racismo, no antissemitismo e no expansionismo, que uniu totalitarismo, culto a Hitler e a ideia de raça superior, culminando na Segunda Guerra Mundial e no Holocausto.",
     "phrase": "Quero uma sociedade baseada na raça ariana, politicamente hierárquica e autoritária, com um capitalismo de estado forte e protecionista.",
@@ -211,7 +205,11 @@
     "vector": null,
     "countryId": "alemanha-nazista-terceiro-reich",
     "personalityId": "hitler",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "falangismo",
@@ -239,13 +237,6 @@
     "personalityId": "jose-antonio-primo-de-rivera",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -313,11 +304,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2128,11 +2114,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2437,13 +2418,6 @@
     "personalityId": "dom-pedro-ii",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2571,13 +2545,6 @@
     "personalityId": "peron",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2787,12 +2754,7 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
       "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2906,12 +2868,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3065,12 +3021,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3289,11 +3239,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3766,7 +3711,11 @@
     "eli5": "Na Inglaterra dos anos 1930, um homem chamado Mosley tentou copiar o fascismo da Itália. Seus seguidores usavam camisas pretas e queriam um líder único. A maioria dos britânicos não gostou e o movimento não chegou ao poder.",
     "countryId": "reino-unido",
     "personalityId": "oswald-mosley",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "tecno-feudalismo",
@@ -3827,12 +3776,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -4168,11 +4111,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -4185,7 +4123,12 @@
     "eli5": "São pessoas que, depois que Hitler perdeu a guerra, querem trazer o nazismo de volta. Elas acham que os brancos são melhores que os outros, odeiam os judeus e acreditam em teorias de conspiração sobre eles. Alguns grupos já cometeram ataques violentos.",
     "countryId": "alemanha",
     "personalityId": "hitler",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "orthodox",
+      "other"
+    ]
   },
   {
     "id": "tecno-neoliberalismo",
@@ -4370,6 +4313,79 @@
     "personalityId": "ioannis-metaxas",
     "religions": [
       "orthodox"
+    ]
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismo",
+    "category": "Libertário",
+    "description": "Corrente libertária criada por Samuel Edward Konkin III no Manifesto Neolibertário (1980), que propõe esvaziar o Estado pela contraeconomia: mercados negros e cinzentos, sem impostos, sem partidos e sem eleições.",
+    "phrase": "Quero esvaziar o Estado por mercados negros e cinzentos, sem impostos, partidos nem eleições, vivendo a contraeconomia que o torna irrelevante.",
+    "eli5": "Em vez de votar ou fazer revolução, a ideia é simplesmente ignorar o governo: comprar, vender e trabalhar por fora, sem pagar imposto. Se todo mundo fizer isso, o Estado fica sem dinheiro e vai sumindo sozinho.",
+    "countryId": "eua-new-hampshire",
+    "personalityId": "konkin",
+    "religions": []
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntarismo",
+    "category": "Libertário",
+    "description": "Doutrina de Auberon Herbert que rejeita a coerção estatal: tributos, escola e assistência passam a ser voluntários, e a força só se admite para defender a liberdade e a propriedade de cada pessoa.",
+    "phrase": "Quero uma sociedade onde tudo seja cooperação voluntária, sem tributo, escola ou assistência compulsórios, e a força só proteja a liberdade e a propriedade.",
+    "eli5": "Tudo na vida deveria ser por escolha, nunca à força. Se o governo obriga você a pagar imposto ou seguir regras que você não aceitou, isso é errado: só valem os acordos que cada um topou.",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "personalityId": "auberon-herbert",
+    "religions": []
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarquismo Individualista",
+    "category": "Anarquismo",
+    "description": "Anarquismo norte-americano de Josiah Warren, Lysander Spooner e Benjamin Tucker, que defende soberania individual, mercado livre sem monopólios, crédito e moeda mútuos e propriedade pela ocupação e pelo trabalho, sem Estado.",
+    "phrase": "Quero indivíduos soberanos e sem Estado, com mercado livre sem monopólios, crédito e moeda mútuos e terra pertencendo a quem a ocupa e trabalha.",
+    "eli5": "Cada pessoa é dona de si mesma e ninguém manda em ninguém: nem governo, nem patrão, nem igreja. As pessoas vivem do próprio trabalho e trocam coisas livremente, só fazendo acordos quando querem.",
+    "countryId": "eua-massachusetts",
+    "personalityId": "benjamin-tucker",
+    "religions": []
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Nazismo Esotérico",
+    "category": "Terceira Posição",
+    "description": "Nazismo místico da SS de Himmler: une racismo ariano e antissemitismo ao ocultismo, à ariosofia e ao neopaganismo germânico, com a SS como ordem iniciática, culto ao sangue e ao solo, pesquisa do Ahnenerbe e hostilidade ao cristianismo.",
+    "phrase": "Quero uma raça ariana consagrada pelo sangue e pelo solo, mitos germânicos no lugar da cruz e um Reich sob uma ordem negra de iniciados.",
+    "eli5": "É o nazismo misturado com magia e mitos: a crença de que Hitler e a \"raça ariana\" teriam origens místicas, ligadas a deuses antigos, civilizações perdidas e poderes secretos. É uma fantasia racista que trata o ódio como algo sagrado.",
+    "countryId": "alemanha-nazista-terceiro-reich",
+    "personalityId": "heinrich-himmler",
+    "religions": [
+      "other",
+      "only"
+    ]
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Nacionalismo Franquista",
+    "category": "Extrema Direita",
+    "description": "Doutrina de Francisco Franco na Espanha (1939–1975): nacional-catolicismo, Estado unitário sob o Caudillo, partido único (FET y de las JONS), Exército e Igreja como pilares, anticomunismo, autarquia inicial e depois tecnocracia do Opus Dei.",
+    "phrase": "Quero a Espanha una e católica sob o Caudillo, com Exército e Igreja como pilares, partido único, sindicato vertical e fim dos nacionalismos regionais.",
+    "eli5": "Um general ganha uma guerra civil e manda sozinho no país por décadas. Não tem eleição de verdade nem partidos, a Igreja Católica fica muito forte e quem é contra vai preso. A ideia é uma Espanha unida, católica e obediente.",
+    "countryId": "espanha-franquista",
+    "personalityId": "francisco-franco",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Nacionalismo Salazarista",
+    "category": "Extrema Direita",
+    "description": "Doutrina de António de Oliveira Salazar no Estado Novo português (1933–1974): Estado corporativo, católico e autoritário, partido único, polícia política PIDE, império colonial, ruralismo, contas equilibradas e o lema Deus, Pátria e Família.",
+    "phrase": "Quero um Estado Novo corporativo e católico, com chefe discreto, partido único, polícia política, império colonial e contas públicas em ordem.",
+    "eli5": "Um professor de economia vira o chefe do país e governa por décadas sem eleições de verdade. O lema é \"Deus, Pátria e Família\": vida simples, contas do governo em ordem, Igreja forte, censura e polícia política vigiando quem reclama.",
+    "countryId": "portugal-estado-novo",
+    "personalityId": "salazar",
+    "religions": [
+      "catholic"
     ]
   }
 ]

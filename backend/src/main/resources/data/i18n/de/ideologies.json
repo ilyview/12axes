@@ -129,7 +129,7 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "Nationalsozialismus",
+    "name": "Nazismus",
     "description": "Deutsche Spielart des Faschismus auf Grundlage von Rassismus, Antisemitismus und Expansionismus, die Totalitarismus, Hitler-Kult und die Idee einer überlegenen Rasse vereinte und im Zweiten Weltkrieg und im Holocaust gipfelte.",
     "phrase": "Ich will eine Gesellschaft auf Grundlage der arischen Rasse, politisch hierarchisch und autoritär, mit einem starken, protektionistischen Staatskapitalismus.",
     "category": "Dritte Position",
@@ -2478,5 +2478,53 @@
     "eli5": "So wollte der griechische Diktator Metaxas Griechenland regieren: Der König, die Armee und die orthodoxe Kirche bestimmen, es gibt keine Parteien und keine Streiks, und alle, vor allem die Jugendlichen, müssen gemeinsam marschieren und gehorchen, weil die Nation wichtiger ist als jeder Einzelne.",
     "phrase": "Ich will eine disziplinierte orthodoxe Nation unter König und Armee, ohne Parteien und Streiks, mit einem paternalistischen, autarken Staat und einer mobilisierten Jugend.",
     "category": "Dritte Position"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismus",
+    "description": "Libertäre Strömung von Samuel Edward Konkin III, die im Neolibertären Manifest (1980) vorschlägt, den Staat durch Gegenökonomie auszuhöhlen: schwarze und graue Märkte ohne Steuern, ohne Parteien und ohne Wahlen.",
+    "phrase": "Ich will den Staat durch schwarze und graue Märkte aushöhlen, ohne Steuern, Parteien und Wahlen, und die Gegenökonomie leben, die ihn überflüssig macht.",
+    "eli5": "Statt zu wählen oder eine Revolution zu machen, soll man die Regierung einfach ignorieren: schwarz kaufen, verkaufen und arbeiten, ohne Steuern zu zahlen. Wenn alle das tun, geht dem Staat das Geld aus und er verschwindet von selbst.",
+    "category": "Libertär"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntarismus",
+    "description": "Lehre von Auberon Herbert, die staatlichen Zwang ablehnt: Steuern, Schule und Fürsorge werden freiwillig, und Gewalt ist nur zum Schutz von Freiheit und Eigentum jedes Menschen erlaubt.",
+    "phrase": "Ich will eine Gesellschaft rein freiwilliger Zusammenarbeit, ohne Pflichtsteuern, Schulzwang und Zwangsfürsorge, mit Gewalt nur zum Schutz von Freiheit und Eigentum.",
+    "eli5": "Alles im Leben sollte freiwillig sein, nie erzwungen. Wenn die Regierung dich zwingt, Steuern zu zahlen oder Regeln zu befolgen, denen du nie zugestimmt hast, ist das falsch: Es zählen nur Abmachungen, denen jeder selbst zugestimmt hat.",
+    "category": "Libertär"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Individualistischer Anarchismus",
+    "description": "Amerikanischer Anarchismus von Josiah Warren, Lysander Spooner und Benjamin Tucker, der individuelle Souveränität, freie Märkte ohne Monopole, gegenseitigen Kredit und Geld sowie Eigentum durch Besitz und Arbeit ohne Staat verteidigt.",
+    "phrase": "Ich will souveräne Individuen ohne Staat, einen freien Markt ohne Monopole, gegenseitigen Kredit und Geld und Land für den, der es besitzt und bearbeitet.",
+    "eli5": "Jeder Mensch gehört sich selbst und niemand herrscht über andere: keine Regierung, kein Chef, keine Kirche. Die Leute leben von ihrer eigenen Arbeit, tauschen frei und schließen nur Abmachungen, wenn sie das wollen.",
+    "category": "Anarchistisch"
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Esoterischer Nazismus",
+    "description": "Mystischer Nazismus der SS Himmlers: verbindet Rassenwahn und Antisemitismus mit Okkultismus, Ariosophie und germanischem Neuheidentum, mit der SS als Initiationsorden, Blut-und-Boden-Kult, Ahnenerbe-Forschung und Feindschaft gegen das Christentum.",
+    "phrase": "Ich will eine durch Blut und Boden geweihte Rasse, germanische Mythen statt des Kreuzes und ein Reich unter einem schwarzen Orden von Eingeweihten.",
+    "eli5": "Das ist Nazismus, vermischt mit Magie und Mythen: der Glaube, Hitler und die \"arische Rasse\" hätten mystische Ursprünge, verbunden mit alten Göttern, verlorenen Zivilisationen und geheimen Kräften. Es ist eine rassistische Fantasie, die Hass als etwas Heiliges behandelt.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Franquistischer Nationalismus",
+    "description": "Doktrin Francisco Francos in Spanien (1939–1975): Nationalkatholizismus, Einheitsstaat unter dem Caudillo, Einheitspartei (FET y de las JONS), Armee und Kirche als Säulen, Antikommunismus, anfängliche Autarkie und später die Technokratie des Opus Dei.",
+    "phrase": "Ich will ein einiges katholisches Spanien unter dem Caudillo, mit Armee und Kirche als Säulen, Einheitspartei, vertikaler Gewerkschaft und ohne regionale Nationalismen.",
+    "eli5": "Ein General gewinnt einen Bürgerkrieg und regiert das Land jahrzehntelang allein. Es gibt keine echten Wahlen und keine Parteien, die katholische Kirche wird sehr mächtig, und wer dagegen ist, kommt ins Gefängnis. Das Ziel ist ein geeintes, katholisches und gehorsames Spanien.",
+    "category": "Extreme Rechte"
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Salazaristischer Nationalismus",
+    "description": "Doktrin António de Oliveira Salazars im portugiesischen Estado Novo (1933–1974): korporativer, katholischer und autoritärer Staat, Einheitspartei, Geheimpolizei PIDE, Kolonialreich, Ruralismus, ausgeglichene Haushalte und das Motto Gott, Vaterland und Familie.",
+    "phrase": "Ich will einen korporativen katholischen Estado Novo mit unauffälligem Regierungschef, Einheitspartei, Geheimpolizei, Kolonialreich und geordneten Staatsfinanzen.",
+    "eli5": "Ein Wirtschaftsprofessor wird Chef des Landes und regiert jahrzehntelang ohne echte Wahlen. Das Motto lautet \"Gott, Vaterland und Familie\": ein einfaches Leben, ordentliche Staatsfinanzen, eine starke Kirche, Zensur und eine politische Polizei, die jeden überwacht, der sich beschwert.",
+    "category": "Extreme Rechte"
   }
 ]

@@ -1,6 +1,10 @@
 import { useState, type CSSProperties } from 'react';
 import { t } from '../i18n';
 import type { AnswerOption, AnswerValue, Axis, Question, QuestionHelp } from '../types/quiz';
+import { preciseAnswer, preciseValue, sliderValueOf, type StoredAnswer } from '../utils/answers';
+import { useAnswerMode } from '../utils/answerMode';
+import { AnswerModeToggle } from './AnswerModeToggle';
+import { AnswerSlider } from './AnswerSlider';
 import { PoleIcon } from './AxisIcon';
 import { GlossaryText } from './GlossaryText';
 import { InfoSheet } from './results/InfoSheet';
@@ -21,25 +25,36 @@ interface QuestionCardProps {
   /** Numero da pergunta exibido no canto superior direito. */
   number?: number;
   options: AnswerOption[];
-  selected?: AnswerValue;
+  selected?: StoredAnswer;
   disabled?: boolean;
-  onSelect: (answer: AnswerValue) => void;
+  onSelect: (answer: StoredAnswer) => void;
+  /** Resposta da barra ao soltar: no quiz é o momento de avançar sozinho. Sem ele, a barra só guarda o valor. */
+  onCommit?: (answer: StoredAnswer) => void;
+  /** Mantém a barra numa resposta dada nela, qualquer que seja o formato escolhido (edição de respostas). */
+  keepPreciseAnswers?: boolean;
+  /** Mostra no cartão (só no celular) a escolha entre botões e barra. */
+  modeToggle?: boolean;
   /** id do título; precisa ser único quando várias perguntas aparecem juntas (edição das respostas). */
   titleId?: string;
 }
 
-export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, titleId = 'question-title' }: QuestionCardProps) {
+export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, modeToggle = false, titleId = 'question-title' }: QuestionCardProps) {
   const [isAxisInfoOpen, setIsAxisInfoOpen] = useState(false);
   const agreeColor = axis && (question.agreePole === 'LEFT' ? axis.leftColor : axis.rightColor);
+  const { mode } = useAnswerMode();
+  // O formato escolhido manda; só a edição de respostas mantém na barra o que foi respondido nela.
+  const showSlider = mode === 'slider' || (keepPreciseAnswers && preciseValue(selected) !== null);
+  const sliderValue = sliderValueOf(selected);
 
   return (
-    <article className="question-card" aria-labelledby={titleId}>
+    <article className={modeToggle ? 'question-card has-mode-toggle' : 'question-card'} aria-labelledby={titleId}>
       {number !== undefined && (
         <span className="question-number" aria-hidden="true">{String(number).padStart(2, '0')}</span>
       )}
       <header className="question-card-header">
         {axis ? (
           <div className="question-axis-help" style={{ '--pole': agreeColor } as CSSProperties}>
+            <div className="question-axis-left">
             <p className="question-axis-tag" style={{ '--pole': agreeColor } as CSSProperties}>
               <i aria-hidden="true">
                 <PoleIcon axisId={axis.id} side={question.agreePole === 'LEFT' ? 'left' : 'right'} className="question-axis-tag-ico" />
@@ -63,12 +78,22 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
               </i>
               <span>{t.questionHelpLabel}</span>
             </button>
+            </div>
+            {modeToggle && <AnswerModeToggle className="in-card" />}
           </div>
         ) : (
           <p className="question-axis">{axisLabel ?? question.axisId.replace('-', ' ')}</p>
         )}
         <h2 id={titleId}><GlossaryText text={question.text} terms={question.terms} /></h2>
       </header>
+      {showSlider ? (
+        <AnswerSlider
+          value={sliderValue}
+          disabled={disabled}
+          onChange={(value) => onSelect(preciseAnswer(value))}
+          onCommit={(value) => (onCommit ?? onSelect)(preciseAnswer(value))}
+        />
+      ) : (
       <div className="answer-grid" role="radiogroup" aria-label={t.answersAria}>
         {options.map((option) => {
           const isSelected = selected === option.id;
@@ -100,6 +125,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
           );
         })}
       </div>
+      )}
       {axis && isAxisInfoOpen && (
         <InfoSheet
           titleId="quiz-axis-sheet-title"

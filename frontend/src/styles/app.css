@@ -11323,7 +11323,8 @@
   animation: question-part-settle var(--dur-enter) var(--ease-settle) 80ms both;
 }
 
-.question-stage:not([data-leaving="true"]) .answer-grid {
+.question-stage:not([data-leaving="true"]) .answer-grid,
+.question-stage:not([data-leaving="true"]) .answer-slider {
   animation: question-part-settle var(--dur-enter) var(--ease-settle) 140ms both;
 }
 
@@ -11804,6 +11805,7 @@
   gap: 6px;
   min-width: 0;
 }
+.question-axis-left { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .question-axis-tag {
   display: inline-flex;
   align-self: flex-start;
@@ -11842,19 +11844,26 @@
 }
 
 /* ── Quiz: toggle "Avançar ao responder" (só desktop) ───────────────────  */
-.auto-advance-toggle {
+.quiz-actions .auto-advance-toggle {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin: 0 auto;
-  padding: 6px 4px;
-  border: 0;
-  background: none;
+  height: 42px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1.25px solid color-mix(in srgb, var(--text-strong, #101010) 16%, transparent);
+  border-radius: 10px;
+  background: var(--paper, #F4F1E8);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--text-strong, #101010) 5%, transparent);
   font-family: var(--font-body);
-  font-size: 13px;
-  color: var(--text-muted, #5B5A55);
+  font-size: 14.4px;
+  font-weight: 700;
+  letter-spacing: -0.072px;
+  color: var(--text-strong, #101010);
   cursor: pointer;
+  transition: border-color .18s;
 }
+.quiz-actions .auto-advance-toggle:hover { border-color: color-mix(in srgb, var(--text-strong, #101010) 32%, transparent); }
 .auto-advance-switch {
   position: relative;
   width: 38px;
@@ -11877,12 +11886,165 @@
 }
 .auto-advance-toggle[aria-checked="true"] .auto-advance-switch { background: #102E24; }
 .auto-advance-toggle[aria-checked="true"] .auto-advance-switch::after { transform: translateX(16px); }
-.auto-advance-toggle:focus-visible { outline: 3px solid #880912; outline-offset: 3px; border-radius: 8px; }
+.auto-advance-toggle:focus-visible { outline: 3px solid #880912; outline-offset: 3px; border-radius: 10px; }
 @media (max-width: 760px) {
-  .auto-advance-toggle { display: none; }
+  .quiz-actions .auto-advance-toggle { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .auto-advance-switch, .auto-advance-switch::after { transition: none; }
+}
+
+/* ── Quiz: formato de resposta em barra contínua (só desktop) ───────────  */
+/* Esquerda: voltar, formato, avançar ao responder. Direita: trocar, avançar. Cada lado junto, com a mesma folga. */
+.quiz-actions-group { display: flex; align-items: center; gap: 10px; }
+/* Celular: sem agrupar, os botões ficam espalhados como antes. */
+@media (max-width: 760px) {
+  .quiz-actions-group { display: contents; }
+}
+
+/* Mesma família dos botões da navegação: 42px de altura, canto de 10px, borda fina, Poppins 14,4px. */
+.quiz-actions .answer-mode-toggle {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 42px;
+  margin: 0;
+  padding: 3px;
+  border: 1.25px solid color-mix(in srgb, var(--text-strong, #101010) 16%, transparent);
+  border-radius: 10px;
+  background: var(--paper, #F4F1E8);
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--text-strong, #101010) 5%, transparent);
+}
+.quiz-actions .answer-mode-toggle button {
+  padding: 0 16px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  font-family: var(--font-body);
+  font-size: 14.4px;
+  font-weight: 700;
+  letter-spacing: -0.072px;
+  color: color-mix(in srgb, var(--text-strong, #101010) 55%, transparent);
+  cursor: pointer;
+  transition: background .18s, color .18s;
+}
+.quiz-actions .answer-mode-toggle button:hover:not([aria-pressed="true"]) { color: var(--text-strong, #101010); }
+.quiz-actions .answer-mode-toggle button[aria-pressed="true"] { background: var(--accent, #102E24); color: #fff; }
+.quiz-actions .answer-mode-toggle button:focus-visible { outline: 3px solid #880912; outline-offset: 2px; }
+
+.answer-slider { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 18px 8px 6px; }
+.answer-slider-row { display: flex; align-items: center; gap: 18px; width: 100%; }
+.answer-slider-end { flex: none; min-width: 92px; font-weight: 700; font-size: 15px; color: var(--text-strong, #1c1c1a); }
+.answer-slider-end.is-disagree { text-align: right; }
+.answer-slider-input {
+  /* Sete estágios do mesmo tamanho (14,29% cada): três de discordância (forte, média, leve), neutro no meio
+     e três de concordância (leve, média, forte). Um filete separa os estágios. */
+  --z-red: var(--red-400, #a8333b);
+  --z-red-mid: #c4656b;
+  --z-red-soft: #e3b5b8;
+  --z-neutral: color-mix(in srgb, var(--text-strong, #101010) 20%, var(--paper, #f4f1e8));
+  --z-green-soft: #a7ccb5;
+  --z-green-mid: #3f8062;
+  --z-green: var(--green-500, #102e24);
+  --z-gap: var(--paper, #f4f1e8);
+  --track:
+    repeating-linear-gradient(to right,
+      transparent 0, transparent calc(100% / 7 - 1.5px),
+      var(--z-gap) calc(100% / 7 - 1.5px), var(--z-gap) calc(100% / 7)),
+    linear-gradient(to right,
+      var(--z-red) calc(100% / 7),
+      var(--z-red-mid) calc(100% / 7) calc(200% / 7),
+      var(--z-red-soft) calc(200% / 7) calc(300% / 7),
+      var(--z-neutral) calc(300% / 7) calc(400% / 7),
+      var(--z-green-soft) calc(400% / 7) calc(500% / 7),
+      var(--z-green-mid) calc(500% / 7) calc(600% / 7),
+      var(--z-green) calc(600% / 7));
+  flex: 1;
+  height: 28px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.answer-slider-input:disabled { cursor: default; opacity: 0.6; }
+.answer-slider-input::-webkit-slider-runnable-track {
+  height: 14px;
+  border-radius: 14px;
+  background: var(--track);
+}
+.answer-slider-input::-moz-range-track {
+  height: 14px;
+  border-radius: 14px;
+  background: var(--track);
+}
+.answer-slider-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 28px;
+  margin-top: -7px;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  background: #f1f1ee;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+.answer-slider-input::-moz-range-thumb {
+  width: 22px;
+  height: 28px;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  background: #f1f1ee;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+.answer-slider:not(.is-answered) .answer-slider-input::-webkit-slider-thumb { background: #fff; border-style: dashed; }
+.answer-slider:not(.is-answered) .answer-slider-input::-moz-range-thumb { background: #fff; border-style: dashed; }
+.answer-slider[data-side="agree"] .answer-slider-input::-webkit-slider-thumb { border-color: var(--green-600, #4f7a36); }
+.answer-slider[data-side="disagree"] .answer-slider-input::-webkit-slider-thumb { border-color: var(--red-500, #c24a33); }
+.answer-slider[data-side="agree"] .answer-slider-input::-moz-range-thumb { border-color: var(--green-600, #4f7a36); }
+.answer-slider[data-side="disagree"] .answer-slider-input::-moz-range-thumb { border-color: var(--red-500, #c24a33); }
+.answer-slider-input:focus-visible { outline: 3px solid #880912; outline-offset: 6px; border-radius: 8px; }
+.answer-slider-reading { margin: 0; min-height: 1.6em; font-size: 17px; font-weight: 700; color: var(--text-strong, #1c1c1a); }
+.answer-slider:not(.is-answered) .answer-slider-reading { font-weight: 400; font-size: 14px; color: var(--text-muted, #5B5A55); }
+/* Ícones só no celular; o texto só no desktop. O seletor do cartão aparece só no celular, o da navegação só no desktop. */
+.answer-mode-toggle svg { display: none; width: 18px; height: 18px; flex: none; }
+.answer-mode-toggle.in-card { display: none; }
+@media (max-width: 760px) {
+  .quiz-actions .answer-mode-toggle { display: none; }
+  /* Canto superior direito do cartão; no celular ele toma o lugar do número grande da pergunta. */
+  .question-card.has-mode-toggle .question-number { display: none; }
+  .question-axis-help .answer-mode-toggle.in-card {
+    display: inline-flex;
+    margin-left: auto;
+    gap: 2px;
+    padding: 2px;
+    border: 1.25px solid color-mix(in srgb, var(--text-strong, #101010) 16%, transparent);
+    border-radius: 999px;
+    background: var(--paper, #F4F1E8);
+  }
+  .answer-mode-toggle.in-card button {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    color: color-mix(in srgb, var(--text-strong, #101010) 55%, transparent);
+  }
+  .answer-mode-toggle.in-card button[aria-pressed="true"] { background: var(--accent, #102E24); color: #fff; }
+  .answer-mode-toggle.in-card svg { display: block; width: 16px; height: 16px; }
+  .answer-mode-toggle.in-card span { display: none; }
+
+  /* Barra no celular: a barra ocupa a largura toda e os rótulos das pontas vão embaixo. */
+  .answer-slider { padding: 14px 2px 4px; gap: 8px; }
+  .answer-slider-row { flex-wrap: wrap; gap: 6px 0; }
+  .answer-slider-input { order: 1; flex: 1 0 100%; height: 40px; touch-action: pan-y; }
+  .answer-slider-end { order: 2; flex: 1 1 40%; min-width: 0; font-size: 12px; font-weight: 600; color: var(--text-muted, #5B5A55); }
+  .answer-slider-end.is-disagree { text-align: left; }
+  .answer-slider-end.is-agree { text-align: right; }
+  .answer-slider-reading { font-size: 16px; }
 }
 
 /* ── Quiz: botão "Trocar" (troca a pergunta por outra do mesmo eixo e polo) ─────────────────  */
@@ -12279,6 +12441,24 @@ html[data-quiz-theme="dark"] {
 html[data-quiz-theme="dark"] .e-nav {
   background: rgba(18, 21, 19, 0.9);
 }
+/* "Reiniciar quiz": botão vazado (branco com contorno verde) para não competir com a pergunta. */
+.e-nav-actions .e-btn-primary {
+  background: var(--papel, #F4F1E8);
+  color: var(--floresta, #102E24);
+  border-color: var(--floresta, #102E24);
+}
+.e-nav-actions .e-btn-primary:hover:not(:disabled) {
+  background: #E9E5D8;
+  box-shadow: none;
+}
+html[data-quiz-theme="dark"] .e-nav-actions .e-btn-primary {
+  background: #121513;
+  color: #F4F1E8;
+  border-color: #2E7D5F;
+}
+html[data-quiz-theme="dark"] .e-nav-actions .e-btn-primary:hover:not(:disabled) {
+  background: rgba(46, 125, 95, 0.18);
+}
 html[data-quiz-theme="dark"] .e-btn-primary,
 html[data-quiz-theme="dark"] .primary-button {
   background: #2E7D5F;
@@ -12415,7 +12595,11 @@ html[data-quiz-theme="dark"] .glossary-tooltip strong {
 }
 /* Celular: selo da categoria e botão "Entenda" mais compactos, para não competir com a pergunta. */
 @media (max-width: 760px) {
-  .question-axis-help { gap: 6px; flex-wrap: wrap; }
+  /* Selo e "Entenda" ficam num grupo que quebra por dentro: se não couberem lado a lado ao lado do seletor
+     de formato, o "Entenda" desce para baixo do selo e o seletor continua no canto superior direito. */
+  .question-axis-help { gap: 6px; flex-wrap: nowrap; align-items: flex-start; align-self: stretch; }
+  .question-axis-help .question-axis-left { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; flex: 1 1 0; min-width: 0; }
+  .question-axis-help .answer-mode-toggle.in-card { flex: none; }
   .question-axis-help .question-axis-tag,
   .question-axis-help .question-help-btn {
     gap: 6px;
@@ -12445,3 +12629,29 @@ html[data-quiz-theme="dark"] .glossary-tooltip strong {
 .error-details{margin-top:16px;font-size:13px;color:var(--text-muted,#5B5A55);text-align:left}
 .error-details summary{cursor:pointer;text-align:center}
 .error-details code{display:block;margin-top:8px;padding:10px;border-radius:10px;background:rgba(0,0,0,.05);white-space:pre-wrap;word-break:break-word}
+
+/* Quiz escuro: o estágio neutro da barra era quase preto; vira um cinza claro, e o filete acompanha o fundo do cartão. */
+html[data-quiz-theme="dark"] .answer-slider-input {
+  --z-neutral: #8B948E;
+  --z-gap: var(--surface, #1A1E1B);
+  --z-red-soft: #D9A3A7;
+  --z-green-soft: #8FC4A8;
+}
+
+/* Navegação do quiz em larguras apertadas: tudo numa linha só, sem estourar a tela nem quebrar o texto. */
+.quiz-actions .auto-advance-toggle { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 900px) {
+  .quiz-actions-group { gap: 6px; }
+  .quiz-actions .secondary-button,
+  .quiz-actions .primary-button { padding-inline: 12px; }
+  .quiz-actions .answer-mode-toggle button { padding: 0 11px; font-size: 13.5px; }
+  .quiz-actions .auto-advance-toggle { gap: 8px; padding: 0 10px; font-size: 13.5px; }
+}
+@media (max-width: 360px) {
+  .quiz-actions { gap: 6px; }
+  .quiz-actions .secondary-button,
+  .quiz-actions .primary-button { padding-inline: 9px; gap: 5px; font-size: 13.5px; }
+}
+@media (max-width: 352px) {
+  .quiz-actions .btn-arrow { display: none; }
+}

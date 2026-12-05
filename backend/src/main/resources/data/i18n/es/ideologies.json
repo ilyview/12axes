@@ -129,7 +129,7 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "Nacionalsocialismo",
+    "name": "Nazismo",
     "description": "Variante alemana del fascismo basada en el racismo, el antisemitismo y el expansionismo, que unió totalitarismo, culto a Hitler e idea de raza superior, y culminó en la Segunda Guerra Mundial y el Holocausto.",
     "phrase": "Quiero una sociedad basada en la raza aria, jerárquica y autoritaria en lo político, con un capitalismo de Estado fuerte y proteccionista.",
     "category": "Tercera posición",
@@ -2478,5 +2478,53 @@
     "eli5": "Es la forma en que el dictador griego Metaxas quería gobernar Grecia: mandan el rey, el Ejército y la Iglesia ortodoxa, no hay partidos ni huelgas, y todo el mundo, sobre todo los jóvenes, tiene que marchar junto y obedecer, porque la nación va antes que cada persona.",
     "phrase": "Quiero una nación ortodoxa y disciplinada bajo rey y ejército, sin partidos ni huelgas, con un Estado paternalista y autárquico y la juventud movilizada.",
     "category": "Tercera posición"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismo",
+    "description": "Corriente libertaria creada por Samuel Edward Konkin III en el Manifiesto Neolibertario (1980), que propone vaciar al Estado mediante la contraeconomía: mercados negros y grises, sin impuestos, sin partidos y sin elecciones.",
+    "phrase": "Quiero vaciar al Estado con mercados negros y grises, sin impuestos, partidos ni elecciones, viviendo la contraeconomía que lo vuelve irrelevante.",
+    "eli5": "En lugar de votar o hacer una revolución, la idea es simplemente ignorar al gobierno: comprar, vender y trabajar por fuera, sin pagar impuestos. Si todos lo hacen, el Estado se queda sin dinero y va desapareciendo solo.",
+    "category": "Libertario"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntarismo",
+    "description": "Doctrina de Auberon Herbert que rechaza la coerción estatal: impuestos, escuela y asistencia pasan a ser voluntarios, y la fuerza solo se admite para defender la libertad y la propiedad de cada persona.",
+    "phrase": "Quiero una sociedad de pura cooperación voluntaria, sin impuestos, escuela ni asistencia obligatorios, y con la fuerza solo para proteger la libertad y la propiedad.",
+    "eli5": "Todo en la vida debería ser por elección, nunca por la fuerza. Si el gobierno te obliga a pagar impuestos o a seguir reglas que no aceptaste, eso está mal: solo valen los acuerdos que cada uno aceptó.",
+    "category": "Libertario"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarquismo individualista",
+    "description": "Anarquismo estadounidense de Josiah Warren, Lysander Spooner y Benjamin Tucker, que defiende la soberanía individual, el mercado libre sin monopolios, el crédito y la moneda mutuos, y la propiedad por ocupación y trabajo, sin Estado.",
+    "phrase": "Quiero individuos soberanos sin Estado, con mercado libre sin monopolios, crédito y moneda mutuos y la tierra para quien la ocupa y la trabaja.",
+    "eli5": "Cada persona es dueña de sí misma y nadie manda sobre nadie: ni gobierno, ni patrón, ni iglesia. La gente vive de su propio trabajo e intercambia cosas libremente, haciendo acuerdos solo cuando quiere.",
+    "category": "Anarquista"
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Nazismo Esotérico",
+    "description": "Nazismo místico de la SS de Himmler: fusiona racismo ario y antisemitismo con ocultismo, ariosofía y neopaganismo germánico, con la SS como orden iniciática, culto a la sangre y la tierra, investigación del Ahnenerbe y hostilidad al cristianismo.",
+    "phrase": "Quiero una raza consagrada por la sangre y la tierra, mitos germánicos en lugar de la cruz y un Reich bajo una orden negra de iniciados.",
+    "eli5": "Es el nazismo mezclado con magia y mitos: la creencia de que Hitler y la \"raza aria\" tendrían orígenes místicos, ligados a dioses antiguos, civilizaciones perdidas y poderes secretos. Es una fantasía racista que trata el odio como algo sagrado.",
+    "category": "Tercera posición"
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Nacionalismo Franquista",
+    "description": "Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.",
+    "phrase": "Quiero una España una y católica bajo el Caudillo, con Ejército e Iglesia como pilares, partido único, sindicato vertical y fin de los nacionalismos regionales.",
+    "eli5": "Un general gana una guerra civil y manda solo en el país durante décadas. No hay elecciones de verdad ni partidos, la Iglesia católica se vuelve muy poderosa y quien se opone va a la cárcel. La idea es una España unida, católica y obediente.",
+    "category": "Extrema derecha"
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Nacionalismo Salazarista",
+    "description": "Doctrina de António de Oliveira Salazar en el Estado Novo portugués (1933–1974): Estado corporativo, católico y autoritario, partido único, policía política PIDE, imperio colonial, ruralismo, cuentas equilibradas y el lema Dios, Patria y Familia.",
+    "phrase": "Quiero un Estado Novo corporativo y católico, con jefe discreto, partido único, policía política, imperio colonial y cuentas públicas en orden.",
+    "eli5": "Un profesor de economía se convierte en jefe del país y gobierna durante décadas sin elecciones de verdad. El lema es \"Dios, Patria y Familia\": vida sencilla, cuentas del gobierno en orden, una Iglesia fuerte, censura y policía política vigilando a quien protesta.",
+    "category": "Extrema derecha"
   }
 ]

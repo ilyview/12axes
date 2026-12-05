@@ -7,7 +7,10 @@ import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
 import { fetchArchetypeOptions, fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
 import { keepShownChoices, scoredArchetypeChoices } from './utils/archetypeChoices';
-import type { AnswerValue, ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
+import type { ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
+import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
+import { useAnswerMode } from './utils/answerMode';
+import { AnswerModeToggle } from './components/AnswerModeToggle';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
@@ -220,15 +223,15 @@ function withoutStaleBranches(choices: Record<string, string>): Record<string, s
 }
 
 // Respostas no formato da API, na ordem do quiz.
-function submittedAnswers(quiz: QuizPayload, answerMap: Record<string, AnswerValue>) {
+function submittedAnswers(quiz: QuizPayload, answerMap: Record<string, StoredAnswer>) {
   return quiz.questions
     .filter((question) => answerMap[question.id])
-    .map((question) => ({ questionId: question.id, answer: answerMap[question.id] as AnswerValue }));
+    .map((question) => toSubmittedAnswer(question.id, answerMap[question.id]));
 }
 
 // O quiz com as perguntas de arquétipo de quem respondeu (as alternativas dependem das respostas). Se o pedido falhar,
 // o bloco fica só com as perguntas de religião: melhor seguir sem arquétipo do que travar no fim do quiz.
-async function withArchetypeOptions(quiz: QuizPayload, answerMap: Record<string, AnswerValue>): Promise<QuizPayload> {
+async function withArchetypeOptions(quiz: QuizPayload, answerMap: Record<string, StoredAnswer>): Promise<QuizPayload> {
   try {
     const fetched = await fetchArchetypeOptions(quiz.variant ?? 'short', submittedAnswers(quiz, answerMap));
     // Pergunta sem alternativa não tem o que mostrar: fica de fora em vez de aparecer vazia.
@@ -310,7 +313,7 @@ function randomExampleIndex(length: number): number {
 
 function MainApp() {
   const [quiz, setQuiz] = useState<QuizPayload | null>(null);
-  const [answers, setAnswers] = useState<Record<string, AnswerValue>>({});
+  const [answers, setAnswers] = useState<Record<string, StoredAnswer>>({});
   const [currentIndex, setCurrentIndex] = useState(0);
   const [screen, setScreen] = useState<Screen>('home');
   const [selectedVariant, setSelectedVariant] = useState<QuizVariant>(INITIAL_VARIANT);
@@ -322,6 +325,8 @@ function MainApp() {
   const [isAdvancing, setIsAdvancing] = useState(false);
   // Toggle do desktop; no mobile fica escondido e sempre ligado.
   const [autoAdvance, setAutoAdvance] = useState(true);
+  // Formato de resposta: cinco botões ou barra contínua (a barra só existe no desktop).
+  const { isDesktop } = useAnswerMode();
   // Perguntas que o usuário trocou por outras: não voltam a ser sorteadas neste quiz.
   const [swappedIds, setSwappedIds] = useState<ReadonlySet<string>>(() => new Set());
   // 'forward' | 'back': define de que lado a proxima pergunta entra.
@@ -518,8 +523,13 @@ function MainApp() {
   );
   useEffect(() => {
     document.documentElement.lang = t.htmlLang;
-    document.title = t.docTitle;
   }, []);
+
+  // Na tela de resultado a aba leva o nome da ideologia da pessoa ("Aceleracionismo de Direita | 12 Axes").
+  const resultTitle = screen === 'results' && result?.topMatch?.name ? `${result.topMatch.name} | 12 Axes` : null;
+  useEffect(() => {
+    document.title = resultTitle ?? t.docTitle;
+  }, [resultTitle]);
 
   // Cada tela é uma página própria: sem isso a tela nova abre na altura em que
   // o usuário estava rolando a anterior.
@@ -684,7 +694,8 @@ function MainApp() {
     setQuiz({ ...quiz, questions: quiz.questions.map((question, index) => (index === currentIndex ? replacement : question)) });
   }
 
-  function selectAnswer(answer: AnswerValue) {
+  // `committed`: a pessoa terminou de escolher na barra (soltou). Enquanto arrasta, a barra só guarda o valor.
+  function selectAnswer(answer: StoredAnswer, committed = false) {
     if (!currentQuestion || !quiz || isSubmitting || isAdvancingRef.current) {
       return;
     }
@@ -693,7 +704,9 @@ function MainApp() {
     setAnswers(nextAnswers);
     setError(null);
 
-    if (!autoAdvance) {
+    // A barra dispara várias mudanças enquanto arrasta: avança só quando a pessoa solta (ou aperta Enter).
+    // No celular o interruptor não existe e o avanço ao responder é sempre o padrão.
+    if ((!autoAdvance && isDesktop) || (preciseValue(answer) !== null && !committed)) {
       return;
     }
 
@@ -741,7 +754,7 @@ function MainApp() {
     void submitQuiz(answerMap);
   }
 
-  async function openArchetypeBlock(current: QuizPayload, answerMap: Record<string, AnswerValue>) {
+  async function openArchetypeBlock(current: QuizPayload, answerMap: Record<string, StoredAnswer>) {
     if (isAdvancingRef.current) {
       return;
     }
@@ -874,10 +887,7 @@ function MainApp() {
     setIsSavingEdit(true);
     setEditError(null);
     try {
-      const payload = editQuiz.questions.map((question) => ({
-        questionId: question.id,
-        answer: edited.answers[question.id] as AnswerValue
-      }));
+      const payload = editQuiz.questions.map((question) => toSubmittedAnswer(question.id, edited.answers[question.id]));
       // Respostas editadas podem mudar o campo político: a escolha que sai das alternativas novas deixa de contar.
       const shown = (await withArchetypeOptions(editQuiz, edited.answers)).archetypeQuestions ?? [];
       const choices = keepShownChoices(edited.archetypeChoices, shown);
@@ -912,10 +922,7 @@ function MainApp() {
     setIsSubmitting(true);
     setError(null);
     try {
-      const payload = quiz.questions.map((question) => ({
-        questionId: question.id,
-        answer: answerMap[question.id] as AnswerValue
-      }));
+      const payload = quiz.questions.map((question) => toSubmittedAnswer(question.id, answerMap[question.id]));
       const chosenReligion = resolveReligion(archetype);
       const nextResult = await submitResults(
         quiz.variant ?? selectedVariant,
@@ -1145,6 +1152,7 @@ function MainApp() {
                 data-leaving={isAdvancing ? 'true' : undefined}
               >
               <QuestionCard
+                modeToggle
                 key={currentQuestion.id}
                 question={currentQuestion}
                 axisLabel={quiz.axes.find((axis) => axis.id === currentQuestion.axisId)?.label}
@@ -1153,11 +1161,13 @@ function MainApp() {
                 options={quiz.answerOptions}
                 selected={answers[currentQuestion.id]}
                 disabled={isAdvancing || isSubmitting}
-                onSelect={selectAnswer}
+                onSelect={(answer) => selectAnswer(answer)}
+                onCommit={(answer) => selectAnswer(answer, true)}
               />
               </div>
 
               <nav className="quiz-actions" aria-label={t.quizNavAria}>
+                <div className="quiz-actions-group">
                 <button
                   className="secondary-button"
                   type="button"
@@ -1170,6 +1180,7 @@ function MainApp() {
                   </svg>
                   {t.back}
                 </button>
+                <AnswerModeToggle />
                 <button
                   className="auto-advance-toggle"
                   type="button"
@@ -1180,6 +1191,8 @@ function MainApp() {
                   <span className="auto-advance-switch" aria-hidden="true" />
                   {t.autoAdvance}
                 </button>
+                </div>
+                <div className="quiz-actions-group">
                 {canSwapQuestions && (
                   <button
                     className="secondary-button swap-button"
@@ -1220,6 +1233,7 @@ function MainApp() {
                     </svg>
                   </button>
                 )}
+                </div>
               </nav>
             </>
           ) : archetypeSteps[archetypeIndex] ? (

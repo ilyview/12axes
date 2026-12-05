@@ -5272,5 +5272,107 @@
       "moral": 9.0,
       "tecnologia": 65.3
     }
+  },
+  {
+    "ideologyId": "agorismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 84.9,
+      "poder": 0.2,
+      "imigracao": 10.7,
+      "diplomacia": 11.4,
+      "intervencao": 89.7,
+      "economia": 9.1,
+      "controle": 7.2,
+      "comercio": 4.7,
+      "religiao": 79.9,
+      "moral": 70.3,
+      "tecnologia": 78.4
+    }
+  },
+  {
+    "ideologyId": "voluntarismo",
+    "vector": {
+      "estrutura": 85.7,
+      "representacao": 85.8,
+      "poder": 5.9,
+      "imigracao": 16.8,
+      "diplomacia": 16.2,
+      "intervencao": 88.5,
+      "economia": 6.4,
+      "controle": 6.0,
+      "comercio": 2.3,
+      "religiao": 60.0,
+      "moral": 46.7,
+      "tecnologia": 62.3
+    }
+  },
+  {
+    "ideologyId": "anarquismo-individualista",
+    "vector": {
+      "estrutura": 89.6,
+      "representacao": 88.6,
+      "poder": 0.1,
+      "imigracao": 13.0,
+      "diplomacia": 11.0,
+      "intervencao": 86.6,
+      "economia": 33.2,
+      "controle": 12.2,
+      "comercio": 11.4,
+      "religiao": 87.0,
+      "moral": 73.1,
+      "tecnologia": 73.0
+    }
+  },
+  {
+    "ideologyId": "nazismo-esoterico",
+    "vector": {
+      "estrutura": 9.5,
+      "representacao": 6.7,
+      "poder": 89.0,
+      "imigracao": 96.5,
+      "diplomacia": 99.4,
+      "intervencao": 8.9,
+      "economia": 66.1,
+      "controle": 87.0,
+      "comercio": 95.7,
+      "religiao": 19.3,
+      "moral": 21.4,
+      "tecnologia": 34.7
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-franquista",
+    "vector": {
+      "estrutura": 3.8,
+      "representacao": 3.8,
+      "poder": 91.7,
+      "imigracao": 82.2,
+      "diplomacia": 75.9,
+      "intervencao": 37.5,
+      "economia": 46.9,
+      "controle": 75,
+      "comercio": 85,
+      "religiao": 0.3,
+      "moral": 0.6,
+      "tecnologia": 49.0
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-salazarista",
+    "vector": {
+      "estrutura": 7.5,
+      "representacao": 3.8,
+      "poder": 84.6,
+      "imigracao": 77.3,
+      "diplomacia": 58.5,
+      "intervencao": 40.8,
+      "economia": 55.7,
+      "controle": 66.7,
+      "comercio": 84.8,
+      "religiao": 7.1,
+      "moral": 0.9,
+      "tecnologia": 27.5
+    }
   }
 ]
