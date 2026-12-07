@@ -5547,8 +5547,8 @@
     "vector": null,
     "flagKind": "historical-symbol",
     "flagSourceName": "Wikimedia Commons",
-    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kamakura,_Kanagawa.svg",
-    "flagNote": "Bandeira da atual cidade de Kamakura, usada como referência visual; o Japão Kamakura não tinha bandeira nacional.",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Sasa_Rindo.svg",
+    "flagNote": "Brasão Sasarindō, associado ao clã Minamoto, usado como referência visual; o Japão Kamakura não tinha bandeira nacional.",
     "religions": [
       "buddhism",
       "other"
@@ -5700,7 +5700,9 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
     "flagNote": "Bandeira da República da China.",
-    "religions": []
+    "religions": [
+      "other"
+    ]
   },
   {
     "id": "segunda-republica-polonesa",
@@ -5718,5 +5720,49 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "alemanha-ocidental",
+    "name": "Alemanha Ocidental",
+    "category": "Democracia federal de mercado social",
+    "description": "A República Federal da Alemanha antes da reunificação foi uma democracia parlamentar federativa, com economia social de mercado, milagre econômico, ancoragem na OTAN e na integração europeia e anticomunismo.",
+    "flagPath": "/countries/flags/alemanha-ocidental.png",
+    "historical": true,
+    "period": "1949–1990",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg",
+    "flagNote": "Bandeira da República Federal da Alemanha, adotada em 1949 e mantida após a reunificação.",
+    "religions": []
+  },
+  {
+    "id": "nova-franca",
+    "name": "Nova França",
+    "category": "Colônia católica senhorial",
+    "description": "Colônia francesa na América do Norte até 1763, governada em nome do rei, organizada em senhorios, com Igreja católica poderosa, comércio de peles monopolista, alianças indígenas e guerras contra os britânicos.",
+    "flagPath": "/countries/flags/nova-franca.png",
+    "historical": true,
+    "period": "1534–1763",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_royal_de_la_France.svg",
+    "flagNote": "Pavilhão real francês, usado na colônia durante o Antigo Regime.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "ontario",
+    "name": "Ontário (Canadá)",
+    "category": "Província industrial federada",
+    "description": "Província mais populosa do Canadá e centro industrial e financeiro do país, é multicultural, tem saúde pública, forte setor automotivo e é governada desde 2018 pelos conservadores progressistas de Doug Ford.",
+    "flagPath": "/countries/flags/ontario.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
   }
 ]

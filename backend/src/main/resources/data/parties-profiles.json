@@ -4063,5 +4063,328 @@
       "moral": 65.9,
       "tecnologia": 71.4
     }
+  },
+  {
+    "partyId": "russia-do-futuro",
+    "vector": {
+      "estrutura": 60.0,
+      "representacao": 91.8,
+      "poder": 24.9,
+      "imigracao": 55.3,
+      "diplomacia": 29.0,
+      "intervencao": 57.5,
+      "economia": 48.2,
+      "controle": 41.0,
+      "comercio": 22.8,
+      "religiao": 69.8,
+      "moral": 55.1,
+      "tecnologia": 66.8
+    }
+  },
+  {
+    "partyId": "rodina",
+    "vector": {
+      "estrutura": 18.0,
+      "representacao": 46.7,
+      "poder": 76.8,
+      "imigracao": 89.3,
+      "diplomacia": 91.6,
+      "intervencao": 9.8,
+      "economia": 70.9,
+      "controle": 81.7,
+      "comercio": 82.4,
+      "religiao": 19.3,
+      "moral": 7.5,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "partyId": "partido-liberal-australia",
+    "vector": {
+      "estrutura": 46.9,
+      "representacao": 79.9,
+      "poder": 53.5,
+      "imigracao": 51.3,
+      "diplomacia": 58.5,
+      "intervencao": 19.6,
+      "economia": 30.4,
+      "controle": 33.5,
+      "comercio": 23.9,
+      "religiao": 45.7,
+      "moral": 43.9,
+      "tecnologia": 63.5
+    }
+  },
+  {
+    "partyId": "partido-trabalhista-australia",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 80.0,
+      "poder": 60.1,
+      "imigracao": 35.1,
+      "diplomacia": 38.3,
+      "intervencao": 32.7,
+      "economia": 66.6,
+      "controle": 63.5,
+      "comercio": 33.7,
+      "religiao": 61.6,
+      "moral": 74.4,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "partyId": "partido-nacional-australia",
+    "vector": {
+      "estrutura": 59.2,
+      "representacao": 79.6,
+      "poder": 53.4,
+      "imigracao": 65.4,
+      "diplomacia": 63.3,
+      "intervencao": 23.2,
+      "economia": 46.4,
+      "controle": 44.7,
+      "comercio": 37.8,
+      "religiao": 34.5,
+      "moral": 25.9,
+      "tecnologia": 50.1
+    }
+  },
+  {
+    "partyId": "bloco-quebequense",
+    "vector": {
+      "estrutura": 81.5,
+      "representacao": 89.6,
+      "poder": 38.7,
+      "imigracao": 61.7,
+      "diplomacia": 33.8,
+      "intervencao": 49.2,
+      "economia": 72.4,
+      "controle": 66.5,
+      "comercio": 60.0,
+      "religiao": 84.7,
+      "moral": 73.8,
+      "tecnologia": 35.8
+    }
+  },
+  {
+    "partyId": "novo-partido-democratico-canada",
+    "vector": {
+      "estrutura": 52.9,
+      "representacao": 87.2,
+      "poder": 35.1,
+      "imigracao": 17.3,
+      "diplomacia": 15.2,
+      "intervencao": 57.0,
+      "economia": 92.1,
+      "controle": 82.0,
+      "comercio": 71.9,
+      "religiao": 72.3,
+      "moral": 85.5,
+      "tecnologia": 38.2
+    }
+  },
+  {
+    "partyId": "frente-nacional-ira",
+    "vector": {
+      "estrutura": 24.3,
+      "representacao": 75.1,
+      "poder": 54.7,
+      "imigracao": 57.0,
+      "diplomacia": 32.3,
+      "intervencao": 63.4,
+      "economia": 68.8,
+      "controle": 75.2,
+      "comercio": 74.5,
+      "religiao": 51.2,
+      "moral": 19.0,
+      "tecnologia": 55.9
+    }
+  },
+  {
+    "partyId": "partido-tudeh",
+    "vector": {
+      "estrutura": 31.6,
+      "representacao": 66.4,
+      "poder": 66.1,
+      "imigracao": 29.9,
+      "diplomacia": 38.7,
+      "intervencao": 60.4,
+      "economia": 93.0,
+      "controle": 87.7,
+      "comercio": 75.3,
+      "religiao": 75.8,
+      "moral": 45.0,
+      "tecnologia": 69.0
+    }
+  },
+  {
+    "partyId": "mujahedin-do-povo",
+    "vector": {
+      "estrutura": 47.1,
+      "representacao": 72.4,
+      "poder": 47.0,
+      "imigracao": 32.7,
+      "diplomacia": 45.4,
+      "intervencao": 56.0,
+      "economia": 94.2,
+      "controle": 85.0,
+      "comercio": 84.6,
+      "religiao": 30.2,
+      "moral": 29.0,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "partyId": "pdi-p",
+    "vector": {
+      "estrutura": 24.3,
+      "representacao": 78.9,
+      "poder": 73.2,
+      "imigracao": 53.8,
+      "diplomacia": 40.7,
+      "intervencao": 54.4,
+      "economia": 70.5,
+      "controle": 73.6,
+      "comercio": 66.3,
+      "religiao": 41.1,
+      "moral": 26.1,
+      "tecnologia": 46.4
+    }
+  },
+  {
+    "partyId": "gerindra",
+    "vector": {
+      "estrutura": 22.8,
+      "representacao": 57.4,
+      "poder": 79.1,
+      "imigracao": 59.7,
+      "diplomacia": 43.0,
+      "intervencao": 57.4,
+      "economia": 70.5,
+      "controle": 77.1,
+      "comercio": 63.9,
+      "religiao": 23.2,
+      "moral": 16.4,
+      "tecnologia": 55.9
+    }
+  },
+  {
+    "partyId": "golkar-nova-ordem",
+    "vector": {
+      "estrutura": 10.7,
+      "representacao": 26.1,
+      "poder": 85.8,
+      "imigracao": 78.8,
+      "diplomacia": 52.6,
+      "intervencao": 52.0,
+      "economia": 54.2,
+      "controle": 69.4,
+      "comercio": 56.5,
+      "religiao": 29.2,
+      "moral": 15.0,
+      "tecnologia": 61.9
+    }
+  },
+  {
+    "partyId": "partido-comunista-da-indonesia",
+    "vector": {
+      "estrutura": 26.9,
+      "representacao": 59.3,
+      "poder": 64.9,
+      "imigracao": 39.1,
+      "diplomacia": 68.4,
+      "intervencao": 45.0,
+      "economia": 91.6,
+      "controle": 88.6,
+      "comercio": 85.8,
+      "religiao": 65.0,
+      "moral": 29.8,
+      "tecnologia": 61.9
+    }
+  },
+  {
+    "partyId": "nahdlatul-ulama",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 70.1,
+      "poder": 74.3,
+      "imigracao": 45.3,
+      "diplomacia": 36.1,
+      "intervencao": 56.3,
+      "economia": 68.5,
+      "controle": 69.8,
+      "comercio": 62.1,
+      "religiao": 19.0,
+      "moral": 16.4,
+      "tecnologia": 46.5
+    }
+  },
+  {
+    "partyId": "pas-malasia",
+    "vector": {
+      "estrutura": 60.9,
+      "representacao": 70.5,
+      "poder": 70.8,
+      "imigracao": 63.1,
+      "diplomacia": 46.7,
+      "intervencao": 47.2,
+      "economia": 63.2,
+      "controle": 67.4,
+      "comercio": 63.3,
+      "religiao": 0.3,
+      "moral": 3.3,
+      "tecnologia": 39.4
+    }
+  },
+  {
+    "partyId": "pkr",
+    "vector": {
+      "estrutura": 44.5,
+      "representacao": 81.1,
+      "poder": 63.0,
+      "imigracao": 43.4,
+      "diplomacia": 29.2,
+      "intervencao": 59.6,
+      "economia": 58.0,
+      "controle": 61.4,
+      "comercio": 40.7,
+      "religiao": 21.9,
+      "moral": 20.7,
+      "tecnologia": 57.3
+    }
+  },
+  {
+    "partyId": "dap",
+    "vector": {
+      "estrutura": 52.9,
+      "representacao": 88.2,
+      "poder": 53.5,
+      "imigracao": 22.4,
+      "diplomacia": 26.6,
+      "intervencao": 57.5,
+      "economia": 54.7,
+      "controle": 54.0,
+      "comercio": 25.1,
+      "religiao": 60.9,
+      "moral": 40.5,
+      "tecnologia": 54.9
+    }
+  },
+  {
+    "partyId": "umno",
+    "vector": {
+      "estrutura": 19.2,
+      "representacao": 47.5,
+      "poder": 86.2,
+      "imigracao": 64.4,
+      "diplomacia": 37.1,
+      "intervencao": 58.6,
+      "economia": 52.8,
+      "controle": 71.8,
+      "comercio": 55.3,
+      "religiao": 14.3,
+      "moral": 10.9,
+      "tecnologia": 63.0
+    }
   }
 ]

@@ -5126,5 +5126,257 @@
     "name": "Albert I. von Belgien",
     "role": "3. König der Belgier",
     "description": "König der Belgier von 1909 bis 1934, führte im Ersten Weltkrieg das Heer gegen die deutsche Invasion, wahrte die Neutralität, trat später für einen gemäßigten Frieden ein und förderte Männerwahlrecht, Wissenschaft und Kongo-Reformen."
+  },
+  {
+    "id": "alexei-navalny",
+    "name": "Alexei Nawalny",
+    "role": "Putins Oppositionsführer",
+    "lifespan": "1976–2024",
+    "description": "Anwalt und Antikorruptionsaktivist, der die Opposition gegen Putin anführte und freie Wahlen, unabhängige Gerichte und Dezentralisierung forderte. 2020 vergiftet und nach der Rückkehr inhaftiert, starb er 2024 in einem arktischen Straflager."
+  },
+  {
+    "id": "gennady-zyuganov",
+    "name": "Gennadi Sjuganow",
+    "role": "Russischer Kommunistenchef",
+    "lifespan": "1944–",
+    "description": "Seit 1993 Chef der Kommunistischen Partei Russlands, verbindet er Sowjetnostalgie, Verstaatlichung strategischer Sektoren, russischen Patriotismus und Sympathie für die orthodoxe Kirche; Systemopposition, die den Ukrainekrieg stützt."
+  },
+  {
+    "id": "vladimir-zhirinovsky",
+    "name": "Wladimir Schirinowski",
+    "role": "Gründer der LDPR",
+    "lifespan": "1946–2022",
+    "description": "Gründer der Liberaldemokratischen Partei Russlands, ultranationalistischer Populist und berüchtigter Provokateur; er forderte eine imperiale Restauration, einen Einheitsstaat ohne ethnische Republiken, harte Ordnung und Feindschaft zum Westen."
+  },
+  {
+    "id": "boris-nemtsov",
+    "name": "Boris Nemzow",
+    "role": "Liberaler Putin-Gegner",
+    "lifespan": "1959–2015",
+    "description": "Gouverneur von Nischni Nowgorod und Vizepremier in den 1990ern, ein Marktreformer, der zum liberalen Gegner Putins und des Ukrainekriegs wurde; 2015 wurde er nahe dem Kreml erschossen."
+  },
+  {
+    "id": "yevgeny-prigozhin",
+    "name": "Jewgeni Prigoschin",
+    "role": "Chef der Gruppe Wagner",
+    "lifespan": "1961–2023",
+    "description": "Kremlnaher Geschäftsmann, der die Söldnertruppe Wagner und Trollfabriken führte; er attackierte die Militärspitze, marschierte 2023 auf Moskau und starb zwei Monate später bei einem Flugzeugabsturz."
+  },
+  {
+    "id": "ramzan-kadyrov",
+    "name": "Ramsan Kadyrow",
+    "role": "Chef Tschetscheniens",
+    "lifespan": "1976–",
+    "description": "Seit 2007 Oberhaupt Tschetscheniens und Putin treu, regiert er mit autoritärer Repression, erzwingt traditionelle islamische Sitten, fördert den eigenen Clan und schickt tschetschenische Truppen in den Ukrainekrieg."
+  },
+  {
+    "id": "gough-whitlam",
+    "name": "Gough Whitlam",
+    "role": "21. Premier Australiens",
+    "lifespan": "1916–2014",
+    "description": "Labor-Premierminister von 1972 bis 1975, führte die allgemeine Krankenversicherung und das gebührenfreie Studium ein, beendete die White-Australia-Politik und erkannte China an; der Generalgouverneur entließ ihn."
+  },
+  {
+    "id": "bob-hawke",
+    "name": "Bob Hawke",
+    "role": "23. Premier Australiens",
+    "lifespan": "1929–2019",
+    "description": "Ex-Gewerkschaftsführer und Labor-Premier von 1983 bis 1991, schloss den Accord mit den Gewerkschaften, gab den Wechselkurs frei, senkte Zölle und stellte die allgemeine Krankenversorgung wieder her, bei Treue zum US-Bündnis."
+  },
+  {
+    "id": "paul-keating",
+    "name": "Paul Keating",
+    "role": "24. Premier Australiens",
+    "lifespan": "1944–",
+    "description": "Reformfreudiger Schatzminister und Labor-Premier von 1991 bis 1996, öffnete die Wirtschaft und warb für Republik, Aussöhnung mit den Aborigines und Hinwendung zu Asien; Kritiker der Gefolgschaft gegenüber den USA."
+  },
+  {
+    "id": "john-curtin",
+    "name": "John Curtin",
+    "role": "14. Premier Australiens",
+    "lifespan": "1885–1945",
+    "description": "Labor-Premier von 1941 bis 1945, führte das Land durch den Zweiten Weltkrieg, wandte sich den USA zu, führte die Wehrpflicht für Einsätze ein und stärkte Bundesmacht, Kriegsplanung und Sozialversicherung."
+  },
+  {
+    "id": "peter-dutton",
+    "name": "Peter Dutton",
+    "role": "Australischer Liberalenchef",
+    "lifespan": "1970–",
+    "description": "Ex-Polizist und von 2022 bis 2025 Chef der Liberal Party Australiens, Hardliner bei Grenzen, Sicherheit und China; er warb für Kernkraft, lehnte die Indigenous Voice ab und verlor 2025 seinen eigenen Sitz."
+  },
+  {
+    "id": "bob-katter",
+    "name": "Bob Katter",
+    "role": "Ländlicher Populist",
+    "lifespan": "1945–",
+    "description": "Parteiloser Abgeordneter und Gründer von Katter’s Australian Party, tritt für Agrar- und Industrieschutz, Staatshilfe fürs Land, Waffenrechte, konservative Werte und mehr Macht für Nord-Queensland ein."
+  },
+  {
+    "id": "peter-singer",
+    "name": "Peter Singer",
+    "role": "Autor von Animal Liberation",
+    "lifespan": "1946–",
+    "description": "Australischer utilitaristischer Philosoph, Autor von Animal Liberation und Bezugsfigur des effektiven Altruismus; er vertritt Tierwohl, Hilfe für die Armen der Welt, Sterbehilfe und eine säkulare, globale Ethik."
+  },
+  {
+    "id": "pierre-trudeau",
+    "name": "Pierre Trudeau",
+    "role": "15. Premier Kanadas",
+    "lifespan": "1919–2000",
+    "description": "Mehr als fünfzehn Jahre liberaler Premier, holte die Verfassung mit der Charta der Rechte heim, verankerte Zweisprachigkeit und Multikulturalismus, entkriminalisierte Homosexualität und bekämpfte den Separatismus Quebecs."
+  },
+  {
+    "id": "tommy-douglas",
+    "name": "Tommy Douglas",
+    "role": "Vater der Medicare",
+    "lifespan": "1904–1986",
+    "description": "Baptistenpastor und Sozialistenführer, regierte Saskatchewan von 1944 bis 1961 und schuf die öffentliche Krankenversorgung, die Kanadas System prägte; erster Bundesvorsitzender der NDP und Verteidiger der Bürgerrechte."
+  },
+  {
+    "id": "stephen-harper",
+    "name": "Stephen Harper",
+    "role": "22. Premier Kanadas",
+    "lifespan": "1959–",
+    "description": "Konservativer Premier von 2006 bis 2015, einte Kanadas Rechte, senkte Steuern, förderte die Ölwirtschaft, verschärfte Strafrecht und Sicherheit, weitete den Freihandel aus und stellte sich an die Seite der USA und Israels."
+  },
+  {
+    "id": "rene-levesque",
+    "name": "René Lévesque",
+    "role": "Quebecs Souveränist",
+    "lifespan": "1922–1987",
+    "description": "Journalist und Gründer des Parti Québécois, Premier von Quebec von 1976 bis 1985; warb für Souveränität mit Wirtschaftsverbund, machte Französisch zur Amtssprache, verstaatlichte den Strom und setzte sozialdemokratische Reformen um."
+  },
+  {
+    "id": "maxime-bernier",
+    "name": "Maxime Bernier",
+    "role": "Gründer der People’s Party",
+    "lifespan": "1963–",
+    "description": "Ex-konservativer Minister, gründete 2018 die People’s Party of Canada; er verbindet Wirtschaftslibertarismus, Steuersenkungen und das Ende der Agrarquoten mit strikter Zuwanderungsbegrenzung und Ablehnung des Multikulturalismus."
+  },
+  {
+    "id": "helmut-schmidt",
+    "name": "Helmut Schmidt",
+    "role": "5. deutscher Bundeskanzler",
+    "lifespan": "1918–2015",
+    "description": "Sozialdemokratischer Kanzler von 1974 bis 1982, Pragmatiker in Ölkrise und RAF-Terror, schuf mit Frankreich das Europäische Währungssystem und stützte den NATO-Doppelbeschluss."
+  },
+  {
+    "id": "gustav-stresemann",
+    "name": "Gustav Stresemann",
+    "role": "Staatsmann von Weimar",
+    "lifespan": "1878–1929",
+    "description": "Nationalliberaler, 1923 Reichskanzler und bis 1929 Außenminister; stabilisierte die Währung, versöhnte Deutschland in Locarno mit Frankreich, führte es in den Völkerbund und erhielt den Friedensnobelpreis."
+  },
+  {
+    "id": "dean-withers",
+    "name": "Dean Withers",
+    "role": "Liberaler TikTok-Debattierer",
+    "lifespan": "2004–",
+    "description": "US-Kommentator und Streamer der linken Mitte, bekannt durch Debatten mit Konservativen auf TikTok, YouTube und in der Reihe Surrounded; er verteidigt Abtreibungsrecht, LGBT-Rechte und Einwanderer gegen den Trumpismus."
+  },
+  {
+    "id": "jiang-xueqin",
+    "name": "Jiang Xueqin",
+    "role": "Macher von Predictive History",
+    "lifespan": "1976–",
+    "description": "Chinesisch-kanadischer Pädagoge in China, bekannt durch den Kanal Predictive History: Er erstellt geopolitische Prognosen aus Geschichte und Spieltheorie, kritisiert das US-Imperium und gilt Kritikern als Verbreiter von Verschwörungstheorien."
+  },
+  {
+    "id": "sneako",
+    "name": "Sneako",
+    "role": "Rechtsradikaler Streamer",
+    "lifespan": "1998–",
+    "description": "US-Streamer, der von Lifestyle-Videos zur radikalen Rechten der Manosphere wechselte; er konvertierte zum Islam, arbeitet mit Nick Fuentes und Andrew Tate zusammen und wurde wegen frauenfeindlicher und antisemitischer Inhalte von Plattformen gesperrt."
+  },
+  {
+    "id": "myron-gaines",
+    "name": "Myron Gaines",
+    "role": "Co-Host von Fresh and Fit",
+    "lifespan": "1990–",
+    "description": "Sudanesisch-amerikanischer Podcaster und Co-Host von Fresh and Fit, Figur der Manosphere; als Muslim vertritt er traditionelle Geschlechterrollen und wurde wegen frauenfeindlicher, antisemitischer und holocaustleugnender Äußerungen demonetarisiert und kritisiert."
+  },
+  {
+    "id": "ali-khamenei",
+    "name": "Ali Khamenei",
+    "role": "2. Oberster Führer Irans",
+    "lifespan": "1939–2026",
+    "description": "Schiitischer Geistlicher, in den 1980ern Präsident Irans und von 1989 bis zu seiner Tötung 2026 Oberster Führer; er befehligte Theokratie, Revolutionsgarden und Atomprogramm, schlug Proteste nieder und führte die Achse gegen die USA und Israel."
+  },
+  {
+    "id": "mohammad-mossadegh",
+    "name": "Mohammad Mossadegh",
+    "role": "Verstaatlichte Irans Öl",
+    "lifespan": "1882–1967",
+    "description": "Irans Premierminister von 1951 bis 1953 und Führer der Nationalen Front; er verstaatlichte die britisch kontrollierte Ölindustrie, verteidigte konstitutionelle Monarchie und Souveränität und wurde durch einen von CIA und MI6 gestützten Putsch gestürzt."
+  },
+  {
+    "id": "ali-shariati",
+    "name": "Ali Shariati",
+    "role": "Ideologe der Revolution",
+    "lifespan": "1933–1977",
+    "description": "In Paris ausgebildeter iranischer Soziologe, der die Schia als revolutionäre Ideologie gegen Schah, Imperialismus und Unrecht neu deutete und konservativen Klerus, Marxismus und Nachahmung des Westens kritisierte; er starb vor der Revolution im Exil."
+  },
+  {
+    "id": "mahmoud-ahmadinejad",
+    "name": "Mahmoud Ahmadinejad",
+    "role": "6. Präsident Irans",
+    "lifespan": "1956–",
+    "description": "Irans Präsident von 2005 bis 2013, ein konservativer Populist; er verteilte Bargeldzuschüsse, baute das Atomprogramm aus, konfrontierte den Westen, leugnete den Holocaust, und seine umstrittene Wiederwahl 2009 löste niedergeschlagene Proteste aus."
+  },
+  {
+    "id": "masoud-pezeshkian",
+    "name": "Masoud Pezeshkian",
+    "role": "9. Präsident Irans",
+    "lifespan": "1954–",
+    "description": "Herzchirurg und früherer Gesundheitsminister, 2024 mit Unterstützung der Reformer zum Präsidenten gewählt; er verspricht Mäßigung, Dialog mit dem Westen und weniger Zwang beim Kopftuch, bleibt aber dem Obersten Führer loyal."
+  },
+  {
+    "id": "mohammad-hatta",
+    "name": "Mohammad Hatta",
+    "role": "Indonesiens 1. Vizepräsident",
+    "lifespan": "1902–1980",
+    "description": "Ökonom und Unabhängigkeitsführer, rief mit Sukarno Indonesien aus und war bis 1956 Vizepräsident; er vertrat Genossenschaftswirtschaft, parlamentarische Demokratie, regionale Autonomie und eine freie, aktive Außenpolitik und lehnte die Gelenkte Demokratie ab."
+  },
+  {
+    "id": "joko-widodo",
+    "name": "Joko Widodo",
+    "role": "7. Präsident Indonesiens",
+    "lifespan": "1961–",
+    "description": "Der als Jokowi bekannte frühere Möbelhändler und Bürgermeister regierte von 2014 bis 2024 mit Fokus auf Infrastruktur, Sozialprogramme, Nickelindustrie und neue Hauptstadt; kritisiert wird er für die Schwächung der Korruptionsbekämpfung und Dynastiebildung."
+  },
+  {
+    "id": "prabowo-subianto",
+    "name": "Prabowo Subianto",
+    "role": "8. Präsident Indonesiens",
+    "lifespan": "1951–",
+    "description": "Ex-General der Spezialkräfte, früherer Schwiegersohn Suhartos und Gründer von Gerindra, seit 2024 Präsident; der Wirtschaftsnationalist führte Gratis-Schulessen und den Staatsfonds Danantara ein und steht für Militarisierung und frühere Armeeverbrechen in der Kritik."
+  },
+  {
+    "id": "mahathir-mohamad",
+    "name": "Mahathir Mohamad",
+    "role": "4. und 7. Premier",
+    "lifespan": "1925–",
+    "description": "Arzt und Premierminister von 1981 bis 2003 und 2018 bis 2020; er industrialisierte das Land mit starker staatlicher Lenkung, förderte die Malaien wirtschaftlich, vertrat asiatische Werte, attackierte den Westen und verfolgte Gegner."
+  },
+  {
+    "id": "anwar-ibrahim",
+    "name": "Anwar Ibrahim",
+    "role": "10. Premier Malaysias",
+    "lifespan": "1947–",
+    "description": "Früherer islamistischer Studentenführer und Mahathirs Stellvertreter, zweimal inhaftiert, Anführer der Reformasi-Bewegung; seit 2022 Premier, wirbt er für einen zivilisatorischen Islam, Korruptionsbekämpfung und Marktwirtschaft mit sozialer Gerechtigkeit."
+  },
+  {
+    "id": "tunku-abdul-rahman",
+    "name": "Tunku Abdul Rahman",
+    "role": "Vater der Unabhängigkeit",
+    "lifespan": "1903–1990",
+    "description": "Prinz aus Kedah, handelte 1957 die Unabhängigkeit aus und gründete 1963 Malaysia; als erster Premier balancierte er die Volksgruppen aus und bewahrte parlamentarische Monarchie, offene Wirtschaft und antikommunistische Westbindung."
+  },
+  {
+    "id": "najib-razak",
+    "name": "Najib Razak",
+    "role": "6. Premier, 1MDB-Skandal",
+    "lifespan": "1953–",
+    "description": "Premierminister der UMNO von 2009 bis 2018, startete Wirtschaftsreformen, eine Verbrauchssteuer und Bargeldhilfen; er stürzte über den Skandal um den Staatsfonds 1MDB und kam 2022 wegen Korruption in Haft."
   }
 ]

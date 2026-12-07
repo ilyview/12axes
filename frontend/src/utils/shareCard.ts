@@ -1,3 +1,4 @@
+import { shareAxisLeaning } from './shareAxis';
 import { LANG, t } from '../i18n';
 import { nyaLevel, nyaText } from './nya';
 import { drawNyaBackground, drawNyaOverlay, drawNyaQrPlate, nyaBaseColor, nyaPrepareTarget } from './nyaShareCard';
@@ -531,15 +532,10 @@ function buildShareAxisLine(
   rowHeight = 52
 ): HTMLElement {
   const P = SHARE_COLORS.papel;
-  const isBalanced = axis.intensity === 'Equilibrado';
-  const leaningRight = axis.dominantPole === axis.rightPole;
-  const winningPole = isBalanced ? axis.rightPole : leaningRight ? axis.rightPole : axis.leftPole;
-  const winningPct = isBalanced ? 50 : leaningRight ? axis.rightPercent : axis.leftPercent;
-  // Mesmo lado do rótulo: equilibrado mostra o polo direito, então o ícone também.
-  const side: PoleSide = isBalanced || leaningRight ? 'right' : 'left';
+  const { balanced: isBalanced, side, label: winningPole, percent: winningPct } = shareAxisLeaning(axis);
   const accent = isBalanced
     ? color.bg
-    : leaningRight
+    : side === 'right'
       ? definition?.rightColor ?? color.bg
       : definition?.leftColor ?? color.bg;
 

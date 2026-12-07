@@ -1432,5 +1432,119 @@
     "name": "Partido Comunista de Gran Bretaña",
     "description": "Principal partido comunista británico, ligado durante décadas a la Comintern y a la Unión Soviética: socialismo marxista-leninista, nacionalizaciones, fuerza sindical, antifascismo, anticolonialismo y, desde los años 1950, una vía parlamentaria al socialismo.",
     "category": "Partido"
+  },
+  {
+    "id": "rodina",
+    "name": "Rodina",
+    "description": "Partido nacionalconservador refundado en 2012 y ligado a Alekséi Zhuravliov; apoya a Putin y la guerra en Ucrania y defiende un patriotismo imperial ruso, límites a la inmigración, valores ortodoxos y un Estado fuerte en la economía.",
+    "category": "Partido"
+  },
+  {
+    "id": "russia-do-futuro",
+    "name": "Rusia del Futuro",
+    "description": "Partido de Alekséi Navalni y Leonid Vólkov, sucesor del Partido del Progreso y con el registro denegado repetidamente; defendía elecciones libres, lucha anticorrupción, tribunales independientes, descentralización y economía de mercado.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-trabalhista-australia",
+    "name": "Partido Laborista Australiano (ALP)",
+    "description": "El partido más antiguo de Australia, ligado a los sindicatos; de centroizquierda, defiende la sanidad pública, los derechos laborales, la transición energética y una economía de mercado abierta, manteniendo la alianza con Estados Unidos.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-liberal-australia",
+    "name": "Partido Liberal de Australia",
+    "description": "Principal partido de centroderecha, fundado por Robert Menzies en 1944; defiende la libre empresa, impuestos más bajos, la seguridad fronteriza y la alianza con Estados Unidos, y reúne alas liberal y conservadora.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-nacional-australia",
+    "name": "Partido Nacional de Australia",
+    "description": "Partido del interior y del agro, fundado como Country Party en 1920; conservador y socio de los liberales en la Coalición, defiende el campo, la minería, el gasto regional y es escéptico ante las metas climáticas.",
+    "category": "Partido"
+  },
+  {
+    "id": "novo-partido-democratico-canada",
+    "name": "Nuevo Partido Democrático (NDP)",
+    "description": "Partido socialdemócrata ligado a los sindicatos, sucesor de la CCF desde 1961; defiende sanidad y medicamentos públicos, vivienda, impuestos a las grandes fortunas, derechos indígenas, ecologismo y una política exterior pacífica.",
+    "category": "Partido"
+  },
+  {
+    "id": "bloco-quebequense",
+    "name": "Bloque Quebequés (BQ)",
+    "description": "Partido federal que solo se presenta en Quebec, fundado en 1991; defiende la soberanía de la provincia, el francés, el laicismo del Estado, más competencias provinciales, políticas socialdemócratas y el ecologismo.",
+    "category": "Partido"
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "Frente Nacional (era Mosaddeq)",
+    "description": "Coalición fundada por Mohammad Mosaddeq en 1949 que unió a nacionalistas, liberales y socialistas por la nacionalización del petróleo, elecciones libres y la monarquía constitucional, hasta ser aplastada tras el golpe de 1953.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Partido Tudeh",
+    "description": "Partido comunista iraní fundado en 1941 y alineado con Moscú; organizó sindicatos, intelectuales y una red militar, defendió la reforma agraria y el antiimperialismo, y fue reprimido por el sah y luego por la República Islámica.",
+    "category": "Partido"
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "Muyahidines del Pueblo (MEK)",
+    "description": "Organización fundada en 1965 que combinaba islam chií y marxismo; libró la lucha armada contra el sah, rompió con Jomeini, fue masacrada por el régimen y, bajo Masud Rayaví, se alió con Irak en la guerra.",
+    "category": "Organización armada"
+  },
+  {
+    "id": "pdi-p",
+    "name": "Partido Democrático Indonesio de Lucha (PDI-P)",
+    "description": "Partido nacionalista laico liderado por Megawati Sukarnoputri desde su fundación en 1999; heredero del sukarnismo, defiende la Pancasila, el pluralismo religioso, el nacionalismo económico y la atención a los pobres.",
+    "category": "Partido"
+  },
+  {
+    "id": "gerindra",
+    "name": "Gerindra",
+    "description": "Partido fundado en 2008 como vehículo de Prabowo Subianto; combina nacionalismo, Estado fuerte, autosuficiencia y protección de los campesinos, y desde 2024 encabeza una amplia coalición de gobierno.",
+    "category": "Partido"
+  },
+  {
+    "id": "golkar-nova-ordem",
+    "name": "Golkar (Nuevo Orden)",
+    "description": "Federación de grupos funcionales que fue la maquinaria electoral de Suharto; ligada al ejército y la burocracia, ganó elecciones controladas defendiendo desarrollo económico, estabilidad, anticomunismo y la Pancasila como ideología única.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-comunista-da-indonesia",
+    "name": "Partido Comunista de Indonesia (PKI)",
+    "description": "Uno de los mayores partidos comunistas fuera del bloque socialista, apoyó a Sukarno y la reforma agraria con una amplia base campesina y sindical, hasta ser aniquilado en las matanzas de 1965 y 1966 y prohibido.",
+    "category": "Partido"
+  },
+  {
+    "id": "nahdlatul-ulama",
+    "name": "Nahdlatul Ulama (NU)",
+    "description": "La mayor organización musulmana del mundo, fundada en 1926 por ulemas tradicionalistas; sostiene escuelas y obras sociales, defiende un islam suní de raíces locales, acepta la Pancasila y se opone al salafismo y al extremismo.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "umno",
+    "name": "Organización Nacional de los Malayos Unidos (UMNO)",
+    "description": "Partido del nacionalismo malayo fundado en 1946, gobernó sin interrupción hasta 2018; defiende los privilegios bumiputera, el islam como religión oficial, la monarquía y el desarrollo, y hoy integra el gobierno de Anwar.",
+    "category": "Partido"
+  },
+  {
+    "id": "pas-malasia",
+    "name": "Partido Islámico de Malasia (PAS)",
+    "description": "Partido islamista fundado en 1951 que busca un Estado guiado por la sharía, con penas hudud y moral conservadora; gobierna estados del norte y es la mayor fuerza opositora en el parlamento federal.",
+    "category": "Partido"
+  },
+  {
+    "id": "pkr",
+    "name": "Partido de la Justicia Popular (PKR)",
+    "description": "Partido multiétnico nacido del movimiento Reformasi en 1999 y liderado por Anwar Ibrahim; defiende justicia social, lucha anticorrupción, libertades civiles y ayudas según necesidad, y encabeza el gobierno desde 2022.",
+    "category": "Partido"
+  },
+  {
+    "id": "dap",
+    "name": "Partido de Acción Democrática (DAP)",
+    "description": "Partido laico de centroizquierda con fuerte apoyo urbano y chino, defiende una Malasia igual para todos, Estado laico, libertades civiles, socialdemocracia y lucha anticorrupción; gobierna en coalición desde 2022.",
+    "category": "Partido"
   }
 ]

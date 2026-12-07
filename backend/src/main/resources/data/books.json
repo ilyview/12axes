@@ -6643,5 +6643,345 @@
       "pt": "",
       "en": ""
     }
+  },
+  {
+    "personalityId": "alexei-navalny",
+    "title": {
+      "pt": "Patriota",
+      "en": "Patriot",
+      "es": "Patriota",
+      "de": "Patriot",
+      "it": "Patriot",
+      "ru": "Патриот",
+      "fr": "Patriote"
+    },
+    "year": 2024,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "gennady-zyuganov",
+    "title": {
+      "pt": "My Russia",
+      "en": "My Russia",
+      "es": "My Russia",
+      "de": "My Russia",
+      "it": "My Russia",
+      "ru": "Моя Россия",
+      "fr": "My Russia"
+    },
+    "year": 1997,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "vladimir-zhirinovsky",
+    "title": {
+      "pt": "Последний бросок на юг",
+      "en": "The Last Thrust South",
+      "es": "Последний бросок на юг",
+      "de": "Последний бросок на юг",
+      "it": "Последний бросок на юг",
+      "ru": "Последний бросок на юг",
+      "fr": "Последний бросок на юг"
+    },
+    "year": 1993,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "boris-nemtsov",
+    "title": {
+      "pt": "Исповедь бунтаря",
+      "en": "Confessions of a Rebel",
+      "es": "Исповедь бунтаря",
+      "de": "Исповедь бунтаря",
+      "it": "Исповедь бунтаря",
+      "ru": "Исповедь бунтаря",
+      "fr": "Исповедь бунтаря"
+    },
+    "year": 2007,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "gough-whitlam",
+    "title": {
+      "pt": "The Truth of the Matter",
+      "en": "The Truth of the Matter",
+      "es": "The Truth of the Matter",
+      "de": "The Truth of the Matter",
+      "it": "The Truth of the Matter",
+      "ru": "The Truth of the Matter",
+      "fr": "The Truth of the Matter"
+    },
+    "year": 1979,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "bob-hawke",
+    "title": {
+      "pt": "The Hawke Memoirs",
+      "en": "The Hawke Memoirs",
+      "es": "The Hawke Memoirs",
+      "de": "The Hawke Memoirs",
+      "it": "The Hawke Memoirs",
+      "ru": "The Hawke Memoirs",
+      "fr": "The Hawke Memoirs"
+    },
+    "year": 1994,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "paul-keating",
+    "title": {
+      "pt": "Engagement: Australia Faces the Asia-Pacific",
+      "en": "Engagement: Australia Faces the Asia-Pacific",
+      "es": "Engagement: Australia Faces the Asia-Pacific",
+      "de": "Engagement: Australia Faces the Asia-Pacific",
+      "it": "Engagement: Australia Faces the Asia-Pacific",
+      "ru": "Engagement: Australia Faces the Asia-Pacific",
+      "fr": "Engagement: Australia Faces the Asia-Pacific"
+    },
+    "year": 2000,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "bob-katter",
+    "title": {
+      "pt": "An Incredible Race of People",
+      "en": "An Incredible Race of People",
+      "es": "An Incredible Race of People",
+      "de": "An Incredible Race of People",
+      "it": "An Incredible Race of People",
+      "ru": "An Incredible Race of People",
+      "fr": "An Incredible Race of People"
+    },
+    "year": 2012,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "peter-singer",
+    "title": {
+      "pt": "Libertação Animal",
+      "en": "Animal Liberation",
+      "es": "Liberación animal",
+      "de": "Animal Liberation. Die Befreiung der Tiere",
+      "it": "Liberazione animale",
+      "ru": "Освобождение животных",
+      "fr": "La Libération animale"
+    },
+    "year": 1975,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "pierre-trudeau",
+    "title": {
+      "pt": "Federalism and the French Canadians",
+      "en": "Federalism and the French Canadians",
+      "es": "Federalism and the French Canadians",
+      "de": "Federalism and the French Canadians",
+      "it": "Federalism and the French Canadians",
+      "ru": "Федерализм и франко-канадцы",
+      "fr": "Le fédéralisme et la société canadienne-française"
+    },
+    "year": 1967,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "stephen-harper",
+    "title": {
+      "pt": "Right Here, Right Now",
+      "en": "Right Here, Right Now",
+      "es": "Right Here, Right Now",
+      "de": "Right Here, Right Now",
+      "it": "Right Here, Right Now",
+      "ru": "Right Here, Right Now",
+      "fr": "Right Here, Right Now"
+    },
+    "year": 2018,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "rene-levesque",
+    "title": {
+      "pt": "Option Québec",
+      "en": "An Option for Quebec",
+      "es": "Option Québec",
+      "de": "Option Québec",
+      "it": "Option Québec",
+      "ru": "Option Québec",
+      "fr": "Option Québec"
+    },
+    "year": 1968,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "maxime-bernier",
+    "title": {
+      "pt": "Doing Politics Differently",
+      "en": "Doing Politics Differently",
+      "es": "Doing Politics Differently",
+      "de": "Doing Politics Differently",
+      "it": "Doing Politics Differently",
+      "ru": "Doing Politics Differently",
+      "fr": "Doing Politics Differently"
+    },
+    "year": 2023,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "helmut-schmidt",
+    "title": {
+      "pt": "Menschen und Mächte",
+      "en": "Men and Powers",
+      "es": "Menschen und Mächte",
+      "de": "Menschen und Mächte",
+      "it": "Menschen und Mächte",
+      "ru": "Menschen und Mächte",
+      "fr": "Menschen und Mächte"
+    },
+    "year": 1987,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "ali-khamenei",
+    "title": {
+      "pt": "An Outline of Islamic Thought in the Quran",
+      "en": "An Outline of Islamic Thought in the Quran",
+      "es": "An Outline of Islamic Thought in the Quran",
+      "de": "An Outline of Islamic Thought in the Quran",
+      "it": "An Outline of Islamic Thought in the Quran",
+      "ru": "An Outline of Islamic Thought in the Quran",
+      "fr": "An Outline of Islamic Thought in the Quran"
+    },
+    "year": 1975,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "ali-shariati",
+    "title": {
+      "pt": "Marxism and Other Western Fallacies",
+      "en": "Marxism and Other Western Fallacies",
+      "es": "Marxism and Other Western Fallacies",
+      "de": "Marxism and Other Western Fallacies",
+      "it": "Marxism and Other Western Fallacies",
+      "ru": "Marxism and Other Western Fallacies",
+      "fr": "Marxism and Other Western Fallacies"
+    },
+    "year": 1980,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "mohammad-hatta",
+    "title": {
+      "pt": "Demokrasi Kita",
+      "en": "Demokrasi Kita",
+      "es": "Demokrasi Kita",
+      "de": "Demokrasi Kita",
+      "it": "Demokrasi Kita",
+      "ru": "Demokrasi Kita",
+      "fr": "Demokrasi Kita"
+    },
+    "year": 1960,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "prabowo-subianto",
+    "title": {
+      "pt": "Paradoks Indonesia",
+      "en": "Paradoks Indonesia",
+      "es": "Paradoks Indonesia",
+      "de": "Paradoks Indonesia",
+      "it": "Paradoks Indonesia",
+      "ru": "Paradoks Indonesia",
+      "fr": "Paradoks Indonesia"
+    },
+    "year": 2017,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "mahathir-mohamad",
+    "title": {
+      "pt": "The Malay Dilemma",
+      "en": "The Malay Dilemma",
+      "es": "The Malay Dilemma",
+      "de": "The Malay Dilemma",
+      "it": "The Malay Dilemma",
+      "ru": "The Malay Dilemma",
+      "fr": "The Malay Dilemma"
+    },
+    "year": 1970,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "anwar-ibrahim",
+    "title": {
+      "pt": "The Asian Renaissance",
+      "en": "The Asian Renaissance",
+      "es": "The Asian Renaissance",
+      "de": "The Asian Renaissance",
+      "it": "The Asian Renaissance",
+      "ru": "The Asian Renaissance",
+      "fr": "The Asian Renaissance"
+    },
+    "year": 1996,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
   }
 ]

@@ -5057,5 +5057,257 @@
     "name": "Albert Ier de Belgique",
     "role": "3e roi des Belges",
     "description": "Roi des Belges de 1909 à 1934, il commanda l’armée contre l’invasion allemande pendant la Première Guerre mondiale, défendit la neutralité puis une paix modérée, et soutint le suffrage universel masculin, la science et les réformes au Congo."
+  },
+  {
+    "id": "alexei-navalny",
+    "name": "Alexeï Navalny",
+    "role": "Chef de l’opposition russe",
+    "lifespan": "1976–2024",
+    "description": "Avocat et militant anticorruption, il mena l’opposition à Poutine en réclamant élections libres, justice indépendante et décentralisation. Empoisonné en 2020 puis emprisonné à son retour, il mourut dans une colonie pénitentiaire arctique en 2024."
+  },
+  {
+    "id": "gennady-zyuganov",
+    "name": "Guennadi Ziouganov",
+    "role": "Chef communiste russe",
+    "lifespan": "1944–",
+    "description": "Chef du Parti communiste de la Fédération de Russie depuis 1993, il mêle nostalgie soviétique, nationalisation des secteurs stratégiques, patriotisme russe et sympathie pour l’Église orthodoxe ; opposition systémique qui soutient la guerre en Ukraine."
+  },
+  {
+    "id": "vladimir-zhirinovsky",
+    "name": "Vladimir Jirinovski",
+    "role": "Fondateur du LDPR",
+    "lifespan": "1946–2022",
+    "description": "Fondateur du Parti libéral-démocrate de Russie, populiste ultranationaliste connu pour ses provocations ; il réclamait une restauration impériale, un État unitaire sans républiques ethniques, un ordre dur et l’hostilité à l’Occident."
+  },
+  {
+    "id": "boris-nemtsov",
+    "name": "Boris Nemtsov",
+    "role": "Opposant libéral à Poutine",
+    "lifespan": "1959–2015",
+    "description": "Gouverneur de Nijni Novgorod et vice-Premier ministre dans les années 1990, réformateur libéral devenu opposant à Poutine et à la guerre en Ukraine ; il fut abattu près du Kremlin en 2015."
+  },
+  {
+    "id": "yevgeny-prigozhin",
+    "name": "Evgueni Prigojine",
+    "role": "Chef du groupe Wagner",
+    "lifespan": "1961–2023",
+    "description": "Homme d’affaires lié au Kremlin qui dirigea les mercenaires de Wagner et des usines à trolls ; il attaqua le commandement militaire, marcha sur Moscou en 2023 et mourut deux mois plus tard dans un accident d’avion."
+  },
+  {
+    "id": "ramzan-kadyrov",
+    "name": "Ramzan Kadyrov",
+    "role": "Dirigeant de la Tchétchénie",
+    "lifespan": "1976–",
+    "description": "Chef de la Tchétchénie depuis 2007 et fidèle à Poutine, il gouverne par la répression, impose des mœurs islamiques traditionnelles, favorise son clan et envoie des forces tchétchènes à la guerre en Ukraine."
+  },
+  {
+    "id": "gough-whitlam",
+    "name": "Gough Whitlam",
+    "role": "21e Premier ministre",
+    "lifespan": "1916–2014",
+    "description": "Premier ministre travailliste de 1972 à 1975, il créa l’assurance maladie universelle et la gratuité de l’université, mit fin à la politique de l’Australie blanche et reconnut la Chine ; le gouverneur général le destitua."
+  },
+  {
+    "id": "bob-hawke",
+    "name": "Bob Hawke",
+    "role": "23e Premier ministre",
+    "lifespan": "1929–2019",
+    "description": "Ancien dirigeant syndical et Premier ministre travailliste de 1983 à 1991, il conclut l’Accord avec les syndicats, fit flotter la monnaie, baissa les droits de douane et rétablit la santé universelle, fidèle à l’alliance américaine."
+  },
+  {
+    "id": "paul-keating",
+    "name": "Paul Keating",
+    "role": "24e Premier ministre",
+    "lifespan": "1944–",
+    "description": "Trésorier réformateur puis Premier ministre travailliste de 1991 à 1996, il ouvrit l’économie et défendit la république, la réconciliation avec les Aborigènes et le rapprochement avec l’Asie ; critique de l’alignement sur Washington."
+  },
+  {
+    "id": "john-curtin",
+    "name": "John Curtin",
+    "role": "14e Premier ministre",
+    "lifespan": "1885–1945",
+    "description": "Premier ministre travailliste de 1941 à 1945, il dirigea le pays pendant la Seconde Guerre mondiale, se tourna vers les États-Unis, adopta la conscription et élargit le pouvoir fédéral, la planification de guerre et la protection sociale."
+  },
+  {
+    "id": "peter-dutton",
+    "name": "Peter Dutton",
+    "role": "Chef libéral australien",
+    "lifespan": "1970–",
+    "description": "Ancien policier et chef du Parti libéral australien de 2022 à 2025, conservateur intransigeant sur les frontières, la sécurité et la Chine ; favorable au nucléaire, opposé à la Voix autochtone, il perdit son siège en 2025."
+  },
+  {
+    "id": "bob-katter",
+    "name": "Bob Katter",
+    "role": "Populiste rural",
+    "lifespan": "1945–",
+    "description": "Député indépendant et fondateur du Katter’s Australian Party, il défend le protectionnisme agricole et industriel, l’aide de l’État aux campagnes, le droit aux armes, des valeurs conservatrices et plus de pouvoir au nord du Queensland."
+  },
+  {
+    "id": "peter-singer",
+    "name": "Peter Singer",
+    "role": "Penseur de la cause animale",
+    "lifespan": "1946–",
+    "description": "Philosophe utilitariste australien, auteur de La Libération animale et référence de l’altruisme efficace ; il défend le bien-être animal, l’aide aux pauvres du monde, l’euthanasie et une éthique laïque et mondiale."
+  },
+  {
+    "id": "pierre-trudeau",
+    "name": "Pierre Trudeau",
+    "role": "15e Premier ministre",
+    "lifespan": "1919–2000",
+    "description": "Premier ministre libéral pendant plus de quinze ans, il rapatria la Constitution avec la Charte des droits, instaura bilinguisme et multiculturalisme, dépénalisa l’homosexualité et combattit le séparatisme québécois."
+  },
+  {
+    "id": "tommy-douglas",
+    "name": "Tommy Douglas",
+    "role": "Père de l’assurance santé",
+    "lifespan": "1904–1986",
+    "description": "Pasteur baptiste et chef socialiste, il gouverna la Saskatchewan de 1944 à 1961 et créa l’assurance santé publique qui inspira le Canada ; premier chef fédéral du NPD et défenseur des libertés civiles."
+  },
+  {
+    "id": "stephen-harper",
+    "name": "Stephen Harper",
+    "role": "22e Premier ministre",
+    "lifespan": "1959–",
+    "description": "Premier ministre conservateur de 2006 à 2015, il unifia la droite canadienne, baissa les impôts, soutint le pétrole, durcit les peines et la sécurité, étendit le libre-échange et s’aligna sur les États-Unis et Israël."
+  },
+  {
+    "id": "rene-levesque",
+    "name": "René Lévesque",
+    "role": "Chef souverainiste québécois",
+    "lifespan": "1922–1987",
+    "description": "Journaliste et fondateur du Parti québécois, Premier ministre du Québec de 1976 à 1985 ; il prôna la souveraineté-association, fit du français la langue officielle, nationalisa l’électricité et mena des réformes sociales-démocrates."
+  },
+  {
+    "id": "maxime-bernier",
+    "name": "Maxime Bernier",
+    "role": "Fondateur du Parti populaire",
+    "lifespan": "1963–",
+    "description": "Ancien ministre conservateur, il fonda le Parti populaire du Canada en 2018 ; il allie libertarianisme économique, baisses d’impôts et fin des quotas agricoles à une forte restriction de l’immigration et au rejet du multiculturalisme."
+  },
+  {
+    "id": "helmut-schmidt",
+    "name": "Helmut Schmidt",
+    "role": "5e chancelier allemand",
+    "lifespan": "1918–2015",
+    "description": "Chancelier social-démocrate de 1974 à 1982, pragmatique, il affronta la crise pétrolière et le terrorisme de la RAF, créa avec la France le Système monétaire européen et soutint la double décision de l’OTAN."
+  },
+  {
+    "id": "gustav-stresemann",
+    "name": "Gustav Stresemann",
+    "role": "Homme d’État de Weimar",
+    "lifespan": "1878–1929",
+    "description": "National-libéral, chancelier en 1923 puis ministre des Affaires étrangères jusqu’en 1929, il stabilisa la monnaie, réconcilia l’Allemagne avec la France à Locarno, la fit entrer à la SDN et reçut le prix Nobel de la paix."
+  },
+  {
+    "id": "dean-withers",
+    "name": "Dean Withers",
+    "role": "Débatteur progressiste TikTok",
+    "lifespan": "2004–",
+    "description": "Commentateur et streameur américain de centre gauche, connu pour ses débats avec des conservateurs sur TikTok, YouTube et dans la série Surrounded, où il défend l’avortement, les droits LGBT et les immigrés face au trumpisme."
+  },
+  {
+    "id": "jiang-xueqin",
+    "name": "Jiang Xueqin",
+    "role": "Auteur de Predictive History",
+    "lifespan": "1976–",
+    "description": "Éducateur sino-canadien installé en Chine, connu pour la chaîne Predictive History, où il fait des prévisions géopolitiques avec l’histoire et la théorie des jeux, critique l’empire américain et est accusé de diffuser des théories complotistes."
+  },
+  {
+    "id": "sneako",
+    "name": "Sneako",
+    "role": "Streameur d’extrême droite",
+    "lifespan": "1998–",
+    "description": "Streameur américain passé des vidéos lifestyle à l’extrême droite de la manosphère ; converti à l’islam, il collabore avec Nick Fuentes et Andrew Tate et a été banni de plateformes pour des contenus misogynes et antisémites."
+  },
+  {
+    "id": "myron-gaines",
+    "name": "Myron Gaines",
+    "role": "Coanimateur de Fresh and Fit",
+    "lifespan": "1990–",
+    "description": "Podcasteur soudano-américain et coanimateur de Fresh and Fit, figure de la manosphère ; musulman, il défend les rôles de genre traditionnels et a été démonétisé et critiqué pour des propos misogynes, antisémites et négationnistes."
+  },
+  {
+    "id": "ali-khamenei",
+    "name": "Ali Khamenei",
+    "role": "2e Guide suprême d’Iran",
+    "lifespan": "1939–2026",
+    "description": "Religieux chiite, président de l’Iran dans les années 1980 puis Guide suprême de 1989 jusqu’à sa mort sous les frappes en 2026 ; il dirigea la théocratie, les Gardiens de la révolution et le nucléaire, réprima les révoltes et mena l’axe antiaméricain."
+  },
+  {
+    "id": "mohammad-mossadegh",
+    "name": "Mohammad Mossadegh",
+    "role": "Nationalisa le pétrole iranien",
+    "lifespan": "1882–1967",
+    "description": "Premier ministre de l’Iran de 1951 à 1953 et chef du Front national ; il nationalisa le pétrole exploité par les Britanniques, défendit la monarchie constitutionnelle et la souveraineté et fut renversé par un coup d’État soutenu par la CIA et le MI6."
+  },
+  {
+    "id": "ali-shariati",
+    "name": "Ali Shariati",
+    "role": "Idéologue de la Révolution",
+    "lifespan": "1933–1977",
+    "description": "Sociologue iranien formé à Paris, il réinterpréta le chiisme en idéologie révolutionnaire contre le chah, l’impérialisme et l’injustice, critiquant le clergé conservateur, le marxisme et l’imitation de l’Occident ; il mourut en exil avant la révolution."
+  },
+  {
+    "id": "mahmoud-ahmadinejad",
+    "name": "Mahmoud Ahmadinejad",
+    "role": "6e président de l’Iran",
+    "lifespan": "1956–",
+    "description": "Président de l’Iran de 2005 à 2013, populiste conservateur ; il distribua des aides en espèces, étendit le programme nucléaire, défia l’Occident, nia la Shoah, et sa réélection contestée de 2009 provoqua des manifestations réprimées."
+  },
+  {
+    "id": "masoud-pezeshkian",
+    "name": "Masoud Pezeshkian",
+    "role": "9e président de l’Iran",
+    "lifespan": "1954–",
+    "description": "Chirurgien cardiaque et ancien ministre de la Santé, élu président de l’Iran en 2024 avec l’appui des réformateurs ; il promet modération, dialogue avec l’Occident et moins de contrainte sur le voile, tout en restant loyal au Guide suprême."
+  },
+  {
+    "id": "mohammad-hatta",
+    "name": "Mohammad Hatta",
+    "role": "1er vice-président indonésien",
+    "lifespan": "1902–1980",
+    "description": "Économiste et chef de l’indépendance, il proclama l’Indonésie avec Sukarno et fut vice-président jusqu’en 1956 ; il défendit l’économie coopérative, la démocratie parlementaire, l’autonomie régionale et une diplomatie libre et active, et rejeta la Démocratie dirigée."
+  },
+  {
+    "id": "joko-widodo",
+    "name": "Joko Widodo",
+    "role": "7e président d’Indonésie",
+    "lifespan": "1961–",
+    "description": "Surnommé Jokowi, ancien marchand de meubles et maire, il gouverna de 2014 à 2024 en misant sur les infrastructures, les aides sociales, le nickel et une nouvelle capitale ; on lui reproche d’avoir affaibli la lutte anticorruption et fondé une dynastie."
+  },
+  {
+    "id": "prabowo-subianto",
+    "name": "Prabowo Subianto",
+    "role": "8e président d’Indonésie",
+    "lifespan": "1951–",
+    "description": "Ancien général des forces spéciales, ex-gendre de Suharto et fondateur du Gerindra, président depuis 2024 ; nationaliste économique, il a lancé les repas gratuits et le fonds souverain Danantara et est critiqué pour la militarisation et ses abus passés."
+  },
+  {
+    "id": "mahathir-mohamad",
+    "name": "Mahathir Mohamad",
+    "role": "4e et 7e Premier ministre",
+    "lifespan": "1925–",
+    "description": "Médecin et Premier ministre de 1981 à 2003 puis de 2018 à 2020, il industrialisa le pays sous forte direction étatique, promut l’essor économique des Malais et les valeurs asiatiques, attaqua l’Occident et persécuta ses opposants."
+  },
+  {
+    "id": "anwar-ibrahim",
+    "name": "Anwar Ibrahim",
+    "role": "10e Premier ministre",
+    "lifespan": "1947–",
+    "description": "Ancien leader étudiant islamiste et adjoint de Mahathir, emprisonné deux fois, il mena le mouvement Reformasi ; Premier ministre depuis 2022, il prône un islam civilisationnel, la lutte anticorruption et une économie de marché socialement juste."
+  },
+  {
+    "id": "tunku-abdul-rahman",
+    "name": "Tunku Abdul Rahman",
+    "role": "Père de l’indépendance",
+    "lifespan": "1903–1990",
+    "description": "Prince du Kedah, il négocia l’indépendance en 1957 et forma la Malaisie en 1963 ; premier chef du gouvernement, il équilibra les communautés et maintint monarchie parlementaire, économie ouverte et alignement anticommuniste sur l’Occident."
+  },
+  {
+    "id": "najib-razak",
+    "name": "Najib Razak",
+    "role": "6e Premier ministre, 1MDB",
+    "lifespan": "1953–",
+    "description": "Premier ministre de l’UMNO de 2009 à 2018, il lança des réformes économiques, une taxe sur la consommation et des aides en espèces ; il chuta avec le scandale du fonds public 1MDB et fut emprisonné pour corruption en 2022."
   }
 ]
