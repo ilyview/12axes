@@ -6703,6 +6703,46 @@
     "japao-kamakura": {
       "name": "75e3149c0f80",
       "description": "754f09b54c93"
+    },
+    "grande-manchester": {
+      "name": "a9938ff47614",
+      "description": "3a7a80f7a420"
+    },
+    "hong-kong-britanico": {
+      "name": "bf77ca8cac88",
+      "description": "7100865cce68"
+    },
+    "eua-de-wilson": {
+      "name": "b69f4d270627",
+      "description": "b8e254d00dc9"
+    },
+    "reino-unido-de-lloyd-george": {
+      "name": "bf1c83242092",
+      "description": "db5b9032367d"
+    },
+    "reino-unido-de-churchill": {
+      "name": "b0354b7e7cd9",
+      "description": "41ed8459198a"
+    },
+    "reino-da-servia": {
+      "name": "ede890988bfb",
+      "description": "700e88b4a7ce"
+    },
+    "reino-da-romenia": {
+      "name": "bfb5bc84e086",
+      "description": "5930ab363667"
+    },
+    "belgica-de-alberto-i": {
+      "name": "9b21083b60d0",
+      "description": "a4e41fe69f3f"
+    },
+    "china-de-chiang-kai-shek": {
+      "name": "536ea8b8975d",
+      "description": "59f3ed1b291a"
+    },
+    "segunda-republica-polonesa": {
+      "name": "e3cf06411679",
+      "description": "5b3b0c7c253a"
     }
   },
   "parties": {
@@ -7593,6 +7633,42 @@
     "sanseito": {
       "name": "3346eb951f81",
       "description": "be26d84a7f08"
+    },
+    "fuerza-popular": {
+      "name": "29947cbf0f94",
+      "description": "1790ac183a17"
+    },
+    "cambio-90": {
+      "name": "3014c0ffa45e",
+      "description": "d81b0618cb61"
+    },
+    "udi": {
+      "name": "6fce87fe3f42",
+      "description": "a535efd21167"
+    },
+    "ukip": {
+      "name": "199220ff27d4",
+      "description": "05fdf42cc7e9"
+    },
+    "whigs": {
+      "name": "c08169d6cc0d",
+      "description": "27b4d7eef603"
+    },
+    "restore-britain": {
+      "name": "03c44aca17c5",
+      "description": "f17de39ab24c"
+    },
+    "your-party": {
+      "name": "225c30d97964",
+      "description": "b5982c437255"
+    },
+    "british-national-party": {
+      "name": "7673c882846c",
+      "description": "6bd75bd06970"
+    },
+    "partido-comunista-da-gra-bretanha": {
+      "name": "11c773eba0c8",
+      "description": "2d06d0e62e99"
     }
   },
   "personalities": {
@@ -11690,6 +11766,71 @@
       "role": "64c8c3f4e4d3",
       "lifespan": "35bf6fc30e19",
       "description": "e3a8b18b3d9e"
+    },
+    "zack-polanski": {
+      "name": "b678d539965f",
+      "role": "f9cc715f9055",
+      "description": "9057bbc2e0b9"
+    },
+    "rishi-sunak": {
+      "name": "830782d18301",
+      "role": "0cbc045d2bcf",
+      "description": "6501f086881c"
+    },
+    "sadiq-khan": {
+      "name": "90745edcacf4",
+      "role": "b8fc9118a90c",
+      "description": "a74d7c384f12"
+    },
+    "tommy-robinson": {
+      "name": "c21bce744bed",
+      "role": "cca7e756da4c",
+      "description": "8d76a33ac7f9"
+    },
+    "william-gladstone": {
+      "name": "86fd531a7b4f",
+      "role": "012e2de04005",
+      "description": "f131f33d42f9"
+    },
+    "david-lloyd-george": {
+      "name": "17881797ad02",
+      "role": "c4fc447e0282",
+      "description": "947c6829c38b"
+    },
+    "enoch-powell": {
+      "name": "2a4a0358cbc4",
+      "role": "e8e4ab538619",
+      "description": "852d69f9a57e"
+    },
+    "aneurin-bevan": {
+      "name": "12d6a1b2e262",
+      "role": "ec29ac10259f",
+      "description": "1670c5a5a1d3"
+    },
+    "tony-benn": {
+      "name": "b17d5742ccaa",
+      "role": "bcc3434be88d",
+      "description": "c32b58f701fe"
+    },
+    "neville-chamberlain": {
+      "name": "285f4d62a8ea",
+      "role": "e3fd2f8e7c22",
+      "description": "fe698c207a77"
+    },
+    "charles-james-fox": {
+      "name": "27abe0113bb7",
+      "role": "602530b4ea88",
+      "description": "fbc61ea3a4d8"
+    },
+    "georges-clemenceau": {
+      "name": "5ecfe192a072",
+      "role": "531ae37f236d",
+      "description": "350668c53817"
+    },
+    "alberto-i-da-belgica": {
+      "name": "8a253d853a2f",
+      "role": "1bcb4ecbb2d1",
+      "description": "99a5c2923f89"
     }
   }
 }
