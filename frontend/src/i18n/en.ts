@@ -433,7 +433,7 @@ export const en: Strings = {
     },
     {
       question: 'Does 12 Axes have a political compass?',
-      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authoritarian × libertarian, with a progressive × traditionalist bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
+      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressive × traditionalist bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
     },
     {
       question: 'How do I find my compatible political ideology?',
@@ -601,12 +601,15 @@ export const en: Strings = {
   resultsNavIdeologies: 'Ideologies',
   resultsNavCompass: 'Compass',
   resultsNavValues: 'Values',
+  resultsNavSpectra: 'Spectra',
+  spectraTitle: 'Political spectra',
+  spectraClosest: (ideology) => `Closest ideology: ${ideology}`,
   valuesSectionTitle: 'Your values',
   valuesNeutralTag: 'Balanced position',
   valueInfoAria: (name) => `Details about ${name}`,
   compassTitle: 'Political compass',
-  compassAuthoritarian: 'Authoritarianism',
-  compassLibertarian: 'Anarchism',
+  compassAuthoritarian: 'Authority',
+  compassLibertarian: 'Liberty',
   compassLeft: 'Left',
   compassRight: 'Right',
   compassProgressive: 'Progressive',

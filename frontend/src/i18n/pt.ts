@@ -420,7 +420,7 @@ export const pt: Strings = {
     },
     {
       question: 'O 12 Axes tem bússola política (political compass)?',
-      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoritário × libertário, com uma barra progressista × tradicionalista. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
+      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra progressista × tradicionalista. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
     },
     {
       question: 'Como descobrir minha ideologia política compatível?',
@@ -588,12 +588,15 @@ export const pt: Strings = {
   resultsNavIdeologies: 'Ideologias',
   resultsNavCompass: 'Bússola',
   resultsNavValues: 'Valores',
+  resultsNavSpectra: 'Espectros',
+  spectraTitle: 'Espectros políticos',
+  spectraClosest: (ideology) => `Ideologia mais próxima: ${ideology}`,
   valuesSectionTitle: 'Seus valores',
   valuesNeutralTag: 'Posição equilibrada',
   valueInfoAria: (name) => `Ver detalhes de ${name}`,
   compassTitle: 'Bússola política',
-  compassAuthoritarian: 'Autoritarismo',
-  compassLibertarian: 'Anarquismo',
+  compassAuthoritarian: 'Autoridade',
+  compassLibertarian: 'Liberdade',
   compassLeft: 'Esquerda',
   compassRight: 'Direita',
   compassProgressive: 'Progressista',

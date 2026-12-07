@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { SafeImg } from '../components/editorial/primitives';
 import { localCatStyle } from '../utils/ideologyColors';
 import { personalityInitials } from '../utils/personalityImage';
-import type { WikiListText, WikiText } from './strings';
+import type { WikiFilterText, WikiListText, WikiText } from './strings';
+import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
 
 /** Um item da lista. Ideologias viram o cartão de "Outras ideologias"; os demais, a caixa de "Também próximos". */
 export interface WikiListItem {
@@ -20,6 +21,10 @@ export interface WikiListItem {
   category?: string;
   /** Posição no JSON do catálogo (perfis novos entram no fim): ordem de "adicionados recentemente". */
   added?: number;
+  /** Polo em cada eixo ('L', 'R' ou '-'), na ordem dos eixos do filtro. */
+  poles?: string;
+  /** O que o item tem em cada seção extra do filtro (religião, época). */
+  tags?: Record<string, string[]>;
 }
 
 export type WikiSort = 'az' | 'recent';
@@ -31,6 +36,10 @@ export interface WikiCatalogIndexProps {
   groupColors?: Record<string, string>;
   text: WikiText;
   list: WikiListText;
+  /** Sem eixos (ou sem textos) o botão de filtro não aparece. */
+  axes?: WikiFilterAxis[];
+  sections?: WikiFilterSection[];
+  filterText?: WikiFilterText;
 }
 
 export const PAGE_SIZE = 24;
@@ -39,9 +48,9 @@ export const PAGE_SIZE = 24;
 const fold = (value: string): string => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 /** Filtro por grupo e busca por nome ou subtítulo (sem acento, sem caixa). */
-export function filterItems(items: WikiListItem[], group: string | null, query: string): WikiListItem[] {
+export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiListItem[] {
   const needle = fold(query.trim());
-  return items.filter((item) => (!group || item.group === group) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
+  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
 }
 
 /** A–Z mantém a ordem recebida (já por nome); "recent" põe os adicionados por último no topo. */
@@ -49,7 +58,8 @@ export function sortItems(items: WikiListItem[], sort: WikiSort): WikiListItem[]
   return sort === 'recent' ? [...items].sort((a, b) => (b.added ?? -1) - (a.added ?? -1)) : items;
 }
 
-export function WikiCatalogIndex({ items, groups, groupColors, text, list }: WikiCatalogIndexProps) {
+export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes, sections, filterText }: WikiCatalogIndexProps) {
+  const [filter, setFilter] = useState<WikiFilterState>(EMPTY_FILTER);
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -69,7 +79,7 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list }: Wik
     window.history.replaceState(null, '', url);
   };
 
-  const filtered = useMemo(() => sortItems(filterItems(items, group, query), sort), [items, group, query, sort]);
+  const filtered = useMemo(() => sortItems(filterItems(items, group, query, filter), sort), [items, group, query, filter, sort]);
   const shown = filtered.slice(0, limit);
 
   const pick = (next: string | null) => {
@@ -84,24 +94,38 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list }: Wik
           <h1>{list.title}</h1>
           <p>{list.lead(items.length)}</p>
           <div className="e-wiki-tools">
-            <input
-              className="e-wiki-search"
-              type="search"
-              placeholder={list.search}
-              aria-label={list.search}
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value);
-                setLimit(PAGE_SIZE);
-              }}
-            />
-            <label className="e-wiki-sort">
-              <span>{text.sortLabel}</span>
-              <select value={sort} aria-label={text.sortLabel} onChange={(event) => changeSort(event.target.value as WikiSort)}>
-                <option value="az">{text.sortAz}</option>
-                <option value="recent">{text.sortRecent}</option>
-              </select>
-            </label>
+            <div className="e-wiki-searchrow">
+              <input
+                className="e-wiki-search"
+                type="search"
+                placeholder={list.search}
+                aria-label={list.search}
+                value={query}
+                onChange={(event) => {
+                  setQuery(event.target.value);
+                  setLimit(PAGE_SIZE);
+                }}
+              />
+              {axes && filterText && (
+                <WikiFilter
+                  axes={axes}
+                  sections={sections}
+                  value={filter}
+                  text={filterText}
+                  onChange={(next) => {
+                    setFilter(next);
+                    setLimit(PAGE_SIZE);
+                  }}
+                />
+              )}
+              <label className="e-wiki-sort">
+                <span>{text.sortLabel}</span>
+                <select value={sort} aria-label={text.sortLabel} onChange={(event) => changeSort(event.target.value as WikiSort)}>
+                  <option value="az">{text.sortAz}</option>
+                  <option value="recent">{text.sortRecent}</option>
+                </select>
+              </label>
+            </div>
             <div className="e-wiki-chips" role="group">
               <button type="button" aria-pressed={group === null} onClick={() => pick(null)}>
                 {text.all}

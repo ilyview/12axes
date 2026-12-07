@@ -436,7 +436,7 @@ export const ru: Strings = {
     },
     {
       question: 'Есть ли в 12 Axes политический компас?',
-      answer: 'Да. В конце результата есть двухосевой политический компас — «левые × правые» и «авторитарные × либертарные» — с полосой «прогрессисты × традиционалисты». Он наглядно обобщает ваши 14 осей, но не заменяет полный анализ.'
+      answer: 'Да. В конце результата есть двухосевой политический компас — «левые × правые» и «власть × свобода» — с полосой «прогрессисты × традиционалисты». Он наглядно обобщает ваши 14 осей, но не заменяет полный анализ.'
     },
     {
       question: 'Как найти свою совместимую политическую идеологию?',
@@ -592,12 +592,15 @@ export const ru: Strings = {
   resultsNavIdeologies: 'Идеологии',
   resultsNavCompass: 'Компас',
   resultsNavValues: 'Ценности',
+  resultsNavSpectra: 'Спектры',
+  spectraTitle: 'Политические спектры',
+  spectraClosest: (ideology) => `Ближайшая идеология: ${ideology}`,
   valuesSectionTitle: 'Ваши ценности',
   valuesNeutralTag: 'Сбалансированная позиция',
   valueInfoAria: (name) => `Подробнее о ценности «${name}»`,
   compassTitle: 'Политический компас',
-  compassAuthoritarian: 'Авторитаризм',
-  compassLibertarian: 'Анархизм',
+  compassAuthoritarian: 'Власть',
+  compassLibertarian: 'Свобода',
   compassLeft: 'Левые',
   compassRight: 'Правые',
   compassProgressive: 'Прогрессисты',
