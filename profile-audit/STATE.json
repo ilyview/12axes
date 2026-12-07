@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 789,
+    "totalProfiles": 802,
     "pending": [],
     "done": [
       "lenin",
@@ -769,7 +769,20 @@
       "ante-pavelic",
       "kita-ikki",
       "hideki-tojo",
-      "yukio-mishima"
+      "yukio-mishima",
+      "zack-polanski",
+      "rishi-sunak",
+      "sadiq-khan",
+      "tommy-robinson",
+      "william-gladstone",
+      "david-lloyd-george",
+      "enoch-powell",
+      "aneurin-bevan",
+      "tony-benn",
+      "neville-chamberlain",
+      "charles-james-fox",
+      "georges-clemenceau",
+      "alberto-i-da-belgica"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
@@ -1098,7 +1111,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 354,
+    "totalProfiles": 364,
     "pending": [],
     "done": [
       "brasil",
@@ -1448,12 +1461,22 @@
       "califado-de-cordoba",
       "reino-do-afeganistao",
       "republica-social-italiana",
-      "japao-kamakura"
+      "japao-kamakura",
+      "grande-manchester",
+      "hong-kong-britanico",
+      "eua-de-wilson",
+      "reino-unido-de-lloyd-george",
+      "reino-unido-de-churchill",
+      "reino-da-servia",
+      "reino-da-romenia",
+      "belgica-de-alberto-i",
+      "china-de-chiang-kai-shek",
+      "segunda-republica-polonesa"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 230,
+    "totalProfiles": 239,
     "pending": [],
     "done": [
       "nsdap",
@@ -1679,7 +1702,16 @@
       "se-acabo-la-fiesta",
       "reconquista-portugal",
       "confederacao-da-coroa-polonesa",
-      "sanseito"
+      "sanseito",
+      "fuerza-popular",
+      "cambio-90",
+      "udi",
+      "ukip",
+      "whigs",
+      "restore-britain",
+      "your-party",
+      "british-national-party",
+      "partido-comunista-da-gra-bretanha"
     ]
   }
 }
