@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 786,
+    "totalProfiles": 789,
     "pending": [],
     "done": [
       "lenin",
@@ -766,14 +766,17 @@
       "viktor-yanukovych",
       "grzegorz-braun",
       "jozef-tiso",
-      "ante-pavelic"
+      "ante-pavelic",
+      "kita-ikki",
+      "hideki-tojo",
+      "yukio-mishima"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 316,
+    "totalProfiles": 322,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1084,12 +1087,18 @@
       "anarquismo-individualista",
       "nazismo-esoterico",
       "nacionalismo-franquista",
-      "nacionalismo-salazarista"
+      "nacionalismo-salazarista",
+      "fascismo-japones",
+      "socialismo-de-guilda",
+      "capitalismo-de-estado",
+      "modernismo-reacionario",
+      "extropianismo",
+      "distributismo-de-livre-mercado"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 353,
+    "totalProfiles": 354,
     "pending": [],
     "done": [
       "brasil",
@@ -1438,12 +1447,13 @@
       "imperio-safavida",
       "califado-de-cordoba",
       "reino-do-afeganistao",
-      "republica-social-italiana"
+      "republica-social-italiana",
+      "japao-kamakura"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 229,
+    "totalProfiles": 230,
     "pending": [],
     "done": [
       "nsdap",
@@ -1668,7 +1678,8 @@
       "falange-espanola-de-las-jons",
       "se-acabo-la-fiesta",
       "reconquista-portugal",
-      "confederacao-da-coroa-polonesa"
+      "confederacao-da-coroa-polonesa",
+      "sanseito"
     ]
   }
 }

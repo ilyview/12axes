@@ -3893,5 +3893,22 @@
       "moral": 0.5,
       "tecnologia": 27.5
     }
+  },
+  {
+    "partyId": "sanseito",
+    "vector": {
+      "estrutura": 24.0,
+      "representacao": 63.3,
+      "poder": 57.7,
+      "imigracao": 92.8,
+      "diplomacia": 65.7,
+      "intervencao": 49.1,
+      "economia": 65.1,
+      "controle": 65.0,
+      "comercio": 81.7,
+      "religiao": 33.3,
+      "moral": 12.0,
+      "tecnologia": 18.0
+    }
   }
 ]

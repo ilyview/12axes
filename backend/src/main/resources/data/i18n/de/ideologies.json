@@ -2526,5 +2526,53 @@
     "phrase": "Ich will einen korporativen katholischen Estado Novo mit unauffälligem Regierungschef, Einheitspartei, Geheimpolizei, Kolonialreich und geordneten Staatsfinanzen.",
     "eli5": "Ein Wirtschaftsprofessor wird Chef des Landes und regiert jahrzehntelang ohne echte Wahlen. Das Motto lautet \"Gott, Vaterland und Familie\": ein einfaches Leben, ordentliche Staatsfinanzen, eine starke Kirche, Zensur und eine politische Polizei, die jeden überwacht, der sich beschwert.",
     "category": "Extreme Rechte"
+  },
+  {
+    "id": "fascismo-japones",
+    "name": "Japanischer Faschismus",
+    "description": "Showa-Etatismus: der Ultranationalismus der 1930er und 1940er Jahre um den göttlichen Kaiser und das Kokutai, mit militärischer Vormundschaft, Ende der Parteien, gelenkter Wirtschaft im Bund mit den Zaibatsu und Expansion hin zu einer asiatischen Ordnung.",
+    "phrase": "Ich will ein Volk, das wie eine Familie unter dem göttlichen Kaiser vereint ist, mit dem Militär an der Spitze, gelenkter Wirtschaft und einer von Japan geführten asiatischen Ordnung.",
+    "eli5": "Der Kaiser wird wie ein Gott behandelt und alle müssen ihm gehorchen. Das Militär hat das Sagen, Parteien werden verboten, große Firmen arbeiten für die Regierung und das Land versucht, seine asiatischen Nachbarn zu erobern.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Gildensozialismus",
+    "description": "Britische Strömung des frühen 20. Jahrhunderts, in der Arbeitergilden jede Industrie leiten, mit Gemeineigentum und einem begrenzten Staat, der die Verbraucher vertritt. Sie lehnt Lohnarbeit und staatliche Bürokratie ab.",
+    "phrase": "Ich will, dass jedes Gewerbe von seiner Arbeitergilde geführt wird, mit Gemeineigentum, Demokratie in der Werkstatt und einem zurückhaltenden Staat.",
+    "eli5": "Jede Branche wird von einem großen Verband der Arbeiter selbst geführt, der entscheidet, wie gearbeitet wird. Niemand ist bloß Angestellter eines Chefs, und der Staat bleibt klein und kümmert sich um die Käufer.",
+    "category": "Linke"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Staatskapitalismus",
+    "description": "System, in dem der Staat strategische Unternehmen besitzt oder kontrolliert und sie in einer Marktwirtschaft gewinnorientiert führt, mit Staatsfonds, öffentlichen Banken und Planung, und das Privatkapital den Zielen der Regierung unterordnet.",
+    "phrase": "Ich will einen Staat als Aktionär, der Schlüsselbranchen lenkt, am Markt um Gewinn konkurriert und das Privatkapital an den nationalen Plan bindet.",
+    "eli5": "Es gibt einen Markt und Firmen wollen Gewinn machen, aber dem Staat gehören die größten, etwa Öl, Banken und Energie. Er nutzt dieses Geld und diese Macht für das, was er für das Land am besten hält.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Reaktionärer Modernismus",
+    "description": "Deutsche Strömung der Weimarer Zeit, die den Kult um Technik und Industrie mit der Ablehnung von Liberalismus, aufklärerischer Vernunft und Demokratie verband und Krieg, Nation, Hierarchie und Willen verherrlichte, so bei Jünger und Spengler.",
+    "phrase": "Ich will eine stählerne, hierarchische und kriegerische Nation, die die Maschine beherrscht, ohne sich Liberalismus, Aufklärung oder Wahlurne zu beugen.",
+    "eli5": "Es liebt Maschinen, Fabriken und Technik, hasst aber die Demokratie und die Idee, dass alle gleich sind. Es will eine starke Nation mit Anführern und Soldaten, in der Wille und Mut mehr zählen als Diskutieren.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianismus",
+    "description": "Von Max More formulierte Richtung des Transhumanismus, die biologische Grenzen überwinden, das Leben verlängern und die Intelligenz durch Wissenschaft erweitern will, mit rationalem Optimismus, individueller Selbstbestimmung und spontaner Ordnung.",
+    "phrase": "Ich will Altern und Grenzen des Körpers durch Wissenschaft überwinden, in einer offenen Gesellschaft, in der jeder wählt, wie er sich verwandelt.",
+    "eli5": "Die Wissenschaft kann uns helfen, viel länger zu leben, klüger zu werden und vielleicht sogar nicht mehr zu altern. Jeder entscheidet selbst über seinen Körper, und die Zukunft wird immer besser.",
+    "category": "Libertär"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Marktwirtschaftlicher Distributismus",
+    "description": "Variante des Distributismus, die Eigentum und Kleinbetriebe mit Marktmitteln verbreiten will: Abbau von Privilegien, Subventionen und Hürden, die Monopole begünstigen, mit niedrigen Steuern, lokaler Macht und ohne staatliche Umverteilung.",
+    "phrase": "Ich will Familien, denen ihre Lebensgrundlage gehört, ohne Privilegien für Monopole, mit freiem Markt, niedrigen Steuern und lokaler Macht.",
+    "eli5": "Es will, dass viele Familien ihren eigenen kleinen Laden, Hof oder ihre Werkstatt haben, aber ohne dass der Staat den einen etwas wegnimmt, um es anderen zu geben. Man muss nur die Regeln und Hilfen abschaffen, die Riesenfirmen schützen.",
+    "category": "Libertär"
   }
 ]

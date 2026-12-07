@@ -2179,5 +2179,53 @@
     "phrase": "Je veux un Estado Novo corporatiste et catholique, avec un chef discret, parti unique, police politique, empire colonial et finances publiques en ordre.",
     "eli5": "Un professeur d'économie devient le chef du pays et gouverne pendant des décennies sans vraies élections. La devise est « Dieu, Patrie et Famille » : une vie simple, des comptes publics en ordre, une Église forte, la censure et une police politique qui surveille ceux qui se plaignent.",
     "category": "Extrême droite"
+  },
+  {
+    "id": "fascismo-japones",
+    "name": "Fascisme japonais",
+    "description": "Étatisme Showa : l’ultranationalisme des années 1930 et 1940 centré sur l’empereur divin et le kokutai, avec tutelle militaire, fin des partis, économie dirigée alliée aux zaibatsu et expansion vers un ordre asiatique.",
+    "phrase": "Je veux un peuple uni comme une famille sous l’empereur divin, avec les militaires aux commandes, une économie dirigée et un ordre asiatique mené par le Japon.",
+    "eli5": "L'empereur est traité comme un dieu et tout le monde doit lui obéir. Les militaires commandent, les partis sont supprimés, les grandes entreprises travaillent pour le gouvernement et le pays cherche à conquérir ses voisins d'Asie.",
+    "category": "Troisième position"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Socialisme de guilde",
+    "description": "Courant britannique du début du XXe siècle où des guildes de travailleurs dirigent chaque industrie, avec une propriété sociale et un État limité représentant les consommateurs, rejetant le salariat comme la bureaucratie d’État.",
+    "phrase": "Je veux chaque métier dirigé par sa guilde de travailleurs, avec propriété sociale, démocratie dans l’atelier et un État contenu.",
+    "eli5": "Chaque industrie est dirigée par une grande association des travailleurs eux-mêmes, qui décide comment travailler. Personne n'est simple employé d'un patron, et le gouvernement reste petit et s'occupe de ceux qui achètent.",
+    "category": "Gauche"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Capitalisme d’État",
+    "description": "Système où l’État possède ou contrôle des entreprises stratégiques et les gère pour le profit dans une économie de marché, avec fonds souverains, banques publiques et planification, en subordonnant le capital privé aux objectifs du gouvernement.",
+    "phrase": "Je veux un État actionnaire qui commande les secteurs stratégiques, rivalise sur le marché pour le profit et lie le capital privé au plan national.",
+    "eli5": "Il y a un marché et les entreprises cherchent le profit, mais le gouvernement possède les plus grandes, comme le pétrole, les banques et l'énergie. Il utilise cet argent et ce pouvoir pour faire ce qu'il pense être le mieux pour le pays.",
+    "category": "Troisième position"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Modernisme réactionnaire",
+    "description": "Courant allemand de Weimar unissant le culte de la technique et de l’industrie au rejet du libéralisme, de la raison des Lumières et de la démocratie, exaltant guerre, nation, hiérarchie et volonté, comme chez Jünger et Spengler.",
+    "phrase": "Je veux une nation d’acier, hiérarchique et guerrière, qui maîtrise la machine sans plier devant le libéralisme, les Lumières ou les urnes.",
+    "eli5": "Il adore les machines, les usines et la technologie, mais déteste la démocratie et l'idée que tout le monde est égal. Il veut une nation forte, avec des chefs et des soldats, où la volonté et le courage comptent plus que les débats.",
+    "category": "Troisième position"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianisme",
+    "description": "Branche du transhumanisme formulée par Max More qui vise à dépasser les limites biologiques, prolonger la vie et accroître l’intelligence par la science, avec optimisme rationnel, autodirection individuelle et ordre spontané.",
+    "phrase": "Je veux vaincre le vieillissement et les limites du corps par la science, dans une société ouverte où chacun choisit comment se transformer.",
+    "eli5": "La science peut nous aider à vivre beaucoup plus longtemps, à devenir plus intelligents et peut-être même à ne plus vieillir. Chacun décide de ce qu'il fait de son propre corps, et l'avenir sera de mieux en mieux.",
+    "category": "Libertarien"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Distributisme de libre marché",
+    "description": "Variante du distributisme visant à diffuser la propriété et la petite entreprise par le marché : supprimer privilèges, subventions et barrières favorisant les monopoles, avec impôts bas, pouvoir local et sans redistribution étatique.",
+    "phrase": "Je veux des familles propriétaires de leur gagne-pain, sans privilèges pour les monopoles, avec un marché libre, des impôts bas et un pouvoir local.",
+    "eli5": "Il veut que beaucoup de familles aient leur propre petite boutique, ferme ou atelier, mais sans que le gouvernement prenne aux uns pour donner aux autres. Il suffit de supprimer les règles et les aides qui protègent les entreprises géantes.",
+    "category": "Libertarien"
   }
 ]

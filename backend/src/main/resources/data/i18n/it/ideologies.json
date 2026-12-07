@@ -2526,5 +2526,53 @@
     "phrase": "Voglio un Estado Novo corporativo e cattolico, con un capo discreto, partito unico, polizia politica, impero coloniale e conti pubblici in ordine.",
     "eli5": "Un professore di economia diventa il capo del paese e governa per decenni senza vere elezioni. Il motto è \"Dio, Patria e Famiglia\": vita semplice, conti dello Stato in ordine, una Chiesa forte, censura e polizia politica che sorveglia chi si lamenta.",
     "category": "Estrema destra"
+  },
+  {
+    "id": "fascismo-japones",
+    "name": "Fascismo giapponese",
+    "description": "Statalismo Showa: l'ultranazionalismo degli anni 1930 e 1940 incentrato sull'imperatore divino e sul kokutai, con tutela militare, fine dei partiti, economia diretta alleata agli zaibatsu ed espansione verso un ordine asiatico.",
+    "phrase": "Voglio un popolo unito come una famiglia sotto l'imperatore divino, con i militari al comando, un'economia diretta e un ordine asiatico guidato dal Giappone.",
+    "eli5": "L'imperatore è trattato come un dio e tutti devono obbedirgli. Comandano i militari, i partiti vengono chiusi, le grandi aziende lavorano per il governo e il paese cerca di conquistare i vicini asiatici.",
+    "category": "Terza posizione"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Socialismo delle gilde",
+    "description": "Corrente britannica del primo Novecento in cui le gilde dei lavoratori gestiscono ogni industria, con proprietà sociale e uno Stato limitato che rappresenta i consumatori, rifiutando sia il lavoro salariato sia la burocrazia statale.",
+    "phrase": "Voglio ogni mestiere gestito dalla gilda dei suoi lavoratori, con proprietà sociale, democrazia in officina e uno Stato contenuto.",
+    "eli5": "Ogni industria è gestita da una grande associazione degli stessi lavoratori, che decide come si lavora. Nessuno è solo dipendente di un padrone, e il governo resta piccolo, occupandosi di chi compra.",
+    "category": "Sinistra"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Capitalismo di Stato",
+    "description": "Sistema in cui lo Stato possiede o controlla imprese strategiche e le gestisce a scopo di profitto in un'economia di mercato, con fondi sovrani, banche pubbliche e pianificazione, subordinando il capitale privato agli obiettivi del governo.",
+    "phrase": "Voglio uno Stato azionista che comandi i settori strategici, competa sul mercato per il profitto e vincoli il capitale privato al piano nazionale.",
+    "eli5": "C'è il mercato e le aziende cercano il profitto, ma il governo possiede le più grandi, come petrolio, banche ed energia. Usa quei soldi e quel potere per fare ciò che ritiene meglio per il paese.",
+    "category": "Terza posizione"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Modernismo reazionario",
+    "description": "Corrente tedesca di Weimar che unì il culto della tecnica e dell'industria al rifiuto del liberalismo, della ragione illuminista e della democrazia, esaltando guerra, nazione, gerarchia e volontà, come in Jünger e Spengler.",
+    "phrase": "Voglio una nazione d'acciaio, gerarchica e guerriera, che domini la macchina senza piegarsi al liberalismo, all'Illuminismo o alle urne.",
+    "eli5": "Ama le macchine, le fabbriche e la tecnologia, ma odia la democrazia e l'idea che tutti siano uguali. Vuole una nazione forte, con capi e soldati, dove la volontà e il coraggio contano più del discutere.",
+    "category": "Terza posizione"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Estropianismo",
+    "description": "Filone del transumanesimo formulato da Max More che mira a superare i limiti biologici, prolungare la vita ed espandere l'intelligenza con la scienza, con ottimismo razionale, autodirezione individuale e ordine spontaneo.",
+    "phrase": "Voglio superare l'invecchiamento e i limiti del corpo con la scienza, in una società aperta dove ognuno scelga come trasformarsi.",
+    "eli5": "La scienza può aiutarci a vivere molto più a lungo, diventare più intelligenti e forse smettere di invecchiare. Ognuno decide cosa fare del proprio corpo, e il futuro sarà sempre migliore.",
+    "category": "Libertario"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Distributismo di libero mercato",
+    "description": "Variante del distributismo che mira a diffondere la proprietà e la piccola impresa con mezzi di mercato: abolire privilegi, sussidi e barriere che favoriscono i monopoli, con tasse basse, potere locale e nessuna redistribuzione statale.",
+    "phrase": "Voglio famiglie padrone del proprio sostentamento, senza privilegi per i monopoli, con libero mercato, tasse basse e potere locale.",
+    "eli5": "Vuole che tante famiglie abbiano il proprio negozietto, la propria fattoria o bottega, ma senza che il governo tolga ad alcuni per dare ad altri. Basta eliminare le regole e gli aiuti che proteggono le aziende giganti.",
+    "category": "Libertario"
   }
 ]
