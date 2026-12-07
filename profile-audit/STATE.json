@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-07T17:21:52Z",
   "personality": {
-    "totalProfiles": 772,
+    "totalProfiles": 808,
     "pending": [],
     "done": [
       "lenin",
@@ -776,7 +776,43 @@
       "neville-chamberlain",
       "charles-james-fox",
       "georges-clemenceau",
-      "alberto-i-da-belgica"
+      "alberto-i-da-belgica",
+      "gennady-zyuganov",
+      "vladimir-zhirinovsky",
+      "alexei-navalny",
+      "boris-nemtsov",
+      "yevgeny-prigozhin",
+      "ramzan-kadyrov",
+      "bob-katter",
+      "gough-whitlam",
+      "bob-hawke",
+      "paul-keating",
+      "john-curtin",
+      "peter-dutton",
+      "peter-singer",
+      "pierre-trudeau",
+      "tommy-douglas",
+      "maxime-bernier",
+      "helmut-schmidt",
+      "gustav-stresemann",
+      "stephen-harper",
+      "rene-levesque",
+      "jiang-xueqin",
+      "sneako",
+      "dean-withers",
+      "myron-gaines",
+      "ali-shariati",
+      "mahmoud-ahmadinejad",
+      "ali-khamenei",
+      "mohammad-mossadegh",
+      "masoud-pezeshkian",
+      "prabowo-subianto",
+      "mohammad-hatta",
+      "joko-widodo",
+      "mahathir-mohamad",
+      "tunku-abdul-rahman",
+      "anwar-ibrahim",
+      "najib-razak"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1102,7 +1138,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 358,
+    "totalProfiles": 361,
     "pending": [],
     "done": [
       "brasil",
@@ -1462,12 +1498,15 @@
       "reino-da-romenia",
       "belgica-de-alberto-i",
       "china-de-chiang-kai-shek",
-      "segunda-republica-polonesa"
+      "segunda-republica-polonesa",
+      "alemanha-ocidental",
+      "ontario",
+      "nova-franca"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 231,
+    "totalProfiles": 250,
     "pending": [],
     "done": [
       "nsdap",
@@ -1700,7 +1739,26 @@
       "restore-britain",
       "your-party",
       "british-national-party",
-      "partido-comunista-da-gra-bretanha"
+      "partido-comunista-da-gra-bretanha",
+      "russia-do-futuro",
+      "rodina",
+      "partido-liberal-australia",
+      "partido-trabalhista-australia",
+      "partido-nacional-australia",
+      "bloco-quebequense",
+      "novo-partido-democratico-canada",
+      "frente-nacional-ira",
+      "partido-tudeh",
+      "mujahedin-do-povo",
+      "pdi-p",
+      "gerindra",
+      "golkar-nova-ordem",
+      "partido-comunista-da-indonesia",
+      "nahdlatul-ulama",
+      "pas-malasia",
+      "pkr",
+      "dap",
+      "umno"
     ]
   }
 }

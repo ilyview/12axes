@@ -1384,5 +1384,119 @@
     "name": "Communist Party of Great Britain",
     "category": "Party",
     "description": "Main British communist party, tied for decades to the Comintern and the Soviet Union: Marxist-Leninist socialism, nationalisation, trade union strength, anti-fascism, anti-colonialism and, from the 1950s, a parliamentary road to socialism."
+  },
+  {
+    "id": "rodina",
+    "name": "Rodina",
+    "category": "Party",
+    "description": "National-conservative party refounded in 2012 and tied to Aleksey Zhuravlyov; it backs Putin and the war in Ukraine and advocates imperial Russian patriotism, immigration limits, Orthodox values and a strong state role in the economy."
+  },
+  {
+    "id": "russia-do-futuro",
+    "name": "Russia of the Future",
+    "category": "Party",
+    "description": "Party of Alexei Navalny and Leonid Volkov, successor to the Progress Party and repeatedly denied registration; it advocated free elections, anti-corruption reform, independent courts, decentralisation and a market economy."
+  },
+  {
+    "id": "partido-trabalhista-australia",
+    "name": "Australian Labor Party (ALP)",
+    "category": "Party",
+    "description": "Australia's oldest party, tied to the unions; a centre-left force defending public health care, labour rights, the energy transition and an open market economy while keeping the United States alliance."
+  },
+  {
+    "id": "partido-liberal-australia",
+    "name": "Liberal Party of Australia",
+    "category": "Party",
+    "description": "The main centre-right party, founded by Robert Menzies in 1944; it defends free enterprise, lower taxes, border security and the United States alliance, and brings together liberal and conservative wings."
+  },
+  {
+    "id": "partido-nacional-australia",
+    "name": "National Party of Australia",
+    "category": "Party",
+    "description": "Party of rural Australia and agribusiness, founded as the Country Party in 1920; conservative and the Liberals’ Coalition partner, it champions farming, mining, regional spending and scepticism of climate targets."
+  },
+  {
+    "id": "novo-partido-democratico-canada",
+    "name": "New Democratic Party (NDP)",
+    "category": "Party",
+    "description": "Union-linked social democratic party, successor to the CCF since 1961; it advocates public health care and drug coverage, housing, taxes on great wealth, Indigenous rights, environmentalism and a peaceful foreign policy."
+  },
+  {
+    "id": "bloco-quebequense",
+    "name": "Bloc Québécois (BQ)",
+    "category": "Party",
+    "description": "Federal party running only in Quebec, founded in 1991; it defends the province’s sovereignty, the French language, state secularism, greater provincial powers, social-democratic policies and environmentalism."
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "National Front (Mosaddegh era)",
+    "category": "Movement",
+    "description": "Coalition founded by Mohammad Mosaddegh in 1949, uniting nationalists, liberals and socialists for oil nationalisation, free elections and constitutional monarchy, until it was crushed after the 1953 coup."
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Tudeh Party",
+    "category": "Party",
+    "description": "Iranian communist party founded in 1941 and aligned with Moscow; it organised unions, intellectuals and a military network, championed land reform and anti-imperialism, and was repressed by the Shah and later by the Islamic Republic."
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "People’s Mojahedin (MEK)",
+    "category": "Armed organization",
+    "description": "Organisation founded in 1965 blending Shia Islam and Marxism; it waged armed struggle against the Shah, broke with Khomeini, was massacred by the regime and, under Massoud Rajavi, sided with Iraq in the war."
+  },
+  {
+    "id": "pdi-p",
+    "name": "Indonesian Democratic Party of Struggle (PDI-P)",
+    "category": "Party",
+    "description": "Secular nationalist party led by Megawati Sukarnoputri since its founding in 1999; heir to Sukarnoism, it upholds Pancasila, religious pluralism, economic nationalism and concern for the poor."
+  },
+  {
+    "id": "gerindra",
+    "name": "Gerindra",
+    "category": "Party",
+    "description": "Party founded in 2008 as Prabowo Subianto’s vehicle; it combines nationalism, a strong state, self-sufficiency and protection for farmers, and since 2024 has led a broad governing coalition."
+  },
+  {
+    "id": "golkar-nova-ordem",
+    "name": "Golkar (New Order)",
+    "category": "Party",
+    "description": "Federation of functional groups that served as Suharto’s electoral machine; tied to the army and bureaucracy, it won controlled elections upholding economic development, stability, anti-communism and Pancasila as the sole ideology."
+  },
+  {
+    "id": "partido-comunista-da-indonesia",
+    "name": "Communist Party of Indonesia (PKI)",
+    "category": "Party",
+    "description": "One of the largest communist parties outside the socialist bloc, it backed Sukarno and land reform with a mass base of peasants and unions until it was annihilated in the 1965–66 killings and banned."
+  },
+  {
+    "id": "nahdlatul-ulama",
+    "name": "Nahdlatul Ulama (NU)",
+    "category": "Movement",
+    "description": "The world’s largest Muslim organisation, founded in 1926 by traditionalist ulama; it runs schools and social services, upholds Sunni Islam rooted in local custom, accepts Pancasila and opposes Salafism and extremism."
+  },
+  {
+    "id": "umno",
+    "name": "United Malays National Organisation (UMNO)",
+    "category": "Party",
+    "description": "Malay nationalist party founded in 1946 that ruled without a break until 2018; it defends bumiputera privileges, Islam as the official religion, the monarchy and development, and now sits in Anwar’s government."
+  },
+  {
+    "id": "pas-malasia",
+    "name": "Malaysian Islamic Party (PAS)",
+    "category": "Party",
+    "description": "Islamist party founded in 1951 that seeks a state guided by sharia, including hudud penalties and conservative morals; it runs northern states and is the largest opposition force in the federal parliament."
+  },
+  {
+    "id": "pkr",
+    "name": "People’s Justice Party (PKR)",
+    "category": "Party",
+    "description": "Multiracial party born of the 1999 Reformasi movement and led by Anwar Ibrahim; it stands for social justice, anti-corruption, civil liberties and needs-based aid, and has led the government since 2022."
+  },
+  {
+    "id": "dap",
+    "name": "Democratic Action Party (DAP)",
+    "category": "Party",
+    "description": "Secular centre-left party with strong urban and Chinese support, standing for an equal Malaysia for all, a secular state, civil liberties, social democracy and anti-corruption; in government since 2022."
   }
 ]

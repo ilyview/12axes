@@ -4961,5 +4961,257 @@
     "name": "Albert I of Belgium",
     "role": "3rd King of the Belgians",
     "description": "King of the Belgians from 1909 to 1934, he commanded the army against the German invasion in the First World War, upheld neutrality and later a moderate peace, backed universal male suffrage, science and Congo reforms."
+  },
+  {
+    "id": "alexei-navalny",
+    "name": "Alexei Navalny",
+    "role": "Leader of opposition to Putin",
+    "lifespan": "1976–2024",
+    "description": "Anti-corruption lawyer and activist who led the opposition to Putin, advocating free elections, independent courts and decentralisation. Poisoned in 2020 and jailed on his return, he died in an Arctic penal colony in 2024."
+  },
+  {
+    "id": "gennady-zyuganov",
+    "name": "Gennady Zyuganov",
+    "role": "Russian Communist leader",
+    "lifespan": "1944–",
+    "description": "Leader of the Communist Party of the Russian Federation since 1993, he combines Soviet nostalgia, nationalisation of strategic sectors, Russian patriotism and sympathy for the Orthodox Church; a systemic opposition that backs the war in Ukraine."
+  },
+  {
+    "id": "vladimir-zhirinovsky",
+    "name": "Vladimir Zhirinovsky",
+    "role": "Founder of the LDPR",
+    "lifespan": "1946–2022",
+    "description": "Founder of the Liberal Democratic Party of Russia, an ultranationalist populist known for provocations; he called for imperial restoration, a unitary state without ethnic republics, harsh order and hostility to the West."
+  },
+  {
+    "id": "boris-nemtsov",
+    "name": "Boris Nemtsov",
+    "role": "Liberal opponent of Putin",
+    "lifespan": "1959–2015",
+    "description": "Governor of Nizhny Novgorod and deputy prime minister in the 1990s, a market reformer who became a liberal opponent of Putin and of the war in Ukraine; he was shot dead near the Kremlin in 2015."
+  },
+  {
+    "id": "yevgeny-prigozhin",
+    "name": "Yevgeny Prigozhin",
+    "role": "Head of the Wagner Group",
+    "lifespan": "1961–2023",
+    "description": "Kremlin-linked businessman who ran the Wagner mercenary group and troll farms; he attacked the military leadership, marched on Moscow in 2023 and died two months later in a plane crash."
+  },
+  {
+    "id": "ramzan-kadyrov",
+    "name": "Ramzan Kadyrov",
+    "role": "Head of Chechnya",
+    "lifespan": "1976–",
+    "description": "Head of Chechnya since 2007 and loyal to Putin, he rules through authoritarian repression, imposes traditional Islamic customs, promotes his own clan and sends Chechen forces to the war in Ukraine."
+  },
+  {
+    "id": "gough-whitlam",
+    "name": "Gough Whitlam",
+    "role": "Australia's 21st PM",
+    "lifespan": "1916–2014",
+    "description": "Labor prime minister from 1972 to 1975, he created universal health insurance, made university free, ended the White Australia policy and recognised China; he was dismissed by the governor-general."
+  },
+  {
+    "id": "bob-hawke",
+    "name": "Bob Hawke",
+    "role": "Australia's 23rd PM",
+    "lifespan": "1929–2019",
+    "description": "Former union leader and Labor prime minister from 1983 to 1991, he struck the Accord with unions, floated the dollar, cut tariffs and restored universal health care while keeping the United States alliance."
+  },
+  {
+    "id": "paul-keating",
+    "name": "Paul Keating",
+    "role": "Australia's 24th PM",
+    "lifespan": "1944–",
+    "description": "Reforming treasurer and Labor prime minister from 1991 to 1996, he opened the economy and championed a republic, reconciliation with Aboriginal people and closer ties with Asia; a critic of deference to the United States."
+  },
+  {
+    "id": "john-curtin",
+    "name": "John Curtin",
+    "role": "Australia's 14th PM",
+    "lifespan": "1885–1945",
+    "description": "Labor prime minister from 1941 to 1945, he led the country through the Second World War, turned to the United States, adopted conscription and expanded federal power, wartime planning and social security."
+  },
+  {
+    "id": "peter-dutton",
+    "name": "Peter Dutton",
+    "role": "Australian Liberal leader",
+    "lifespan": "1970–",
+    "description": "Former police officer who led the Liberal Party of Australia from 2022 to 2025, a hardline conservative on borders, security and China; he backed nuclear power, opposed the Indigenous Voice and lost his own seat in 2025."
+  },
+  {
+    "id": "bob-katter",
+    "name": "Bob Katter",
+    "role": "Rural Queensland populist",
+    "lifespan": "1945–",
+    "description": "Independent MP and founder of Katter's Australian Party, he champions farm and industrial protectionism, state support for rural areas, gun rights, conservative social values and more power for North Queensland."
+  },
+  {
+    "id": "peter-singer",
+    "name": "Peter Singer",
+    "role": "Author of Animal Liberation",
+    "lifespan": "1946–",
+    "description": "Australian utilitarian philosopher, author of Animal Liberation and a reference for effective altruism; he defends animal welfare, aid to the world's poor, euthanasia and a secular, global ethics."
+  },
+  {
+    "id": "pierre-trudeau",
+    "name": "Pierre Trudeau",
+    "role": "Canada's 15th PM",
+    "lifespan": "1919–2000",
+    "description": "Liberal prime minister for over fifteen years, he patriated the Constitution with the Charter of Rights, established bilingualism and multiculturalism, decriminalised homosexuality and fought Quebec separatism."
+  },
+  {
+    "id": "tommy-douglas",
+    "name": "Tommy Douglas",
+    "role": "Father of Canadian Medicare",
+    "lifespan": "1904–1986",
+    "description": "Baptist minister and socialist leader, he governed Saskatchewan from 1944 to 1961 and created the public health care that inspired Canada's system; he was the first federal NDP leader and a defender of civil liberties."
+  },
+  {
+    "id": "stephen-harper",
+    "name": "Stephen Harper",
+    "role": "Canada's 22nd PM",
+    "lifespan": "1959–",
+    "description": "Conservative prime minister from 2006 to 2015, he united the Canadian right, cut taxes, backed the oil sector, toughened sentencing and security, expanded free trade and aligned with the United States and Israel."
+  },
+  {
+    "id": "rene-levesque",
+    "name": "René Lévesque",
+    "role": "Quebec sovereigntist leader",
+    "lifespan": "1922–1987",
+    "description": "Journalist and founder of the Parti Québécois, premier of Quebec from 1976 to 1985; he championed sovereignty-association, made French the official language, nationalised electricity and enacted social-democratic reforms."
+  },
+  {
+    "id": "maxime-bernier",
+    "name": "Maxime Bernier",
+    "role": "People's Party founder",
+    "lifespan": "1963–",
+    "description": "Former Conservative minister who founded the People's Party of Canada in 2018; he combines economic libertarianism, tax cuts and an end to farm supply management with tight immigration limits and rejection of multiculturalism."
+  },
+  {
+    "id": "helmut-schmidt",
+    "name": "Helmut Schmidt",
+    "role": "Fifth chancellor of Germany",
+    "lifespan": "1918–2015",
+    "description": "Social Democratic chancellor from 1974 to 1982, a pragmatist who handled the oil crisis and RAF terrorism, created the European Monetary System with France and backed NATO's double-track decision."
+  },
+  {
+    "id": "gustav-stresemann",
+    "name": "Gustav Stresemann",
+    "role": "Weimar statesman",
+    "lifespan": "1878–1929",
+    "description": "National-liberal leader, chancellor in 1923 and then foreign minister until 1929; he stabilised the currency, reconciled Germany with France at Locarno, took the country into the League of Nations and won the Nobel Peace Prize."
+  },
+  {
+    "id": "dean-withers",
+    "name": "Dean Withers",
+    "role": "Liberal TikTok debater",
+    "lifespan": "2004–",
+    "description": "American centre-left commentator and streamer known for debating conservatives on TikTok, YouTube and the Surrounded series, defending abortion rights, LGBT rights and immigrants against Trumpism."
+  },
+  {
+    "id": "jiang-xueqin",
+    "name": "Jiang Xueqin",
+    "role": "Creator of Predictive History",
+    "lifespan": "1976–",
+    "description": "Chinese-Canadian educator based in China, popular for the Predictive History channel, where he makes geopolitical forecasts from history and game theory, criticises American empire and is accused of spreading conspiracy theories."
+  },
+  {
+    "id": "sneako",
+    "name": "Sneako",
+    "role": "Far-right manosphere streamer",
+    "lifespan": "1998–",
+    "description": "American streamer who moved from lifestyle videos to the far-right manosphere; he converted to Islam, collaborates with Nick Fuentes and Andrew Tate and has been banned from platforms over misogynistic and antisemitic content."
+  },
+  {
+    "id": "myron-gaines",
+    "name": "Myron Gaines",
+    "role": "Fresh and Fit co-host",
+    "lifespan": "1990–",
+    "description": "Sudanese-American podcaster and Fresh and Fit co-host, a manosphere figure; a Muslim, he advocates traditional gender roles and has been demonetised and criticised for misogynistic, antisemitic and Holocaust-denying remarks."
+  },
+  {
+    "id": "ali-khamenei",
+    "name": "Ali Khamenei",
+    "role": "Iran’s second Supreme Leader",
+    "lifespan": "1939–2026",
+    "description": "Shia cleric, president of Iran in the 1980s and Supreme Leader from 1989 until killed in 2026; he headed the theocracy, the Revolutionary Guards and the nuclear programme, crushed protests and led the axis against the United States and Israel."
+  },
+  {
+    "id": "mohammad-mossadegh",
+    "name": "Mohammad Mossadegh",
+    "role": "Nationalised Iran’s oil",
+    "lifespan": "1882–1967",
+    "description": "Prime minister of Iran from 1951 to 1953 and leader of the National Front; he nationalised the British-run oil industry, defended constitutional monarchy and sovereignty and was overthrown in a coup backed by the CIA and MI6."
+  },
+  {
+    "id": "ali-shariati",
+    "name": "Ali Shariati",
+    "role": "Ideologue of Iran’s Revolution",
+    "lifespan": "1933–1977",
+    "description": "Paris-educated Iranian sociologist who recast Shiism as a revolutionary ideology against the Shah, imperialism and injustice, criticising the conservative clergy, Marxism and imitation of the West; he died in exile before the revolution."
+  },
+  {
+    "id": "mahmoud-ahmadinejad",
+    "name": "Mahmoud Ahmadinejad",
+    "role": "Sixth President of Iran",
+    "lifespan": "1956–",
+    "description": "President of Iran from 2005 to 2013, a conservative populist; he handed out cash subsidies, expanded the nuclear programme, confronted the West, denied the Holocaust and saw his disputed 2009 re-election spark protests that were crushed."
+  },
+  {
+    "id": "masoud-pezeshkian",
+    "name": "Masoud Pezeshkian",
+    "role": "Ninth President of Iran",
+    "lifespan": "1954–",
+    "description": "Heart surgeon and former health minister elected president of Iran in 2024 with reformist backing; he promises moderation, dialogue with the West and less coercion over the headscarf while staying loyal to the Supreme Leader."
+  },
+  {
+    "id": "mohammad-hatta",
+    "name": "Mohammad Hatta",
+    "role": "Indonesia’s first VP",
+    "lifespan": "1902–1980",
+    "description": "Economist and independence leader who proclaimed Indonesia with Sukarno and served as vice president until 1956; he championed a cooperative economy, parliamentary democracy, regional autonomy and a free and active foreign policy, and rejected Guided Democracy."
+  },
+  {
+    "id": "joko-widodo",
+    "name": "Joko Widodo",
+    "role": "Seventh President of Indonesia",
+    "lifespan": "1961–",
+    "description": "Known as Jokowi, a former furniture maker and mayor who governed from 2014 to 2024, focusing on infrastructure, social programmes, nickel industrialisation and a new capital, and was criticised for weakening anti-corruption bodies and building a dynasty."
+  },
+  {
+    "id": "prabowo-subianto",
+    "name": "Prabowo Subianto",
+    "role": "Eighth President of Indonesia",
+    "lifespan": "1951–",
+    "description": "Former special forces general, Suharto’s onetime son-in-law and Gerindra founder, president since 2024; an economic nationalist who launched free school meals and the Danantara sovereign fund, he is criticised for militarisation and past army abuses."
+  },
+  {
+    "id": "mahathir-mohamad",
+    "name": "Mahathir Mohamad",
+    "role": "Malaysia’s 4th and 7th PM",
+    "lifespan": "1925–",
+    "description": "Doctor and prime minister from 1981 to 2003 and 2018 to 2020, he industrialised the country through strong state direction, championed Malay economic advancement and Asian values, attacked the West and persecuted opponents."
+  },
+  {
+    "id": "anwar-ibrahim",
+    "name": "Anwar Ibrahim",
+    "role": "Malaysia’s 10th PM",
+    "lifespan": "1947–",
+    "description": "Former Islamist student leader and Mahathir’s deputy, jailed twice, who led the Reformasi movement; prime minister since 2022, he advocates a civilisational Islam, anti-corruption and a market economy with social justice."
+  },
+  {
+    "id": "tunku-abdul-rahman",
+    "name": "Tunku Abdul Rahman",
+    "role": "Malaysia’s founding father",
+    "lifespan": "1903–1990",
+    "description": "Prince of Kedah who negotiated independence in 1957 and formed Malaysia in 1963; its first prime minister, he balanced ethnic communities and kept a parliamentary monarchy, an open economy and an anti-communist, pro-Western alignment."
+  },
+  {
+    "id": "najib-razak",
+    "name": "Najib Razak",
+    "role": "6th PM, 1MDB scandal",
+    "lifespan": "1953–",
+    "description": "UMNO prime minister from 2009 to 2018 who launched economic reforms, a consumption tax and cash handouts; he fell over the 1MDB state fund scandal and was jailed for corruption in 2022."
   }
 ]

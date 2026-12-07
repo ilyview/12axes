@@ -5306,7 +5306,7 @@
       "phrase": "1a81fcc8c301"
     },
     "distributismo-de-livre-mercado": {
-      "name": "2821ac6dca09",
+      "name": "5a251d1322b5",
       "description": "d495d93e02f8",
       "phrase": "39abf01d86e4"
     }
@@ -6743,6 +6743,18 @@
     "segunda-republica-polonesa": {
       "name": "e3cf06411679",
       "description": "5b3b0c7c253a"
+    },
+    "alemanha-ocidental": {
+      "name": "aeea65f683fb",
+      "description": "6fa81573127a"
+    },
+    "nova-franca": {
+      "name": "1149a78c93fe",
+      "description": "907661c44e3a"
+    },
+    "ontario": {
+      "name": "77068d04ed05",
+      "description": "71b6e4126b38"
     }
   },
   "parties": {
@@ -7669,6 +7681,82 @@
     "partido-comunista-da-gra-bretanha": {
       "name": "11c773eba0c8",
       "description": "2d06d0e62e99"
+    },
+    "rodina": {
+      "name": "0c5798d9bf4c",
+      "description": "96bf804713fb"
+    },
+    "russia-do-futuro": {
+      "name": "a13554d90e8e",
+      "description": "383f73931a83"
+    },
+    "partido-trabalhista-australia": {
+      "name": "366bcfa9521d",
+      "description": "216aceaefba1"
+    },
+    "partido-liberal-australia": {
+      "name": "b77213818413",
+      "description": "e47ca023cfa8"
+    },
+    "partido-nacional-australia": {
+      "name": "a30f6ce7a25d",
+      "description": "4bfcaececc3a"
+    },
+    "novo-partido-democratico-canada": {
+      "name": "086b6bee04bd",
+      "description": "dcebf4674e31"
+    },
+    "bloco-quebequense": {
+      "name": "0f2f57ee21f3",
+      "description": "78787ea57563"
+    },
+    "frente-nacional-ira": {
+      "name": "2a6e0ebdcd3d",
+      "description": "441f3957b253"
+    },
+    "partido-tudeh": {
+      "name": "0600a7c6eccf",
+      "description": "ab7e16073a64"
+    },
+    "mujahedin-do-povo": {
+      "name": "1cfecc84a0e4",
+      "description": "55b587512278"
+    },
+    "pdi-p": {
+      "name": "e463db90701f",
+      "description": "dcb55c03bc4d"
+    },
+    "gerindra": {
+      "name": "b62dd5df70ef",
+      "description": "b7ce124111f3"
+    },
+    "golkar-nova-ordem": {
+      "name": "ff8167de7398",
+      "description": "fa0b3a87392e"
+    },
+    "partido-comunista-da-indonesia": {
+      "name": "69ebb162db45",
+      "description": "9ccb1665ae4b"
+    },
+    "nahdlatul-ulama": {
+      "name": "45684585f192",
+      "description": "6e29b051f083"
+    },
+    "umno": {
+      "name": "b312fa9d36e6",
+      "description": "c56a4a1e2118"
+    },
+    "pas-malasia": {
+      "name": "083fed6f8e70",
+      "description": "2624229f500a"
+    },
+    "pkr": {
+      "name": "d3964fc0343f",
+      "description": "af8db48e0a4b"
+    },
+    "dap": {
+      "name": "880039c32a68",
+      "description": "59f5795eb1d2"
     }
   },
   "personalities": {
@@ -11831,6 +11919,222 @@
       "name": "8a253d853a2f",
       "role": "1bcb4ecbb2d1",
       "description": "99a5c2923f89"
+    },
+    "alexei-navalny": {
+      "name": "9954c5d56185",
+      "role": "dd3027b3c91b",
+      "lifespan": "5b8ad14c5c97",
+      "description": "a642be521c98"
+    },
+    "gennady-zyuganov": {
+      "name": "73e7f0e02040",
+      "role": "efe860907b4a",
+      "lifespan": "31fe487a962c",
+      "description": "c1aff1692790"
+    },
+    "vladimir-zhirinovsky": {
+      "name": "e244750b8dee",
+      "role": "6cc3669ef649",
+      "lifespan": "9b8c46d05a0b",
+      "description": "9993be28a3e6"
+    },
+    "boris-nemtsov": {
+      "name": "2609e6aa408d",
+      "role": "5b5f73ecc354",
+      "lifespan": "e28b86c2f272",
+      "description": "b439b54ec85e"
+    },
+    "yevgeny-prigozhin": {
+      "name": "75ab4b86d905",
+      "role": "f14576063b00",
+      "lifespan": "35484a99bab3",
+      "description": "fc41b0983d51"
+    },
+    "ramzan-kadyrov": {
+      "name": "4f65c3692a14",
+      "role": "d8f43544108d",
+      "lifespan": "6b7b96e52d36",
+      "description": "906d4a1db5aa"
+    },
+    "gough-whitlam": {
+      "name": "06f2be80b849",
+      "role": "0b1f1408073d",
+      "lifespan": "c70856d439cb",
+      "description": "8d1d19ee2241"
+    },
+    "bob-hawke": {
+      "name": "f3db15fb9402",
+      "role": "c6b333e1c58f",
+      "lifespan": "f224e793cb7b",
+      "description": "cb58e015b76e"
+    },
+    "paul-keating": {
+      "name": "ff4f2f985308",
+      "role": "339ce5466b03",
+      "lifespan": "31fe487a962c",
+      "description": "28d1dd5908f1"
+    },
+    "john-curtin": {
+      "name": "1dc8cb8d8030",
+      "role": "9e215dd4c75c",
+      "lifespan": "b525064649c7",
+      "description": "e5b03b1db0c0"
+    },
+    "peter-dutton": {
+      "name": "907282b418ca",
+      "role": "7576bb6d40de",
+      "lifespan": "b369a1ba8081",
+      "description": "7de356971faf"
+    },
+    "bob-katter": {
+      "name": "cf8877004232",
+      "role": "710403c521f4",
+      "lifespan": "b078bffb0f9b",
+      "description": "7a269ed7dd2a"
+    },
+    "peter-singer": {
+      "name": "8b61ef5ed85a",
+      "role": "dc39d4d3a37a",
+      "lifespan": "9858f328f86a",
+      "description": "7dff57f0b9f9"
+    },
+    "pierre-trudeau": {
+      "name": "4ab4bec0cd63",
+      "role": "f0e2b11caa5c",
+      "lifespan": "4965315859c1",
+      "description": "db644f1d5a8e"
+    },
+    "tommy-douglas": {
+      "name": "7feef274ac0b",
+      "role": "5e0420ece6bf",
+      "lifespan": "b6ba526bf56a",
+      "description": "cc11b3d6e638"
+    },
+    "stephen-harper": {
+      "name": "63122f8150b6",
+      "role": "67e95f1ad498",
+      "lifespan": "67f0e98a13c4",
+      "description": "8266bed70639"
+    },
+    "rene-levesque": {
+      "name": "e0f15912958a",
+      "role": "0d0affd43151",
+      "lifespan": "6d30b49ad83c",
+      "description": "3443d19b2d41"
+    },
+    "maxime-bernier": {
+      "name": "43ec786854e6",
+      "role": "1080461b47c2",
+      "lifespan": "a068f562dc4a",
+      "description": "7dac66a04dd0"
+    },
+    "helmut-schmidt": {
+      "name": "15d864d1b62b",
+      "role": "90f23f05a49f",
+      "lifespan": "1347ff83dfd7",
+      "description": "86ef585cefc6"
+    },
+    "gustav-stresemann": {
+      "name": "aa3d8a140c79",
+      "role": "acf8e33b1ed4",
+      "lifespan": "bab6cb4a93eb",
+      "description": "c06f7aebb7bb"
+    },
+    "dean-withers": {
+      "name": "24a0d75f1714",
+      "role": "0725683a7328",
+      "lifespan": "37240c8a1dff",
+      "description": "3b6a3f07b071"
+    },
+    "jiang-xueqin": {
+      "name": "70b60050e05b",
+      "role": "c9972de62657",
+      "lifespan": "6b7b96e52d36",
+      "description": "9ce5a7169fca"
+    },
+    "sneako": {
+      "name": "96b106dfb3e7",
+      "role": "74e93db6a2a4",
+      "lifespan": "5fc95b5d4de2",
+      "description": "1d017b7324b9"
+    },
+    "myron-gaines": {
+      "name": "77909f6a8643",
+      "role": "5d58d9c2923a",
+      "lifespan": "f90d6dc15c08",
+      "description": "83e2182b9ebf"
+    },
+    "ali-khamenei": {
+      "name": "d54f231d595f",
+      "role": "83e9dd43c676",
+      "lifespan": "72b4b81e4f1c",
+      "description": "0bf4816dcff1"
+    },
+    "mohammad-mossadegh": {
+      "name": "61d4b14920d8",
+      "role": "aa2485ade71d",
+      "lifespan": "82066534ee5d",
+      "description": "3a8bda4c05f5"
+    },
+    "ali-shariati": {
+      "name": "d357f597e417",
+      "role": "3bfa670aab04",
+      "lifespan": "d0cd2bea0f0c",
+      "description": "26034591f6f3"
+    },
+    "mahmoud-ahmadinejad": {
+      "name": "ade3adce9dfd",
+      "role": "9ff7c25efa0e",
+      "lifespan": "e8da354c701b",
+      "description": "8ea5f5e58748"
+    },
+    "masoud-pezeshkian": {
+      "name": "8c121de6a29d",
+      "role": "1781d4dab467",
+      "lifespan": "9b370fee2539",
+      "description": "59e4a3ebbc11"
+    },
+    "mohammad-hatta": {
+      "name": "52c2659c0b04",
+      "role": "f1ae1180fe19",
+      "lifespan": "0bb587ecf464",
+      "description": "f53f83eba104"
+    },
+    "joko-widodo": {
+      "name": "980e59548123",
+      "role": "2c318c28f2e3",
+      "lifespan": "0c90bd3e0160",
+      "description": "56093fa47b6b"
+    },
+    "prabowo-subianto": {
+      "name": "f4eff3d20ac1",
+      "role": "6e8971c11232",
+      "lifespan": "d5b313acdfb2",
+      "description": "70595a1413f7"
+    },
+    "mahathir-mohamad": {
+      "name": "f66f19c9e2de",
+      "role": "9801dc8d51ab",
+      "lifespan": "5d325466f8f7",
+      "description": "50b12d4d03ee"
+    },
+    "anwar-ibrahim": {
+      "name": "ca7e8f5660f2",
+      "role": "37e296570dd8",
+      "lifespan": "47833d6edf22",
+      "description": "ccaf7abcda10"
+    },
+    "tunku-abdul-rahman": {
+      "name": "c5cddc8b762d",
+      "role": "7498575407ae",
+      "lifespan": "219f0f5f7100",
+      "description": "1c908ceb344a"
+    },
+    "najib-razak": {
+      "name": "d638bb2ffa1a",
+      "role": "8478700f147c",
+      "lifespan": "095e1a96dc41",
+      "description": "442a9f53277b"
     }
   }
 }

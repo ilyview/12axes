@@ -3473,5 +3473,287 @@
     "historical": true,
     "period": "1920–1991",
     "religions": []
+  },
+  {
+    "id": "rodina",
+    "name": "Rodina",
+    "category": "Partido",
+    "description": "Partido nacional-conservador refundado em 2012 e ligado a Aleksei Zhuravlyov; apoia Putin e a guerra na Ucrânia, defende uma Rússia imperial, restrição à imigração, valores ortodoxos e Estado forte na economia.",
+    "logoPath": "/parties/logos/rodina.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Partia_logo_new.svg",
+    "logoNote": "Símbolo oficial da Rodina mostrado no infobox da Wikipédia, via Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "russia-do-futuro",
+    "name": "Rússia do Futuro",
+    "category": "Partido",
+    "description": "Partido de Alexei Navalny e Leonid Volkov, sucessor do Partido do Progresso, que teve o registro recusado repetidas vezes; defendia eleições livres, combate à corrupção, Judiciário independente, descentralização e economia de mercado.",
+    "logoPath": "/parties/logos/russia-do-futuro.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Russia_of_the_Future_logo.svg",
+    "logoNote": "Símbolo oficial da Rússia do Futuro mostrado no infobox da Wikipédia, via Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": true,
+    "period": "2018–2021",
+    "religions": []
+  },
+  {
+    "id": "partido-trabalhista-australia",
+    "name": "Partido Trabalhista Australiano (ALP)",
+    "category": "Partido",
+    "description": "Partido mais antigo da Austrália, ligado aos sindicatos; de centro-esquerda, defende saúde pública, direitos trabalhistas, transição energética e economia de mercado aberta, mantendo a aliança com os Estados Unidos.",
+    "logoPath": "/parties/logos/partido-trabalhista-australia.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:ALP_logo_2017.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-liberal-australia",
+    "name": "Partido Liberal da Austrália",
+    "category": "Partido",
+    "description": "Principal partido de centro-direita, fundado por Robert Menzies em 1944; defende livre iniciativa, impostos menores, segurança de fronteiras, aliança com os Estados Unidos e reúne alas liberal e conservadora.",
+    "logoPath": "/parties/logos/partido-liberal-australia.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Liberal_Party_of_Australia_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-nacional-australia",
+    "name": "Partido Nacional da Austrália",
+    "category": "Partido",
+    "description": "Partido do interior e do agronegócio, fundado como Country Party em 1920; conservador, parceiro dos liberais na Coalizão, defende o campo, a mineração, gastos regionais e ceticismo com metas climáticas.",
+    "logoPath": "/parties/logos/partido-nacional-australia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:The%20National%20Party%20of%20Australia%20Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": ["protestant", "catholic"]
+  },
+  {
+    "id": "novo-partido-democratico-canada",
+    "name": "Novo Partido Democrático (NDP)",
+    "category": "Partido",
+    "description": "Partido social-democrata ligado aos sindicatos, sucessor da CCF desde 1961; defende saúde e remédios públicos, moradia, impostos sobre grandes fortunas, direitos indígenas, ambientalismo e política externa pacífica.",
+    "logoPath": "/parties/logos/novo-partido-democratico-canada.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Orange%20NDP%20logo%20English.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "bloco-quebequense",
+    "name": "Bloco Quebequense (BQ)",
+    "category": "Partido",
+    "description": "Partido federal que só disputa no Quebec, fundado em 1991; defende a soberania da província, o francês, a laicidade do Estado, mais poderes provinciais, políticas social-democratas e ambientalismo.",
+    "logoPath": "/parties/logos/bloco-quebequense.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:BlocQuebecois%20Logo2015.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "Frente Nacional (era Mossadegh)",
+    "category": "Movimento",
+    "description": "Coalizão fundada por Mohammad Mossadegh em 1949, uniu nacionalistas, liberais e socialistas pela nacionalização do petróleo, por eleições livres e pela monarquia constitucional, até ser esmagada após o golpe de 1953.",
+    "logoPath": "/parties/logos/frente-nacional-ira.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:The_flag_of_Iran%27s_National_Front.jpg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1949–1953",
+    "religions": []
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Partido Tudeh",
+    "category": "Partido",
+    "description": "Partido comunista iraniano fundado em 1941, alinhado a Moscou; organizou sindicatos, intelectuais e uma rede militar, defendeu reforma agrária e anti-imperialismo, e foi reprimido pelo xá e depois pela República Islâmica.",
+    "logoPath": "/parties/logos/partido-tudeh.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%B4%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%DB%8C-%D8%AD%D8%B2%D8%A8-%D8%AA%D9%88%D8%AF%D9%87.jpg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1941–1983",
+    "religions": []
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "Mujahedin do Povo (MEK)",
+    "category": "Organização armada",
+    "description": "Organização fundada em 1965 que combinava islamismo xiita e marxismo; fez luta armada contra o xá, rompeu com Khomeini, foi massacrada pelo regime e, sob Massoud Rajavi, aliou-se ao Iraque na guerra.",
+    "logoPath": "/parties/logos/mujahedin-do-povo.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:PMOI.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1965–1988",
+    "religions": [
+      "shia"
+    ]
+  },
+  {
+    "id": "pdi-p",
+    "name": "Partido Democrático Indonésio de Luta (PDI-P)",
+    "category": "Partido",
+    "description": "Partido nacionalista secular liderado por Megawati Sukarnoputri desde sua fundação em 1999; herdeiro do sukarnismo, defende a Pancasila, o pluralismo religioso, o nacionalismo econômico e a atenção aos pobres.",
+    "logoPath": "/parties/logos/pdi-p.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:PDI_Perjuangan.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "gerindra",
+    "name": "Gerindra",
+    "category": "Partido",
+    "description": "Partido fundado em 2008 como veículo de Prabowo Subianto; combina nacionalismo, Estado forte, autossuficiência e proteção a camponeses, e lidera desde 2024 uma ampla coalizão de governo.",
+    "logoPath": "/parties/logos/gerindra.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Partai_Gerakan_Indonesia_Raya_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "golkar-nova-ordem",
+    "name": "Golkar (Nova Ordem)",
+    "category": "Partido",
+    "description": "Organização de grupos funcionais que serviu de máquina eleitoral de Suharto; ligada a militares e burocratas, venceu eleições controladas sustentando desenvolvimento econômico, estabilidade, anticomunismo e a Pancasila como ideologia única.",
+    "logoPath": "/parties/logos/golkar-nova-ordem.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Golkar.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia-de-suharto",
+    "historical": true,
+    "period": "1964–1998",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "partido-comunista-da-indonesia",
+    "name": "Partido Comunista da Indonésia (PKI)",
+    "category": "Partido",
+    "description": "Um dos maiores partidos comunistas fora do bloco socialista, apoiou Sukarno e a reforma agrária com ampla base camponesa e sindical, até ser aniquilado nos massacres de 1965 e 1966 e proibido.",
+    "logoPath": "/parties/logos/partido-comunista-da-indonesia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Communist_Party_of_Indonesia.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": true,
+    "period": "1920–1966",
+    "religions": []
+  },
+  {
+    "id": "nahdlatul-ulama",
+    "name": "Nahdlatul Ulama (NU)",
+    "category": "Movimento",
+    "description": "Maior organização muçulmana do mundo, fundada em 1926 por ulemás tradicionalistas; mantém escolas e obras sociais, defende o islã sunita de raízes locais, aceita a Pancasila e se opõe ao salafismo e ao extremismo.",
+    "logoPath": "/parties/logos/nahdlatul-ulama.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Nahdlatul_Ulama_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "umno",
+    "name": "Organização Nacional dos Malaios Unidos (UMNO)",
+    "category": "Partido",
+    "description": "Partido do nacionalismo malaio fundado em 1946, governou ininterruptamente até 2018; defende os privilégios bumiputera, o islã como religião oficial, a monarquia e o desenvolvimento, e hoje integra o governo de Anwar.",
+    "logoPath": "/parties/logos/umno.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:UMNO_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "pas-malasia",
+    "name": "Partido Islâmico da Malásia (PAS)",
+    "category": "Partido",
+    "description": "Partido islamista fundado em 1951, busca um Estado guiado pela sharia, com punições hudud e moral conservadora; governa estados do norte e é a maior bancada da oposição ao governo federal.",
+    "logoPath": "/parties/logos/pas-malasia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:PAS_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "pkr",
+    "name": "Partido da Justiça Popular (PKR)",
+    "category": "Partido",
+    "description": "Partido multiétnico nascido do movimento Reformasi em 1999 e liderado por Anwar Ibrahim; prega justiça social, combate à corrupção, liberdades civis e ajuda baseada em necessidade, e lidera o governo desde 2022.",
+    "logoPath": "/parties/logos/pkr.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Parti_Keadilan_Rakyat_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "dap",
+    "name": "Partido da Ação Democrática (DAP)",
+    "category": "Partido",
+    "description": "Partido secular de centro-esquerda com forte apoio urbano e chinês, defende uma Malásia igual para todos, Estado secular, liberdades civis, social-democracia e combate à corrupção; integra o governo desde 2022.",
+    "logoPath": "/parties/logos/dap.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Democratic_Action_Party_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]
