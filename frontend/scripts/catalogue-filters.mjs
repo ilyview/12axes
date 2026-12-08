@@ -8,6 +8,7 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+import { ZH } from './locales/zh.mjs';
 
 export const FILTER_STR = {
   pt: {
@@ -92,6 +93,7 @@ FILTER_STR.de = { ...FILTER_STR.en, ...DE.filters };
 FILTER_STR.it = { ...FILTER_STR.en, ...IT.filters };
 FILTER_STR.ru = { ...FILTER_STR.en, ...RU.filters };
 FILTER_STR.fr = { ...FILTER_STR.en, ...FR.filters };
+FILTER_STR.zh = { ...FILTER_STR.en, ...ZH.filters };
 
 // Ordenação da lista: A–Z (agrupada por categoria, padrão) ou "Adicionados recentemente".
 // Não há data de inclusão nos JSONs; perfis novos entram sempre no fim do array (NEW_PROFILE.md),
@@ -103,7 +105,8 @@ export const SORT_STR = {
   de: { label: 'Sortieren', az: 'A–Z', recent: 'Zuletzt hinzugefügt', recentTitle: 'Zuletzt hinzugefügt', recentDesc: 'Die neuesten Einträge zuerst.' },
   it: { label: 'Ordina', az: 'A–Z', recent: 'Aggiunti di recente', recentTitle: 'Aggiunti di recente', recentDesc: 'Le aggiunte più recenti per prime.' },
   ru: { label: 'Сортировка', az: 'А–Я', recent: 'Недавно добавленные', recentTitle: 'Недавно добавленные', recentDesc: 'Сначала самые новые профили каталога.' },
-  fr: { label: 'Trier', az: 'A–Z', recent: 'Ajoutés récemment', recentTitle: 'Ajoutés récemment', recentDesc: 'Les ajouts les plus récents en premier.' }
+  fr: { label: 'Trier', az: 'A–Z', recent: 'Ajoutés récemment', recentTitle: 'Ajoutés récemment', recentDesc: 'Les ajouts les plus récents en premier.' },
+  zh: { label: '排序', az: 'A–Z', recent: '最近添加', recentTitle: '最近添加', recentDesc: '目录中最新加入的画像排在前面。' }
 };
 
 /** Mapa id → posição no array de origem (ordem de inclusão no catálogo). */

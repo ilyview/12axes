@@ -128,7 +128,7 @@ There is no database. The catalogs change only through reviewed commits, so the 
 
 All data lives in `backend/src/main/resources/data/`, with English translations in `i18n/en/`.
 
-English is kept by hand. Other languages (`i18n/es/`, `i18n/de/`, `i18n/it/`, `i18n/ru/`, `i18n/fr/`) are generated from it with `i18n-tools/sync.py`, which only retranslates what changed; anything missing falls back to English.
+English is kept by hand. Other languages (`i18n/es/`, `i18n/de/`, `i18n/it/`, `i18n/ru/`, `i18n/fr/`, `i18n/zh/`) are generated from it with `i18n-tools/sync.py`, which only retranslates what changed; anything missing falls back to English.
 
 | File | Contents |
 |------|----------|
@@ -253,7 +253,7 @@ The backend suite covers the question pool, the three formats, every catalog vec
 |------|----------|---------------|
 | Backend | Render | `render.yaml` and `backend/Dockerfile` |
 | HTML | Vercel | `frontend/vercel.json`, output `dist` |
-| JS, CSS and fonts | Cloudflare Pages | Git-connected, root `frontend`, build `npm run build`, output `dist` |
+| JS, CSS and fonts | Cloudflare Pages | Git-connected, root `frontend`, build `npm run build`, output `dist`. The build skips the HTML pages there (`CF_PAGES`) to stay under the 20,000-file limit |
 | Images, icons, catalog CSS, tree data | Cloudflare Pages | Same deploy as `/assets`; the HTML points to it through `VITE_ASSETS_CDN` |
 
 #### Paid report (Stripe)
