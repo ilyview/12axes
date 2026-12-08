@@ -1546,5 +1546,77 @@
     "name": "Democratic Action Party (DAP)",
     "category": "Party",
     "description": "Secular centre-left party with strong urban and Chinese support, standing for an equal Malaysia for all, a secular state, civil liberties, social democracy and anti-corruption; in government since 2022."
+  },
+  {
+    "id": "chp",
+    "name": "Republican People’s Party (CHP)",
+    "category": "Party",
+    "description": "Party founded by Atatürk, today secular and centre-left: it defends the rule of law, parliamentary government, social rights and closer ties with Europe. It led the opposition to Erdoğan until a court ruling split it in 2026."
+  },
+  {
+    "id": "dem",
+    "name": "Peoples’ Equality and Democracy Party (DEM)",
+    "category": "Party",
+    "description": "Turkey’s main pro-Kurdish party, successor to the HDP; it stands for Kurdish rights, democratic local autonomy, feminism, ecology and pluralism from the left, and acts as a go-between in the peace process with the PKK."
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Democrat Party (Turkey)",
+    "category": "Party",
+    "description": "Menderes and Bayar’s party that ended one-party rule by winning in 1950; it combined economic liberalism, support for farmers, religious tolerance and NATO alignment, cracked down on opponents and was shut after the 1960 coup."
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Republican Proposal (PRO)",
+    "category": "Party",
+    "description": "Centre-right party founded by Mauricio Macri that has run the city of Buenos Aires since 2007 and held the presidency from 2015 to 2019; it stands for markets, efficient management, security and openness to the world."
+  },
+  {
+    "id": "fit-u",
+    "name": "Workers’ Left Front (FIT-U)",
+    "category": "Party",
+    "description": "Argentine Trotskyist alliance bringing together the PTS, Workers’ Party and others; it calls for a workers’ government, debt repudiation, nationalisation under workers’ control, women’s rights and opposition to the IMF."
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "category": "Armed organization",
+    "description": "Left-wing Peronist guerrilla, rooted in radical Catholicism and nationalism, that sought national socialism through armed struggle; it broke with Perón in 1974 and was crushed by the dictatorship’s repression."
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarity (Solidarność)",
+    "category": "Movement",
+    "description": "Independent trade union born in Gdańsk in 1980 and a mass movement against communist rule; it united workers, intellectuals and the Catholic Church for civil liberties, self-management and democracy through non-violence."
+  },
+  {
+    "id": "pzpr",
+    "name": "Polish United Workers’ Party (PZPR)",
+    "category": "Party",
+    "description": "Communist party that ruled Poland as the dominant party, with a planned economy and alignment with the Soviet Union; it faced repeated worker revolts and dissolved after its 1989 electoral defeat."
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confederation (Konfederacja)",
+    "category": "Party",
+    "description": "Polish alliance of economic libertarians and nationalists, joining New Hope and the National Movement; it stands for low taxes, sovereignty against the European Union, tight immigration limits and traditional values."
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Aam Aadmi Party (AAP)",
+    "category": "Party",
+    "description": "Born from the 2012 anti-corruption movement and led by Arvind Kejriwal, it prioritizes education, health and subsidized basic services, fighting corruption and local participation, with a pragmatic, low-ideology profile."
+  },
+  {
+    "id": "cpi-m",
+    "name": "Communist Party of India (Marxist)",
+    "category": "Party",
+    "description": "India's main communist party, formed in a 1964 split, it upholds Marxism-Leninism, land reform, the public sector, labor rights, secularism and federalism, competing in elections and governing mainly in Kerala and West Bengal."
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "category": "Party",
+    "description": "Tamil party descended from Periyar's Dravidian movement, it champions social justice through quotas, the Tamil language, state autonomy, secularism and welfare programs combined with industrializing Tamil Nadu."
   }
 ]

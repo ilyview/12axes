@@ -1546,5 +1546,77 @@
     "name": "Demokratische Aktionspartei (DAP)",
     "description": "Säkulare Mitte-links-Partei mit starkem städtischem und chinesischem Rückhalt; sie fordert ein Malaysia gleicher Rechte, einen säkularen Staat, Bürgerrechte, Sozialdemokratie und Korruptionsbekämpfung und regiert seit 2022 mit.",
     "category": "Partei"
+  },
+  {
+    "id": "chp",
+    "name": "Republikanische Volkspartei (CHP)",
+    "description": "Von Atatürk gegründet, heute säkular und Mitte-links: Rechtsstaat, parlamentarisches System, soziale Rechte und Annäherung an Europa. Sie führte die Opposition gegen Erdoğan, bis ein Gerichtsurteil sie 2026 spaltete.",
+    "category": "Partei"
+  },
+  {
+    "id": "dem",
+    "name": "Partei für Gleichheit und Demokratie der Völker (DEM)",
+    "description": "Wichtigste prokurdische Partei der Türkei, Nachfolgerin der HDP; sie steht links für kurdische Rechte, demokratische lokale Autonomie, Feminismus, Ökologie und Pluralismus und vermittelt im Friedensprozess mit der PKK.",
+    "category": "Partei"
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Demokratische Partei (Türkei)",
+    "description": "Partei von Menderes und Bayar, die 1950 mit ihrem Wahlsieg die Einparteienherrschaft beendete; Wirtschaftsliberalismus, Förderung der Bauern, religiöse Toleranz und NATO-Bindung, dann Härte gegen Gegner und Verbot nach dem Putsch 1960.",
+    "category": "Partei"
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Propuesta Republicana (PRO)",
+    "description": "Von Mauricio Macri gegründete Mitte-rechts-Partei, regiert seit 2007 die Stadt Buenos Aires und stellte 2015 bis 2019 den Präsidenten; sie steht für Markt, effiziente Verwaltung, Sicherheit und Weltoffenheit.",
+    "category": "Partei"
+  },
+  {
+    "id": "fit-u",
+    "name": "Linke Arbeiterfront (FIT-U)",
+    "description": "Argentinisches trotzkistisches Bündnis aus PTS, Partido Obrero und anderen; es fordert eine Arbeiterregierung, Schuldenstreichung, Verstaatlichung unter Arbeiterkontrolle, Frauenrechte und Widerstand gegen den IWF.",
+    "category": "Partei"
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "description": "Linksperonistische Guerilla mit radikalkatholischen und nationalistischen Wurzeln, die den nationalen Sozialismus mit Waffen anstrebte; sie brach 1974 mit Perón und wurde von der Repression der Diktatur zerschlagen.",
+    "category": "Bewaffnete Organisation"
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarność",
+    "description": "1980 in Danzig entstandene unabhängige Gewerkschaft und Massenbewegung gegen das kommunistische Regime; sie vereinte Arbeiter, Intellektuelle und die katholische Kirche für Freiheitsrechte, Selbstverwaltung und Demokratie ohne Gewalt.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "pzpr",
+    "name": "Polnische Vereinigte Arbeiterpartei (PZPR)",
+    "description": "Kommunistische Partei, die Polen als dominierende Kraft mit Planwirtschaft und Bindung an die Sowjetunion regierte; sie erlebte wiederholte Arbeiteraufstände und löste sich nach der Wahlniederlage von 1989 auf.",
+    "category": "Partei"
+  },
+  {
+    "id": "konfederacja",
+    "name": "Konföderation (Konfederacja)",
+    "description": "Polnisches Bündnis aus Wirtschaftslibertären und Nationalisten mit Neuer Hoffnung und Nationaler Bewegung; niedrige Steuern, Souveränität gegenüber der Europäischen Union, strenge Zuwanderungsbegrenzung und traditionelle Werte.",
+    "category": "Partei"
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Aam Aadmi Party (AAP)",
+    "description": "Aus der Antikorruptionsbewegung von 2012 entstanden und von Arvind Kejriwal geführt, setzt sie auf Bildung, Gesundheit und subventionierte Grundversorgung, Korruptionsbekämpfung und lokale Beteiligung, pragmatisch und wenig ideologisch.",
+    "category": "Partei"
+  },
+  {
+    "id": "cpi-m",
+    "name": "Kommunistische Partei Indiens (Marxisten)",
+    "description": "Indiens wichtigste kommunistische Partei, 1964 abgespalten, vertritt Marxismus-Leninismus, Landreform, öffentlichen Sektor, Arbeitsrechte, Säkularismus und Föderalismus, tritt bei Wahlen an und regiert vor allem in Kerala und Westbengalen.",
+    "category": "Partei"
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "description": "Tamilische Partei in der Tradition von Periyars dravidischer Bewegung: soziale Gerechtigkeit durch Quoten, tamilische Sprache, Autonomie der Bundesstaaten, Säkularismus und Sozialprogramme, verbunden mit der Industrialisierung Tamil Nadus.",
+    "category": "Partei"
   }
 ]

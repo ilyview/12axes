@@ -2227,5 +2227,29 @@
     "phrase": "Je veux des familles propriétaires de leur gagne-pain, sans privilèges pour les monopoles, avec un marché libre, des impôts bas et un pouvoir local.",
     "eli5": "Il veut que beaucoup de familles aient leur propre petite boutique, ferme ou atelier, mais sans que le gouvernement prenne aux uns pour donner aux autres. Il suffit de supprimer les règles et les aides qui protègent les entreprises géantes.",
     "category": "Libertarien"
+  },
+  {
+    "id": "tecnolibertarianismo",
+    "name": "Technolibertarianisme",
+    "description": "Courant associé à Peter Thiel, Elon Musk et Palmer Luckey : libre marché, État réduit et dérégulation, avec fondateurs et ingénieurs aux commandes et un pari sur la technologie, l’industrie et la défense pour renouveler la civilisation.",
+    "phrase": "Je veux des fondateurs qui bâtissent l’avenir : libre marché, État réduit, moins de bureaucratie et une technologie qui nous défende.",
+    "category": "Libertarien",
+    "eli5": "Imagine que les inventeurs et les bâtisseurs donnent le rythme au pays : le gouvernement est petit et ne gêne pas avec la paperasse, et les gens créent des machines, des fusées et des ordinateurs incroyables. La technologie rend le pays riche et assez fort pour se protéger."
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Nationalisme hindou",
+    "description": "Courant de l’Hindutva, formulé par Savarkar et Golwalkar, qui définit la nation indienne par la culture hindoue et défend unité nationale, État fort, défense affirmée, valeurs traditionnelles, limites aux conversions et autosuffisance économique.",
+    "phrase": "Je veux une Inde unie par la civilisation hindoue, forte pour se défendre, ferme sur l’ordre et fidèle à ses traditions.",
+    "category": "Droite",
+    "eli5": "Imagine une grande famille qui pense que ce qui unit tout le monde à la maison, ce sont les mêmes fêtes, les mêmes histoires et les vieilles traditions. Pour cette idée, l'Inde est ainsi : un pays uni par la culture hindoue, avec un gouvernement fort qui protège ses frontières et ses coutumes."
+  },
+  {
+    "id": "liberalismo-modernizador",
+    "name": "Libéralisme modernisateur",
+    "description": "Libéralisme visant à moderniser et renforcer la nation : État unitaire et démocratique, marché pragmatique, réindustrialisation, pari sur la technologie, défense forte, fermeté contre la criminalité et politique laïque aux mœurs modérément conservatrices.",
+    "phrase": "Je veux moderniser le pays : le marché pour croître, l’industrie et la technologie pour la force, et un État qui fasse respecter la loi.",
+    "category": "Droite",
+    "eli5": "Imagine un pays qui ne veut plus être en retard : il laisse les entreprises grandir, construit des usines, investit dans la technologie et veille à ce que la loi s'applique à tout le monde. Il veut aussi une police et une défense fortes, pour que la maison reste sûre pendant qu'il se modernise."
   }
 ]

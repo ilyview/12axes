@@ -2580,5 +2580,29 @@
     "description": "Variant of distributism that seeks to spread property and small business through market means: ending privileges, subsidies and barriers that favour monopolies, with low taxes, local power and no state redistribution.",
     "phrase": "I want families who own their livelihood, with no privileges for monopolies, a free market, low taxes and local power.",
     "eli5": "It wants lots of families to own their own little shop, farm or workshop, but without the government taking from some to give to others. Just get rid of the rules and handouts that protect giant companies."
+  },
+  {
+    "id": "tecnolibertarianismo",
+    "name": "Technolibertarianism",
+    "category": "Libertarian",
+    "description": "Current associated with Peter Thiel, Elon Musk and Palmer Luckey: free markets, a lean state and deregulation, with founders and engineers in the lead and a bet on technology, industry and defense to renew civilization.",
+    "phrase": "I want founders building the future: free markets, a lean state, less bureaucracy and technology strong enough to defend us.",
+    "eli5": "Imagine the inventors and builders set the pace of the country: the government is small and doesn't get in the way with paperwork, and people create amazing machines, rockets and computers. Technology is what makes the country rich and strong enough to protect itself."
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Hindu Nationalism",
+    "category": "Right",
+    "description": "Hindutva current, shaped by Savarkar and Golwalkar, that defines the Indian nation through Hindu culture and champions national unity, a strong state, assertive defense, traditional values, limits on conversion and economic self-reliance.",
+    "phrase": "I want an India united by Hindu civilization, strong in defense, firm in order and faithful to its traditions.",
+    "eli5": "Imagine a big family that believes what holds everyone at home together is sharing the same festivals, stories and old traditions. This idea sees India that way: a country united by Hindu culture, with a strong government that protects its borders and its customs."
+  },
+  {
+    "id": "liberalismo-modernizador",
+    "name": "Modernizing Liberalism",
+    "category": "Right",
+    "description": "Liberalism aimed at modernizing and strengthening the nation: a unitary democratic state, pragmatic markets, reindustrialization, a bet on technology, strong defense, tough action on crime and secular politics with moderately conservative mores.",
+    "phrase": "I want to modernize the country: markets to grow, industry and technology for strength, and a state that enforces the law.",
+    "eli5": "Imagine a country that wants to stop falling behind: it lets businesses grow, builds factories, invests in technology and makes sure the law applies to everyone. It also wants strong police and defense, so the house stays safe while it modernizes."
   }
 ]

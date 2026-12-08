@@ -1504,5 +1504,77 @@
     "name": "Parti d’action démocratique (DAP)",
     "description": "Parti laïque de centre gauche, très soutenu en ville et par les Chinois ; il veut une Malaisie égale pour tous, un État laïque, des libertés civiles, la social-démocratie et la lutte anticorruption ; au gouvernement depuis 2022.",
     "category": "Parti"
+  },
+  {
+    "id": "chp",
+    "name": "Parti républicain du peuple (CHP)",
+    "description": "Fondé par Atatürk, aujourd’hui laïque et de centre gauche : État de droit, régime parlementaire, droits sociaux et rapprochement avec l’Europe. Il mena l’opposition à Erdoğan jusqu’à ce qu’une décision de justice le scinde en 2026.",
+    "category": "Parti"
+  },
+  {
+    "id": "dem",
+    "name": "Parti de l’égalité et de la démocratie des peuples (DEM)",
+    "description": "Principal parti prokurde de Turquie, héritier du HDP ; à gauche, il défend les droits des Kurdes, l’autonomie démocratique locale, le féminisme, l’écologie et le pluralisme, et sert d’intermédiaire dans le processus de paix avec le PKK.",
+    "category": "Parti"
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Parti démocrate (Turquie)",
+    "description": "Parti de Menderes et Bayar qui mit fin au parti unique par sa victoire de 1950 ; il allia libéralisme économique, soutien aux paysans, tolérance religieuse et ancrage dans l’OTAN, réprima ses opposants et fut dissous après le coup de 1960.",
+    "category": "Parti"
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Proposition républicaine (PRO)",
+    "description": "Parti de centre droit fondé par Mauricio Macri, il dirige la ville de Buenos Aires depuis 2007 et a exercé la présidence de 2015 à 2019 ; il défend marché, gestion efficace, sécurité et ouverture au monde.",
+    "category": "Parti"
+  },
+  {
+    "id": "fit-u",
+    "name": "Front de gauche (FIT-U)",
+    "description": "Alliance trotskiste argentine réunissant le PTS, le Parti ouvrier et d’autres ; elle réclame un gouvernement des travailleurs, la répudiation de la dette, des nationalisations sous contrôle ouvrier, les droits des femmes et le rejet du FMI.",
+    "category": "Parti"
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "description": "Guérilla de la gauche péroniste, issue du catholicisme radical et du nationalisme, qui visait le socialisme national par la lutte armée ; elle rompit avec Perón en 1974 et fut décimée par la répression de la dictature.",
+    "category": "Organisation armée"
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarność",
+    "description": "Syndicat indépendant né à Gdańsk en 1980 et mouvement de masse contre le régime communiste ; il unit ouvriers, intellectuels et Église catholique pour les libertés, l’autogestion et la démocratie par des moyens non violents.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "pzpr",
+    "name": "Parti ouvrier unifié polonais (POUP)",
+    "description": "Parti communiste qui gouverna la Pologne en parti dominant, avec une économie planifiée et un alignement sur l’Union soviétique ; il affronta des révoltes ouvrières et se dissout après sa défaite électorale de 1989.",
+    "category": "Parti"
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confédération (Konfederacja)",
+    "description": "Alliance polonaise de libertariens économiques et de nationalistes réunissant Nouvel Espoir et le Mouvement national ; impôts bas, souveraineté face à l’Union européenne, forte restriction de l’immigration et valeurs traditionnelles.",
+    "category": "Parti"
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Parti Aam Aadmi (AAP)",
+    "description": "Né du mouvement anticorruption de 2012 et dirigé par Arvind Kejriwal, il privilégie éducation, santé et services de base subventionnés, lutte contre la corruption et participation locale, avec un profil pragmatique et peu idéologique.",
+    "category": "Parti"
+  },
+  {
+    "id": "cpi-m",
+    "name": "Parti communiste d’Inde (marxiste)",
+    "description": "Principal parti communiste indien, issu d’une scission de 1964 : marxisme-léninisme, réforme agraire, secteur public, droits du travail, laïcité et fédéralisme ; il se présente aux élections et gouverne surtout au Kerala et au Bengale-Occidental.",
+    "category": "Parti"
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "description": "Parti tamoul héritier du mouvement dravidien de Periyar, il défend la justice sociale par les quotas, la langue tamoule, l’autonomie des États, la laïcité et des programmes sociaux, avec l’industrialisation du Tamil Nadu.",
+    "category": "Parti"
   }
 ]

@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 838,
+    "totalProfiles": 877,
     "pending": [],
     "done": [
       "lenin",
@@ -818,14 +818,53 @@
       "mahathir-mohamad",
       "tunku-abdul-rahman",
       "anwar-ibrahim",
-      "najib-razak"
+      "najib-razak",
+      "adnan-menderes",
+      "ekrem-imamoglu",
+      "mehmed-ii",
+      "solimao-o-magnifico",
+      "abdulhamid-ii",
+      "turgut-ozal",
+      "alparslan-turkes",
+      "ziya-gokalp",
+      "said-nursi",
+      "arthur-do-val",
+      "domingo-faustino-sarmiento",
+      "san-martin",
+      "arturo-frondizi",
+      "agustin-laje",
+      "axel-kicillof",
+      "juan-manuel-de-rosas",
+      "hipolito-yrigoyen",
+      "ernesto-laclau",
+      "alberto-benegas-lynch",
+      "wojciech-jaruzelski",
+      "tadeusz-kosciuszko",
+      "joao-paulo-ii",
+      "lech-walesa",
+      "jaroslaw-kaczynski",
+      "karol-nawrocki",
+      "slawomir-mentzen",
+      "adrian-zandberg",
+      "leszek-balcerowicz",
+      "jacque-fresco",
+      "stephen-hawking",
+      "subhas-chandra-bose",
+      "bhagat-singh",
+      "periyar",
+      "rabindranath-tagore",
+      "ms-golwalkar",
+      "manmohan-singh",
+      "rahul-gandhi",
+      "arvind-kejriwal",
+      "yogi-adityanath"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 322,
+    "totalProfiles": 325,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1142,7 +1181,10 @@
       "capitalismo-de-estado",
       "modernismo-reacionario",
       "extropianismo",
-      "distributismo-de-livre-mercado"
+      "distributismo-de-livre-mercado",
+      "tecnolibertarianismo",
+      "nacionalismo-hindu",
+      "liberalismo-modernizador"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
@@ -1515,7 +1557,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 258,
+    "totalProfiles": 270,
     "pending": [],
     "done": [
       "nsdap",
@@ -1769,7 +1811,19 @@
       "pas-malasia",
       "pkr",
       "dap",
-      "umno"
+      "umno",
+      "chp",
+      "partido-democrata-turquia",
+      "dem",
+      "pro-argentina",
+      "montoneros",
+      "fit-u",
+      "solidariedade",
+      "pzpr",
+      "konfederacja",
+      "aam-aadmi-party",
+      "cpi-m",
+      "dmk"
     ]
   }
 }

@@ -11731,5 +11731,552 @@
     "religions": [
       "sunni"
     ]
+  },
+  {
+    "id": "ekrem-imamoglu",
+    "name": "Ekrem İmamoğlu",
+    "role": "Prefeito afastado de Istambul",
+    "category": "politico",
+    "lifespan": "1970–",
+    "description": "Empresário eleito prefeito de Istambul em 2019 e 2024 pelo CHP, tornou-se o principal rival de Erdoğan; defende Estado de direito, secularismo conciliador e políticas sociais urbanas, e está preso desde 2025 em processos que chama de políticos.",
+    "imagePath": "/personalities/portraits/ekrem-imamoglu.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ekrem_%C4%B0mamo%C4%9Flu_7_March_2024_%28cropped%29.png",
+    "imageNote": "Retrato de Ekrem İmamoğlu via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "mehmed-ii",
+    "name": "Mehmed II, o Conquistador",
+    "role": "Conquistador de Constantinopla",
+    "category": "politico",
+    "lifespan": "1432–1481",
+    "description": "Sétimo sultão otomano, tomou Constantinopla em 1453 e fez dela capital imperial; centralizou o poder, codificou leis, expandiu o império pelos Bálcãs e pela Anatólia, protegeu comunidades religiosas subordinadas e patrocinou sábios e artistas.",
+    "imagePath": "/personalities/portraits/mehmed-ii.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg",
+    "imageNote": "Retrato de Mehmed II, o Conquistador via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "solimao-o-magnifico",
+    "name": "Solimão, o Magnífico",
+    "role": "Sultão do auge otomano",
+    "category": "politico",
+    "lifespan": "1494–1566",
+    "description": "Décimo sultão otomano, reinou de 1520 a 1566 no auge do império; conquistou Belgrado, Rodes e a Hungria, reformou o direito secular em harmonia com a sharia, assumiu a liderança do islã sunita e patrocinou grandes obras.",
+    "imagePath": "/personalities/portraits/solimao-o-magnifico.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+    "imageNote": "Retrato de Solimão, o Magnífico via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "abdulhamid-ii",
+    "name": "Abdülhamid II",
+    "role": "Sultão pan-islamista otomano",
+    "category": "politico",
+    "lifespan": "1842–1918",
+    "description": "Sultão de 1876 a 1909, suspendeu a primeira constituição e governou com censura e polícia secreta; modernizou escolas, ferrovias e telégrafos, usou o califado para o pan-islamismo e foi deposto pelos Jovens Turcos.",
+    "imagePath": "/personalities/portraits/abdulhamid-ii.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Gazi_Abd%C3%BCl_Hamid_II_-_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.png",
+    "imageNote": "Retrato de Abdülhamid II via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "adnan-menderes",
+    "name": "Adnan Menderes",
+    "role": "Premiê turco nos anos 1950",
+    "category": "politico",
+    "lifespan": "1899–1961",
+    "description": "Primeiro premiê eleito em disputa livre, pelo Partido Democrata, mecanizou o campo, abriu a economia, levou a Turquia à OTAN e relaxou o laicismo; endureceu contra a oposição e foi executado após o golpe de 1960.",
+    "imagePath": "/personalities/portraits/adnan-menderes.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi.jpg",
+    "imageNote": "Retrato de Adnan Menderes via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "turgut-ozal",
+    "name": "Turgut Özal",
+    "role": "Premiê e presidente turco",
+    "category": "politico",
+    "lifespan": "1927–1993",
+    "description": "Engenheiro e economista, premiê de 1983 a 1989 e presidente até 1993, liberalizou comércio e finanças, privatizou, combinou conservadorismo religioso com modernização, buscou a Europa, apoiou os EUA no Golfo e abriu o debate curdo.",
+    "imagePath": "/personalities/portraits/turgut-ozal.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+    "imageNote": "Retrato de Turgut Özal via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "alparslan-turkes",
+    "name": "Alparslan Türkeş",
+    "role": "Fundador do MHP",
+    "category": "politico",
+    "lifespan": "1917–1997",
+    "description": "Coronel que anunciou o golpe de 1960 e fundou o Partido do Movimento Nacionalista; pregou as Nove Luzes, um nacionalismo turco anticomunista e pan-turquista com economia de terceira via e síntese turco-islâmica, ligado aos Lobos Cinzentos.",
+    "imagePath": "/personalities/portraits/alparslan-turkes.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Alparslan_T%C3%9CRKE%C5%9E.jpg",
+    "imageNote": "Retrato de Alparslan Türkeş via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "ziya-gokalp",
+    "name": "Ziya Gökalp",
+    "role": "Teórico do nacionalismo turco",
+    "category": "teorico",
+    "lifespan": "1876–1924",
+    "description": "Sociólogo que formulou o programa de turquificar, islamizar e modernizar; distinguiu cultura nacional de civilização europeia, defendeu solidarismo corporativo, economia nacional, igualdade para as mulheres e separação entre direito e autoridade religiosa.",
+    "imagePath": "/personalities/portraits/ziya-gokalp.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ziya_G%C3%B6kalp-1.jpg",
+    "imageNote": "Retrato de Ziya Gökalp via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "said-nursi",
+    "name": "Said Nursi",
+    "role": "Teólogo da Risale-i Nur",
+    "category": "religioso",
+    "lifespan": "1877–1960",
+    "description": "Teólogo curdo autor da Risale-i Nur, comentário que concilia fé e ciência moderna; rejeitou a violência e a política partidária, resistiu ao laicismo kemalista, passou décadas entre exílio e prisão e inspirou o movimento Nur.",
+    "imagePath": "/personalities/portraits/said-nursi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Said_Nursi_passport_photo_1918.jpg",
+    "imageNote": "Retrato de Said Nursi via Wikimedia Commons.",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "arthur-do-val",
+    "name": "Arthur do Val",
+    "role": "Ativista do MBL e Missão",
+    "category": "ativista",
+    "lifespan": "1986–",
+    "description": "Conhecido como Mamãe Falei, é youtuber e liderança do MBL e do partido Missão. Deputado estadual de 2019 até a cassação em 2022, defende livre mercado, corte de privilégios, linha dura contra o crime e apoio à Ucrânia.",
+    "imagePath": "/personalities/portraits/arthur-do-val.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Arthur_do_Val_%28cropped%29.jpg",
+    "imageNote": "Retrato de Arthur do Val via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "agustin-laje",
+    "name": "Agustín Laje",
+    "role": "Escritor da batalha cultural",
+    "category": "intelectual",
+    "lifespan": "1989–",
+    "description": "Cientista político e escritor, referência da nova direita hispânica e próximo de Milei; defende a batalha cultural contra o progressismo, o feminismo e a ideologia de gênero, aliando livre mercado a valores conservadores.",
+    "imagePath": "/personalities/portraits/agustin-laje.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Laje_in_2025.jpg",
+    "imageNote": "Retrato de Agustín Laje via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "axel-kicillof",
+    "name": "Axel Kicillof",
+    "role": "Governador de Buenos Aires",
+    "category": "economista",
+    "lifespan": "1971–",
+    "description": "Economista keynesiano, foi ministro da Economia de Cristina Kirchner e conduziu a reestatização da YPF; governa a província de Buenos Aires desde 2019 e é um dos principais opositores de Milei.",
+    "imagePath": "/personalities/portraits/axel-kicillof.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg",
+    "imageNote": "Retrato de Axel Kicillof via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "domingo-faustino-sarmiento",
+    "name": "Domingo Sarmiento",
+    "role": "Presidente educador argentino",
+    "category": "politico",
+    "lifespan": "1811–1888",
+    "description": "Escritor e presidente de 1868 a 1874, opôs civilização e barbárie em Facundo; expandiu a escola pública, promoveu imigração europeia, ferrovias e ciência, combatendo os caudilhos e desprezando gaúchos e indígenas.",
+    "imagePath": "/personalities/portraits/domingo-faustino-sarmiento.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sarmiento.jpg",
+    "imageNote": "Retrato de Domingo Sarmiento via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "juan-manuel-de-rosas",
+    "name": "Juan Manuel de Rosas",
+    "role": "Caudilho federal argentino",
+    "category": "politico",
+    "lifespan": "1793–1877",
+    "description": "Estancieiro e governador de Buenos Aires, dominou a Confederação Argentina até 1852 com poderes extraordinários; defendeu o federalismo, a ordem católica, a soberania contra bloqueios estrangeiros e perseguiu os unitários.",
+    "imagePath": "/personalities/portraits/juan-manuel-de-rosas.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Juan_Manuel_de_Rosas_by_Norris.jpg",
+    "imageNote": "Retrato de Juan Manuel de Rosas via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "san-martin",
+    "name": "José de San Martín",
+    "role": "Libertador sul-americano",
+    "category": "politico",
+    "lifespan": "1778–1850",
+    "description": "General que organizou o Exército dos Andes e libertou Argentina, Chile e Peru do domínio espanhol; defendia uma monarquia constitucional, aboliu a servidão no Peru, evitou guerras civis e retirou-se para a Europa.",
+    "imagePath": "/personalities/portraits/san-martin.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_San_Mart%C3%ADn_%28retrato%2C_c.1828%29.jpg",
+    "imageNote": "Retrato de José de San Martín via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "hipolito-yrigoyen",
+    "name": "Hipólito Yrigoyen",
+    "role": "Líder radical argentino",
+    "category": "politico",
+    "lifespan": "1852–1933",
+    "description": "Líder da União Cívica Radical e primeiro presidente eleito pelo voto secreto, governou de 1916 a 1922 e de 1928 a 1930; ampliou a participação popular, criou a YPF, manteve neutralidade na guerra e foi derrubado.",
+    "imagePath": "/personalities/portraits/hipolito-yrigoyen.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hipolito_Yrigoyen_-_NAC.jpg",
+    "imageNote": "Retrato de Hipólito Yrigoyen via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "arturo-frondizi",
+    "name": "Arturo Frondizi",
+    "role": "Presidente desenvolvimentista",
+    "category": "politico",
+    "lifespan": "1908–1995",
+    "description": "Presidente de 1958 a 1962, apostou no desenvolvimentismo: atraiu capital estrangeiro para petróleo, siderurgia e automóveis, autorizou universidades privadas, buscou pacto com peronistas e foi deposto pelos militares.",
+    "imagePath": "/personalities/portraits/arturo-frondizi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Arturo_Frondizi.jpg",
+    "imageNote": "Retrato de Arturo Frondizi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "ernesto-laclau",
+    "name": "Ernesto Laclau",
+    "role": "Teórico do populismo",
+    "category": "filosofo",
+    "lifespan": "1935–2014",
+    "description": "Filósofo pós-marxista, escreveu com Chantal Mouffe sobre hegemonia e democracia radical; em A razão populista tratou o populismo como lógica legítima de construção do povo e apoiou os governos kirchneristas.",
+    "imagePath": "/personalities/portraits/ernesto-laclau.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Presentaci%C3%B3n_del_Documental_CATASTROIKA_y_Presentaci%C3%B3n_de_la_Revista_Debates_y_Combates_%287215329954%29_%28cropped%29.jpg",
+    "imageNote": "Retrato de Ernesto Laclau via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "alberto-benegas-lynch",
+    "name": "Alberto Benegas Lynch (filho)",
+    "role": "Economista liberal argentino",
+    "category": "economista",
+    "lifespan": "1940–",
+    "description": "Economista e professor, difusor da Escola Austríaca na América Latina e fundador da ESEADE; sua definição de liberalismo como respeito irrestrito ao projeto de vida alheio foi adotada por Milei.",
+    "imagePath": "/personalities/portraits/alberto-benegas-lynch.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Alberto_Benegas_Lynch_%28h%29_Original_%28cropped%29.jpg",
+    "imageNote": "Retrato de Alberto Benegas Lynch (filho) via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "joao-paulo-ii",
+    "name": "João Paulo II",
+    "role": "Papa de 1978 a 2005",
+    "category": "religioso",
+    "lifespan": "1920–2005",
+    "description": "Karol Wojtyła, primeiro papa polonês, inspirou a resistência ao comunismo; defendeu direitos humanos, dignidade do trabalho, diálogo entre religiões e a paz, criticou o capitalismo sem limites e manteve doutrina firme contra aborto e contracepção.",
+    "imagePath": "/personalities/portraits/joao-paulo-ii.jpg",
+    "imageSourceName": "Diocese de Novo Hamburgo",
+    "imageSourceUrl": "https://diocesenh.org.br/wp-content/uploads/2024/04/a4faf918b5438bfb9ee07936e44ccc40.jpg",
+    "imageNote": "Retrato de João Paulo II publicado pela Diocese de Novo Hamburgo.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "lech-walesa",
+    "name": "Lech Wałęsa",
+    "role": "Líder do Solidariedade",
+    "category": "politico",
+    "lifespan": "1943–",
+    "description": "Eletricista de Gdansk que liderou o sindicato Solidariedade contra o regime comunista, recebeu o Nobel da Paz e presidiu a Polônia de 1990 a 1995; católico, defendeu democracia, economia de mercado e integração ocidental.",
+    "imagePath": "/personalities/portraits/lech-walesa.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_%28cropped%29.jpg",
+    "imageNote": "Retrato de Lech Wałęsa via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "jaroslaw-kaczynski",
+    "name": "Jarosław Kaczyński",
+    "role": "Presidente do PiS",
+    "category": "politico",
+    "lifespan": "1949–",
+    "description": "Fundador e líder do partido Lei e Justiça, foi premiê em 2006–2007 e o homem forte do governo de 2015 a 2023; combina nacional-conservadorismo católico, amplos programas sociais, controle do Judiciário e desconfiança da União Europeia e da Alemanha.",
+    "imagePath": "/personalities/portraits/jaroslaw-kaczynski.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jaros%C5%82aw_Kaczy%C5%84ski%2C_wicepremier_%28cropped%29.png",
+    "imageNote": "Retrato de Jarosław Kaczyński via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "karol-nawrocki",
+    "name": "Karol Nawrocki",
+    "role": "Presidente da Polônia",
+    "category": "politico",
+    "lifespan": "1983–",
+    "description": "Historiador e ex-presidente do Instituto da Memória Nacional, eleito em 2025 com apoio do PiS; defende soberania, valores católicos, segurança de fronteiras, forte defesa contra a Rússia e resistência a Bruxelas e ao governo Tusk.",
+    "imagePath": "/personalities/portraits/karol-nawrocki.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Karol_Nawrocki_i_Roberta_Metsola_%282026%29_%28cropped3%29.jpg",
+    "imageNote": "Retrato de Karol Nawrocki via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "slawomir-mentzen",
+    "name": "Sławomir Mentzen",
+    "role": "Líder da Nova Esperança",
+    "category": "politico",
+    "lifespan": "1986–",
+    "description": "Consultor tributário e líder do partido Nova Esperança, uma das faces da Confederação; propõe impostos baixos e simples, desregulação, soberania frente à UE, restrição à imigração e conservadorismo católico, com grande alcance nas redes sociais.",
+    "imagePath": "/personalities/portraits/slawomir-mentzen.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:S%C5%82awomir_Mentzen_2_%28cropped%29.jpg",
+    "imageNote": "Retrato de Sławomir Mentzen via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "adrian-zandberg",
+    "name": "Adrian Zandberg",
+    "role": "Líder da esquerda Razem",
+    "category": "politico",
+    "lifespan": "1979–",
+    "description": "Historiador e programador, cofundador do partido Razem e deputado; defende social-democracia robusta, moradia e saúde públicas, sindicatos, investimento em ciência e energia nuclear, Estado laico, aborto legal e apoio à Ucrânia.",
+    "imagePath": "/personalities/portraits/adrian-zandberg.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Adrian_Zandberg_Sejm_2020.jpg",
+    "imageNote": "Retrato de Adrian Zandberg via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "wojciech-jaruzelski",
+    "name": "Wojciech Jaruzelski",
+    "role": "General da lei marcial",
+    "category": "politico",
+    "lifespan": "1923–2014",
+    "description": "General que chefiou o regime comunista nos anos 1980, impôs a lei marcial em 1981 contra o Solidariedade e depois negociou a transição na Mesa Redonda, tornando-se o primeiro presidente do período.",
+    "imagePath": "/personalities/portraits/wojciech-jaruzelski.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Gen._Wojciech_Jaruzelski_13_grudnia_1981.JPG",
+    "imageNote": "Retrato de Wojciech Jaruzelski via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "tadeusz-kosciuszko",
+    "name": "Tadeusz Kościuszko",
+    "role": "Herói da independência",
+    "category": "politico",
+    "lifespan": "1746–1817",
+    "description": "Engenheiro militar que lutou pela independência dos Estados Unidos e liderou em 1794 a insurreição polonesa contra Rússia e Prússia; defendeu liberdade nacional, alívio da servidão camponesa e igualdade, inclusive para escravizados.",
+    "imagePath": "/personalities/portraits/tadeusz-kosciuszko.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_G_Schweikart_-_Tadeusz_Ko%C5%9Bciuszko_%28%C3%96aL%29.jpg",
+    "imageNote": "Retrato de Tadeusz Kościuszko via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "leszek-balcerowicz",
+    "name": "Leszek Balcerowicz",
+    "role": "Autor da terapia de choque",
+    "category": "economista",
+    "lifespan": "1947–",
+    "description": "Economista e ministro das Finanças que conduziu a transição polonesa para o mercado em 1990; depois presidiu o banco central, defendendo disciplina fiscal, privatização, livre comércio, independência das instituições e Estado limitado.",
+    "imagePath": "/personalities/portraits/leszek-balcerowicz.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:21._Internationales_Management-Gespr%C3%A4ch-Leszek_Balcerowicz-HSGN_028-00876.jpg",
+    "imageNote": "Retrato de Leszek Balcerowicz via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "jacque-fresco",
+    "name": "Jacque Fresco",
+    "role": "Criador do Projeto Vênus",
+    "category": "intelectual",
+    "lifespan": "1916–2017",
+    "description": "Projetista industrial autodidata e futurista, criou o Projeto Vênus; propunha uma economia baseada em recursos, sem dinheiro, com abundância gerada por automação e método científico, cidades planejadas, fim das fronteiras e das guerras.",
+    "imagePath": "/personalities/portraits/jacque-fresco.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jacque_Fresco_and_lemon_tree_%28cropped%29.jpg",
+    "imageNote": "Retrato de Jacque Fresco via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "stephen-hawking",
+    "name": "Stephen Hawking",
+    "role": "Físico e divulgador britânico",
+    "category": "intelectual",
+    "lifespan": "1942–2018",
+    "description": "Físico teórico e divulgador da ciência, estudou buracos negros e a origem do universo; ateu, defendeu a saúde pública britânica, o desarmamento nuclear, a ação climática, a União Europeia e cautela com a inteligência artificial.",
+    "imagePath": "/personalities/portraits/stephen-hawking.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg",
+    "imageNote": "Retrato de Stephen Hawking via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "role": "Líder da independência armada",
+    "category": "politico",
+    "lifespan": "1897–1945",
+    "description": "Ex-presidente do Congresso que rompeu com Gandhi, buscou apoio do Eixo e comandou o Exército Nacional Indiano contra os britânicos, defendendo um Estado forte, planejamento econômico e industrialização.",
+    "imagePath": "/personalities/portraits/subhas-chandra-bose.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg",
+    "imageNote": "Retrato de Subhas Chandra Bose via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "role": "Revolucionário socialista",
+    "category": "ativista",
+    "lifespan": "1907–1931",
+    "description": "Revolucionário executado pelos britânicos aos 23 anos, defensor da luta armada anti-imperialista, do socialismo marxista, do ateísmo e do fim das divisões de casta e religião.",
+    "imagePath": "/personalities/portraits/bhagat-singh.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lahore_conspiracy_case_poster_9th_Oct_193o_jindal_sunam_12x9_copy_%28cropped%29.jpg",
+    "imageNote": "Retrato de Bhagat Singh via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "periyar",
+    "name": "Periyar E. V. Ramasamy",
+    "role": "Reformador racionalista tâmil",
+    "category": "ativista",
+    "lifespan": "1879–1973",
+    "description": "Líder do Movimento do Autorrespeito e fundador do Dravidar Kazhagam, combateu o sistema de castas, o bramanismo e a religião, defendendo racionalismo, direitos das mulheres e a identidade dravídica.",
+    "imagePath": "/personalities/portraits/periyar.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:C._N._Annadurai_and_E._V._Ramasami_%28cropped%29.JPG",
+    "imageNote": "Retrato de Periyar E. V. Ramasamy via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "role": "Poeta e pensador bengali",
+    "category": "intelectual",
+    "lifespan": "1861–1941",
+    "description": "Primeiro asiático a receber o Nobel de Literatura, defendeu humanismo universalista, reforma social, educação livre e espiritualidade aberta, criticando o nacionalismo, o militarismo e o culto à máquina.",
+    "imagePath": "/personalities/portraits/rabindranath-tagore.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg",
+    "imageNote": "Retrato de Rabindranath Tagore via Wikimedia Commons.",
+    "religions": [
+      "hinduism"
+    ]
+  },
+  {
+    "id": "ms-golwalkar",
+    "name": "M. S. Golwalkar",
+    "role": "Segundo chefe do RSS",
+    "category": "teorico",
+    "lifespan": "1906–1973",
+    "description": "Chefe do RSS por mais de três décadas, formulou o nacionalismo cultural hindu: nação unida pela cultura hindu, Estado unitário, disciplina, rejeição do secularismo ocidental e do comunismo.",
+    "imagePath": "/personalities/portraits/ms-golwalkar.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:M_S_Golwalkar.jpg",
+    "imageNote": "Retrato de M. S. Golwalkar via Wikimedia Commons.",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
+  },
+  {
+    "id": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "role": "Primeiro-ministro e economista",
+    "category": "politico",
+    "lifespan": "1932–2024",
+    "description": "Economista que, como ministro das Finanças, conduziu a abertura de 1991 e, como primeiro-ministro (2004–2014), combinou crescimento de mercado, programas sociais, secularismo e o acordo nuclear com os EUA.",
+    "imagePath": "/personalities/portraits/manmohan-singh.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_the_Prime_Minister_Dr._Manmohan_Singh_%283x4_cropped%29.jpg",
+    "imageNote": "Retrato de Manmohan Singh via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "role": "Líder da oposição indiana",
+    "category": "politico",
+    "lifespan": "1970–",
+    "description": "Principal rosto do Congresso Nacional Indiano, defende a Constituição, o secularismo, o federalismo, transferências de renda, censo de castas e ampliação de cotas, e critica o governo Modi e o grande capital próximo dele.",
+    "imagePath": "/personalities/portraits/rahul-gandhi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+    "imageNote": "Retrato de Rahul Gandhi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "role": "Fundador do Partido Aam Aadmi",
+    "category": "politico",
+    "lifespan": "1968–",
+    "description": "Ex-auditor fiscal do movimento anticorrupção, governou Délhi com foco em escolas, clínicas de bairro, água e energia subsidiadas, descentralização participativa e um nacionalismo moderado, de pouca carga ideológica.",
+    "imagePath": "/personalities/portraits/arvind-kejriwal.jpg",
+    "imageSourceName": "Aam Aadmi Party (arquivo)",
+    "imageSourceUrl": "https://archive.aamaadmiparty.org/wp-content/uploads/2017/07/Arvind-Kejriwal-2.jpg",
+    "imageNote": "Retrato de Arvind Kejriwal do arquivo do Aam Aadmi Party; licença não informada.",
+    "religions": []
+  },
+  {
+    "id": "yogi-adityanath",
+    "name": "Yogi Adityanath",
+    "role": "Monge e governador hindu",
+    "category": "politico",
+    "lifespan": "1972–",
+    "description": "Monge à frente do templo de Gorakhnath e ministro-chefe de Uttar Pradesh desde 2017, associa Hindutva, polícia dura, leis contra conversão e abate de vacas a obras de infraestrutura e atração de investimentos.",
+    "imagePath": "/personalities/portraits/yogi-adityanath.jpg",
+    "imageSourceName": "Google Imagens (miniatura)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs88AVia9usaJ637KrO_p5sQ2IumMiYABiSdikfw1eKGlTMRf-cujTjZU&s=10",
+    "imageNote": "Retrato de Yogi Adityanath indicado pelo autor; licença não informada.",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
   }
 ]

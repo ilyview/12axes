@@ -5476,5 +5476,56 @@
       "moral": 19.9,
       "tecnologia": 30.1
     }
+  },
+  {
+    "ideologyId": "tecnolibertarianismo",
+    "vector": {
+      "estrutura": 73.8,
+      "representacao": 67.9,
+      "poder": 26.1,
+      "imigracao": 56.0,
+      "diplomacia": 68.7,
+      "intervencao": 30.5,
+      "economia": 20.8,
+      "controle": 18.9,
+      "comercio": 32.4,
+      "religiao": 62.4,
+      "moral": 52.3,
+      "tecnologia": 90.0
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-hindu",
+    "vector": {
+      "estrutura": 19.2,
+      "representacao": 55.0,
+      "poder": 79.1,
+      "imigracao": 78.6,
+      "diplomacia": 82.1,
+      "intervencao": 27.6,
+      "economia": 42.7,
+      "controle": 65.0,
+      "comercio": 69.8,
+      "religiao": 21.7,
+      "moral": 22.8,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "ideologyId": "liberalismo-modernizador",
+    "vector": {
+      "estrutura": 15.6,
+      "representacao": 73.7,
+      "poder": 56.4,
+      "imigracao": 53.7,
+      "diplomacia": 59.7,
+      "intervencao": 25.6,
+      "economia": 39.7,
+      "controle": 43.2,
+      "comercio": 51.8,
+      "religiao": 70.5,
+      "moral": 39.1,
+      "tecnologia": 73.8
+    }
   }
 ]
