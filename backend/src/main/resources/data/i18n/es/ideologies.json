@@ -2182,5 +2182,26 @@
     "description": "Variante del distributismo que busca difundir la propiedad y la pequeña empresa por vías de mercado: acabar con privilegios, subsidios y barreras que favorecen monopolios, con impuestos bajos, poder local y sin redistribución estatal.",
     "phrase": "Quiero familias dueñas de su sustento, sin privilegios para los monopolios, con libre mercado, impuestos bajos y poder local.",
     "category": "Libertario"
+  },
+  {
+    "id": "tecnolibertarianismo",
+    "name": "Tecnolibertarismo",
+    "description": "Corriente asociada a Peter Thiel, Elon Musk y Palmer Luckey: libre mercado, Estado reducido y desregulación, con fundadores e ingenieros al mando y una apuesta por la tecnología, la industria y la defensa para renovar la civilización.",
+    "phrase": "Quiero fundadores construyendo el futuro: mercado libre, Estado reducido, menos burocracia y tecnología capaz de defendernos.",
+    "category": "Libertario"
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Nacionalismo hindú",
+    "description": "Corriente del Hindutva, formulada por Savarkar y Golwalkar, que define la nación india por la cultura hindú y defiende unidad nacional, Estado fuerte, defensa firme, valores tradicionales, límites a las conversiones y autosuficiencia económica.",
+    "phrase": "Quiero una India unida por la civilización hindú, fuerte en defensa, firme en el orden y fiel a sus tradiciones.",
+    "category": "Derecha"
+  },
+  {
+    "id": "liberalismo-modernizador",
+    "name": "Liberalismo modernizador",
+    "description": "Liberalismo orientado a modernizar y fortalecer la nación: Estado unitario y democrático, mercado pragmático, reindustrialización, apuesta por la tecnología, defensa fuerte, rigor contra el crimen y política secular con costumbres moderadamente conservadoras.",
+    "phrase": "Quiero modernizar el país: mercado para crecer, industria y tecnología para tener fuerza, y un Estado que haga cumplir la ley.",
+    "category": "Derecha"
   }
 ]

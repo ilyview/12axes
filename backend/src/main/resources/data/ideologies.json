@@ -4037,5 +4037,38 @@
       "protestant",
       "orthodox"
     ]
+  },
+  {
+    "id": "tecnolibertarianismo",
+    "name": "Tecnolibertarianismo",
+    "category": "Libertário",
+    "description": "Corrente ligada a Peter Thiel, Elon Musk e Palmer Luckey: livre mercado, Estado enxuto e desregulação, com liderança de fundadores e engenheiros e aposta na tecnologia, na indústria e na defesa para renovar a civilização.",
+    "phrase": "Quero fundadores construindo o futuro: mercado livre, Estado enxuto, menos burocracia e tecnologia forte o bastante para nos defender.",
+    "countryId": "eua-california",
+    "personalityId": "palmer-luckey",
+    "religions": []
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Nacionalismo Hindu",
+    "category": "Direita",
+    "description": "Corrente do Hindutva, formulada por Savarkar e Golwalkar, que define a nação indiana pela cultura hindu e defende unidade nacional, Estado forte, defesa assertiva, valores tradicionais, restrição a conversões e autossuficiência econômica.",
+    "phrase": "Quero uma Índia unida pela civilização hindu, forte na defesa, firme na ordem e fiel às suas tradições.",
+    "countryId": "india",
+    "personalityId": "yogi-adityanath",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
+  },
+  {
+    "id": "liberalismo-modernizador",
+    "name": "Liberalismo Modernizador",
+    "category": "Direita",
+    "description": "Liberalismo voltado a modernizar e fortalecer a nação: Estado unitário e democrático, mercado pragmático, reindustrialização, aposta na tecnologia, defesa forte, rigor contra o crime e política secular com costumes moderadamente conservadores.",
+    "phrase": "Quero modernizar o país: mercado para crescer, indústria e tecnologia para ter força, e um Estado que faça a lei valer.",
+    "countryId": "coreia-do-sul",
+    "personalityId": "renan-santos",
+    "religions": []
   }
 ]

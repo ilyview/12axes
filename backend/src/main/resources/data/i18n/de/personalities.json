@@ -5182,5 +5182,278 @@
     "role": "6. Premier, 1MDB-Skandal",
     "lifespan": "1953–",
     "description": "Premierminister der UMNO von 2009 bis 2018, startete Wirtschaftsreformen, eine Verbrauchssteuer und Bargeldhilfen; er stürzte über den Skandal um den Staatsfonds 1MDB und kam 2022 wegen Korruption in Haft."
+  },
+  {
+    "id": "ekrem-imamoglu",
+    "name": "Ekrem İmamoğlu",
+    "role": "Suspendierter OB Istanbuls",
+    "lifespan": "1970–",
+    "description": "Unternehmer, 2019 und 2024 für die CHP zum Oberbürgermeister Istanbuls gewählt und Erdoğans wichtigster Rivale; er steht für Rechtsstaat, versöhnlichen Laizismus und städtische Sozialpolitik und sitzt seit 2025 aus aus seiner Sicht politischen Gründen in Haft."
+  },
+  {
+    "id": "mehmed-ii",
+    "name": "Mehmed II. der Eroberer",
+    "role": "Eroberer Konstantinopels",
+    "lifespan": "1432–1481",
+    "description": "Siebter osmanischer Sultan; er nahm 1453 Konstantinopel und machte es zur Hauptstadt, zentralisierte die Macht, kodifizierte Recht, dehnte das Reich auf dem Balkan und in Anatolien aus, schützte untergeordnete Religionsgemeinschaften und förderte Gelehrte und Künstler."
+  },
+  {
+    "id": "solimao-o-magnifico",
+    "name": "Süleyman der Prächtige",
+    "role": "Sultan der osmanischen Blüte",
+    "lifespan": "1494–1566",
+    "description": "Zehnter osmanischer Sultan, herrschte 1520 bis 1566 auf dem Höhepunkt des Reiches; er eroberte Belgrad, Rhodos und Ungarn, brachte weltliches Recht mit der Scharia in Einklang, beanspruchte die Führung des sunnitischen Islams und förderte große Bauten."
+  },
+  {
+    "id": "abdulhamid-ii",
+    "name": "Abdülhamid II.",
+    "role": "Panislamischer Sultan",
+    "lifespan": "1842–1918",
+    "description": "Sultan von 1876 bis 1909; er setzte die erste Verfassung aus und regierte mit Zensur und Geheimpolizei, modernisierte Schulen, Bahnen und Telegrafen, nutzte das Kalifat für den Panislamismus und wurde von den Jungtürken abgesetzt."
+  },
+  {
+    "id": "adnan-menderes",
+    "name": "Adnan Menderes",
+    "role": "Premier der 1950er-Jahre",
+    "lifespan": "1899–1961",
+    "description": "Erster aus freien Wahlen hervorgegangener Premier, mit der Demokratischen Partei; er mechanisierte die Landwirtschaft, öffnete die Wirtschaft, führte die Türkei in die NATO und lockerte den Laizismus, ging gegen die Opposition vor und wurde nach dem Putsch 1960 hingerichtet."
+  },
+  {
+    "id": "turgut-ozal",
+    "name": "Turgut Özal",
+    "role": "Premier und Präsident",
+    "lifespan": "1927–1993",
+    "description": "Ingenieur und Ökonom, Premier 1983 bis 1989 und Präsident bis 1993; er liberalisierte Handel und Finanzen, privatisierte, verband religiösen Konservatismus mit Modernisierung, strebte nach Europa, stützte die USA im Golfkrieg und öffnete die Kurdendebatte."
+  },
+  {
+    "id": "alparslan-turkes",
+    "name": "Alparslan Türkeş",
+    "role": "Gründer der MHP",
+    "lifespan": "1917–1997",
+    "description": "Oberst, der den Putsch von 1960 verkündete und die Partei der Nationalistischen Bewegung gründete; er predigte die Neun Lichter, einen antikommunistischen, pantürkischen Nationalismus mit drittem Wirtschaftsweg und türkisch-islamischer Synthese, verbunden mit den Grauen Wölfen."
+  },
+  {
+    "id": "ziya-gokalp",
+    "name": "Ziya Gökalp",
+    "role": "Vordenker des Nationalismus",
+    "lifespan": "1876–1924",
+    "description": "Soziologe, der das Programm Türkisieren, Islamisieren, Modernisieren entwarf; er unterschied nationale Kultur von europäischer Zivilisation und vertrat korporativen Solidarismus, Nationalökonomie, Gleichstellung der Frauen und die Trennung von Recht und religiöser Autorität."
+  },
+  {
+    "id": "said-nursi",
+    "name": "Said Nursi",
+    "role": "Theologe der Risale-i Nur",
+    "lifespan": "1877–1960",
+    "description": "Kurdischer Theologe und Autor der Risale-i Nur, eines Kommentars, der Glauben und moderne Wissenschaft versöhnt; er lehnte Gewalt und Parteipolitik ab, widerstand dem kemalistischen Laizismus, verbrachte Jahrzehnte in Verbannung und Haft und inspirierte die Nur-Bewegung."
+  },
+  {
+    "id": "arthur-do-val",
+    "name": "Arthur do Val",
+    "role": "Aktivist von MBL und Missão",
+    "lifespan": "1986–",
+    "description": "Als Mamãe Falei bekannter YouTuber und führender Kopf von MBL und der Partei Missão. Von 2019 bis zur Aberkennung 2022 Landtagsabgeordneter in São Paulo; er vertritt freie Märkte, Abbau von Privilegien, harte Kriminalitätsbekämpfung und Hilfe für die Ukraine."
+  },
+  {
+    "id": "agustin-laje",
+    "name": "Agustín Laje",
+    "role": "Autor des Kulturkampfs",
+    "lifespan": "1989–",
+    "description": "Politikwissenschaftler und Autor, Stimme der neuen hispanischen Rechten und Milei nahestehend; er führt einen Kulturkampf gegen Progressismus, Feminismus und Gender-Ideologie und verbindet freie Märkte mit konservativen Werten."
+  },
+  {
+    "id": "axel-kicillof",
+    "name": "Axel Kicillof",
+    "role": "Gouverneur von Buenos Aires",
+    "lifespan": "1971–",
+    "description": "Keynesianischer Ökonom, Wirtschaftsminister unter Cristina Kirchner und Treiber der Wiederverstaatlichung von YPF; seit 2019 Gouverneur der Provinz Buenos Aires und einer der wichtigsten Gegner Mileis."
+  },
+  {
+    "id": "domingo-faustino-sarmiento",
+    "name": "Domingo Sarmiento",
+    "role": "Bildungspräsident",
+    "lifespan": "1811–1888",
+    "description": "Schriftsteller und Präsident 1868 bis 1874, stellte in Facundo Zivilisation gegen Barbarei; er baute die öffentliche Schule aus, förderte europäische Einwanderung, Bahnen und Wissenschaft, bekämpfte Caudillos und verachtete Gauchos und Indigene."
+  },
+  {
+    "id": "juan-manuel-de-rosas",
+    "name": "Juan Manuel de Rosas",
+    "role": "Föderalistischer Caudillo",
+    "lifespan": "1793–1877",
+    "description": "Großgrundbesitzer und Gouverneur von Buenos Aires, beherrschte die Argentinische Konföderation bis 1852 mit Sondervollmachten; er vertrat Föderalismus, katholische Ordnung und Souveränität gegen ausländische Blockaden und verfolgte die Unitarier."
+  },
+  {
+    "id": "san-martin",
+    "name": "José de San Martín",
+    "role": "Befreier Südamerikas",
+    "lifespan": "1778–1850",
+    "description": "General, der das Andenheer aufstellte und Argentinien, Chile und Peru von Spanien befreite; er befürwortete eine konstitutionelle Monarchie, schaffte in Peru die indigene Zwangsarbeit ab, mied Bürgerkriege und zog sich nach Europa zurück."
+  },
+  {
+    "id": "hipolito-yrigoyen",
+    "name": "Hipólito Yrigoyen",
+    "role": "Führer der Radikalen",
+    "lifespan": "1852–1933",
+    "description": "Führer der Radikalen Bürgerunion und erster geheim gewählter Präsident, regierte 1916 bis 1922 und 1928 bis 1930; er weitete die Teilhabe aus, gründete YPF, hielt Argentinien im Krieg neutral und wurde gestürzt."
+  },
+  {
+    "id": "arturo-frondizi",
+    "name": "Arturo Frondizi",
+    "role": "Entwicklungspräsident",
+    "lifespan": "1908–1995",
+    "description": "Präsident 1958 bis 1962, setzte auf Entwicklungspolitik: Auslandskapital für Öl, Stahl und Autos, Zulassung privater Universitäten und ein Pakt mit den Peronisten, bis ihn das Militär absetzte."
+  },
+  {
+    "id": "ernesto-laclau",
+    "name": "Ernesto Laclau",
+    "role": "Theoretiker des Populismus",
+    "lifespan": "1935–2014",
+    "description": "Postmarxistischer Philosoph, schrieb mit Chantal Mouffe über Hegemonie und radikale Demokratie; in Die populistische Vernunft deutete er Populismus als legitime Logik der Volkskonstruktion und unterstützte die Kirchner-Regierungen."
+  },
+  {
+    "id": "alberto-benegas-lynch",
+    "name": "Alberto Benegas Lynch (h)",
+    "role": "Liberaler Ökonom",
+    "lifespan": "1940–",
+    "description": "Ökonom und Professor, Verbreiter der Österreichischen Schule in Lateinamerika und Gründer der ESEADE; seine Definition des Liberalismus als uneingeschränkte Achtung fremder Lebensentwürfe übernahm Milei."
+  },
+  {
+    "id": "joao-paulo-ii",
+    "name": "Johannes Paul II.",
+    "role": "Papst von 1978 bis 2005",
+    "lifespan": "1920–2005",
+    "description": "Karol Wojtyła, erster polnischer Papst, beflügelte den Widerstand gegen den Kommunismus; er trat für Menschenrechte, Würde der Arbeit, Religionsdialog und Frieden ein, kritisierte den schrankenlosen Kapitalismus und blieb streng gegen Abtreibung und Verhütung."
+  },
+  {
+    "id": "lech-walesa",
+    "name": "Lech Wałęsa",
+    "role": "Führer der Solidarność",
+    "lifespan": "1943–",
+    "description": "Danziger Elektriker, der die Gewerkschaft Solidarność gegen das kommunistische Regime führte, den Friedensnobelpreis erhielt und 1990 bis 1995 Präsident war; Katholik, trat er für Demokratie, Marktwirtschaft und Westbindung ein."
+  },
+  {
+    "id": "jaroslaw-kaczynski",
+    "name": "Jarosław Kaczyński",
+    "role": "Vorsitzender der PiS",
+    "lifespan": "1949–",
+    "description": "Gründer und Chef von Recht und Gerechtigkeit, Premier 2006–2007 und starker Mann der Regierung 2015 bis 2023; katholischer Nationalkonservatismus und große Sozialprogramme, Zugriff auf die Justiz, Misstrauen gegen EU und Deutschland."
+  },
+  {
+    "id": "karol-nawrocki",
+    "name": "Karol Nawrocki",
+    "role": "Präsident Polens",
+    "lifespan": "1983–",
+    "description": "Historiker und früherer Chef des Instituts für Nationales Gedenken, 2025 mit PiS-Unterstützung gewählt; er steht für Souveränität, katholische Werte, sichere Grenzen, starke Verteidigung gegen Russland und Widerstand gegen Brüssel und die Regierung Tusk."
+  },
+  {
+    "id": "slawomir-mentzen",
+    "name": "Sławomir Mentzen",
+    "role": "Chef der Neuen Hoffnung",
+    "lifespan": "1986–",
+    "description": "Steuerberater, Chef der Partei Neue Hoffnung und Gesicht der Konföderation; er fordert niedrige, einfache Steuern, Deregulierung, Souveränität gegenüber der EU, strenge Zuwanderungsgrenzen und katholischen Konservatismus, mit großer Reichweite im Netz."
+  },
+  {
+    "id": "adrian-zandberg",
+    "name": "Adrian Zandberg",
+    "role": "Chef der Linkspartei Razem",
+    "lifespan": "1979–",
+    "description": "Historiker und Programmierer, Mitgründer von Razem und Abgeordneter; er will eine starke Sozialdemokratie, öffentlichen Wohnbau und Gesundheit, Gewerkschaften, Forschung und Kernkraft, einen säkularen Staat, legale Abtreibung und Hilfe für die Ukraine."
+  },
+  {
+    "id": "wojciech-jaruzelski",
+    "name": "Wojciech Jaruzelski",
+    "role": "General des Kriegsrechts",
+    "lifespan": "1923–2014",
+    "description": "General an der Spitze des kommunistischen Regimes in den 1980ern; er verhängte 1981 das Kriegsrecht gegen die Solidarność, handelte später am Runden Tisch den Übergang aus und wurde erster Präsident der neuen Zeit."
+  },
+  {
+    "id": "tadeusz-kosciuszko",
+    "name": "Tadeusz Kościuszko",
+    "role": "Held der Unabhängigkeit",
+    "lifespan": "1746–1817",
+    "description": "Militäringenieur, der für die Unabhängigkeit der USA kämpfte und 1794 den polnischen Aufstand gegen Russland und Preußen anführte; er trat für nationale Freiheit, Erleichterung der Leibeigenschaft und Gleichheit auch für Versklavte ein."
+  },
+  {
+    "id": "leszek-balcerowicz",
+    "name": "Leszek Balcerowicz",
+    "role": "Architekt der Schocktherapie",
+    "lifespan": "1947–",
+    "description": "Ökonom und Finanzminister, der 1990 Polens Übergang zur Marktwirtschaft lenkte; später Notenbankchef, vertritt er Haushaltsdisziplin, Privatisierung, Freihandel, unabhängige Institutionen und einen begrenzten Staat."
+  },
+  {
+    "id": "jacque-fresco",
+    "name": "Jacque Fresco",
+    "role": "Gründer des Venus-Projekts",
+    "lifespan": "1916–2017",
+    "description": "Autodidaktischer Industriedesigner und Futurist, Schöpfer des Venus-Projekts; er schlug eine ressourcenbasierte Wirtschaft ohne Geld vor, mit Überfluss durch Automatisierung und wissenschaftliche Methode, geplanten Städten und dem Ende von Grenzen und Kriegen."
+  },
+  {
+    "id": "stephen-hawking",
+    "name": "Stephen Hawking",
+    "role": "Britischer Physiker und Autor",
+    "lifespan": "1942–2018",
+    "description": "Theoretischer Physiker und Wissenschaftsvermittler, erforschte Schwarze Löcher und den Ursprung des Universums; als Atheist verteidigte er den öffentlichen Gesundheitsdienst, nukleare Abrüstung, Klimaschutz, die EU und Vorsicht bei künstlicher Intelligenz."
+  },
+  {
+    "id": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "role": "Führer des bewaffneten Kampfes",
+    "lifespan": "1897–1945",
+    "description": "Der frühere Kongresspräsident brach mit Gandhi, suchte die Hilfe der Achsenmächte und führte die Indische Nationalarmee gegen die Briten; er forderte einen starken Staat, Wirtschaftsplanung und Industrialisierung."
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "role": "Indischer Sozialrevolutionär",
+    "lifespan": "1907–1931",
+    "description": "Mit 23 Jahren von den Briten hingerichteter Revolutionär, Verfechter des bewaffneten antiimperialistischen Kampfes, des marxistischen Sozialismus, des Atheismus und des Endes von Kasten- und Religionsschranken."
+  },
+  {
+    "id": "periyar",
+    "name": "Periyar E. V. Ramasamy",
+    "role": "Tamilischer Rationalist",
+    "lifespan": "1879–1973",
+    "description": "Führer der Selbstachtungsbewegung und Gründer des Dravidar Kazhagam; er bekämpfte Kastenwesen, Brahmanismus und Religion und trat für Rationalismus, Frauenrechte und dravidische Identität ein."
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "role": "Bengalischer Dichter",
+    "lifespan": "1861–1941",
+    "description": "Erster asiatischer Literaturnobelpreisträger, Verfechter eines universalistischen Humanismus, sozialer Reformen, freier Bildung und offener Spiritualität, Kritiker von Nationalismus, Militarismus und Maschinenkult."
+  },
+  {
+    "id": "ms-golwalkar",
+    "name": "M. S. Golwalkar",
+    "role": "Zweiter Chef des RSS",
+    "lifespan": "1906–1973",
+    "description": "Über drei Jahrzehnte Chef des RSS, prägte er den hinduistischen Kulturnationalismus: eine durch Hindu-Kultur geeinte Nation, Einheitsstaat, Disziplin und Ablehnung von westlichem Säkularismus und Kommunismus."
+  },
+  {
+    "id": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "role": "Premierminister und Ökonom",
+    "lifespan": "1932–2024",
+    "description": "Ökonom, der als Finanzminister die Öffnung von 1991 leitete und als Premierminister (2004–2014) Marktwachstum, Sozialprogramme, Säkularismus und das Nuklearabkommen mit den USA verband."
+  },
+  {
+    "id": "rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "role": "Indischer Oppositionsführer",
+    "lifespan": "1970–",
+    "description": "Wichtigstes Gesicht des Indischen Nationalkongresses; er verteidigt Verfassung, Säkularismus, Föderalismus, Geldtransfers, Kastenzensus und mehr Quoten und kritisiert die Regierung Modi und ihr nahestehende Konzerne."
+  },
+  {
+    "id": "arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "role": "Gründer der Aam Aadmi Party",
+    "lifespan": "1968–",
+    "description": "Früherer Steuerbeamter aus der Antikorruptionsbewegung; er regierte Delhi mit Fokus auf Schulen, Stadtteilkliniken, subventioniertes Wasser und Strom, Bürgerbeteiligung und einem gemäßigten, wenig ideologischen Nationalismus."
+  },
+  {
+    "id": "yogi-adityanath",
+    "name": "Yogi Adityanath",
+    "role": "Hindu-Mönch und Regierungschef",
+    "lifespan": "1972–",
+    "description": "Oberhaupt des Gorakhnath-Tempels und seit 2017 Regierungschef von Uttar Pradesh; er verbindet Hindutva, harte Polizei und Gesetze gegen Konversion und Kuhschlachtung mit Infrastruktur und Investitionen."
   }
 ]

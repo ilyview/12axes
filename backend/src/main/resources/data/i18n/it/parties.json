@@ -1498,5 +1498,77 @@
     "name": "Partito d’Azione Democratica (DAP)",
     "description": "Partito laico di centrosinistra con forte sostegno urbano e cinese, vuole una Malaysia uguale per tutti, Stato laico, libertà civili, socialdemocrazia e lotta alla corruzione; è al governo dal 2022.",
     "category": "Partito"
+  },
+  {
+    "id": "chp",
+    "name": "Partito Popolare Repubblicano (CHP)",
+    "description": "Partito fondato da Atatürk, oggi laico e di centrosinistra: difende Stato di diritto, parlamentarismo, diritti sociali e avvicinamento all’Europa. Ha guidato l’opposizione a Erdoğan finché una sentenza lo ha spaccato nel 2026.",
+    "category": "Partito"
+  },
+  {
+    "id": "dem",
+    "name": "Partito dell’Uguaglianza e della Democrazia dei Popoli (DEM)",
+    "description": "Principale partito filocurdo della Turchia, erede dell’HDP; difende da sinistra diritti curdi, autonomia democratica locale, femminismo, ecologia e pluralismo, e fa da intermediario nel processo di pace con il PKK.",
+    "category": "Partito"
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Partito Democratico (Turchia)",
+    "description": "Partito di Menderes e Bayar che nel 1950 pose fine al partito unico; unì liberalismo economico, sostegno ai contadini, tolleranza religiosa e allineamento alla NATO, colpì gli oppositori e fu chiuso dopo il golpe del 1960.",
+    "category": "Partito"
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Proposta Repubblicana (PRO)",
+    "description": "Partito di centrodestra fondato da Mauricio Macri, governa la città di Buenos Aires dal 2007 e ha tenuto la presidenza dal 2015 al 2019; difende mercato, gestione efficiente, sicurezza e apertura al mondo.",
+    "category": "Partito"
+  },
+  {
+    "id": "fit-u",
+    "name": "Fronte di Sinistra (FIT-U)",
+    "description": "Alleanza trotskista argentina che riunisce PTS, Partito Operaio e altre forze; chiede un governo dei lavoratori, il ripudio del debito, nazionalizzazioni sotto controllo operaio, diritti delle donne e opposizione al FMI.",
+    "category": "Partito"
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "description": "Guerriglia della sinistra peronista, di origine cattolica radicale e nazionalista, che perseguiva il socialismo nazionale con la lotta armata; ruppe con Perón nel 1974 e fu annientata dalla repressione della dittatura.",
+    "category": "Organizzazione armata"
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarność",
+    "description": "Sindacato indipendente nato a Danzica nel 1980 e movimento di massa contro il regime comunista; unì operai, intellettuali e Chiesa cattolica per le libertà, l’autogestione e la democrazia con mezzi non violenti.",
+    "category": "Movimento"
+  },
+  {
+    "id": "pzpr",
+    "name": "Partito Operaio Unificato Polacco (PZPR)",
+    "description": "Partito comunista che governò la Polonia da forza dominante, con economia pianificata e allineamento all’Unione Sovietica; affrontò ripetute rivolte operaie e si sciolse dopo la sconfitta elettorale del 1989.",
+    "category": "Partito"
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confederazione (Konfederacja)",
+    "description": "Alleanza polacca di libertari economici e nazionalisti che unisce Nuova Speranza e Movimento Nazionale; chiede tasse basse, sovranità rispetto all’Unione Europea, forti limiti all’immigrazione e valori tradizionali.",
+    "category": "Partito"
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Partito Aam Aadmi (AAP)",
+    "description": "Nato dal movimento anticorruzione del 2012 e guidato da Arvind Kejriwal, punta su istruzione, sanità e servizi essenziali sovvenzionati, lotta alla corruzione e partecipazione locale, con un profilo pragmatico e poco ideologico.",
+    "category": "Partito"
+  },
+  {
+    "id": "cpi-m",
+    "name": "Partito Comunista dell’India (Marxista)",
+    "description": "Principale partito comunista indiano, nato da una scissione del 1964, sostiene marxismo-leninismo, riforma agraria, settore pubblico, diritti del lavoro, laicità e federalismo, compete alle elezioni e governa soprattutto in Kerala e Bengala Occidentale.",
+    "category": "Partito"
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "description": "Partito tamil erede del movimento dravidico di Periyar, sostiene giustizia sociale tramite quote, lingua tamil, autonomia degli stati, laicità e programmi di welfare insieme all’industrializzazione del Tamil Nadu.",
+    "category": "Partito"
   }
 ]

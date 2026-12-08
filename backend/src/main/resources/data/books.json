@@ -6951,5 +6951,379 @@
       "pt": "",
       "en": ""
     }
+  },
+  {
+    "personalityId": "turgut-ozal",
+    "title": {
+      "pt": "Turkey in Europe and Europe in Turkey",
+      "en": "Turkey in Europe and Europe in Turkey",
+      "es": "Turkey in Europe and Europe in Turkey",
+      "de": "Turkey in Europe and Europe in Turkey",
+      "it": "Turkey in Europe and Europe in Turkey",
+      "ru": "Turkey in Europe and Europe in Turkey",
+      "fr": "Turkey in Europe and Europe in Turkey"
+    },
+    "year": 1991,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "alparslan-turkes",
+    "title": {
+      "pt": "Dokuz Işık",
+      "en": "Dokuz Işık",
+      "es": "Dokuz Işık",
+      "de": "Dokuz Işık",
+      "it": "Dokuz Işık",
+      "ru": "Dokuz Işık",
+      "fr": "Dokuz Işık"
+    },
+    "year": 1965,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "ziya-gokalp",
+    "title": {
+      "pt": "Türkçülüğün Esasları",
+      "en": "Türkçülüğün Esasları",
+      "es": "Türkçülüğün Esasları",
+      "de": "Türkçülüğün Esasları",
+      "it": "Türkçülüğün Esasları",
+      "ru": "Türkçülüğün Esasları",
+      "fr": "Türkçülüğün Esasları"
+    },
+    "year": 1923,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "said-nursi",
+    "title": {
+      "pt": "Risale-i Nur",
+      "en": "Risale-i Nur",
+      "es": "Risale-i Nur",
+      "de": "Risale-i Nur",
+      "it": "Risale-i Nur",
+      "ru": "Risale-i Nur",
+      "fr": "Risale-i Nur"
+    },
+    "year": 1926,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "agustin-laje",
+    "title": {
+      "pt": "La batalla cultural",
+      "en": "La batalla cultural",
+      "es": "La batalla cultural",
+      "de": "La batalla cultural",
+      "it": "La batalla cultural",
+      "ru": "La batalla cultural",
+      "fr": "La batalla cultural"
+    },
+    "year": 2022,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "axel-kicillof",
+    "title": {
+      "pt": "Volver a Keynes",
+      "en": "Volver a Keynes",
+      "es": "Volver a Keynes",
+      "de": "Volver a Keynes",
+      "it": "Volver a Keynes",
+      "ru": "Volver a Keynes",
+      "fr": "Volver a Keynes"
+    },
+    "year": 2008,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "domingo-faustino-sarmiento",
+    "title": {
+      "pt": "Facundo",
+      "en": "Facundo",
+      "es": "Facundo",
+      "de": "Facundo",
+      "it": "Facundo",
+      "ru": "Facundo",
+      "fr": "Facundo"
+    },
+    "year": 1845,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "arturo-frondizi",
+    "title": {
+      "pt": "Petróleo y política",
+      "en": "Petróleo y política",
+      "es": "Petróleo y política",
+      "de": "Petróleo y política",
+      "it": "Petróleo y política",
+      "ru": "Petróleo y política",
+      "fr": "Petróleo y política"
+    },
+    "year": 1954,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "ernesto-laclau",
+    "title": {
+      "pt": "La razón populista",
+      "en": "La razón populista",
+      "es": "La razón populista",
+      "de": "La razón populista",
+      "it": "La razón populista",
+      "ru": "La razón populista",
+      "fr": "La razón populista"
+    },
+    "year": 2005,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "alberto-benegas-lynch",
+    "title": {
+      "pt": "Fundamentos de análisis económico",
+      "en": "Fundamentos de análisis económico",
+      "es": "Fundamentos de análisis económico",
+      "de": "Fundamentos de análisis económico",
+      "it": "Fundamentos de análisis económico",
+      "ru": "Fundamentos de análisis económico",
+      "fr": "Fundamentos de análisis económico"
+    },
+    "year": 1972,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "joao-paulo-ii",
+    "title": {
+      "pt": "Pamięć i tożsamość",
+      "en": "Pamięć i tożsamość",
+      "es": "Pamięć i tożsamość",
+      "de": "Pamięć i tożsamość",
+      "it": "Pamięć i tożsamość",
+      "ru": "Pamięć i tożsamość",
+      "fr": "Pamięć i tożsamość"
+    },
+    "year": 2005,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "lech-walesa",
+    "title": {
+      "pt": "Droga nadziei",
+      "en": "Droga nadziei",
+      "es": "Droga nadziei",
+      "de": "Droga nadziei",
+      "it": "Droga nadziei",
+      "ru": "Droga nadziei",
+      "fr": "Droga nadziei"
+    },
+    "year": 1987,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "wojciech-jaruzelski",
+    "title": {
+      "pt": "Stan wojenny. Dlaczego",
+      "en": "Stan wojenny. Dlaczego",
+      "es": "Stan wojenny. Dlaczego",
+      "de": "Stan wojenny. Dlaczego",
+      "it": "Stan wojenny. Dlaczego",
+      "ru": "Stan wojenny. Dlaczego",
+      "fr": "Stan wojenny. Dlaczego"
+    },
+    "year": 1992,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "leszek-balcerowicz",
+    "title": {
+      "pt": "Socialism, Capitalism, Transformation",
+      "en": "Socialism, Capitalism, Transformation",
+      "es": "Socialism, Capitalism, Transformation",
+      "de": "Socialism, Capitalism, Transformation",
+      "it": "Socialism, Capitalism, Transformation",
+      "ru": "Socialism, Capitalism, Transformation",
+      "fr": "Socialism, Capitalism, Transformation"
+    },
+    "year": 1995,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "jacque-fresco",
+    "title": {
+      "pt": "The Best That Money Can't Buy",
+      "en": "The Best That Money Can't Buy",
+      "es": "The Best That Money Can't Buy",
+      "de": "The Best That Money Can't Buy",
+      "it": "The Best That Money Can't Buy",
+      "ru": "The Best That Money Can't Buy",
+      "fr": "The Best That Money Can't Buy"
+    },
+    "year": 2002,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "stephen-hawking",
+    "title": {
+      "pt": "A Brief History of Time",
+      "en": "A Brief History of Time",
+      "es": "A Brief History of Time",
+      "de": "A Brief History of Time",
+      "it": "A Brief History of Time",
+      "ru": "A Brief History of Time",
+      "fr": "A Brief History of Time"
+    },
+    "year": 1988,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "subhas-chandra-bose",
+    "title": {
+      "pt": "The Indian Struggle",
+      "en": "The Indian Struggle",
+      "es": "The Indian Struggle",
+      "de": "The Indian Struggle",
+      "it": "The Indian Struggle",
+      "ru": "The Indian Struggle",
+      "fr": "The Indian Struggle"
+    },
+    "year": 1935,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "bhagat-singh",
+    "title": {
+      "pt": "Why I Am an Atheist",
+      "en": "Why I Am an Atheist",
+      "es": "Why I Am an Atheist",
+      "de": "Why I Am an Atheist",
+      "it": "Why I Am an Atheist",
+      "ru": "Why I Am an Atheist",
+      "fr": "Why I Am an Atheist"
+    },
+    "year": 1931,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "periyar",
+    "title": {
+      "pt": "Why Were Women Enslaved?",
+      "en": "Why Were Women Enslaved?",
+      "es": "Why Were Women Enslaved?",
+      "de": "Why Were Women Enslaved?",
+      "it": "Why Were Women Enslaved?",
+      "ru": "Why Were Women Enslaved?",
+      "fr": "Why Were Women Enslaved?"
+    },
+    "year": 1934,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "rabindranath-tagore",
+    "title": {
+      "pt": "Nationalism",
+      "en": "Nationalism",
+      "es": "Nationalism",
+      "de": "Nationalism",
+      "it": "Nationalism",
+      "ru": "Nationalism",
+      "fr": "Nationalism"
+    },
+    "year": 1917,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "ms-golwalkar",
+    "title": {
+      "pt": "Bunch of Thoughts",
+      "en": "Bunch of Thoughts",
+      "es": "Bunch of Thoughts",
+      "de": "Bunch of Thoughts",
+      "it": "Bunch of Thoughts",
+      "ru": "Bunch of Thoughts",
+      "fr": "Bunch of Thoughts"
+    },
+    "year": 1966,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "arvind-kejriwal",
+    "title": {
+      "pt": "Swaraj",
+      "en": "Swaraj",
+      "es": "Swaraj",
+      "de": "Swaraj",
+      "it": "Swaraj",
+      "ru": "Swaraj",
+      "fr": "Swaraj"
+    },
+    "year": 2012,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
   }
 ]

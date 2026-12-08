@@ -3755,5 +3755,181 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "chp",
+    "name": "Partido Republicano do Povo (CHP)",
+    "category": "Partido",
+    "description": "Partido fundado por Atatürk, hoje de centro-esquerda secular: defende Estado de direito, parlamentarismo, direitos sociais e aproximação com a Europa. Foi a principal oposição a Erdoğan até a cisão de 2026 provocada por decisão judicial.",
+    "logoPath": "/parties/logos/chp.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Cumhuriyet_Halk_Partisi_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "dem",
+    "name": "Partido da Igualdade e Democracia dos Povos (DEM)",
+    "category": "Partido",
+    "description": "Principal partido pró-curdo da Turquia, sucessor do HDP; defende direitos curdos, autonomia democrática local, feminismo, ecologia e pluralismo, com orientação de esquerda, e atua como interlocutor no processo de paz com o PKK.",
+    "logoPath": "/parties/logos/dem.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:DEM_PART%C4%B0_LOGOSU.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Partido Democrata (Turquia)",
+    "category": "Partido",
+    "description": "Partido de Menderes e Bayar que encerrou o governo de partido único ao vencer em 1950; combinou liberalismo econômico, apoio ao campo, tolerância religiosa e alinhamento com a OTAN, endureceu contra opositores e foi fechado após o golpe.",
+    "logoPath": "/parties/logos/partido-democrata-turquia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Demokrat_Parti_%281946%29_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": true,
+    "period": "1946–1960",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Proposta Republicana (PRO)",
+    "category": "Partido",
+    "description": "Partido de centro-direita fundado por Mauricio Macri, governa a cidade de Buenos Aires desde 2007 e presidiu o país de 2015 a 2019; defende mercado, gestão eficiente, segurança e abertura ao mundo.",
+    "logoPath": "/parties/logos/pro-argentina.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://es.wikipedia.org/wiki/File:Logo_Propuesta_Republicana_2026.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "fit-u",
+    "name": "Frente de Esquerda (FIT-U)",
+    "category": "Partido",
+    "description": "Aliança trotskista argentina que reúne PTS, Partido Obrero e outras forças; defende governo dos trabalhadores, não pagamento da dívida, estatização sob controle operário, direitos das mulheres e oposição ao FMI.",
+    "logoPath": "/parties/logos/fit-u.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://es.wikipedia.org/wiki/File:Logo_Frente_de_Izquierda_y_de_Trabajadores-Unidad.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "category": "Organização armada",
+    "description": "Guerrilha da esquerda peronista, de origem católica radical e nacionalista, que defendia o socialismo nacional pela luta armada; rompeu com Perón em 1974 e foi dizimada pela repressão da ditadura.",
+    "logoPath": "/parties/logos/montoneros.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_Montoneros.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina-regime-militar",
+    "historical": true,
+    "period": "1970–1983",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidariedade (Solidarność)",
+    "category": "Movimento",
+    "description": "Sindicato independente surgido em Gdansk em 1980 e movimento de massas contra o regime comunista; uniu operários, intelectuais e Igreja Católica em defesa de liberdades, autogestão e democracia por meios não violentos.",
+    "logoPath": "/parties/logos/solidariedade.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Solidarity_%28Polish_trade_union%29_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia-socialista",
+    "historical": true,
+    "period": "1980–1989",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "pzpr",
+    "name": "Partido Operário Unificado Polonês (PZPR)",
+    "category": "Partido",
+    "description": "Partido comunista que governou a Polônia em regime de partido dominante, com economia planificada e alinhamento à União Soviética; enfrentou revoltas operárias e dissolveu-se após a derrota eleitoral de 1989.",
+    "logoPath": "/parties/logos/pzpr.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Polish_United_Workers%27_Party.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia-socialista",
+    "historical": true,
+    "period": "1948–1990",
+    "religions": []
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confederação (Konfederacja)",
+    "category": "Partido",
+    "description": "Aliança polonesa de libertários econômicos e nacionalistas, reunindo Nova Esperança e Movimento Nacional; defende impostos baixos, soberania frente à União Europeia, forte restrição à imigração e valores tradicionais.",
+    "logoPath": "/parties/logos/konfederacja.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Confederation_Liberty_and_Independence.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Partido Aam Aadmi (AAP)",
+    "category": "Partido",
+    "description": "Nascido do movimento anticorrupção de 2012 e liderado por Arvind Kejriwal, prioriza educação, saúde e serviços básicos subsidiados, combate à corrupção e participação local, com perfil pragmático e pouco ideológico.",
+    "logoPath": "/parties/logos/aam-aadmi-party.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Aam_Aadmi_Party_logo_%28English%29.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "india",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "cpi-m",
+    "name": "Partido Comunista da Índia (Marxista)",
+    "category": "Partido",
+    "description": "Principal partido comunista indiano, cisão de 1964, defende marxismo-leninismo, reforma agrária, setor público, direitos trabalhistas, secularismo e federalismo, atuando por eleições e governando sobretudo em Kerala e Bengala Ocidental.",
+    "logoPath": "/parties/logos/cpi-m.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:CPI%28M%29_Official_Logo.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "india",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "category": "Partido",
+    "description": "Partido tâmil herdeiro do movimento dravídico de Periyar, defende justiça social por cotas, língua tâmil, autonomia dos estados, secularismo e programas de bem-estar combinados à industrialização do Tamil Nadu.",
+    "logoPath": "/parties/logos/dmk.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Dravida_Munnetra_Kazhagam_logo.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "tamil-nadu",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

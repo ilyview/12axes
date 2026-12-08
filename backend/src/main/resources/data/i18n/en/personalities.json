@@ -5213,5 +5213,278 @@
     "role": "6th PM, 1MDB scandal",
     "lifespan": "1953–",
     "description": "UMNO prime minister from 2009 to 2018 who launched economic reforms, a consumption tax and cash handouts; he fell over the 1MDB state fund scandal and was jailed for corruption in 2022."
+  },
+  {
+    "id": "ekrem-imamoglu",
+    "name": "Ekrem İmamoğlu",
+    "role": "Suspended mayor of Istanbul",
+    "lifespan": "1970–",
+    "description": "Businessman elected mayor of Istanbul for the CHP in 2019 and 2024, he became Erdoğan’s main rival; he stands for the rule of law, a conciliatory secularism and urban social policy, and has been jailed since 2025 on charges he calls political."
+  },
+  {
+    "id": "mehmed-ii",
+    "name": "Mehmed II, o Conquistador",
+    "role": "Conqueror of Constantinople",
+    "lifespan": "1432–1481",
+    "description": "Seventh Ottoman sultan, he took Constantinople in 1453 and made it the imperial capital; he centralised power, codified law, expanded the empire across the Balkans and Anatolia, protected subordinate religious communities and patronised scholars and artists."
+  },
+  {
+    "id": "solimao-o-magnifico",
+    "name": "Solimão, o Magnífico",
+    "role": "Sultan at the Ottoman peak",
+    "lifespan": "1494–1566",
+    "description": "Tenth Ottoman sultan, reigning from 1520 to 1566 at the empire’s height; he took Belgrade, Rhodes and Hungary, reformed secular law in harmony with sharia, claimed leadership of Sunni Islam and sponsored great building works."
+  },
+  {
+    "id": "abdulhamid-ii",
+    "name": "Abdülhamid II",
+    "role": "Pan-Islamist Ottoman sultan",
+    "lifespan": "1842–1918",
+    "description": "Sultan from 1876 to 1909 who suspended the first constitution and ruled through censorship and secret police; he modernised schools, railways and telegraphs, used the caliphate for pan-Islamism and was deposed by the Young Turks."
+  },
+  {
+    "id": "adnan-menderes",
+    "name": "Adnan Menderes",
+    "role": "Turkey’s PM in the 1950s",
+    "lifespan": "1899–1961",
+    "description": "First premier chosen in free elections, with the Democrat Party, he mechanised farming, opened the economy, took Turkey into NATO and relaxed secularism; he turned on the opposition and was executed after the 1960 coup."
+  },
+  {
+    "id": "turgut-ozal",
+    "name": "Turgut Özal",
+    "role": "Turkish premier and president",
+    "lifespan": "1927–1993",
+    "description": "Engineer and economist, prime minister from 1983 to 1989 and president until 1993, he liberalised trade and finance, privatised, paired religious conservatism with modernisation, sought Europe, backed the US in the Gulf and opened the Kurdish debate."
+  },
+  {
+    "id": "alparslan-turkes",
+    "name": "Alparslan Türkeş",
+    "role": "Founder of the MHP",
+    "lifespan": "1917–1997",
+    "description": "Colonel who announced the 1960 coup and founded the Nationalist Movement Party; he preached the Nine Lights, an anti-communist, pan-Turkist nationalism with third-way economics and a Turkish-Islamic synthesis, tied to the Grey Wolves."
+  },
+  {
+    "id": "ziya-gokalp",
+    "name": "Ziya Gökalp",
+    "role": "Turkish nationalism theorist",
+    "lifespan": "1876–1924",
+    "description": "Sociologist who set out the programme to Turkify, Islamise and modernise; he distinguished national culture from European civilisation and defended corporatist solidarism, a national economy, equality for women and separating law from religious authority."
+  },
+  {
+    "id": "said-nursi",
+    "name": "Said Nursi",
+    "role": "Theologian of the Risale-i Nur",
+    "lifespan": "1877–1960",
+    "description": "Kurdish theologian who wrote the Risale-i Nur, a commentary reconciling faith with modern science; he rejected violence and party politics, resisted Kemalist secularism, spent decades in exile and prison and inspired the Nur movement."
+  },
+  {
+    "id": "arthur-do-val",
+    "name": "Arthur do Val",
+    "role": "MBL and Missão activist",
+    "lifespan": "1986–",
+    "description": "Known as Mamãe Falei, a YouTuber and leading figure of the MBL and the Missão party. A São Paulo state deputy from 2019 until his removal in 2022, he champions free markets, cutting privileges, tough action on crime and support for Ukraine."
+  },
+  {
+    "id": "agustin-laje",
+    "name": "Agustín Laje",
+    "role": "Culture-war writer",
+    "lifespan": "1989–",
+    "description": "Political scientist and writer, a leading voice of the Hispanic new right and close to Milei; he champions a culture war against progressivism, feminism and gender ideology, pairing free markets with conservative values."
+  },
+  {
+    "id": "axel-kicillof",
+    "name": "Axel Kicillof",
+    "role": "Governor of Buenos Aires",
+    "lifespan": "1971–",
+    "description": "Keynesian economist who served as Cristina Kirchner’s economy minister and led the renationalisation of YPF; governor of Buenos Aires Province since 2019, he is one of Milei’s main opponents."
+  },
+  {
+    "id": "domingo-faustino-sarmiento",
+    "name": "Domingo Sarmiento",
+    "role": "Argentina’s educator president",
+    "lifespan": "1811–1888",
+    "description": "Writer and president from 1868 to 1874 who set civilisation against barbarism in Facundo; he expanded public schooling, promoted European immigration, railways and science, fought the caudillos and scorned gauchos and Indigenous peoples."
+  },
+  {
+    "id": "juan-manuel-de-rosas",
+    "name": "Juan Manuel de Rosas",
+    "role": "Argentine federalist caudillo",
+    "lifespan": "1793–1877",
+    "description": "Rancher and governor of Buenos Aires who dominated the Argentine Confederation until 1852 with extraordinary powers; he championed federalism, a Catholic order and sovereignty against foreign blockades, and persecuted the Unitarians."
+  },
+  {
+    "id": "san-martin",
+    "name": "José de San Martín",
+    "role": "South American liberator",
+    "lifespan": "1778–1850",
+    "description": "General who raised the Army of the Andes and freed Argentina, Chile and Peru from Spanish rule; he favoured a constitutional monarchy, abolished Indigenous servitude in Peru, shunned civil wars and retired to Europe."
+  },
+  {
+    "id": "hipolito-yrigoyen",
+    "name": "Hipólito Yrigoyen",
+    "role": "Argentine Radical leader",
+    "lifespan": "1852–1933",
+    "description": "Radical Civic Union leader and first president chosen by secret ballot, he governed from 1916 to 1922 and 1928 to 1930; he widened popular participation, founded YPF, kept Argentina neutral in the war and was overthrown."
+  },
+  {
+    "id": "arturo-frondizi",
+    "name": "Arturo Frondizi",
+    "role": "Developmentalist president",
+    "lifespan": "1908–1995",
+    "description": "President from 1958 to 1962 who bet on developmentalism: he drew foreign capital into oil, steel and cars, allowed private universities, sought a pact with the Peronists and was deposed by the military."
+  },
+  {
+    "id": "ernesto-laclau",
+    "name": "Ernesto Laclau",
+    "role": "Theorist of populism",
+    "lifespan": "1935–2014",
+    "description": "Post-Marxist philosopher who wrote with Chantal Mouffe on hegemony and radical democracy; in On Populist Reason he treated populism as a legitimate logic for constructing the people, and he backed the Kirchner governments."
+  },
+  {
+    "id": "alberto-benegas-lynch",
+    "name": "Alberto Benegas Lynch (filho)",
+    "role": "Argentine liberal economist",
+    "lifespan": "1940–",
+    "description": "Economist and professor who spread the Austrian School in Latin America and founded ESEADE; his definition of liberalism as unrestricted respect for others’ life projects was adopted by Milei."
+  },
+  {
+    "id": "joao-paulo-ii",
+    "name": "João Paulo II",
+    "role": "Pope from 1978 to 2005",
+    "lifespan": "1920–2005",
+    "description": "Karol Wojtyła, the first Polish pope, inspired resistance to communism; he championed human rights, the dignity of work, interfaith dialogue and peace, criticised unbridled capitalism and held firm doctrine against abortion and contraception."
+  },
+  {
+    "id": "lech-walesa",
+    "name": "Lech Wałęsa",
+    "role": "Leader of Solidarity",
+    "lifespan": "1943–",
+    "description": "Gdańsk electrician who led the Solidarity union against communist rule, won the Nobel Peace Prize and was Poland’s president from 1990 to 1995; a Catholic, he championed democracy, a market economy and integration with the West."
+  },
+  {
+    "id": "jaroslaw-kaczynski",
+    "name": "Jarosław Kaczyński",
+    "role": "Leader of PiS",
+    "lifespan": "1949–",
+    "description": "Founder and leader of Law and Justice, prime minister in 2006–2007 and the strongman of the 2015–2023 government; he pairs Catholic national conservatism and large social programmes with control of the courts and distrust of the EU and Germany."
+  },
+  {
+    "id": "karol-nawrocki",
+    "name": "Karol Nawrocki",
+    "role": "President of Poland",
+    "lifespan": "1983–",
+    "description": "Historian and former head of the Institute of National Remembrance, elected in 2025 with PiS backing; he stands for sovereignty, Catholic values, secure borders, strong defence against Russia and resistance to Brussels and the Tusk government."
+  },
+  {
+    "id": "slawomir-mentzen",
+    "name": "Sławomir Mentzen",
+    "role": "New Hope party leader",
+    "lifespan": "1986–",
+    "description": "Tax adviser, leader of the New Hope party and a face of the Confederation; he calls for low, simple taxes, deregulation, sovereignty from the EU, tight immigration limits and Catholic conservatism, with a large social media following."
+  },
+  {
+    "id": "adrian-zandberg",
+    "name": "Adrian Zandberg",
+    "role": "Leader of left-wing Razem",
+    "lifespan": "1979–",
+    "description": "Historian and programmer, co-founder of the Razem party and MP; he stands for a strong social democracy, public housing and healthcare, unions, investment in science and nuclear power, a secular state, legal abortion and support for Ukraine."
+  },
+  {
+    "id": "wojciech-jaruzelski",
+    "name": "Wojciech Jaruzelski",
+    "role": "Martial law general",
+    "lifespan": "1923–2014",
+    "description": "General who headed the communist regime in the 1980s, imposed martial law in 1981 against Solidarity and later negotiated the transition at the Round Table, becoming the first president of the new period."
+  },
+  {
+    "id": "tadeusz-kosciuszko",
+    "name": "Tadeusz Kościuszko",
+    "role": "Independence hero",
+    "lifespan": "1746–1817",
+    "description": "Military engineer who fought for American independence and led the 1794 Polish uprising against Russia and Prussia; he championed national freedom, relief from serfdom for peasants and equality, including for enslaved people."
+  },
+  {
+    "id": "leszek-balcerowicz",
+    "name": "Leszek Balcerowicz",
+    "role": "Architect of shock therapy",
+    "lifespan": "1947–",
+    "description": "Economist and finance minister who steered Poland’s 1990 shift to a market economy; later central bank president, he champions fiscal discipline, privatisation, free trade, independent institutions and a limited state."
+  },
+  {
+    "id": "jacque-fresco",
+    "name": "Jacque Fresco",
+    "role": "Founder of The Venus Project",
+    "lifespan": "1916–2017",
+    "description": "Self-taught industrial designer and futurist who created The Venus Project; he proposed a resource-based economy without money, with abundance from automation and the scientific method, planned cities and an end to borders and wars."
+  },
+  {
+    "id": "stephen-hawking",
+    "name": "Stephen Hawking",
+    "role": "British physicist and author",
+    "lifespan": "1942–2018",
+    "description": "Theoretical physicist and science populariser who studied black holes and the origin of the universe; an atheist, he defended the British public health service, nuclear disarmament, climate action, the European Union and caution on artificial intelligence."
+  },
+  {
+    "id": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "role": "Armed independence leader",
+    "lifespan": "1897–1945",
+    "description": "Former Congress president who broke with Gandhi, sought Axis support and led the Indian National Army against British rule, advocating a strong state, economic planning and industrialization."
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "role": "Indian socialist revolutionary",
+    "lifespan": "1907–1931",
+    "description": "Revolutionary executed by the British at 23, a champion of armed anti-imperialist struggle, Marxist socialism, atheism and an end to caste and religious divisions."
+  },
+  {
+    "id": "periyar",
+    "name": "Periyar E. V. Ramasamy",
+    "role": "Tamil rationalist reformer",
+    "lifespan": "1879–1973",
+    "description": "Leader of the Self-Respect Movement and founder of the Dravidar Kazhagam, he fought caste, Brahminism and religion, championing rationalism, women's rights and Dravidian identity."
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "role": "Bengali poet and thinker",
+    "lifespan": "1861–1941",
+    "description": "The first Asian Nobel laureate in Literature, he advocated universalist humanism, social reform, free education and open spirituality, while criticizing nationalism, militarism and worship of the machine."
+  },
+  {
+    "id": "ms-golwalkar",
+    "name": "M. S. Golwalkar",
+    "role": "Second chief of the RSS",
+    "lifespan": "1906–1973",
+    "description": "Head of the RSS for over three decades, he shaped Hindu cultural nationalism: a nation bound by Hindu culture, a unitary state, discipline and rejection of Western secularism and communism."
+  },
+  {
+    "id": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "role": "Prime minister and economist",
+    "lifespan": "1932–2024",
+    "description": "Economist who, as finance minister, led the 1991 opening and, as prime minister (2004–2014), combined market growth, social programs, secularism and the nuclear deal with the United States."
+  },
+  {
+    "id": "rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "role": "Indian opposition leader",
+    "lifespan": "1970–",
+    "description": "The leading face of the Indian National Congress, he defends the Constitution, secularism, federalism, cash transfers, a caste census and wider quotas, and attacks the Modi government and its business allies."
+  },
+  {
+    "id": "arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "role": "Aam Aadmi Party founder",
+    "lifespan": "1968–",
+    "description": "A former tax officer from the anti-corruption movement, he governed Delhi focusing on schools, neighborhood clinics, subsidized water and power, participatory decentralization and a moderate, low-ideology nationalism."
+  },
+  {
+    "id": "yogi-adityanath",
+    "name": "Yogi Adityanath",
+    "role": "Hindu monk and chief minister",
+    "lifespan": "1972–",
+    "description": "Head monk of the Gorakhnath temple and chief minister of Uttar Pradesh since 2017, he pairs Hindutva, tough policing and laws against conversion and cow slaughter with infrastructure and investment drives."
   }
 ]

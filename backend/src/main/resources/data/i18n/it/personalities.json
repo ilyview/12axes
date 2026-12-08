@@ -5182,5 +5182,278 @@
     "role": "6º premier, caso 1MDB",
     "lifespan": "1953–",
     "description": "Primo ministro dell’UMNO dal 2009 al 2018, varò riforme economiche, un’imposta sui consumi e sussidi in denaro; cadde per lo scandalo del fondo statale 1MDB e fu incarcerato per corruzione nel 2022."
+  },
+  {
+    "id": "ekrem-imamoglu",
+    "name": "Ekrem İmamoğlu",
+    "role": "Sindaco sospeso di Istanbul",
+    "lifespan": "1970–",
+    "description": "Imprenditore eletto sindaco di Istanbul per il CHP nel 2019 e 2024, è diventato il principale rivale di Erdoğan; difende lo Stato di diritto, un laicismo conciliante e politiche sociali urbane, ed è in carcere dal 2025 per accuse che definisce politiche."
+  },
+  {
+    "id": "mehmed-ii",
+    "name": "Maometto II il Conquistatore",
+    "role": "Conquistò Costantinopoli",
+    "lifespan": "1432–1481",
+    "description": "Settimo sultano ottomano, prese Costantinopoli nel 1453 e ne fece la capitale; accentrò il potere, codificò le leggi, estese l’impero nei Balcani e in Anatolia, protesse le comunità religiose subordinate e finanziò dotti e artisti."
+  },
+  {
+    "id": "solimao-o-magnifico",
+    "name": "Solimano il Magnifico",
+    "role": "Sultano dell’apogeo ottomano",
+    "lifespan": "1494–1566",
+    "description": "Decimo sultano ottomano, regnò dal 1520 al 1566 al culmine dell’impero; conquistò Belgrado, Rodi e l’Ungheria, armonizzò il diritto secolare con la sharia, assunse la guida dell’islam sunnita e promosse grandi opere."
+  },
+  {
+    "id": "abdulhamid-ii",
+    "name": "Abdul Hamid II",
+    "role": "Sultano panislamista",
+    "lifespan": "1842–1918",
+    "description": "Sultano dal 1876 al 1909, sospese la prima costituzione e governò con censura e polizia segreta; modernizzò scuole, ferrovie e telegrafi, usò il califfato per il panislamismo e fu deposto dai Giovani Turchi."
+  },
+  {
+    "id": "adnan-menderes",
+    "name": "Adnan Menderes",
+    "role": "Premier turco negli anni 1950",
+    "lifespan": "1899–1961",
+    "description": "Primo premier uscito da elezioni libere, con il Partito Democratico, meccanizzò le campagne, aprì l’economia, portò la Turchia nella NATO e allentò il laicismo; colpì l’opposizione e fu giustiziato dopo il golpe del 1960."
+  },
+  {
+    "id": "turgut-ozal",
+    "name": "Turgut Özal",
+    "role": "Premier e presidente turco",
+    "lifespan": "1927–1993",
+    "description": "Ingegnere ed economista, premier dal 1983 al 1989 e presidente fino al 1993, liberalizzò commercio e finanza, privatizzò, unì conservatorismo religioso e modernizzazione, puntò sull’Europa, appoggiò gli USA nel Golfo e aprì il dibattito curdo."
+  },
+  {
+    "id": "alparslan-turkes",
+    "name": "Alparslan Türkeş",
+    "role": "Fondatore del MHP",
+    "lifespan": "1917–1997",
+    "description": "Colonnello che annunciò il golpe del 1960 e fondò il Partito del Movimento Nazionalista; predicò le Nove Luci, un nazionalismo anticomunista e panturco con economia di terza via e sintesi turco-islamica, legato ai Lupi Grigi."
+  },
+  {
+    "id": "ziya-gokalp",
+    "name": "Ziya Gökalp",
+    "role": "Teorico del nazionalismo turco",
+    "lifespan": "1876–1924",
+    "description": "Sociologo che formulò il programma di turchizzare, islamizzare e modernizzare; distinse la cultura nazionale dalla civiltà europea e sostenne solidarismo corporativo, economia nazionale, parità per le donne e separazione tra diritto e autorità religiosa."
+  },
+  {
+    "id": "said-nursi",
+    "name": "Said Nursi",
+    "role": "Teologo della Risale-i Nur",
+    "lifespan": "1877–1960",
+    "description": "Teologo curdo autore della Risale-i Nur, commento che concilia fede e scienza moderna; rifiutò la violenza e la politica di partito, resistette al laicismo kemalista, passò decenni tra esilio e carcere e ispirò il movimento Nur."
+  },
+  {
+    "id": "arthur-do-val",
+    "name": "Arthur do Val",
+    "role": "Attivista di MBL e Missão",
+    "lifespan": "1986–",
+    "description": "Noto come Mamãe Falei, è youtuber e dirigente del MBL e del partito Missão. Deputato statale di San Paolo dal 2019 alla decadenza nel 2022, sostiene libero mercato, taglio dei privilegi, linea dura contro il crimine e appoggio all’Ucraina."
+  },
+  {
+    "id": "agustin-laje",
+    "name": "Agustín Laje",
+    "role": "Autore della guerra culturale",
+    "lifespan": "1989–",
+    "description": "Politologo e scrittore, voce della nuova destra ispanica e vicino a Milei; sostiene la battaglia culturale contro progressismo, femminismo e ideologia gender, unendo libero mercato e valori conservatori."
+  },
+  {
+    "id": "axel-kicillof",
+    "name": "Axel Kicillof",
+    "role": "Governatore di Buenos Aires",
+    "lifespan": "1971–",
+    "description": "Economista keynesiano, ministro dell’Economia di Cristina Kirchner e artefice della rinazionalizzazione di YPF; governa la provincia di Buenos Aires dal 2019 ed è tra i principali avversari di Milei."
+  },
+  {
+    "id": "domingo-faustino-sarmiento",
+    "name": "Domingo Sarmiento",
+    "role": "Il presidente educatore",
+    "lifespan": "1811–1888",
+    "description": "Scrittore e presidente dal 1868 al 1874, oppose civiltà e barbarie nel Facundo; ampliò la scuola pubblica, promosse immigrazione europea, ferrovie e scienza, combatté i caudillos e disprezzò gauchos e indigeni."
+  },
+  {
+    "id": "juan-manuel-de-rosas",
+    "name": "Juan Manuel de Rosas",
+    "role": "Caudillo federale argentino",
+    "lifespan": "1793–1877",
+    "description": "Allevatore e governatore di Buenos Aires, dominò la Confederazione Argentina fino al 1852 con poteri straordinari; difese federalismo, ordine cattolico e sovranità contro i blocchi stranieri e perseguitò gli unitari."
+  },
+  {
+    "id": "san-martin",
+    "name": "José de San Martín",
+    "role": "Libertador sudamericano",
+    "lifespan": "1778–1850",
+    "description": "Generale che organizzò l’Esercito delle Ande e liberò Argentina, Cile e Perù dalla Spagna; favorevole a una monarchia costituzionale, abolì la servitù indigena in Perù, evitò le guerre civili e si ritirò in Europa."
+  },
+  {
+    "id": "hipolito-yrigoyen",
+    "name": "Hipólito Yrigoyen",
+    "role": "Leader radicale argentino",
+    "lifespan": "1852–1933",
+    "description": "Guida dell’Unione Civica Radicale e primo presidente eletto a scrutinio segreto, governò dal 1916 al 1922 e dal 1928 al 1930; allargò la partecipazione, creò YPF, restò neutrale in guerra e fu rovesciato."
+  },
+  {
+    "id": "arturo-frondizi",
+    "name": "Arturo Frondizi",
+    "role": "Presidente sviluppista",
+    "lifespan": "1908–1995",
+    "description": "Presidente dal 1958 al 1962, puntò sullo sviluppismo: attirò capitali esteri in petrolio, siderurgia e auto, autorizzò le università private, cercò un patto con i peronisti e fu deposto dai militari."
+  },
+  {
+    "id": "ernesto-laclau",
+    "name": "Ernesto Laclau",
+    "role": "Teorico del populismo",
+    "lifespan": "1935–2014",
+    "description": "Filosofo post-marxista, scrisse con Chantal Mouffe su egemonia e democrazia radicale; in La ragione populista trattò il populismo come logica legittima di costruzione del popolo e sostenne i governi kirchneristi."
+  },
+  {
+    "id": "alberto-benegas-lynch",
+    "name": "Alberto Benegas Lynch (h)",
+    "role": "Economista liberale argentino",
+    "lifespan": "1940–",
+    "description": "Economista e docente, divulgatore della Scuola austriaca in America Latina e fondatore dell’ESEADE; la sua definizione di liberalismo come rispetto illimitato del progetto di vita altrui è stata adottata da Milei."
+  },
+  {
+    "id": "joao-paulo-ii",
+    "name": "Giovanni Paolo II",
+    "role": "Papa dal 1978 al 2005",
+    "lifespan": "1920–2005",
+    "description": "Karol Wojtyła, primo papa polacco, ispirò la resistenza al comunismo; difese diritti umani, dignità del lavoro, dialogo tra religioni e pace, criticò il capitalismo senza limiti e tenne ferma la dottrina contro aborto e contraccezione."
+  },
+  {
+    "id": "lech-walesa",
+    "name": "Lech Wałęsa",
+    "role": "Leader di Solidarność",
+    "lifespan": "1943–",
+    "description": "Elettricista di Danzica che guidò il sindacato Solidarność contro il regime comunista, ebbe il Nobel per la pace e fu presidente dal 1990 al 1995; cattolico, sostenne democrazia, economia di mercato e integrazione occidentale."
+  },
+  {
+    "id": "jaroslaw-kaczynski",
+    "name": "Jarosław Kaczyński",
+    "role": "Presidente del PiS",
+    "lifespan": "1949–",
+    "description": "Fondatore e capo di Diritto e Giustizia, premier nel 2006–2007 e uomo forte del governo 2015–2023; unisce conservatorismo nazionale cattolico e grandi programmi sociali al controllo della magistratura e alla diffidenza verso UE e Germania."
+  },
+  {
+    "id": "karol-nawrocki",
+    "name": "Karol Nawrocki",
+    "role": "Presidente della Polonia",
+    "lifespan": "1983–",
+    "description": "Storico ed ex capo dell’Istituto della memoria nazionale, eletto nel 2025 con il sostegno del PiS; difende sovranità, valori cattolici, confini sicuri, forte difesa contro la Russia e resistenza a Bruxelles e al governo Tusk."
+  },
+  {
+    "id": "slawomir-mentzen",
+    "name": "Sławomir Mentzen",
+    "role": "Leader di Nuova Speranza",
+    "lifespan": "1986–",
+    "description": "Consulente fiscale, leader del partito Nuova Speranza e volto della Confederazione; propone tasse basse e semplici, deregolamentazione, sovranità dall’UE, stretti limiti all’immigrazione e conservatorismo cattolico, con grande seguito sui social."
+  },
+  {
+    "id": "adrian-zandberg",
+    "name": "Adrian Zandberg",
+    "role": "Leader di Razem",
+    "lifespan": "1979–",
+    "description": "Storico e programmatore, cofondatore del partito Razem e deputato; vuole una socialdemocrazia forte, casa e sanità pubbliche, sindacati, ricerca ed energia nucleare, Stato laico, aborto legale e sostegno all’Ucraina."
+  },
+  {
+    "id": "wojciech-jaruzelski",
+    "name": "Wojciech Jaruzelski",
+    "role": "Generale della legge marziale",
+    "lifespan": "1923–2014",
+    "description": "Generale a capo del regime comunista negli anni Ottanta, impose la legge marziale nel 1981 contro Solidarność e poi negoziò la transizione alla Tavola rotonda, diventando il primo presidente della nuova fase."
+  },
+  {
+    "id": "tadeusz-kosciuszko",
+    "name": "Tadeusz Kościuszko",
+    "role": "Eroe dell’indipendenza",
+    "lifespan": "1746–1817",
+    "description": "Ingegnere militare che combatté per l’indipendenza americana e guidò nel 1794 l’insurrezione polacca contro Russia e Prussia; difese la libertà nazionale, il sollievo dalla servitù contadina e l’uguaglianza, anche per gli schiavi."
+  },
+  {
+    "id": "leszek-balcerowicz",
+    "name": "Leszek Balcerowicz",
+    "role": "Artefice della terapia d’urto",
+    "lifespan": "1947–",
+    "description": "Economista e ministro delle Finanze che guidò nel 1990 il passaggio della Polonia al mercato; poi governatore della banca centrale, sostiene disciplina di bilancio, privatizzazioni, libero scambio, istituzioni indipendenti e Stato limitato."
+  },
+  {
+    "id": "jacque-fresco",
+    "name": "Jacque Fresco",
+    "role": "Ideatore del Venus Project",
+    "lifespan": "1916–2017",
+    "description": "Progettista industriale autodidatta e futurista, creò il Venus Project; proponeva un’economia basata sulle risorse, senza denaro, con abbondanza prodotta da automazione e metodo scientifico, città pianificate e la fine di confini e guerre."
+  },
+  {
+    "id": "stephen-hawking",
+    "name": "Stephen Hawking",
+    "role": "Fisico e autore britannico",
+    "lifespan": "1942–2018",
+    "description": "Fisico teorico e divulgatore, studiò i buchi neri e l’origine dell’universo; ateo, difese la sanità pubblica britannica, il disarmo nucleare, l’azione per il clima, l’Unione Europea e la cautela sull’intelligenza artificiale."
+  },
+  {
+    "id": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "role": "Leader indipendentista armato",
+    "lifespan": "1897–1945",
+    "description": "Ex presidente del Congresso che ruppe con Gandhi, cercò l’appoggio dell’Asse e guidò l’Esercito Nazionale Indiano contro i britannici, sostenendo Stato forte, pianificazione economica e industrializzazione."
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "role": "Rivoluzionario socialista",
+    "lifespan": "1907–1931",
+    "description": "Rivoluzionario giustiziato dai britannici a 23 anni, sostenitore della lotta armata antimperialista, del socialismo marxista, dell’ateismo e della fine delle divisioni di casta e religione."
+  },
+  {
+    "id": "periyar",
+    "name": "Periyar E. V. Ramasamy",
+    "role": "Riformatore razionalista tamil",
+    "lifespan": "1879–1973",
+    "description": "Leader del Movimento del Rispetto di Sé e fondatore del Dravidar Kazhagam, combatté caste, bramanesimo e religione, difendendo razionalismo, diritti delle donne e identità dravidica."
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "role": "Poeta e pensatore bengalese",
+    "lifespan": "1861–1941",
+    "description": "Primo asiatico premio Nobel per la Letteratura, sostenne un umanesimo universalista, riforma sociale, istruzione libera e spiritualità aperta, criticando nazionalismo, militarismo e culto della macchina."
+  },
+  {
+    "id": "ms-golwalkar",
+    "name": "M. S. Golwalkar",
+    "role": "Secondo capo del RSS",
+    "lifespan": "1906–1973",
+    "description": "Capo del RSS per oltre tre decenni, formulò il nazionalismo culturale indù: nazione unita dalla cultura indù, Stato unitario, disciplina e rifiuto del secolarismo occidentale e del comunismo."
+  },
+  {
+    "id": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "role": "Primo ministro ed economista",
+    "lifespan": "1932–2024",
+    "description": "Economista che da ministro delle Finanze guidò l’apertura del 1991 e da primo ministro (2004–2014) unì crescita di mercato, programmi sociali, laicità e l’accordo nucleare con gli Stati Uniti."
+  },
+  {
+    "id": "rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "role": "Capo dell’opposizione indiana",
+    "lifespan": "1970–",
+    "description": "Volto principale del Congresso Nazionale Indiano, difende Costituzione, laicità, federalismo, trasferimenti di reddito, censimento delle caste e più quote, e attacca il governo Modi e il grande capitale a esso vicino."
+  },
+  {
+    "id": "arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "role": "Fondatore del partito AAP",
+    "lifespan": "1968–",
+    "description": "Ex funzionario del fisco venuto dal movimento anticorruzione, ha governato Delhi puntando su scuole, ambulatori di quartiere, acqua ed energia sovvenzionate, decentramento partecipativo e un nazionalismo moderato, poco ideologico."
+  },
+  {
+    "id": "yogi-adityanath",
+    "name": "Yogi Adityanath",
+    "role": "Monaco e governatore indù",
+    "lifespan": "1972–",
+    "description": "Monaco a capo del tempio di Gorakhnath e capo del governo dell’Uttar Pradesh dal 2017, unisce Hindutva, polizia dura e leggi contro conversioni e macellazione delle vacche a infrastrutture e investimenti."
   }
 ]

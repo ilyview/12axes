@@ -2182,5 +2182,26 @@
     "description": "Variante des Distributismus, die Eigentum und Kleinbetriebe mit Marktmitteln verbreiten will: Abbau von Privilegien, Subventionen und Hürden, die Monopole begünstigen, mit niedrigen Steuern, lokaler Macht und ohne staatliche Umverteilung.",
     "phrase": "Ich will Familien, denen ihre Lebensgrundlage gehört, ohne Privilegien für Monopole, mit freiem Markt, niedrigen Steuern und lokaler Macht.",
     "category": "Libertär"
+  },
+  {
+    "id": "tecnolibertarianismo",
+    "name": "Technolibertarismus",
+    "description": "Strömung um Peter Thiel, Elon Musk und Palmer Luckey: freie Märkte, schlanker Staat und Deregulierung, mit Gründern und Ingenieuren an der Spitze und dem Setzen auf Technik, Industrie und Verteidigung zur Erneuerung der Zivilisation.",
+    "phrase": "Ich will, dass Gründer die Zukunft bauen: freie Märkte, schlanker Staat, weniger Bürokratie und Technik, die uns verteidigt.",
+    "category": "Libertär"
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Hindu-Nationalismus",
+    "description": "Hindutva-Strömung, geprägt von Savarkar und Golwalkar, die die indische Nation über die Hindu-Kultur definiert und nationale Einheit, starken Staat, entschlossene Verteidigung, traditionelle Werte, Grenzen für Konversionen und wirtschaftliche Eigenständigkeit vertritt.",
+    "phrase": "Ich will ein Indien, geeint durch die Hindu-Zivilisation, wehrhaft, auf Ordnung bedacht und seinen Traditionen treu.",
+    "category": "Rechte"
+  },
+  {
+    "id": "liberalismo-modernizador",
+    "name": "Modernisierender Liberalismus",
+    "description": "Liberalismus zur Modernisierung und Stärkung der Nation: demokratischer Einheitsstaat, pragmatische Marktwirtschaft, Reindustrialisierung, Setzen auf Technik, starke Verteidigung, Härte gegen Kriminalität und säkulare Politik mit gemäßigt konservativen Werten.",
+    "phrase": "Ich will das Land modernisieren: Markt für Wachstum, Industrie und Technik für Stärke und ein Staat, der das Recht durchsetzt.",
+    "category": "Rechte"
   }
 ]
