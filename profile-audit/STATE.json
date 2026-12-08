@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 877,
+    "totalProfiles": 888,
     "pending": [],
     "done": [
       "lenin",
@@ -857,14 +857,25 @@
       "manmohan-singh",
       "rahul-gandhi",
       "arvind-kejriwal",
-      "yogi-adityanath"
+      "yogi-adityanath",
+      "saigo-takamori",
+      "fukuzawa-yukichi",
+      "ito-hirobumi",
+      "junichiro-koizumi",
+      "kotoku-shusui",
+      "kakuei-tanaka",
+      "sohei-kamiya",
+      "paul-samuelson",
+      "hyman-minsky",
+      "robert-lucas",
+      "joseph-stiglitz"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 325,
+    "totalProfiles": 326,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1184,7 +1195,8 @@
       "distributismo-de-livre-mercado",
       "tecnolibertarianismo",
       "nacionalismo-hindu",
-      "liberalismo-modernizador"
+      "liberalismo-modernizador",
+      "nacionalismo-xintoista"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
@@ -1561,7 +1573,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 270,
+    "totalProfiles": 273,
     "pending": [],
     "done": [
       "nsdap",
@@ -1827,7 +1839,10 @@
       "konfederacja",
       "aam-aadmi-party",
       "cpi-m",
-      "dmk"
+      "dmk",
+      "nippon-ishin",
+      "partido-democratico-para-o-povo",
+      "partido-comunista-japones"
     ]
   }
 }

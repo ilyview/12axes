@@ -2251,5 +2251,13 @@
     "phrase": "Je veux moderniser le pays : le marché pour croître, l’industrie et la technologie pour la force, et un État qui fasse respecter la loi.",
     "category": "Droite",
     "eli5": "Imagine un pays qui ne veut plus être en retard : il laisse les entreprises grandir, construit des usines, investit dans la technologie et veille à ce que la loi s'applique à tout le monde. Il veut aussi une police et une défense fortes, pour que la maison reste sûre pendant qu'il se modernise."
+  },
+  {
+    "id": "nacionalismo-xintoista",
+    "name": "Nationalisme shinto",
+    "description": "Courant qui fonde la nation japonaise sur le shinto et la lignée impériale : l’empereur comme axe sacré de l’unité, respect des ancêtres et des sanctuaires, tradition et famille, harmonie avec la nature, défense souveraine et réserve envers l’influence étrangère.",
+    "phrase": "Je veux un Japon fidèle à l’empereur, aux ancêtres et aux sanctuaires, uni par la tradition et souverain pour se défendre.",
+    "eli5": "Au Japon, cette idée dit que l'empereur est sacré et unit tout le peuple, comme le chef d'une grande famille. Les gens doivent honorer leurs ancêtres, prendre soin des sanctuaires et de la nature et suivre les vieilles traditions. Le pays doit pouvoir se défendre seul et se méfier des idées venues de l'étranger.",
+    "category": "Droite"
   }
 ]

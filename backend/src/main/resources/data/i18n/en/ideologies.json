@@ -2604,5 +2604,13 @@
     "description": "Liberalism aimed at modernizing and strengthening the nation: a unitary democratic state, pragmatic markets, reindustrialization, a bet on technology, strong defense, tough action on crime and secular politics with moderately conservative mores.",
     "phrase": "I want to modernize the country: markets to grow, industry and technology for strength, and a state that enforces the law.",
     "eli5": "Imagine a country that wants to stop falling behind: it lets businesses grow, builds factories, invests in technology and makes sure the law applies to everyone. It also wants strong police and defense, so the house stays safe while it modernizes."
+  },
+  {
+    "id": "nacionalismo-xintoista",
+    "name": "Shinto Nationalism",
+    "category": "Right",
+    "description": "Current that grounds the Japanese nation in Shinto and the imperial line: the emperor as sacred axis of unity, reverence for ancestors and shrines, tradition and family, harmony with nature, sovereign defense and wariness of foreign influence.",
+    "phrase": "I want a Japan faithful to the emperor, the ancestors and the shrines, united by tradition and sovereign in its defense.",
+    "eli5": "In Japan, this idea says the emperor is sacred and unites the whole people, like the head of one big family. People should honour their ancestors, look after the shrines and nature, and follow the old traditions. The country should be able to defend itself and be wary of ideas from abroad."
   }
 ]

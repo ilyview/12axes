@@ -7357,5 +7357,124 @@
       "pt": "",
       "en": ""
     }
+  },
+  {
+    "personalityId": "fukuzawa-yukichi",
+    "title": {
+      "pt": "An Encouragement of Learning",
+      "en": "An Encouragement of Learning",
+      "es": "An Encouragement of Learning",
+      "de": "An Encouragement of Learning",
+      "it": "An Encouragement of Learning",
+      "ru": "An Encouragement of Learning",
+      "fr": "An Encouragement of Learning"
+    },
+    "year": 1872,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "kotoku-shusui",
+    "title": {
+      "pt": "Imperialism: Monster of the Twentieth Century",
+      "en": "Imperialism: Monster of the Twentieth Century",
+      "es": "Imperialism: Monster of the Twentieth Century",
+      "de": "Imperialism: Monster of the Twentieth Century",
+      "it": "Imperialism: Monster of the Twentieth Century",
+      "ru": "Imperialism: Monster of the Twentieth Century",
+      "fr": "Imperialism: Monster of the Twentieth Century"
+    },
+    "year": 1901,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "kakuei-tanaka",
+    "title": {
+      "pt": "Building a New Japan",
+      "en": "Building a New Japan",
+      "es": "Building a New Japan",
+      "de": "Building a New Japan",
+      "it": "Building a New Japan",
+      "ru": "Building a New Japan",
+      "fr": "Building a New Japan"
+    },
+    "year": 1972,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "paul-samuelson",
+    "title": {
+      "pt": "Economics",
+      "en": "Economics",
+      "es": "Economics",
+      "de": "Economics",
+      "it": "Economics",
+      "ru": "Economics",
+      "fr": "Economics"
+    },
+    "year": 1948,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "hyman-minsky",
+    "title": {
+      "pt": "Stabilizing an Unstable Economy",
+      "en": "Stabilizing an Unstable Economy",
+      "es": "Stabilizing an Unstable Economy",
+      "de": "Stabilizing an Unstable Economy",
+      "it": "Stabilizing an Unstable Economy",
+      "ru": "Stabilizing an Unstable Economy",
+      "fr": "Stabilizing an Unstable Economy"
+    },
+    "year": 1986,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "robert-lucas",
+    "title": {
+      "pt": "Lectures on Economic Growth",
+      "en": "Lectures on Economic Growth",
+      "es": "Lectures on Economic Growth",
+      "de": "Lectures on Economic Growth",
+      "it": "Lectures on Economic Growth",
+      "ru": "Lectures on Economic Growth",
+      "fr": "Lectures on Economic Growth"
+    },
+    "year": 2002,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "joseph-stiglitz",
+    "title": {
+      "pt": "Globalization and Its Discontents",
+      "en": "Globalization and Its Discontents",
+      "es": "Globalization and Its Discontents",
+      "de": "Globalization and Its Discontents",
+      "it": "Globalization and Its Discontents",
+      "ru": "Globalization and Its Discontents",
+      "fr": "Globalization and Its Discontents"
+    },
+    "year": 2002,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
   }
 ]

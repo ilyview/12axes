@@ -14915,5 +14915,192 @@
       "moral": 17.2,
       "tecnologia": 53.7
     }
+  },
+  {
+    "personalityId": "saigo-takamori",
+    "vector": {
+      "estrutura": 25.0,
+      "representacao": 39.2,
+      "poder": 52.4,
+      "imigracao": 76.1,
+      "diplomacia": 77.3,
+      "intervencao": 21.7,
+      "economia": 60.4,
+      "controle": 65.0,
+      "comercio": 78.8,
+      "religiao": 35.1,
+      "moral": 17.8,
+      "tecnologia": 21.3
+    }
+  },
+  {
+    "personalityId": "fukuzawa-yukichi",
+    "vector": {
+      "estrutura": 31.4,
+      "representacao": 65.6,
+      "poder": 52.3,
+      "imigracao": 50.1,
+      "diplomacia": 82.0,
+      "intervencao": 17.9,
+      "economia": 25.2,
+      "controle": 31.1,
+      "comercio": 40.5,
+      "religiao": 75.5,
+      "moral": 27.2,
+      "tecnologia": 79.7
+    }
+  },
+  {
+    "personalityId": "ito-hirobumi",
+    "vector": {
+      "estrutura": 13.0,
+      "representacao": 31.2,
+      "poder": 76.1,
+      "imigracao": 63.2,
+      "diplomacia": 62.1,
+      "intervencao": 26.5,
+      "economia": 41.7,
+      "controle": 55.7,
+      "comercio": 61.5,
+      "religiao": 64.6,
+      "moral": 26.6,
+      "tecnologia": 67.8
+    }
+  },
+  {
+    "personalityId": "junichiro-koizumi",
+    "vector": {
+      "estrutura": 33.5,
+      "representacao": 76.4,
+      "poder": 61.3,
+      "imigracao": 58.4,
+      "diplomacia": 38.3,
+      "intervencao": 35.1,
+      "economia": 24.8,
+      "controle": 29.6,
+      "comercio": 24.1,
+      "religiao": 61.2,
+      "moral": 43.9,
+      "tecnologia": 53.3
+    }
+  },
+  {
+    "personalityId": "kotoku-shusui",
+    "vector": {
+      "estrutura": 81.7,
+      "representacao": 92.2,
+      "poder": 12.4,
+      "imigracao": 13.7,
+      "diplomacia": 8.0,
+      "intervencao": 85.9,
+      "economia": 80.8,
+      "controle": 62.9,
+      "comercio": 37.9,
+      "religiao": 96.0,
+      "moral": 68.5,
+      "tecnologia": 62.8
+    }
+  },
+  {
+    "personalityId": "kakuei-tanaka",
+    "vector": {
+      "estrutura": 26.3,
+      "representacao": 68.1,
+      "poder": 55.3,
+      "imigracao": 62.5,
+      "diplomacia": 21.9,
+      "intervencao": 66.0,
+      "economia": 62.1,
+      "controle": 72.8,
+      "comercio": 56.7,
+      "religiao": 61.6,
+      "moral": 34.1,
+      "tecnologia": 61.9
+    }
+  },
+  {
+    "personalityId": "sohei-kamiya",
+    "vector": {
+      "estrutura": 40.6,
+      "representacao": 78.4,
+      "poder": 52.9,
+      "imigracao": 83.4,
+      "diplomacia": 66.9,
+      "intervencao": 49.1,
+      "economia": 66.3,
+      "controle": 65.0,
+      "comercio": 79.3,
+      "religiao": 28.9,
+      "moral": 11.7,
+      "tecnologia": 28.7
+    }
+  },
+  {
+    "personalityId": "paul-samuelson",
+    "vector": {
+      "estrutura": 38.6,
+      "representacao": 78.7,
+      "poder": 38.0,
+      "imigracao": 29.1,
+      "diplomacia": 35.0,
+      "intervencao": 48.0,
+      "economia": 60.0,
+      "controle": 54.0,
+      "comercio": 22.8,
+      "religiao": 75.7,
+      "moral": 64.8,
+      "tecnologia": 64.4
+    }
+  },
+  {
+    "personalityId": "hyman-minsky",
+    "vector": {
+      "estrutura": 32.7,
+      "representacao": 81.2,
+      "poder": 35.1,
+      "imigracao": 29.2,
+      "diplomacia": 26.6,
+      "intervencao": 55.1,
+      "economia": 67.9,
+      "controle": 62.4,
+      "comercio": 34.7,
+      "religiao": 77.1,
+      "moral": 67.4,
+      "tecnologia": 44.2
+    }
+  },
+  {
+    "personalityId": "robert-lucas",
+    "vector": {
+      "estrutura": 55.2,
+      "representacao": 74.0,
+      "poder": 35.6,
+      "imigracao": 29.4,
+      "diplomacia": 37.1,
+      "intervencao": 60.4,
+      "economia": 29.1,
+      "controle": 21.6,
+      "comercio": 9.6,
+      "religiao": 73.1,
+      "moral": 58.5,
+      "tecnologia": 74.8
+    }
+  },
+  {
+    "personalityId": "joseph-stiglitz",
+    "vector": {
+      "estrutura": 38.6,
+      "representacao": 88.4,
+      "poder": 38.7,
+      "imigracao": 28.0,
+      "diplomacia": 13.5,
+      "intervencao": 63.5,
+      "economia": 75.3,
+      "controle": 80.0,
+      "comercio": 49.5,
+      "religiao": 72.3,
+      "moral": 75.8,
+      "tecnologia": 44.2
+    }
   }
 ]

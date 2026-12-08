@@ -2598,5 +2598,13 @@
     "phrase": "Quiero modernizar el país: mercado para crecer, industria y tecnología para tener fuerza, y un Estado que haga cumplir la ley.",
     "category": "Derecha",
     "eli5": "Imagina un país que quiere dejar de estar atrasado: deja crecer a las empresas, construye fábricas, invierte en tecnología y se asegura de que la ley valga para todos. También quiere policía y defensa fuertes, para que la casa esté segura mientras se moderniza."
+  },
+  {
+    "id": "nacionalismo-xintoista",
+    "name": "Nacionalismo sintoísta",
+    "description": "Corriente que funda la nación japonesa en el sinto y la línea imperial: el emperador como eje sagrado de la unidad, reverencia a los antepasados y santuarios, tradición y familia, armonía con la naturaleza, defensa soberana y reserva ante la influencia extranjera.",
+    "phrase": "Quiero un Japón fiel al emperador, a los antepasados y a los santuarios, unido por la tradición y soberano para defenderse.",
+    "eli5": "En Japón, esta idea dice que el emperador es sagrado y une a todo el pueblo, como la cabeza de una gran familia. La gente debe honrar a sus antepasados, cuidar los santuarios y la naturaleza y seguir las viejas tradiciones. El país debe poder defenderse solo y desconfiar de las ideas que vienen de fuera.",
+    "category": "Derecha"
   }
 ]

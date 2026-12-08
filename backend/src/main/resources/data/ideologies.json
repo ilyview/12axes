@@ -4506,5 +4506,18 @@
     "countryId": "coreia-do-sul",
     "personalityId": "renan-santos",
     "religions": []
+  },
+  {
+    "id": "nacionalismo-xintoista",
+    "name": "Nacionalismo Xintoísta",
+    "category": "Direita",
+    "description": "Corrente que funda a nação japonesa no xintó e na linhagem imperial: o imperador como eixo sagrado da unidade, reverência aos ancestrais e santuários, tradição e família, harmonia com a natureza, defesa soberana e reserva à influência estrangeira.",
+    "phrase": "Quero um Japão fiel ao imperador, aos ancestrais e aos santuários, unido pela tradição e soberano para se defender.",
+    "eli5": "No Japão, essa ideia diz que o imperador é sagrado e une todo o povo, como o centro de uma grande família. As pessoas devem honrar os antepassados, cuidar dos santuários e da natureza e seguir as tradições antigas. O país deve saber se defender sozinho e desconfiar de ideias vindas de fora.",
+    "countryId": "imperio-do-japao",
+    "personalityId": "sohei-kamiya",
+    "religions": [
+      "other"
+    ]
   }
 ]
