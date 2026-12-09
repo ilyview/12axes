@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 889,
+    "totalProfiles": 890,
     "pending": [],
     "done": [
       "lenin",
@@ -869,7 +869,8 @@
       "hyman-minsky",
       "robert-lucas",
       "joseph-stiglitz",
-      "rodrigo-loconte"
+      "rodrigo-loconte",
+      "dimitrije-ljotic"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
@@ -1202,7 +1203,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 371,
+    "totalProfiles": 372,
     "pending": [],
     "done": [
       "brasil",
@@ -1569,12 +1570,13 @@
       "china-ming",
       "japao-muromachi",
       "japao-yamato",
-      "china-de-beiyang"
+      "china-de-beiyang",
+      "reino-da-iugoslavia"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 273,
+    "totalProfiles": 274,
     "pending": [],
     "done": [
       "nsdap",
@@ -1843,7 +1845,8 @@
       "dmk",
       "nippon-ishin",
       "partido-democratico-para-o-povo",
-      "partido-comunista-japones"
+      "partido-comunista-japones",
+      "zbor"
     ]
   }
 }

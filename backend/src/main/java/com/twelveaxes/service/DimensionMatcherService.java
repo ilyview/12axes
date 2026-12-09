@@ -152,8 +152,9 @@ public class DimensionMatcherService {
             return null;
         }
 
-        Comparator<Scored> order = PersonalityOrder.by(
+        Comparator<Scored> order = MatchOrder.by(
                 Scored::score,
+                scored -> ReligionFilter.sharesReligion(scored.personality().religions(), religion),
                 scored -> scored.personality().category(),
                 scored -> scored.personality().name());
 
