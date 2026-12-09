@@ -12424,5 +12424,18 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg",
     "imageNote": "Retrato de Joseph Stiglitz via Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "rodrigo-loconte",
+    "name": "Rodrigo Loconte",
+    "role": "Economista e analista político",
+    "category": "intelectual",
+    "lifespan": "2000–",
+    "description": "Economista e youtuber brasileiro, criador do canal Loconte e da Pragmapédia, Loconte se diz pragmático: defende Estado indutor, política industrial com metas, protecionismo seletivo, bem-estar social e propriedade privada regulada.",
+    "imagePath": "/personalities/portraits/rodrigo-loconte.jpg",
+    "imageSourceName": "Imagem local",
+    "imageSourceUrl": "https://loconte.com.br/sobre",
+    "imageNote": "Imagem local fornecida no projeto para retratar Rodrigo Loconte.",
+    "religions": []
   }
 ]

@@ -48,8 +48,10 @@ public class QuizDataService {
     public static final String LANG_IT = "it";
     public static final String LANG_RU = "ru";
     public static final String LANG_FR = "fr";
+    public static final String LANG_ZH = "zh";
+    public static final String LANG_HI = "hi";
     /** Idiomas gerados por i18n-tools/sync.py a partir do inglês: o que faltar neles usa o inglês. */
-    public static final java.util.List<String> GENERATED_LANGS = java.util.List.of(LANG_ES, LANG_DE, LANG_IT, LANG_RU, LANG_FR);
+    public static final java.util.List<String> GENERATED_LANGS = java.util.List.of(LANG_ES, LANG_DE, LANG_IT, LANG_RU, LANG_FR, LANG_ZH, LANG_HI);
 
     // Perfil secreto: so aparece quando todas as respostas sao "discordo totalmente".
     public static final String HATRED_EASTER_EGG_ID = "hatred";
@@ -169,7 +171,9 @@ public class QuizDataService {
         LocaleBundle it = buildLocaleBundle(en, LANG_IT);
         LocaleBundle ru = buildLocaleBundle(en, LANG_RU);
         LocaleBundle fr = buildLocaleBundle(en, LANG_FR);
-        bundles = Map.of(LANG_PT, pt, LANG_EN, en, LANG_ES, es, LANG_DE, de, LANG_IT, it, LANG_RU, ru, LANG_FR, fr);
+        LocaleBundle zh = buildLocaleBundle(en, LANG_ZH);
+        LocaleBundle hi = buildLocaleBundle(en, LANG_HI);
+        bundles = Map.of(LANG_PT, pt, LANG_EN, en, LANG_ES, es, LANG_DE, de, LANG_IT, it, LANG_RU, ru, LANG_FR, fr, LANG_ZH, zh, LANG_HI, hi);
 
         List<Book> bookList = readJson("data/books.json", new TypeReference<>() {});
         List<String> unknownBookAuthors = bookList.stream()
@@ -261,7 +265,7 @@ public class QuizDataService {
 
         List<Country> countries = base.countries().stream().map(country -> {
             Map<String, String> tr = countriesTr.get(country.id());
-            if (tr == null) return country;
+            if (tr == null) tr = Map.of();
             return new Country(
                     country.id(),
                     tr.getOrDefault("name", country.name()),
@@ -274,7 +278,7 @@ public class QuizDataService {
                     country.flagNote(),
                     country.historical(),
                     country.region(),
-                    country.period(),
+                    YearText.localize(country.period(), lang),
                     country.vector(),
                     country.religions()
             );
@@ -282,13 +286,13 @@ public class QuizDataService {
 
         List<Personality> personalities = base.personalities().stream().map(personality -> {
             Map<String, String> tr = personalitiesTr.get(personality.id());
-            if (tr == null) return personality;
+            if (tr == null) tr = Map.of();
             return new Personality(
                     personality.id(),
                     tr.getOrDefault("name", personality.name()),
                     tr.getOrDefault("role", personality.role()),
                     personality.category(),
-                    personality.lifespan(),
+                    YearText.localize(tr.getOrDefault("lifespan", personality.lifespan()), lang),
                     tr.getOrDefault("description", personality.description()),
                     personality.imagePath(),
                     personality.imageSourceName(),
@@ -300,11 +304,12 @@ public class QuizDataService {
 
         List<Party> parties = base.parties().stream().map(party -> {
             Map<String, String> tr = partiesTr.get(party.id());
-            if (tr == null) return party;
+            if (tr == null) tr = Map.of();
             return party.withText(
                     tr.getOrDefault("name", party.name()),
                     tr.getOrDefault("category", party.category()),
-                    tr.getOrDefault("description", party.description()));
+                    tr.getOrDefault("description", party.description()))
+                    .withPeriod(YearText.localize(party.period(), lang));
         }).toList();
 
         return LocaleBundle.of(axes, questions, ideologies, countries, personalities, parties);
@@ -359,6 +364,12 @@ public class QuizDataService {
         }
         if (normalized.equals(LANG_FR) || normalized.startsWith("fr-")) {
             return LANG_FR;
+        }
+        if (normalized.equals(LANG_ZH) || normalized.startsWith("zh-")) {
+            return LANG_ZH;
+        }
+        if (normalized.equals(LANG_HI) || normalized.startsWith("hi-")) {
+            return LANG_HI;
         }
         return switch (normalized) {
             case LANG_EN, "en-us", "en-gb" -> LANG_EN;
@@ -490,6 +501,8 @@ public class QuizDataService {
         String description = switch (normalizedLang) {
             case LANG_EN -> "A quiz of " + questionCount + " questions to estimate your position on the " + axisCount + " political axes.";
             case LANG_ES -> "Un cuestionario de " + questionCount + " preguntas para estimar tu posición en los " + axisCount + " ejes políticos.";
+            case LANG_ZH -> "这套测试共" + questionCount + "道题，用来估计你在" + axisCount + "条政治轴上的位置。";
+            case LANG_HI -> axisCount + " राजनीतिक अक्षों पर आपकी स्थिति आँकने के लिए " + questionCount + " सवालों की प्रश्नोत्तरी।";
             case LANG_FR -> "Un test de " + questionCount + " questions pour estimer votre position sur les " + axisCount + " axes politiques.";
             case LANG_RU -> "Тест из " + questionCount + " вопросов, который оценивает вашу позицию по " + axisCount + " политическим осям.";
             case LANG_IT -> "Un test di " + questionCount + " domande per stimare la tua posizione sui " + axisCount + " assi politici.";
@@ -675,6 +688,24 @@ public class QuizDataService {
     }
 
     private String labelFor(AnswerValue value, String lang) {
+        if (LANG_HI.equals(lang)) {
+            return switch (value) {
+                case STRONGLY_AGREE -> "पूरी तरह सहमत";
+                case AGREE -> "सहमत";
+                case NEUTRAL -> "तटस्थ या निर्भर करता है";
+                case DISAGREE -> "असहमत";
+                case STRONGLY_DISAGREE -> "पूरी तरह असहमत";
+            };
+        }
+        if (LANG_ZH.equals(lang)) {
+            return switch (value) {
+                case STRONGLY_AGREE -> "非常同意";
+                case AGREE -> "同意";
+                case NEUTRAL -> "中立或视情况而定";
+                case DISAGREE -> "不同意";
+                case STRONGLY_DISAGREE -> "非常不同意";
+            };
+        }
         if (LANG_FR.equals(lang)) {
             return switch (value) {
                 case STRONGLY_AGREE -> "Tout à fait d’accord";

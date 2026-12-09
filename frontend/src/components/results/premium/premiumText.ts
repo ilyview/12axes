@@ -670,4 +670,162 @@ const fr: PremiumText = {
   saveCopied: 'Lien copié',
 };
 
-export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : en;
+const zh: PremiumText = {
+  title: '完整报告',
+  devBadge: '开发模式：仅在本机免付费开放。',
+  loading: '正在准备你的完整报告……',
+  error: '无法加载报告，请稍后再试。',
+  retry: '重试',
+  historical: '历史',
+  axisTitle: '逐轴完整分析',
+  positions: { you: '你', ideology: '意识形态', personality: '人物', country: '国家' },
+  levelLabels: { equilibrado: '均衡', inclinado: '偏向', forte: '明显', muito_forte: '非常明显' },
+  disagreeTitle: '你分歧最大之处',
+  disagreeKinds: { ideology: '与你的意识形态', personality: '与你的匹配人物', country: '与你的匹配国家' },
+  disagreeLegendProfile: '画像',
+  gapRank: (position) => (position === 1 ? '最大差距' : `第${position}大差距`),
+  governmentTitle: '你的理想政府',
+  governmentRolesTitle: '每个人在你政府中的角色',
+  governmentSwap: {
+    aria: (seat) => `更换担任${seat}的人`,
+    title: (seat) => `更换：${seat}`,
+    lead: (category) => `${category}类别中仅次于现任、最接近你的人物。选一位来组建你的理想政府。`,
+    current: '现任',
+    none: '该类别没有其他可更换的人物。',
+    swapped: '由你更换',
+    searchLabel: '或搜索任意其他人物',
+    holdsNow: (seat) => `目前担任：${seat}。将互换位置。`,
+    searchPlaceholder: '输入姓名',
+    searchNone: '没有找到叫这个名字的人。',
+    searchError: '暂时无法搜索，请稍后再试。',
+    searching: '搜索中……'
+  },
+  governmentRolesLead: '每个职位都根据你在对它影响最大的坐标轴上的立场来描述，让你明白结果为何如此。',
+  roleAxis: {
+    estrutura: '在国家结构上，',
+    representacao: '政治上，',
+    poder: '在权力问题上，',
+    imigracao: '在移民问题上，',
+    diplomacia: '在外交上，',
+    intervencao: '在干预问题上，',
+    economia: '在经济上，',
+    controle: '在管制问题上，',
+    comercio: '在贸易上，',
+    religiao: '在宗教问题上，',
+    moral: '在道德观上，',
+    tecnologia: '在科技问题上，'
+  },
+  roleSubject: '此人',
+  governmentWhy: (area, pct) => `作为${area}类别中最接近你的人物担任此职：匹配度${pct}%。`,
+  governmentWhySwapped: (pct) => `经你更换后担任此职：与你结果的匹配度为${pct}%。`,
+  timelineTitle: '你的思想时间线',
+  timelineEraNames: { antiguidade: '古代', medieval: '中世纪', moderna: '近代早期', xix: '19世纪', xx: '20世纪', xxi: '21世纪' },
+  timelineRange: (from, to) => {
+    const year = (value: number) => (value < 0 ? `公元前${-value}年` : `${value}年`);
+    if (from === null && to !== null) return `至${year(to)}`;
+    if (to === null && from !== null) return `${year(from)}至今`;
+    return `${year(from ?? 0)}至${year(to ?? 0)}`;
+  },
+  timelineCurrent: '现今',
+  timelineBestEra: '最匹配的时代：',
+  seats: {
+    lider: '政治领袖',
+    vice: '政治副领袖',
+    economia: '经济主管',
+    educacao: '教育主管',
+    estrategia: '政治战略主管',
+    filosofia: '哲学顾问',
+    social: '社会事务协调人',
+    industria: '工业与创新协调人',
+    cultura: '文化顾问'
+  },
+  countriesTitle: '10个适合你居住的国家或地区',
+  areasTitle: '各领域最接近的国家',
+  areaLabels: { politico: '政治制度', externa: '外交政策', territorial: '领土组织', economico: '经济制度', sociedade: '社会与文化', tecnologia: '科技与自然' },
+  saveTitle: '保存你的访问权限',
+  saveIntro: '若想在其他设备上打开本报告，或在清除浏览器数据后找回，请保存下方链接。任何拿到链接的人都能打开这份结果的报告，请妥善保管。',
+  saveField: '报告访问链接',
+  saveCopy: '复制链接',
+  saveCopied: '链接已复制'
+};
+
+const hi: PremiumText = {
+  title: 'पूरी रिपोर्ट',
+  devBadge: 'डेवलपमेंट मोड: सिर्फ़ इसी मशीन पर बिना भुगतान खुला है।',
+  loading: 'आपकी पूरी रिपोर्ट तैयार हो रही है…',
+  error: 'रिपोर्ट लोड नहीं हो सकी। कृपया थोड़ी देर में फिर कोशिश करें।',
+  retry: 'फिर कोशिश करें',
+  historical: 'ऐतिहासिक',
+  axisTitle: 'अक्ष-दर-अक्ष पूरा विश्लेषण',
+  positions: { you: 'आप', ideology: 'विचारधारा', personality: 'व्यक्तित्व', country: 'देश' },
+  levelLabels: { equilibrado: 'संतुलित', inclinado: 'झुकाव', forte: 'प्रबल', muito_forte: 'बहुत प्रबल' },
+  disagreeTitle: 'जहाँ आपकी सबसे ज़्यादा असहमति है',
+  disagreeKinds: { ideology: 'आपकी विचारधारा के साथ', personality: 'आपके मेल वाले व्यक्तित्व के साथ', country: 'आपके मेल वाले देश के साथ' },
+  disagreeLegendProfile: 'प्रोफ़ाइल',
+  gapRank: (position) => (position === 1 ? 'सबसे बड़ा अंतर' : position === 2 ? 'दूसरा सबसे बड़ा अंतर' : position === 3 ? 'तीसरा सबसे बड़ा अंतर' : `अंतर में स्थान ${position}`),
+  governmentTitle: 'आपकी आदर्श सरकार',
+  governmentRolesTitle: 'आपकी सरकार में किसकी क्या भूमिका',
+  governmentSwap: {
+    aria: (seat) => `${seat} पद का व्यक्ति बदलें`,
+    title: (seat) => `बदलें: ${seat}`,
+    lead: (category) => `${category} श्रेणी में मौजूदा व्यक्ति के बाद आपके सबसे क़रीबी व्यक्तित्व। अपनी आदर्श सरकार बनाने के लिए किसी एक को चुनें।`,
+    current: 'मौजूदा',
+    none: 'इस श्रेणी में बदलने के लिए कोई और नहीं है।',
+    swapped: 'आपने बदला',
+    searchLabel: 'या कोई भी दूसरा व्यक्तित्व खोजें',
+    holdsNow: (seat) => `अभी इस पद पर: ${seat}। दोनों की जगह आपस में बदल जाएगी।`,
+    searchPlaceholder: 'नाम लिखें',
+    searchNone: 'इस नाम का कोई नहीं मिला।',
+    searchError: 'अभी खोज नहीं हो सकती। थोड़ी देर में फिर कोशिश करें।',
+    searching: 'खोज जारी है…'
+  },
+  governmentRolesLead: 'हर पद का वर्णन उन अक्षों पर आपके रुख़ से किया गया है जिनका उस पर सबसे ज़्यादा असर है, ताकि आप समझें कि नतीजा ऐसा क्यों है।',
+  roleAxis: {
+    estrutura: 'राज्य के ढाँचे पर,',
+    representacao: 'राजनीति में,',
+    poder: 'सत्ता के सवाल पर,',
+    imigracao: 'आप्रवासन पर,',
+    diplomacia: 'कूटनीति में,',
+    intervencao: 'हस्तक्षेप के सवाल पर,',
+    economia: 'अर्थव्यवस्था में,',
+    controle: 'आर्थिक नियंत्रण पर,',
+    comercio: 'व्यापार में,',
+    religiao: 'धर्म के सवाल पर,',
+    moral: 'नैतिक मूल्यों पर,',
+    tecnologia: 'प्रौद्योगिकी पर,'
+  },
+  roleSubject: 'यह व्यक्ति',
+  governmentWhy: (area, pct) => `${area} श्रेणी में आपके सबसे क़रीबी व्यक्तित्व के नाते यह पद: अनुकूलता ${pct}%।`,
+  governmentWhySwapped: (pct) => `आपके बदलाव से इस पद पर: आपके नतीजे से अनुकूलता ${pct}%।`,
+  timelineTitle: 'आपकी वैचारिक समयरेखा',
+  timelineEraNames: { antiguidade: 'प्राचीन काल', medieval: 'मध्य युग', moderna: 'प्रारंभिक आधुनिक काल', xix: '19वीं सदी', xx: '20वीं सदी', xxi: '21वीं सदी' },
+  timelineRange: (from, to) => {
+    const year = (value: number) => (value < 0 ? `${-value} ई.पू.` : `${value}`);
+    if (from === null && to !== null) return `${year(to)} तक`;
+    if (to === null && from !== null) return `${year(from)} से आज तक`;
+    return `${year(from ?? 0)}–${year(to ?? 0)}`;
+  },
+  timelineCurrent: 'वर्तमान',
+  timelineBestEra: 'सबसे अनुकूल युग:',
+  seats: {
+    lider: 'राजनीतिक नेता',
+    vice: 'उप राजनीतिक नेता',
+    economia: 'अर्थव्यवस्था प्रमुख',
+    educacao: 'शिक्षा प्रमुख',
+    estrategia: 'राजनीतिक रणनीति प्रमुख',
+    filosofia: 'दर्शन सलाहकार',
+    social: 'सामाजिक मामलों के समन्वयक',
+    industria: 'उद्योग और नवाचार समन्वयक',
+    cultura: 'संस्कृति सलाहकार'
+  },
+  countriesTitle: 'रहने के लिए 10 देश या क्षेत्र',
+  areasTitle: 'हर क्षेत्र में सबसे क़रीबी देश',
+  areaLabels: { politico: 'राजनीतिक व्यवस्था', externa: 'विदेश नीति', territorial: 'क्षेत्रीय संगठन', economico: 'आर्थिक व्यवस्था', sociedade: 'समाज और संस्कृति', tecnologia: 'प्रौद्योगिकी और प्रकृति' },
+  saveTitle: 'अपनी पहुँच सहेजें',
+  saveIntro: 'यह रिपोर्ट किसी दूसरे उपकरण पर, या ब्राउज़र का डेटा मिटाने के बाद खोलने के लिए नीचे का लिंक सहेज लें। जिसके पास लिंक होगा वह इस नतीजे की रिपोर्ट खोल सकेगा, इसलिए इसे सँभालकर रखें।',
+  saveField: 'रिपोर्ट तक पहुँच का लिंक',
+  saveCopy: 'लिंक कॉपी करें',
+  saveCopied: 'लिंक कॉपी हो गया'
+};
+
+export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : en;

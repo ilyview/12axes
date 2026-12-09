@@ -101,7 +101,7 @@ public class PersonalityMatcherService {
             }
         }
         return melhorPorCategoria.values().stream()
-                .sorted(Comparator.comparingDouble(PersonalityMatch::compatibility).reversed())
+                .sorted(PersonalityOrder.by(PersonalityMatch::compatibility, PersonalityMatch::category, PersonalityMatch::name))
                 .toList();
     }
 
@@ -134,9 +134,10 @@ public class PersonalityMatcherService {
     private List<PersonalityMatch> computeRanking(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
 
-        Comparator<PersonalityCandidate> byScore =
-                Comparator.comparingDouble(PersonalityCandidate::compatibility).reversed();
-        Comparator<PersonalityCandidate> byName = Comparator.comparing(candidate -> candidate.personality().name());
+        Comparator<PersonalityCandidate> order = PersonalityOrder.by(
+                PersonalityCandidate::compatibility,
+                candidate -> candidate.personality().category(),
+                candidate -> candidate.personality().name());
 
         List<PersonalityCandidate> candidates = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
                 .filter(personality -> !QuizDataService.isEasterEgg(personality.id()))
@@ -151,7 +152,7 @@ public class PersonalityMatcherService {
                 .mapToObj(i -> new PersonalityCandidate(candidates.get(i).personality(), candidates.get(i).compatibility(), percentiles[i]))
                 .filter(candidate -> ReligionFilter.allows(candidate.personality().religions(), religion))
                 .filter(candidate -> CatalogVisibility.visible(candidate.personality().id()))
-                .sorted(byScore.thenComparing(byName))
+                .sorted(order)
                 .map(this::toMatch)
                 .toList();
     }

@@ -8,6 +8,8 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 export const FILTER_STR = {
   pt: {
@@ -92,6 +94,8 @@ FILTER_STR.de = { ...FILTER_STR.en, ...DE.filters };
 FILTER_STR.it = { ...FILTER_STR.en, ...IT.filters };
 FILTER_STR.ru = { ...FILTER_STR.en, ...RU.filters };
 FILTER_STR.fr = { ...FILTER_STR.en, ...FR.filters };
+FILTER_STR.zh = { ...FILTER_STR.en, ...ZH.filters };
+FILTER_STR.hi = { ...FILTER_STR.en, ...HI.filters };
 
 // Ordenação da lista: A–Z (agrupada por categoria, padrão) ou "Adicionados recentemente".
 // Não há data de inclusão nos JSONs; perfis novos entram sempre no fim do array (NEW_PROFILE.md),

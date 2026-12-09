@@ -142,8 +142,15 @@ class DimensionMatcherServiceTest {
         var esperado = dataService.getPersonalities().stream()
                 .filter(p -> DimensionMatcherService.ECONOMIC_CATEGORIES.contains(p.category()))
                 .filter(p -> !jaMostrados.contains(p.id()))
-                .max(java.util.Comparator.comparingDouble(p -> profileMatchScorer.compatibility(
-                        userVector, dataService.getPersonalityProfiles().get(p.id()).vector())))
+                // Mesma ordem do servico (PersonalityOrder): porcentagem inteira mostrada, depois a categoria.
+                .min(java.util.Comparator.<com.twelveaxes.model.Personality>comparingLong(p -> -Math.round(Math.round(profileMatchScorer.compatibility(
+                                userVector, dataService.getPersonalityProfiles().get(p.id()).vector()) * 10.0) / 10.0))
+                        .thenComparingInt(p -> {
+                            int index = List.of("politico", "teorico", "filosofo", "economista", "religioso", "intelectual", "empresario", "ativista").indexOf(p.category());
+                            return index < 0 ? 8 : index;
+                        })
+                        .thenComparing(java.util.Comparator.<com.twelveaxes.model.Personality>comparingDouble(p -> profileMatchScorer.compatibility(
+                                userVector, dataService.getPersonalityProfiles().get(p.id()).vector())).reversed()))
                 .orElseThrow();
         var economica = dimensoes.stream()
                 .filter(dimensao -> dimensao.dimension().equals(DimensionMatcherService.ECONOMIC))
@@ -205,9 +212,10 @@ class DimensionMatcherServiceTest {
         var porCategoria = personalityMatcherService.findBestPerCategory(
                 perfilDeTeste(), QuizDataService.LANG_PT);
 
-        assertThat(porCategoria).isSortedAccordingTo(
-                java.util.Comparator.comparingDouble(
-                        (com.twelveaxes.model.PersonalityMatch match) -> match.compatibility()).reversed());
+        // Ordem pela porcentagem exibida; no empate vale a categoria (PersonalityOrderTest).
+        assertThat(porCategoria)
+                .extracting(match -> Math.round(match.compatibility()))
+                .isSortedAccordingTo(java.util.Comparator.reverseOrder());
     }
 
     @Test

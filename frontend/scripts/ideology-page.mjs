@@ -19,6 +19,8 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 export const STR = {
   pt: {
@@ -137,6 +139,8 @@ STR.de = { ...STR.en, ...DE.ideologyPage };
 STR.it = { ...STR.en, ...IT.ideologyPage };
 STR.ru = { ...STR.en, ...RU.ideologyPage };
 STR.fr = { ...STR.en, ...FR.ideologyPage };
+STR.zh = { ...STR.en, ...ZH.ideologyPage };
+STR.hi = { ...STR.en, ...HI.ideologyPage };
 
 const ARR = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 const pct = (x) => Math.round(x);
