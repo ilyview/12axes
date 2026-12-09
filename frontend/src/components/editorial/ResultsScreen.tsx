@@ -39,11 +39,10 @@ import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
 import { LockIcon } from '../results/LockIcon';
 import { SectionShareButton, type ShareKind } from '../results/SectionShareButton';
-import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { DownloadIcon, Ring, ShareImageIcon } from './primitives';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
-import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 import { applyGoatMode } from '../../utils/goatism';
 import { resultVector } from '../../utils/peopleCompare';
 import { CustomIdeologiesSection } from '../results/CustomIdeologiesSection';
@@ -311,11 +310,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
         {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
       </button>
-      {shownReport && (
-        <button className="e-btn e-btn-ghost" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
-          {t.exportCsv} <CsvIcon />
-        </button>
-      )}
     </div>
   );
 
@@ -343,16 +337,20 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             </SafeSection>
           </article>
 
-          <SafeSection name="AxesSection">
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
+          {/* Cartão do resultado e as ações (compartilhar e PDF completo): logo depois da ideologia. */}
+          <SafeSection name="SharePreviewSection">
+          <SharePreviewSection result={effectiveResult} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
           </SafeSection>
 
-          <SafeSection name="div">
-          <div className="e-actions">
-            <button className="e-btn e-btn-ghost" type="button" onClick={onShare} disabled={isSharing}>
-              {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
-            </button>
-          </div>
+          <SafeSection name="actions">
+          {actions}
+          </SafeSection>
+          <SafeSection name="error-p-className-inline">
+          {error && <p className="inline-error" role="alert">{error}</p>}
+          </SafeSection>
+
+          <SafeSection name="AxesSection">
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
           </SafeSection>
 
           <SafeSection name="SignatureSection">
@@ -403,18 +401,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             results={axisResults}
             footer={shareButton('countries')}
           />
-          </SafeSection>
-
-          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos países. */}
-          <SafeSection name="SharePreviewSection">
-          <SharePreviewSection result={effectiveResult} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
-          </SafeSection>
-
-          <SafeSection name="actions">
-          {actions}
-          </SafeSection>
-          <SafeSection name="error-p-className-inline">
-          {error && <p className="inline-error" role="alert">{error}</p>}
           </SafeSection>
 
           <SafeSection name="CountryMapSection">
@@ -503,9 +489,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           )}
           </SafeSection>
 
-          <SafeSection name="hasPremium-actions">
-          {hasPremium && actions}
-          </SafeSection>
 
           <SafeSection name="celebrating-UnlockCelebra">
           {celebrating && <UnlockCelebration name={top.name} category={top.category} token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)} onClose={() => setCelebrationClosed(true)} />}

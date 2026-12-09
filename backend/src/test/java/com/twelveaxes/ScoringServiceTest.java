@@ -99,16 +99,16 @@ class ScoringServiceTest {
     @Test
     void shortQuizPayloadHasCorrectQuestionsPerAxis() {
         var payload = dataService.getQuiz(QuizDataService.SHORT_VARIANT);
-        assertThat(payload.questionsPerAxis()).isEqualTo(3);
-        assertThat(payload.questionCount()).isEqualTo(42);
+        assertThat(payload.questionsPerAxis()).isEqualTo(2);
+        assertThat(payload.questionCount()).isEqualTo(28);
         assertThat(payload.questions()).hasSize(275);
     }
 
     @Test
     void extendedQuizPayloadHasCorrectQuestionsPerAxis() {
         var payload = dataService.getQuiz(QuizDataService.EXTENDED_VARIANT);
-        assertThat(payload.questionsPerAxis()).isEqualTo(5);
-        assertThat(payload.questionCount()).isEqualTo(70);
+        assertThat(payload.questionsPerAxis()).isEqualTo(4);
+        assertThat(payload.questionCount()).isEqualTo(56);
         assertThat(payload.questions()).hasSize(275);
     }
 
