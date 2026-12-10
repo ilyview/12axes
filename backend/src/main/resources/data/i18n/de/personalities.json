@@ -5644,5 +5644,61 @@
     "name": "Valéry Giscard d'Estaing",
     "role": "Frankreichs Präsident 1974–81",
     "description": "Liberaler Präsident der Mitte in Frankreich von 1974 bis 1981. Er senkte das Wahlalter und legalisierte Abtreibung und einvernehmliche Scheidung, trieb die europäische Integration und das Währungssystem voran, hielt aber an der Kernkraft und der traditionellen Afrikapolitik fest."
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "Europaabgeordneter",
+    "lifespan": "1979–",
+    "description": "Europaabgeordneter und Mitgründer von Place Publique: ökologische Sozialdemokratie, ein föderaleres Europa, klare Unterstützung der Ukraine gegen Russland. Der frühere Essayist und Populismuskritiker trat 2026 außerhalb der Insoumise-Linken zur Präsidentschaftswahl an."
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Ex-Premierminister Frankreichs",
+    "lifespan": "1989–",
+    "description": "Frankreichs jüngster Premierminister (2024). Er führt Renaissance und vertritt liberale Reformen, mehr Arbeit und weniger Sozialstaat, Härte bei Sicherheit und Migration sowie einen schlankeren Staat. 2026 wollte er das macronistische Erbe für 2027 beanspruchen."
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "Frankreichs Justizminister",
+    "lifespan": "1982–",
+    "description": "Justizminister und Ex-Innenminister, von der Rechten (LR) zum Macronismus gewechselt. Bekannt für harte Linie bei Sicherheit und Migration, etwa mit dem Vorschlag einer Pause legaler Einwanderung. 2026 gab er seine Kandidatur auf und unterstützte Édouard Philippe."
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "Abgeordneter und Filmemacher",
+    "lifespan": "1975–",
+    "description": "Abgeordneter der Somme, Journalist und Filmemacher (Merci Patron!), Gründer der Zeitung Fakir. Er vertritt eine patriotische Linke, Industrieschutz und Anerkennung systemrelevanter Beschäftigter; er brach mit Mélenchon und LFI und kandidiert 2027 für das Präsidentenamt."
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Kanadischer NDP-Chef",
+    "lifespan": "1950–2011",
+    "description": "Von 2003 bis 2011 NDP-Chef, führte sie 2011 in die offizielle Opposition. Als urbaner Sozialdemokrat verteidigte er öffentliche Gesundheitsversorgung, Klimaschutz, den Truppenabzug aus Afghanistan und die Sherbrooke-Erklärung (50 % + 1 für Quebec)."
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "NDP-Chef seit 2026",
+    "lifespan": "1976–",
+    "description": "Filmemacher, Journalist und Klimaaktivist, im März 2026 zum NDP-Chef gewählt. Er steht für Green New Deal, „Stromleitungen statt Pipelines“, Vermögensteuer, öffentliche Supermarkt-, Bank- und Telekomkonzerne sowie öffentlichen Wohnungsbau und kritisiert Israel wegen Gaza."
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Vater des American System",
+    "lifespan": "1777–1852",
+    "description": "Sprecher des Repräsentantenhauses, Senator aus Kentucky, dreimal bei der Präsidentschaftswahl unterlegen. Er entwarf das American System: Schutzzölle, Nationalbank, Bundesbauten. Er vermittelte die Kompromisse von 1820, 1833 und 1850 gegen die Sklavereikrise."
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Verteidiger der Union",
+    "lifespan": "1782–1852",
+    "description": "Senator aus Massachusetts, Außenminister und großer Redner der Whigs. Er verteidigte Union und Verfassung gegen die Nullifikation sowie Schutzzölle, Banken und Wirtschaft. Er unterstützte den Kompromiss von 1850 und das Gesetz über flüchtige Sklaven, um die Sezession abzuwenden."
   }
 ]

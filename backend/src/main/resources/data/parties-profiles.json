@@ -4588,5 +4588,73 @@
       "moral": 44.8,
       "tecnologia": 74.8
     }
+  },
+  {
+    "partyId": "samoobrona",
+    "vector": {
+      "estrutura": 22.8,
+      "representacao": 78.8,
+      "poder": 58.9,
+      "imigracao": 75.0,
+      "diplomacia": 50.2,
+      "intervencao": 53.9,
+      "economia": 78.9,
+      "controle": 83.5,
+      "comercio": 93.3,
+      "religiao": 21.7,
+      "moral": 13.6,
+      "tecnologia": 38.0
+    }
+  },
+  {
+    "partyId": "ruch-narodowy",
+    "vector": {
+      "estrutura": 28.7,
+      "representacao": 75.2,
+      "poder": 42.2,
+      "imigracao": 89.2,
+      "diplomacia": 72.3,
+      "intervencao": 34.0,
+      "economia": 33.7,
+      "controle": 31.6,
+      "comercio": 75.9,
+      "religiao": 10.7,
+      "moral": 7.9,
+      "tecnologia": 46.6
+    }
+  },
+  {
+    "partyId": "ccf",
+    "vector": {
+      "estrutura": 29.1,
+      "representacao": 89.6,
+      "poder": 39.9,
+      "imigracao": 36.3,
+      "diplomacia": 18.8,
+      "intervencao": 63.0,
+      "economia": 83.4,
+      "controle": 89.1,
+      "comercio": 71.9,
+      "religiao": 39.0,
+      "moral": 25.7,
+      "tecnologia": 54.7
+    }
+  },
+  {
+    "partyId": "partido-whig-eua",
+    "vector": {
+      "estrutura": 55.2,
+      "representacao": 71.6,
+      "poder": 42.8,
+      "imigracao": 72.7,
+      "diplomacia": 32.6,
+      "intervencao": 61.3,
+      "economia": 30.1,
+      "controle": 42.3,
+      "comercio": 73.5,
+      "religiao": 14.2,
+      "moral": 9.6,
+      "tecnologia": 61.9
+    }
   }
 ]

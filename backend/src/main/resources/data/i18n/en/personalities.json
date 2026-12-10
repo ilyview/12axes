@@ -5675,5 +5675,61 @@
     "name": "Valéry Giscard d'Estaing",
     "role": "French president, 1974–81",
     "description": "Liberal and centrist president of France from 1974 to 1981. He lowered the voting age and legalised abortion and divorce by consent, pushed European integration and the monetary system, but kept nuclear power and a traditional African policy."
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "MEP, Place Publique founder",
+    "lifespan": "1979–",
+    "description": "MEP and co-founder of Place Publique, he champions ecological social democracy, a more federal Europe and firm support for Ukraine against Russia. A former essayist and critic of populism, he launched a 2026 presidential bid from outside the Insoumise left."
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Former French prime minister",
+    "lifespan": "1989–",
+    "description": "France's youngest prime minister, in 2024, he leads Renaissance and defends liberal reforms, more work and less welfare, firmness on security and immigration, and a smaller state. In 2026 he moved to claim the Macronist legacy for 2027."
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "French Justice Minister",
+    "lifespan": "1982–",
+    "description": "Justice Minister and former Interior Minister, who moved from the right (LR) to Macronism, known for a hard line on security and immigration, including a proposed pause on legal immigration. In 2026 he dropped his presidential bid and backed Édouard Philippe."
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "French MP and filmmaker",
+    "lifespan": "1975–",
+    "description": "MP for the Somme, a journalist and filmmaker (Merci Patron!), he founded the newspaper Fakir. He defends a patriotic left, industrial protection and recognition of essential workers; he broke with Mélenchon and LFI and is running for president in 2027."
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Canadian NDP leader",
+    "lifespan": "1950–2011",
+    "description": "Leader of the New Democratic Party from 2003 to 2011, he led the NDP to Official Opposition in 2011. An urban social democrat, he defended public health care, climate action, withdrawal of troops from Afghanistan and the Sherbrooke Declaration, with 50%+1 for Quebec."
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "NDP leader since 2026",
+    "lifespan": "1976–",
+    "description": "Filmmaker, journalist and climate activist, elected NDP leader in March 2026. He champions a Green New Deal, \"powerlines, not pipelines\", a wealth tax, public grocery, banking and telecom corporations and public housing, and criticizes Israel over Gaza."
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Father of the American System",
+    "lifespan": "1777–1852",
+    "description": "Speaker of the House and senator from Kentucky, three times defeated for president, he devised the American System: protective tariffs, a national bank and federal public works. He brokered the compromises of 1820, 1833 and 1850 to contain the slavery crisis."
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Defender of the Union",
+    "lifespan": "1782–1852",
+    "description": "Senator from Massachusetts, Secretary of State and the great Whig orator, he defended the Union and the Constitution against nullification, along with protective tariffs, banks and business. He backed the Compromise of 1850 and the Fugitive Slave Act to avert secession."
   }
 ]

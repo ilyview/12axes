@@ -14929,5 +14929,135 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "Eurodeputado do Place Publique",
+    "category": "politico",
+    "lifespan": "1979–",
+    "description": "Eurodeputado e cofundador do Place Publique, defende social-democracia ecológica, uma Europa mais federal e apoio firme à Ucrânia contra a Rússia. Ex-ensaísta e crítico do populismo, lançou em 2026 sua candidatura à presidência pela esquerda não insubmissa.",
+    "imagePath": "/personalities/portraits/raphael-glucksmann.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+    "imageNote": "Retrato de Raphaël Glucksmann via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Ex-primeiro-ministro da França",
+    "category": "politico",
+    "lifespan": "1989–",
+    "description": "Mais jovem primeiro-ministro da França, em 2024, dirige o Renaissance e defende reformas liberais, mais trabalho e menos assistência, firmeza em segurança e imigração e um Estado menor. Em 2026 passou a disputar a herança macronista para 2027.",
+    "imagePath": "/personalities/portraits/gabriel-attal.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Gabriel_Attal",
+    "imageNote": "Retrato de Gabriel Attal via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "Ministro da Justiça da França",
+    "category": "politico",
+    "lifespan": "1982–",
+    "description": "Ministro da Justiça e ex-ministro do Interior, vindo da direita (LR) para o macronismo, é conhecido pela linha dura em segurança e imigração, com proposta de pausa na imigração legal. Em 2026 desistiu de disputar a presidência e apoiou Édouard Philippe.",
+    "imagePath": "/personalities/portraits/gerald-darmanin.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/G%C3%A9rald_Darmanin",
+    "imageNote": "Retrato de Gérald Darmanin via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "Deputado e cineasta francês",
+    "category": "politico",
+    "lifespan": "1975–",
+    "description": "Deputado da Somme, jornalista e cineasta (Merci Patron!), fundou o jornal Fakir. Defende uma esquerda patriótica, proteção industrial e valorização dos trabalhadores essenciais; rompeu com Mélenchon e a LFI e disputa a presidência em 2027.",
+    "imagePath": "/personalities/portraits/francois-ruffin.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ruffin",
+    "imageNote": "Retrato de François Ruffin via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Líder do NDP canadense",
+    "category": "politico",
+    "lifespan": "1950–2011",
+    "description": "Líder do Novo Partido Democrático de 2003 a 2011, levou o NDP à oposição oficial em 2011. Social-democrata urbano, defendeu saúde pública, ação climática, a retirada das tropas do Afeganistão e a Declaração de Sherbrooke, com 50%+1 para Quebec.",
+    "imagePath": "/personalities/portraits/jack-layton.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Jack_Layton",
+    "imageNote": "Retrato de Jack Layton via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "Líder do NDP desde 2026",
+    "category": "politico",
+    "lifespan": "1976–",
+    "description": "Cineasta, jornalista e ativista climático, eleito líder do NDP em março de 2026. Defende Green New Deal, \"linhas de transmissão, não oleodutos\", imposto sobre fortuna, estatais de alimentos, bancos e telecomunicações e casas públicas, e critica Israel em Gaza.",
+    "imagePath": "/personalities/portraits/avi-lewis.jpg",
+    "imageSourceName": "Google Imagens (imagem indicada pelo autor do projeto)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW7lg4npZArgAuja-lcYYuaFYf1YRlmJZLCjlqBDGG5Q-LIGWbp8HhWrQ&s=10",
+    "imageNote": "Retrato de Avi Lewis indicado pelo autor do projeto; redimensionado e recomprimido.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Pai do Sistema Americano",
+    "category": "politico",
+    "lifespan": "1777–1852",
+    "description": "Presidente da Câmara e senador pelo Kentucky, três vezes derrotado na corrida presidencial, formulou o Sistema Americano: tarifa protetora, Banco dos EUA e obras federais. Articulou os compromissos de 1820, 1833 e 1850 para conter a crise da escravidão.",
+    "imagePath": "/personalities/portraits/henry-clay.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Henry_Clay",
+    "imageNote": "Retrato de Henry Clay via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Defensor da União",
+    "category": "politico",
+    "lifespan": "1782–1852",
+    "description": "Senador por Massachusetts, secretário de Estado e grande orador whig, defendeu a União e a Constituição contra a nulificação, além de tarifas protetoras, bancos e empresas. Apoiou o Compromisso de 1850 e a Lei do Escravo Fugitivo para evitar a secessão.",
+    "imagePath": "/personalities/portraits/daniel-webster.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Daniel_Webster",
+    "imageNote": "Retrato de Daniel Webster via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]

@@ -14890,5 +14890,141 @@
       "moral": 42.5,
       "tecnologia": 64.0
     }
+  },
+  {
+    "personalityId": "raphael-glucksmann",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 87.0,
+      "poder": 46.3,
+      "imigracao": 45.9,
+      "diplomacia": 53.8,
+      "intervencao": 38.7,
+      "economia": 69.1,
+      "controle": 67.4,
+      "comercio": 68.1,
+      "religiao": 83.0,
+      "moral": 69.7,
+      "tecnologia": 40.6
+    }
+  },
+  {
+    "personalityId": "gabriel-attal",
+    "vector": {
+      "estrutura": 21.6,
+      "representacao": 82.0,
+      "poder": 63.6,
+      "imigracao": 69.1,
+      "diplomacia": 58.5,
+      "intervencao": 30.3,
+      "economia": 32.9,
+      "controle": 36.2,
+      "comercio": 32.3,
+      "religiao": 74.3,
+      "moral": 61.5,
+      "tecnologia": 63.2
+    }
+  },
+  {
+    "personalityId": "gerald-darmanin",
+    "vector": {
+      "estrutura": 24.0,
+      "representacao": 78.4,
+      "poder": 68.3,
+      "imigracao": 75.0,
+      "diplomacia": 55.0,
+      "intervencao": 26.8,
+      "economia": 35.2,
+      "controle": 38.6,
+      "comercio": 41.8,
+      "religiao": 53.5,
+      "moral": 44.1,
+      "tecnologia": 66.8
+    }
+  },
+  {
+    "personalityId": "francois-ruffin",
+    "vector": {
+      "estrutura": 23.1,
+      "representacao": 92.0,
+      "poder": 38.7,
+      "imigracao": 45.9,
+      "diplomacia": 43.1,
+      "intervencao": 50.8,
+      "economia": 87.6,
+      "controle": 85.0,
+      "comercio": 88.1,
+      "religiao": 75.9,
+      "moral": 65.0,
+      "tecnologia": 23.9
+    }
+  },
+  {
+    "personalityId": "jack-layton",
+    "vector": {
+      "estrutura": 58.9,
+      "representacao": 88.4,
+      "poder": 30.4,
+      "imigracao": 19.7,
+      "diplomacia": 23.0,
+      "intervencao": 58.7,
+      "economia": 73.3,
+      "controle": 64.7,
+      "comercio": 67.0,
+      "religiao": 67.6,
+      "moral": 75.7,
+      "tecnologia": 49.0
+    }
+  },
+  {
+    "personalityId": "avi-lewis",
+    "vector": {
+      "estrutura": 56.5,
+      "representacao": 88.4,
+      "poder": 25.6,
+      "imigracao": 13.7,
+      "diplomacia": 20.0,
+      "intervencao": 63.0,
+      "economia": 84.0,
+      "controle": 82.7,
+      "comercio": 73.9,
+      "religiao": 81.9,
+      "moral": 84.0,
+      "tecnologia": 40.6
+    }
+  },
+  {
+    "personalityId": "henry-clay",
+    "vector": {
+      "estrutura": 44.5,
+      "representacao": 79.9,
+      "poder": 38.0,
+      "imigracao": 54.7,
+      "diplomacia": 45.5,
+      "intervencao": 48.4,
+      "economia": 27.8,
+      "controle": 45.9,
+      "comercio": 74.7,
+      "religiao": 47.6,
+      "moral": 13.9,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "daniel-webster",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 70.4,
+      "poder": 48.7,
+      "imigracao": 72.5,
+      "diplomacia": 37.5,
+      "intervencao": 57.2,
+      "economia": 25.4,
+      "controle": 41.1,
+      "comercio": 73.5,
+      "religiao": 29.8,
+      "moral": 11.5,
+      "tecnologia": 64.5
+    }
   }
 ]

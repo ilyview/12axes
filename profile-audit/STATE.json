@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 876,
+    "totalProfiles": 884,
     "pending": [],
     "done": [
       "lenin",
@@ -880,7 +880,15 @@
       "francois-hollande",
       "francois-fillon",
       "bruno-retailleau",
-      "giscard-d-estaing"
+      "giscard-d-estaing",
+      "raphael-glucksmann",
+      "gabriel-attal",
+      "gerald-darmanin",
+      "francois-ruffin",
+      "jack-layton",
+      "avi-lewis",
+      "henry-clay",
+      "daniel-webster"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1583,7 +1591,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 270,
+    "totalProfiles": 274,
     "pending": [],
     "done": [
       "nsdap",
@@ -1855,7 +1863,11 @@
       "outra-russia-limonov",
       "partido-libertario-russia",
       "plataforma-civica-russia",
-      "uniao-das-forcas-de-direita"
+      "uniao-das-forcas-de-direita",
+      "samoobrona",
+      "ruch-narodowy",
+      "ccf",
+      "partido-whig-eua"
     ]
   }
 }
