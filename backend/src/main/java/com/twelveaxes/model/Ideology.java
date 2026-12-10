@@ -14,6 +14,7 @@ public record Ideology(
         String personalityId,
         Map<String, Double> vector,
         List<String> religions,
-        String imagePath
+        String imagePath,
+        List<String> regions
 ) {
 }

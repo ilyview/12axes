@@ -5,6 +5,7 @@ import { request } from './quizApi';
 import { serializeVector, type ResultVector } from '../utils/peopleCompare';
 import { toSubmittedAnswer } from '../utils/answers';
 import { scoredArchetypeChoices } from '../utils/archetypeChoices';
+import { regionParam } from '../utils/region';
 
 /**
  * Relatório Completo. O resultado é definido pelos 12 valores dos eixos (ordem de axes.json); as respostas são
@@ -25,7 +26,7 @@ export function fetchPremiumReport(
   religion: string | null
 ): Promise<PremiumReport> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
-  return request<PremiumReport>(`/api/premium/report?lang=${LANG}${religionParam}`, {
+  return request<PremiumReport>(`/api/premium/report?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     headers: token ? { 'X-Entitlement': token } : undefined,
     body: JSON.stringify({
@@ -39,7 +40,7 @@ export function fetchPremiumReport(
 /** O comecinho do relatório (o eixo mais forte, o líder e o vice do governo e a primeira era) para o convite da compra: não pede acesso. */
 export function fetchReportPreview(vector: ResultVector, religion: string | null): Promise<ReportPreview> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
-  return request<ReportPreview>(`/api/premium/preview?lang=${LANG}${religionParam}`, {
+  return request<ReportPreview>(`/api/premium/preview?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     body: JSON.stringify({ v: serializeVector(vector) })
   });

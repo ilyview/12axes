@@ -110,7 +110,7 @@ class WikiParityFixtureTest {
     }
 
     private ObjectNode entry(String vector, String religion, ObjectMapper mapper) {
-        QuizResult result = controller.resultsByAxes(vector, "pt", religion, null);
+        QuizResult result = controller.resultsByAxes(vector, "pt", religion, null, null);
         ObjectNode node = mapper.createObjectNode();
         node.put("v", vector);
         node.put("religion", religion);

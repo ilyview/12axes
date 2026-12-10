@@ -1,6 +1,7 @@
 import type { Lang } from '../i18n';
 import { parseReligion, type Religion } from './religion';
 import { parseVectorText, serializeVector, type ResultVector } from './peopleCompare';
+import { getRegion, REGION_CODES, type Region } from './region';
 
 /** Origem pública do site: o QR do cartão aponta para ela, não para o endereço de onde a pessoa gerou a imagem. */
 export const PUBLIC_ORIGIN = 'https://12axes.vercel.app';
@@ -35,10 +36,11 @@ function compact(value: number): string {
   return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
 }
 
-export function shortResultQuery(values: ResultVector, religion: Religion | null, lang: Lang, hatredEgg = false): string {
+export function shortResultQuery(values: ResultVector, religion: Religion | null, lang: Lang, hatredEgg = false, region: Region | null = getRegion()): string {
   // Eixo desligado fica vazio ("70--20"); sem os eixos novos, sai no formato antigo de 12 valores.
   const parts = [`v=${serializeVector(values, '-', compact)}`];
   if (religion) parts.push(`r=${RELIGION_CODES[religion]}`);
+  if (region && region !== 'global') parts.push(`g=${REGION_CODES[region]}`);
   if (lang !== 'pt') parts.push(`l=${lang}`);
   if (hatredEgg) parts.push('e=1');
   return parts.join('&');

@@ -114,10 +114,11 @@ public class QuizController {
     public QuizResult results(
             @Valid @RequestBody ResultRequest request,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
-            @RequestParam(required = false) String religion
+            @RequestParam(required = false) String religion,
+            @RequestParam(required = false) String region
     ) {
         boolean hatredEgg = isHatredEasterEgg(request.answers());
-        return buildResult(scoringService.score(request, lang), lang, ReligionFilter.normalize(religion), hatredEgg);
+        return buildResult(scoringService.score(request, lang), lang, ReligionFilter.normalize(religion, region), hatredEgg);
     }
 
     // Resultado compartilhável: reconstrói matches a partir do vetor de eixos
@@ -128,10 +129,11 @@ public class QuizController {
             @RequestParam("v") String values,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
             @RequestParam(required = false) String religion,
-            @RequestParam(required = false) String egg
+            @RequestParam(required = false) String egg,
+            @RequestParam(required = false) String region
     ) {
         return buildResult(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
-                ReligionFilter.normalize(religion), QuizDataService.HATRED_EASTER_EGG_ID.equalsIgnoreCase(egg));
+                ReligionFilter.normalize(religion, region), QuizDataService.HATRED_EASTER_EGG_ID.equalsIgnoreCase(egg));
     }
 
     // Mapa dos resultados: a compatibilidade com cada pais atual (sem regioes).
@@ -139,10 +141,11 @@ public class QuizController {
     public List<CountryScore> countriesMap(
             @RequestParam("v") String values,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
-            @RequestParam(required = false) String religion
+            @RequestParam(required = false) String religion,
+            @RequestParam(required = false) String region
     ) {
         return countryMatcherService.scoreAll(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
-                ReligionFilter.normalize(religion));
+                ReligionFilter.normalize(religion, region));
     }
 
     // Diagrama dos resultados: a inclinacao do usuario a cada um dos espectros politicos.
@@ -150,10 +153,11 @@ public class QuizController {
     public List<com.twelveaxes.model.SpectrumScore> spectra(
             @RequestParam("v") String values,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
-            @RequestParam(required = false) String religion
+            @RequestParam(required = false) String religion,
+            @RequestParam(required = false) String region
     ) {
         return matcherService.findSpectra(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
-                ReligionFilter.normalize(religion));
+                ReligionFilter.normalize(religion, region));
     }
 
     private QuizResult buildResult(List<AxisResult> axes, String lang, String religion, boolean hatredEgg) {

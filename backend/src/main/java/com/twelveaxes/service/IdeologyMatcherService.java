@@ -183,7 +183,7 @@ public class IdeologyMatcherService {
         return java.util.stream.IntStream.range(0, candidates.size())
                 .mapToObj(i -> new IdeologyCandidate(candidates.get(i).ideology(), candidates.get(i).targetVector(),
                         candidates.get(i).compatibility(), percentiles[i]))
-                .filter(candidate -> ReligionFilter.allows(candidate.ideology().religions(), religion))
+                .filter(candidate -> ReligionFilter.allows(candidate.ideology().religions(), candidate.ideology().regions(), religion))
                 .filter(candidate -> CatalogVisibility.visible(candidate.ideology().id()))
                 .sorted(byScoreThenName(religion))
                 .toList();

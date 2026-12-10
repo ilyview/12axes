@@ -145,7 +145,7 @@ public class DimensionMatcherService {
                 .filter(personality -> !excludedIds.contains(personality.id()))
                 .filter(personality -> !QuizDataService.isEasterEgg(personality.id()))
                 .filter(personality -> categories.contains(personality.category()))
-                .filter(personality -> ReligionFilter.allows(personality.religions(), religion))
+                .filter(personality -> ReligionFilter.allows(personality.religions(), personality.regions(), religion))
                 .filter(personality -> CatalogVisibility.visible(personality.id()))
                 .toList();
         if (personalities.isEmpty()) {

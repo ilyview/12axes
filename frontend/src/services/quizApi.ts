@@ -13,6 +13,7 @@ import type {
 import { serializeCompareItems, type CompareRef } from '../utils/compareUrl';
 import { serializeVector, type ResultVector } from '../utils/peopleCompare';
 import { jokesQueryParam } from '../utils/settings';
+import { regionParam } from '../utils/region';
 
 const API_URL = (import.meta.env.VITE_API_URL ?? '').replace(/\/$/, '');
 
@@ -87,7 +88,7 @@ export function submitResults(
   religion: string | null = null
 ): Promise<QuizResult> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
-  return request<QuizResult>(`/api/results?lang=${LANG}${religionParam}`, {
+  return request<QuizResult>(`/api/results?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     body: JSON.stringify({ variant, answers, archetype })
   });
@@ -107,7 +108,7 @@ export function fetchSharedResult(
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
   const eggParam = hatredEgg ? '&egg=hatred' : '';
   return request<QuizResult>(
-    `/api/results/by-axes?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}${eggParam}&rv=${SHARED_RESULT_VERSION}`
+    `/api/results/by-axes?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}${regionParam()}${eggParam}&rv=${SHARED_RESULT_VERSION}`
   );
 }
 
@@ -130,7 +131,7 @@ const COUNTRIES_MAP_VERSION = 4;
 
 export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
-  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}&rv=${COUNTRIES_MAP_VERSION}`);
+  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}${regionParam()}&rv=${COUNTRIES_MAP_VERSION}`);
 }
 
 export interface SpectrumScore {
@@ -142,7 +143,7 @@ export interface SpectrumScore {
 
 export function fetchSpectra(leftPercents: ResultVector, religion: string | null = null): Promise<SpectrumScore[]> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
-  return request<SpectrumScore[]>(`/api/results/spectra?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}`);
+  return request<SpectrumScore[]>(`/api/results/spectra?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}${regionParam()}`);
 }
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
