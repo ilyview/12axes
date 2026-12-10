@@ -5840,5 +5840,11 @@
     "name": "Valéry Giscard d'Estaing",
     "role": "Presidente francés, 1974–81",
     "description": "Presidente liberal y centrista de Francia de 1974 a 1981. Bajó la mayoría de edad electoral y legalizó el aborto y el divorcio por mutuo acuerdo, impulsó la integración europea y el sistema monetario, pero mantuvo la energía nuclear y una política africana tradicional."
+  },
+  {
+    "id": "notch",
+    "name": "Markus Persson (Notch)",
+    "role": "Creador de Minecraft",
+    "description": "Programador sueco que creó Minecraft y vendió Mojang a Microsoft en 2014. Defiende la piratería y Stop Killing Games y se hizo conocido por publicaciones antifeministas, contra las causas trans y de apoyo a QAnon."
   }
 ]

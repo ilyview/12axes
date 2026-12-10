@@ -15408,5 +15408,24 @@
       "moral": 45.4,
       "tecnologia": 64.0
     }
+  },
+  {
+    "personalityId": "notch",
+    "vector": {
+      "estrutura": 75.0,
+      "representacao": 81.0,
+      "poder": 13.0,
+      "imigracao": 47.7,
+      "diplomacia": 23.3,
+      "intervencao": 74.2,
+      "economia": 24.8,
+      "controle": 21.3,
+      "comercio": 20.5,
+      "religiao": 81.4,
+      "moral": 55.1,
+      "tecnologia": 85.6,
+      "metodo": 53.8,
+      "distribuicao": 11.2
+    }
   }
 ]

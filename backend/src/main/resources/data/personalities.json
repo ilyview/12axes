@@ -15436,5 +15436,21 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "notch",
+    "name": "Markus Persson (Notch)",
+    "role": "Criador do Minecraft",
+    "category": "empresario",
+    "lifespan": "1979–",
+    "description": "Programador sueco que criou o Minecraft e vendeu a Mojang à Microsoft em 2014. Defende a pirataria e o Stop Killing Games e ficou conhecido por posts antifeministas, contra pautas trans e de apoio ao QAnon.",
+    "imagePath": "/personalities/portraits/notch.jpg",
+    "imageSourceName": "Foto enviada pelo mantenedor do site",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Markus_Persson",
+    "imageNote": "Retrato de Markus Persson (Notch), foto enviada pelo mantenedor do site.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

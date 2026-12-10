@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-25T14:44:54Z",
+  "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 906,
+    "totalProfiles": 907,
     "pending": [],
     "done": [
       "lenin",
@@ -886,7 +886,8 @@
       "francois-hollande",
       "francois-fillon",
       "bruno-retailleau",
-      "giscard-d-estaing"
+      "giscard-d-estaing",
+      "notch"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
