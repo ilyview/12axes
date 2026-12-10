@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-25T14:44:54Z",
   "personality": {
-    "totalProfiles": 895,
+    "totalProfiles": 906,
     "pending": [],
     "done": [
       "lenin",
@@ -875,7 +875,18 @@
       "tomas-borge",
       "daniel-ortega",
       "joao-pedro-stedile",
-      "pavel-durov"
+      "pavel-durov",
+      "bongbong-marcos",
+      "rodrigo-duterte",
+      "david-lisnard",
+      "jean-jaures",
+      "leon-blum",
+      "charles-maurras",
+      "georges-pompidou",
+      "francois-hollande",
+      "francois-fillon",
+      "bruno-retailleau",
+      "giscard-d-estaing"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
@@ -1581,7 +1592,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 274,
+    "totalProfiles": 278,
     "pending": [],
     "done": [
       "nsdap",
@@ -1851,7 +1862,11 @@
       "nippon-ishin",
       "partido-democratico-para-o-povo",
       "partido-comunista-japones",
-      "zbor"
+      "zbor",
+      "outra-russia-limonov",
+      "partido-libertario-russia",
+      "plataforma-civica-russia",
+      "uniao-das-forcas-de-direita"
     ]
   }
 }
