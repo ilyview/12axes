@@ -8641,6 +8641,22 @@
     "uniao-das-forcas-de-direita": {
       "name": "9a7a1b897a87",
       "description": "cc1d7fc26665"
+    },
+    "samoobrona": {
+      "name": "4299e4a1607c",
+      "description": "24e19704914b"
+    },
+    "ruch-narodowy": {
+      "name": "9be9e8ecdb0b",
+      "description": "1560839e6049"
+    },
+    "ccf": {
+      "name": "82e0f852ce34",
+      "description": "98b0e7b5024d"
+    },
+    "partido-whig-eua": {
+      "name": "531dae628d55",
+      "description": "00a771393827"
     }
   },
   "personalities": {
@@ -13489,6 +13505,54 @@
       "name": "3d7cf4319760",
       "role": "97ea095c2bcc",
       "description": "47141a438d87"
+    },
+    "raphael-glucksmann": {
+      "name": "537f47ac9656",
+      "role": "80d7e2afc1e7",
+      "lifespan": "e70ff1848359",
+      "description": "611daec41dd6"
+    },
+    "gabriel-attal": {
+      "name": "f959f08afc3e",
+      "role": "69b0083b1a92",
+      "lifespan": "117f92405fc6",
+      "description": "ae6bfe71aea4"
+    },
+    "gerald-darmanin": {
+      "name": "65211a3810a1",
+      "role": "97cef4967771",
+      "lifespan": "c15e1370e7e7",
+      "description": "c309b617fe03"
+    },
+    "francois-ruffin": {
+      "name": "0d4e2acd9f0a",
+      "role": "a2d9831b7223",
+      "lifespan": "a83e089bbbd8",
+      "description": "b5b3288965f6"
+    },
+    "jack-layton": {
+      "name": "f1c952f8befd",
+      "role": "c1d18d8960e2",
+      "lifespan": "2c50e77f1d8d",
+      "description": "79c2ccc8fa54"
+    },
+    "avi-lewis": {
+      "name": "feb7dff4eb85",
+      "role": "ce827fa61af4",
+      "lifespan": "6b7b96e52d36",
+      "description": "57ad35ba65b4"
+    },
+    "henry-clay": {
+      "name": "e9e5edae1657",
+      "role": "74599128f4d2",
+      "lifespan": "ad715fb12603",
+      "description": "5aa9d9673ce1"
+    },
+    "daniel-webster": {
+      "name": "64d195f38704",
+      "role": "89f14ff86a55",
+      "lifespan": "df8fa73cd6ba",
+      "description": "848c6bd83a8b"
     }
   }
 }

@@ -1666,5 +1666,29 @@
     "name": "Union of Right Forces (SPS)",
     "category": "Party",
     "description": "Russian liberal-conservative party created in 1999 by Chubais, Nemtsov, Kiriyenko and Gaidar, tied to the market reforms and privatisations of the 1990s. It backed economic liberalisation and dissolved in 2008."
+  },
+  {
+    "id": "samoobrona",
+    "name": "Self-Defence (Samoobrona)",
+    "category": "Party",
+    "description": "Agrarian populist and nationalist party of Andrzej Lepper, born from farmers' protests against the Balcerowicz Plan. With road blockades and an anti-liberal, Eurosceptic message, it joined the government with PiS and the LPR in 2006."
+  },
+  {
+    "id": "ruch-narodowy",
+    "name": "National Movement (Ruch Narodowy)",
+    "category": "Party",
+    "description": "Radical-right nationalist party that emerged in 2012 from the Independence March, heir to Dmowski's National Democracy. It opposes immigration, the EU and LGBT rights, and works with Krzysztof Bosak inside the Confederation."
+  },
+  {
+    "id": "ccf",
+    "name": "Co-operative Commonwealth Federation (CCF)",
+    "category": "Party",
+    "description": "Canadian democratic socialist party founded in 1932, whose Regina Manifesto (1933) called for planning and public ownership. It governed Saskatchewan under Tommy Douglas and created public health insurance, before becoming the NDP in 1961."
+  },
+  {
+    "id": "partido-whig-eua",
+    "name": "Whig Party",
+    "category": "Party",
+    "description": "Party formed in 1833 by Henry Clay, Daniel Webster and opponents of Jackson. It defended the American System (protective tariffs, a national bank and federal public works), a strong Congress against the executive, and Protestant moral reform. It dissolved in 1854 over slavery."
   }
 ]
