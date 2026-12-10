@@ -148,6 +148,13 @@ export interface Strings {
   langToggleLabel: string;
   langToggleAria: string;
   redoQuiz: string;
+  regionLabel: string;
+  regionRecommended: string;
+  regionShortNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
+  religionNoneShort: string;
+  regionQuestion: string;
+  regionHelp: string;
+  regionNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
   religionLabel: string;
   religionQuestion: string;
   religionNone: string;
