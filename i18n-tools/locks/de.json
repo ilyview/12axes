@@ -3345,10 +3345,6 @@
       "name": "867c869c7f08",
       "description": "cd035b20d286"
     },
-    "democracia-digital": {
-      "name": "8775229507bf",
-      "description": "5336d149dee1"
-    },
     "fascismo": {
       "name": "06479bbe4764",
       "description": "1a01f1b616d6"
@@ -3661,6 +3657,10 @@
     "nacionalismo-modernizador": {
       "name": "75892f706cb5",
       "description": "b2b8ec28dce5"
+    },
+    "anarcocapitalismo": {
+      "name": "4881c9544d2e",
+      "description": "37cfbc8f9711"
     }
   },
   "axis-analysis": {
@@ -4831,7 +4831,7 @@
       "eli5": "a8c5474502c2"
     },
     "progressismo-de-direita": {
-      "name": "39a6a778aaa6",
+      "name": "ee03e37ab32c",
       "description": "508d5c3dd284",
       "phrase": "dd3d7465d136",
       "eli5": "33461725fc38"
@@ -13599,6 +13599,12 @@
       "role": "89f14ff86a55",
       "lifespan": "df8fa73cd6ba",
       "description": "848c6bd83a8b"
+    },
+    "ioannis-kapodistrias": {
+      "name": "834e426d90a0",
+      "role": "cc59eda5e4c4",
+      "lifespan": "62de5680e088",
+      "description": "e848b56ef335"
     }
   }
 }

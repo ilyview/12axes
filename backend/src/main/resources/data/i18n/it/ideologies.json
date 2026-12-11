@@ -436,7 +436,7 @@
     "name": "Liberalismo sociale",
     "description": "Ramo che combina libertà individuali con una forte azione statale per garantire benessere, istruzione e sanità, difendendo pari opportunità e sicurezza sociale entro l'economia di mercato.",
     "phrase": "Voglio una società di libertà individuali sostenute da una forte sicurezza sociale, con lo Stato che garantisce sanità e istruzione per tutti.",
-    "category": "Sinistra",
+    "category": "Centro",
     "eli5": "Sei libero di vivere a modo tuo, ma lo Stato aiuta perché tutti abbiano possibilità simili: buone scuole, medici e aiuto quando serve."
   },
   {
@@ -596,7 +596,7 @@
     "name": "Socialismo cristiano",
     "description": "Corrente di Thomas Müntzer, dei contadini del 1525 e di sacerdoti come Camilo Torres, che cerca il Regno di Dio in terra attraverso la rivoluzione, con proprietà comune e potere nelle mani dei poveri.",
     "phrase": "Voglio il Regno di Dio in terra attraverso la rivoluzione dei poveri, con tutti i beni in comune e il potere nelle mani di chi lavora.",
-    "category": "Sinistra radicale",
+    "category": "Sinistra",
     "eli5": "Queste persone leggono la Bibbia e credono che Gesù volesse che i ricchi condividessero con i poveri. Alcuni hanno lottato davvero per creare «il Regno di Dio sulla Terra», un mondo in cui tutto è diviso in modo giusto."
   },
   {
@@ -908,7 +908,7 @@
     "name": "Autoritarismo modernizzatore",
     "description": "Modello ispirato al regime di Park Chung-hee, che combina industrializzazione guidata dallo Stato, credito alle aziende private e pianificazione con repressione politica anticomunista.",
     "phrase": "Voglio uno Stato sviluppista che diriga credito e industria privata, imponendo ordine politico in nome del progresso nazionale.",
-    "category": "Destra",
+    "category": "Terza posizione",
     "eli5": "Un governo forte e con poca democrazia, come la Corea del Sud di Park Chung-hee, che spinge il paese a costruire fabbriche e crescere in fretta per uscire dalla povertà."
   },
   {
@@ -916,7 +916,7 @@
     "name": "Sviluppismo di Stato",
     "description": "Modello in cui lo Stato dirige industrializzazione e crescita economica tramite pianificazione, investimenti pubblici e protezione industriale, cercando di superare l'arretratezza della nazione e la dipendenza dall'estero.",
     "phrase": "Voglio uno Stato che guidi l'industrializzazione con piani e investimenti pubblici, proteggendo l'industria dalla dipendenza esterna.",
-    "category": "Terza posizione",
+    "category": "Sinistra radicale",
     "eli5": "Lo Stato spinge la crescita del paese: pianifica, costruisce fabbriche e strade e crea aziende proprie perché il paese diventi ricco e moderno."
   },
   {
@@ -937,10 +937,10 @@
   },
   {
     "id": "progressismo-de-direita",
-    "name": "Progressismo di destra",
+    "name": "Progressismo tecnocratico",
     "description": "Ramo progressista di destra che unisce capitalismo e culto del progresso tecnologico a una cultura socialmente progressista, pragmatica e laica, affidando la direzione della società a un'élite tecnica anziché alla democrazia di massa.",
     "phrase": "Voglio una società laica e progressista, mossa dal culto del progresso tecnologico, guidata da un'élite tecnica al di sopra della democrazia di massa.",
-    "category": "Destra",
+    "category": "Centro",
     "eli5": "Amare il capitalismo e la tecnologia ed essere moderni nei costumi, senza religione al comando. Ma a guidare il paese sono più gli esperti che il voto del popolo."
   },
   {
@@ -996,7 +996,7 @@
     "name": "Socialismo bolivariano",
     "description": "Progetto latinoamericano che combina nazionalismo popolare, antimperialismo, redistribuzione sociale e forte leadership presidenziale, usando lo Stato e le risorse strategiche per promuovere sovranità e inclusione popolare.",
     "phrase": "Voglio una patria sovrana sotto una forte leadership presidenziale, che usi le risorse strategiche nazionalizzate per la redistribuzione e l'inclusione popolare.",
-    "category": "Sinistra",
+    "category": "Sinistra radicale",
     "eli5": "È l'idea di Hugo Chávez in Venezuela. Il governo usa i soldi del petrolio per aiutare i poveri e si oppone agli Stati Uniti, ma il potere si è concentrato sempre di più nelle mani del capo."
   },
   {
@@ -1036,7 +1036,7 @@
     "name": "Socialismo anticoloniale",
     "description": "Corrente socialista nata dalle lotte di liberazione nazionale in Africa, Asia e America Latina, che difende sovranità economica, nazionalizzazione delle risorse, non allineamento e solidarietà tra i popoli del Sud globale contro l'imperialismo.",
     "phrase": "Voglio un popolo libero dall'imperialismo, con risorse nazionalizzate e solidarietà tra le nazioni del Sud globale.",
-    "category": "Sinistra",
+    "category": "Sinistra radicale",
     "eli5": "Quando i paesi di Africa, Asia e America Latina si liberarono da chi li dominava, molti vollero usare il socialismo per dividere la ricchezza e non dipendere più dai paesi ricchi."
   },
   {
@@ -1180,7 +1180,7 @@
     "name": "Federalismo",
     "description": "Dottrina che organizza lo Stato tramite una divisione costituzionale del potere tra un governo centrale e unità regionali autonome, come cantoni o stati, con competenze proprie, tribunali indipendenti e controlli reciproci contro l'eccessiva concentrazione del potere.",
     "phrase": "Voglio un potere diviso per costituzione tra un governo centrale e stati autonomi, con tribunali indipendenti che controllino ogni eccessiva concentrazione.",
-    "category": "Centro",
+    "category": "Destra",
     "eli5": "Il paese è come una famiglia di Stati. C'è un governo centrale per le cose grandi, ma ogni Stato decide molte cose da sé, come le proprie regole per le scuole o la polizia."
   },
   {
@@ -1244,7 +1244,7 @@
     "name": "Imperialismo pluralista",
     "description": "Ordine imperiale autocratico e militarizzato che espande il territorio con la conquista ma governa i popoli conquistati tramite autonomia comunale, tolleranza religiosa amministrata e tributo, senza chiedere ai sudditi l'assimilazione culturale.",
     "phrase": "Voglio un impero che conquisti con un'autocrazia militare, ma governi i popoli sudditi con autonomia comunale e tolleranza religiosa amministrata.",
-    "category": "Destra",
+    "category": "Terza posizione",
     "eli5": "Un impero forte conquista altri popoli, ma lascia a ognuno la sua religione, la sua lingua e le sue usanze, purché paghi le tasse e obbedisca all'imperatore."
   },
   {
@@ -1292,7 +1292,7 @@
     "name": "Liberalismo giacobino",
     "description": "Corrente che vede lo Stato unitario e centralizzato come garante della libertà individuale: legge uniforme, laicità e cittadinanza unica smantellano i privilegi locali, clericali e corporativi che opprimerebbero l'individuo senza un forte potere nazionale.",
     "phrase": "Voglio una repubblica unitaria di leggi uniformi e laiche, che smantelli i privilegi locali e clericali in nome del cittadino.",
-    "category": "Sinistra",
+    "category": "Centro",
     "eli5": "Un forte governo centrale fa sì che tutti siano uguali davanti alla legge, con scuole pubbliche senza religione, come nella Francia della Rivoluzione. La stessa regola per tutti, ovunque."
   },
   {
@@ -1396,7 +1396,7 @@
     "name": "Socratismo",
     "description": "Metodo dialettico di Socrate, che esamina le convinzioni con l'interrogazione razionale e la ricerca della virtù, diffidente verso la politica di massa e la retorica dei demagoghi, ma rispettoso dello Stato di diritto della città.",
     "phrase": "Voglio una città che esamini le proprie convinzioni con il dialogo razionale e cerchi la virtù, diffidente dei demagoghi ma obbediente alle leggi della polis.",
-    "category": "Centro",
+    "category": "Destra",
     "eli5": "Socrate faceva domande, altre domande e ancora domande, finché non capiva se un'idea aveva senso. Non si fidava di chi parlava bene solo per piacere alla folla, ma rispettava le leggi della sua città."
   },
   {
@@ -1428,7 +1428,7 @@
     "name": "Socialdemocrazia nordica",
     "description": "Modello scandinavo che combina contrattazione collettiva tripartita tra sindacati, imprese e Stato, uno Stato sociale universalista finanziato da alte tasse e un'economia di mercato aperta e orientata all'esportazione, con forte consenso sociale e bassa disuguaglianza.",
     "phrase": "Voglio un patto tripartito tra sindacati, imprese e Stato, con welfare universale finanziato da alte tasse e un mercato aperto ed esportatore.",
-    "category": "Sinistra",
+    "category": "Centro",
     "eli5": "È il modello nordico, come in Svezia e Danimarca. Padroni, sindacati e Stato si siedono insieme, la gente paga molte tasse e riceve scuole, sanità e aiuti di altissima qualità."
   },
   {
@@ -1476,7 +1476,7 @@
     "name": "Agrarismo",
     "description": "Tradizione repubblicana che idealizza il piccolo agricoltore proprietario come base di virtù civica e libertà, sostenendo un'ampia distribuzione della terra, un governo limitato e decentralizzato e diffidenza verso banche, debito pubblico, industria e grandi città.",
     "phrase": "Voglio una repubblica di piccoli agricoltori proprietari della propria terra, decentralizzata e libera da banche e debito pubblico, lontana da fabbriche e città.",
-    "category": "Destra",
+    "category": "Libertario",
     "eli5": "Il piccolo contadino che possiede la sua terra è il cittadino più onesto e libero. Il paese dovrebbe essere fatto di tante piccole fattorie di famiglia."
   },
   {
@@ -1588,7 +1588,7 @@
     "name": "Buddismo politico",
     "description": "Applica il Dharma alla politica: il re giusto di Ashoka, l'economia buddista di Schumacher, il socialismo dhammico di Buddhadasa e la Felicità Interna Lorda del Bhutan. Dà priorità a nonviolenza, consumo moderato, comunità e armonia con la natura.",
     "phrase": "Voglio una società guidata dal Dharma e dalla nonviolenza, con governanti giusti, consumo moderato e un'economia comunitaria in armonia con la natura.",
-    "category": "Centro",
+    "category": "Sinistra",
     "eli5": "Usare gli insegnamenti del Buddha per governare: essere gentili, non essere avidi, non fare del male a nessuno e vivere in modo semplice. Chi governa deve essere giusto e buono di cuore."
   },
   {
@@ -1620,7 +1620,7 @@
     "name": "Liberalismo keynesiano",
     "description": "Corrente ispirata a John Maynard Keynes che accetta mercati e democrazia liberale ma assegna allo Stato il compito di gestire la domanda, con spesa pubblica anticiclica, piena occupazione come obiettivo ed economia mista.",
     "phrase": "Voglio una democrazia liberale con un'economia mista, in cui lo Stato spende contro le recessioni e persegue la piena occupazione senza possedere l'industria.",
-    "category": "Sinistra",
+    "category": "Centro",
     "eli5": "L'economista Keynes diceva: quando l'economia va male, lo Stato deve spendere soldi e creare lavoro per farla ripartire. Mercato libero, ma con lo Stato che aiuta nei momenti difficili."
   },
   {
@@ -1652,7 +1652,7 @@
     "name": "Socialismo africano",
     "description": "Corrente di Sankara, Samora Machel, Nkrumah e Nyerere che unisce panafricanismo, coscienza nera, lotta anticoloniale, collettivizzazione agraria e autosufficienza contro neocolonialismo e razzismo.",
     "phrase": "Voglio popoli africani e diaspora uniti e sovrani, con villaggi collettivi, produzione autosufficiente e un partito rivoluzionario contro il neocolonialismo.",
-    "category": "Sinistra",
+    "category": "Sinistra radicale",
     "eli5": "Leader africani come Sankara e Nkrumah volevano un'Africa libera e unita, che dividesse la ricchezza tra il popolo e desse valore alla cultura africana, senza dipendere dai paesi ricchi."
   },
   {
@@ -1668,7 +1668,7 @@
     "name": "Conservatorismo confederato",
     "description": "Tradizione politica del Sud americano dell'Ottocento legata alla Confederazione, che difende diritti degli stati e secessione, una società agraria, patriarcale e cristiana, libero scambio e una tradizione militare. Storicamente questa tradizione difendeva anche la schiavitù e la gerarchia razziale.",
     "phrase": "Voglio stati sovrani liberi dal potere centrale, una società agraria, cristiana e patriarcale, libero scambio, e la tradizione e l'onore del Sud.",
-    "category": "Estrema destra",
+    "category": "Destra",
     "eli5": "È l'idea degli Stati del Sud degli Stati Uniti nell'Ottocento. Volevano governarsi da soli senza il governo centrale e soprattutto mantenere la schiavitù. Per questo fecero una guerra, e la persero."
   },
   {
@@ -1844,7 +1844,7 @@
     "name": "Feudalesimo",
     "description": "Ordine medievale fondato su legami personali di vassallaggio tra signore e vassalli, con terre concesse in feudo, una nobiltà guerriera ereditaria, servi legati alla terra, la Chiesa come autorità morale e potere frammentato tra signori locali.",
     "phrase": "Voglio signori e vassalli legati dalla fedeltà, la Chiesa al centro e ciascuno nel proprio ceto: chi prega, chi combatte e chi lavora la terra.",
-    "category": "Estrema destra",
+    "category": "Destra",
     "eli5": "Nel Medioevo il re dava terre ai nobili, e i contadini lavoravano quelle terre in cambio di protezione. Ognuno nasceva al suo posto e ci restava: il figlio di un contadino era contadino, quello di un nobile era nobile."
   },
   {
@@ -1940,7 +1940,7 @@
     "name": "Tradizionalismo",
     "description": "Corrente di René Guénon e Julius Evola che vede la modernità come decadenza di una tradizione spirituale universale, difendendo gerarchia sacra, caste, ordine iniziatico e il primato dello spirito sull'economia e sulla politica di massa.",
     "phrase": "Voglio un ordine sacro e gerarchico di caste e iniziati che pone lo spirito al di sopra del denaro e della politica di massa, contro la modernità.",
-    "category": "Estrema destra",
+    "category": "Destra",
     "eli5": "Queste persone pensano che il mondo antico fosse più sacro e che il mondo moderno sia rotto. Vogliono tornare a un ordine spirituale in cui ognuno ha un posto fisso, come nelle caste."
   },
   {
@@ -1948,7 +1948,7 @@
     "name": "Accelerazionismo effettivo",
     "description": "Movimento nato online nel 2022 che propone di accelerare IA, energia e innovazione attraverso il mercato e senza regolamentazione, trattando il progresso tecnologico come imperativo morale e rifiutando i fautori del rallentamento.",
     "phrase": "Voglio accelerare IA, energia e innovazione tramite il libero mercato, senza regolamentazione né decrescita, trattando il progresso tecnologico come dovere morale.",
-    "category": "Libertario",
+    "category": "Destra",
     "eli5": "Queste persone pensano che dovremmo andare a tutta velocità con l'intelligenza artificiale e le nuove tecnologie, senza regole che frenino. Per loro più tecnologia, più in fretta, rende il mondo migliore."
   },
   {
@@ -1980,7 +1980,7 @@
     "name": "Tridemismo",
     "description": "Dottrina repubblicana di Sun Yat-sen, formulata nei Tre principi del popolo: nazionalismo, democrazia e benessere del popolo. Il suo programma prevedeva una tutela politica transitoria, la sovranità popolare e riforme sociali ed economiche.",
     "phrase": "Voglio liberare la nazione, affidare il potere politico al popolo dopo la tutela rivoluzionaria e garantirne il sostentamento tramite lo sviluppo nazionale.",
-    "category": "Centro",
+    "category": "Sinistra",
     "eli5": "Sun Yat-sen, in Cina, aveva tre idee principali: il popolo deve essere unito, il popolo deve scegliere il governo e tutti devono avere abbastanza per vivere bene."
   },
   {
@@ -2036,7 +2036,7 @@
     "name": "Internazionalismo",
     "description": "Dottrina politica che sostiene solidarietà e cooperazione tra le nazioni, il superamento del nazionalismo e il rafforzamento delle istituzioni globali per una pace e uno sviluppo condivisi.",
     "phrase": "Voglio un ordine globale aperto e solidale, con cooperazione multilaterale, pace negoziata e diritti umani universali.",
-    "category": "Sinistra",
+    "category": "Centro",
     "eli5": "Tutti i paesi dovrebbero essere amici e lavorare insieme, invece di pensare ognuno solo a sé. I problemi del mondo intero hanno bisogno di tutti insieme."
   },
   {
@@ -2060,7 +2060,7 @@
     "name": "Georgismo",
     "description": "Filosofia economica fondata da Henry George secondo cui le risorse naturali e la terra appartengono all'intera comunità, che sostiene un'unica imposta sul valore del suolo (LVT) e l'abolizione delle tasse su lavoro e capitale.",
     "phrase": "Voglio finanziare la società con un'unica imposta sul valore del suolo, abolendo le tasse su produzione e lavoro.",
-    "category": "Libertario",
+    "category": "Centro",
     "eli5": "Henry George diceva: nessuno ha fatto la terra, quindi è un po' di tutti. Per questo l'unica tassa dovrebbe essere sul valore della terra, e tutto il resto che produci con il tuo lavoro è tuo."
   },
   {
@@ -2172,7 +2172,7 @@
     "name": "Sviluppismo",
     "description": "Corrente che cerca di superare il sottosviluppo con industrializzazione accelerata, pianificazione statale, infrastrutture pubbliche, protezione dell'industria nascente e una partnership tra Stato, capitale nazionale e capitale straniero, come nel Piano delle Mete di Kubitschek.",
     "phrase": "Voglio industrializzare la nazione con piani e opere pubbliche, unendo Stato, capitale nazionale e straniero, con l'industria nascente protetta.",
-    "category": "Centro",
+    "category": "Sinistra",
     "eli5": "Lo Stato aiuta il paese a crescere in fretta costruendo strade, fabbriche e centrali elettriche, perché un paese povero diventi ricco e moderno."
   },
   {
@@ -2212,7 +2212,7 @@
     "name": "Nazionalismo gollista",
     "description": "Dottrina di Charles de Gaulle che unisce grandezza nazionale, indipendenza dai blocchi, deterrente nucleare autonomo, presidenzialismo forte con plebisciti e dirigismo economico con partecipazione dei lavoratori.",
     "phrase": "Voglio una nazione grande e indipendente dai blocchi, con un presidente forte, plebisciti, una forza nucleare propria e un’economia diretta dallo Stato.",
-    "category": "Destra",
+    "category": "Centro",
     "eli5": "Charles de Gaulle voleva che la Francia fosse grande e non obbedisse né agli Stati Uniti né all'Unione Sovietica. Così la Francia ebbe le sue bombe atomiche, un presidente forte che chiedeva direttamente al popolo con i referendum e un governo che aiutava a pianificare l'economia."
   },
   {
@@ -2276,7 +2276,7 @@
     "name": "Dirigismo",
     "description": "Dottrina in cui lo Stato dirige l’economia di mercato attraverso pianificazione, grandi progetti, campioni nazionali e protezione dell’industria, guidato da un’alta burocrazia tecnica al servizio dell’interesse nazionale.",
     "phrase": "Voglio uno Stato che orienti il mercato con piani, grandi progetti e campioni nazionali, proteggendo l’industria con un’élite tecnica.",
-    "category": "Centro",
+    "category": "Sinistra",
     "eli5": "Le aziende restano della gente, ma lo Stato fa da allenatore: dice dove deve andare l'economia, costruisce grandi opere come treni e centrali elettriche e aiuta alcune aziende del paese a diventare giganti. La Francia lo ha fatto molto dopo la Seconda guerra mondiale."
   },
   {
@@ -2469,7 +2469,7 @@
     "description": "Corrente politica del Brasile meridionale, ispirata al positivismo comtiano, che difende un Esecutivo repubblicano fortissimo, con presidente rieleggibile e un'assemblea limitata al bilancio, per l'ordine e il progresso. Laica e sviluppista, nacque con Júlio de Castilhos.",
     "phrase": "Voglio una repubblica laica sotto un Esecutivo forte e rieleggibile, con un'assemblea solo di bilancio, ordine e progresso scientifici e uno Stato sviluppista.",
     "eli5": "Un politico del sud del Brasile di nome Júlio de Castilhos amava le idee di Comte. Voleva un governatore fortissimo, rieleggibile più e più volte, e un'assemblea che si occupasse solo del bilancio. Diceva che così ci sarebbero stati ordine e progresso, con la Chiesa fuori dal governo.",
-    "category": "Terza posizione"
+    "category": "Sinistra"
   },
   {
     "id": "nacionalismo-metaxista",
@@ -2501,7 +2501,7 @@
     "description": "Anarchismo americano di Josiah Warren, Lysander Spooner e Benjamin Tucker, che difende la sovranità individuale, il libero mercato senza monopoli, il credito e la moneta mutui e la proprietà per occupazione e lavoro, senza Stato.",
     "phrase": "Voglio individui sovrani senza Stato, un libero mercato senza monopoli, credito e moneta mutui e la terra a chi la occupa e la lavora.",
     "eli5": "Ognuno è padrone di sé stesso e nessuno comanda su nessuno: né il governo, né il padrone, né la chiesa. Le persone vivono del proprio lavoro e scambiano liberamente, facendo accordi solo quando vogliono.",
-    "category": "Anarchico"
+    "category": "Libertario"
   },
   {
     "id": "nazismo-esoterico",

@@ -112,6 +112,11 @@
     "description": "Société organisée sans gouvernement central, par des accords volontaires et l’autogestion."
   },
   {
+    "id": "anarcocapitalismo",
+    "name": "Anarcho-capitalisme",
+    "description": "Société sans État où la sécurité, la justice et tous les autres services sont assurés par des contrats et la propriété privée."
+  },
+  {
     "id": "minarquismo",
     "name": "Minarchisme",
     "description": "Pouvoir public réduit au minimum : sécurité, justice et défense, et rien de plus."
@@ -248,11 +253,6 @@
     "id": "democracia-direta",
     "name": "Démocratie directe",
     "description": "Les décisions importantes sont prises directement par les citoyens au moyen de plébiscites et de référendums, avec un pouvoir décentralisé."
-  },
-  {
-    "id": "democracia-digital",
-    "name": "Démocratie numérique",
-    "description": "Participation et décisions par des moyens numériques, les citoyens votant et proposant directement sur des plateformes en ligne."
   },
   {
     "id": "liberalismo-pragmatico",
