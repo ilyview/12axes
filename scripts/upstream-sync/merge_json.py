@@ -41,7 +41,9 @@ def legacy_axis_score(answers_doc, axis, exclude):
     for qid, ans in answers_doc.get(axis, {}).get('answers', {}).items():
         if qid in exclude:
             continue
-        q = OLD_POOL[qid]
+        q = OLD_POOL.get(qid)
+        if q is None:  # pergunta trocada no pool: a resposta antiga nao conta (como no profile_vector.py)
+            continue
         v = pv.SCORE[ans]
         s += v if q['agreePole'] == 'LEFT' else 1 - v
         w += 1
