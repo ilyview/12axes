@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-10T23:16:09Z",
+  "lastUpdated": "2026-12-11T19:41:56Z",
   "personality": {
-    "totalProfiles": 885,
+    "totalProfiles": 889,
     "pending": [],
     "done": [
       "lenin",
@@ -889,14 +889,18 @@
       "avi-lewis",
       "henry-clay",
       "daniel-webster",
-      "ioannis-kapodistrias"
+      "ioannis-kapodistrias",
+      "charles-coughlin",
+      "hilaire-belloc",
+      "adam-doboszynski",
+      "albert-jay-nock"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 316,
+    "totalProfiles": 318,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1178,7 +1182,9 @@
       "tecnolibertarianismo",
       "nacionalismo-hindu",
       "liberalismo-modernizador",
-      "nacionalismo-xintoista"
+      "nacionalismo-xintoista",
+      "nacionalismo-social-liberal",
+      "nacional-anarquismo"
     ]
   },
   "country": {
