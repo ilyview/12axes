@@ -2606,5 +2606,21 @@
     "phrase": "Ich will ein Japan, das Kaiser, Ahnen und Schreinen treu ist, durch Tradition geeint und souverän in seiner Verteidigung.",
     "eli5": "In Japan sagt diese Idee, dass der Kaiser heilig ist und das ganze Volk zusammenhält, wie das Oberhaupt einer großen Familie. Die Menschen sollen ihre Vorfahren ehren, sich um die Schreine und die Natur kümmern und den alten Traditionen folgen. Das Land soll sich selbst verteidigen können und Ideen aus dem Ausland misstrauen.",
     "category": "Rechte"
+  },
+  {
+    "id": "nacionalismo-social-liberal",
+    "name": "Sozialliberaler Nationalismus",
+    "description": "Ziviler, selbstbewusster Nationalismus, der Sozialstaat, Demokratie und Bürgerrechte mit offenem Handel und pluraler Einwanderung verbindet. Er befürwortet starke Streitkräfte und eine entschlossene Souveränität in der Außenpolitik, ohne Ethnozentrismus oder religiösen Moralismus.",
+    "phrase": "Ich will eine Nation freier Bürger mit starkem Sozialstaat, offenem Handel und entschlossener Verteidigung der Souveränität, gestützt auf leistungsfähige Streitkräfte.",
+    "eli5": "Sein Land lieben und für alle sorgen, die darin leben: Schule, Krankenhaus und Wahlrecht für alle, offene Türen für Zugezogene und für den Handel, und eine starke Armee, damit niemand von außen dem Land Befehle gibt.",
+    "category": "Mitte"
+  },
+  {
+    "id": "nacional-anarquismo",
+    "name": "Nationalanarchismus",
+    "description": "Linker Anarchismus, der individuelle Freiheiten, föderale Selbstverwaltung und die bewaffnete Verteidigung eines Volkes und seiner Kultur durch Volksmilizen verbindet. Ein Nationalismus der Befreiung ohne Staat, Hierarchie oder rassischen Ethnozentrismus; anders als der rechte Nationalanarchismus.",
+    "phrase": "Ich will ein freies, bewaffnetes Volk, das sich in Versammlungen und Föderationen selbst regiert, ohne Staat und Chefs, und sein Land und seine Kultur gegen die Maschine verteidigt.",
+    "eli5": "Keine Regierung und keine Chefs: Jede Gemeinschaft regiert sich selbst und tut sich mit anderen zusammen, wenn sie will. Aber das Volk verteidigt gemeinsam, mit eigenen Waffen, sein Land und seine Kultur, ohne zu glauben, dass eine Rasse mehr wert ist als eine andere.",
+    "category": "Anarchistisch"
   }
 ]

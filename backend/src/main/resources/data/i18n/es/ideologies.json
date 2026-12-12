@@ -2606,5 +2606,21 @@
     "phrase": "Quiero un Japón fiel al emperador, a los antepasados y a los santuarios, unido por la tradición y soberano para defenderse.",
     "eli5": "En Japón, esta idea dice que el emperador es sagrado y une a todo el pueblo, como la cabeza de una gran familia. La gente debe honrar a sus antepasados, cuidar los santuarios y la naturaleza y seguir las viejas tradiciones. El país debe poder defenderse solo y desconfiar de las ideas que vienen de fuera.",
     "category": "Derecha"
+  },
+  {
+    "id": "nacionalismo-social-liberal",
+    "name": "Nacionalismo socioliberal",
+    "description": "Nacionalismo cívico y firme que une Estado de bienestar, democracia y libertades civiles con comercio abierto e inmigración plural. Defiende unas fuerzas armadas fuertes y una soberanía firme en política exterior, sin etnocentrismo ni moralismo religioso.",
+    "phrase": "Quiero una nación de ciudadanos libres, con un Estado de bienestar fuerte, comercio abierto y una defensa firme de la soberanía, respaldada por fuerzas armadas capaces.",
+    "eli5": "Amar a tu país y cuidar de todos los que viven en él: escuela, hospital y voto para todos, puertas abiertas para quien llega y para el comercio, y un ejército fuerte para que nadie de fuera mande en el país.",
+    "category": "Centro"
+  },
+  {
+    "id": "nacional-anarquismo",
+    "name": "Nacional-anarquismo",
+    "description": "Anarquismo de izquierdas que une libertades individuales, autogobierno federativo y la defensa armada de un pueblo y su cultura mediante milicias populares. Un nacionalismo de liberación, sin Estado, jerarquía ni etnocentrismo racial; a diferencia del nacional-anarquismo de derechas.",
+    "phrase": "Quiero un pueblo libre y armado, gobernado en asambleas y federaciones, sin Estado ni patrones, que defiende su tierra y su cultura frente a la máquina.",
+    "eli5": "Nada de gobierno ni de jefes: cada comunidad se gobierna sola y se une a las demás cuando quiere. Pero el pueblo defiende unido, con sus propias armas, su tierra y su cultura, sin creer que una raza vale más que otra.",
+    "category": "Anarquista"
   }
 ]

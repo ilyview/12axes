@@ -2612,5 +2612,21 @@
     "description": "Current that grounds the Japanese nation in Shinto and the imperial line: the emperor as sacred axis of unity, reverence for ancestors and shrines, tradition and family, harmony with nature, sovereign defense and wariness of foreign influence.",
     "phrase": "I want a Japan faithful to the emperor, the ancestors and the shrines, united by tradition and sovereign in its defense.",
     "eli5": "In Japan, this idea says the emperor is sacred and unites the whole people, like the head of one big family. People should honour their ancestors, look after the shrines and nature, and follow the old traditions. The country should be able to defend itself and be wary of ideas from abroad."
+  },
+  {
+    "id": "nacionalismo-social-liberal",
+    "name": "Social-Liberal Nationalism",
+    "category": "Center",
+    "description": "Civic, assertive nationalism that pairs a welfare state, democracy and civil liberties with open trade and plural immigration. It backs strong armed forces and firm sovereignty in foreign policy, without ethnocentrism or religious moralism.",
+    "phrase": "I want a nation of free citizens with a strong welfare state, open trade and a firm defense of sovereignty, backed by capable armed forces.",
+    "eli5": "Love your country and look after everyone who lives in it: schools, hospitals and a vote for all, open doors for newcomers and for trade, and a strong army so no outsider gets to boss the country around."
+  },
+  {
+    "id": "nacional-anarquismo",
+    "name": "National-Anarchism",
+    "category": "Anarchist",
+    "description": "Left-wing anarchism that joins individual liberties, federative self-government and the armed defense of a people and its culture by popular militias. A nationalism of liberation, with no state, hierarchy or racial ethnocentrism; unlike right-wing national-anarchism.",
+    "phrase": "I want a free, armed people governing itself through assemblies and federations, with no state or bosses, defending its land and culture against the machine.",
+    "eli5": "No government and no bosses: each community runs itself and teams up with others when it wants. But the people stand together, with their own weapons, to defend their land and their culture, without thinking one race is worth more than another."
   }
 ]

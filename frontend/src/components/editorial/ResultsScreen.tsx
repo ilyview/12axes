@@ -69,11 +69,13 @@ interface ResultsScreenProps {
   religion?: Religion | null;
   /** Abre a edição das respostas; só vem quando este navegador guardou as respostas deste resultado. */
   onEditAnswers?: () => void;
+  /** Simulação livre dos eixos: carrega os resultados da combinação escolhida. */
+  onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
   /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
 }
 
-export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, premiumAnswers }: ResultsScreenProps) {
+export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers }: ResultsScreenProps) {
   const effectiveResult = useMemo(() => applyGoatMode(result), [result]);
 
   const top = effectiveResult.topMatch;
@@ -350,7 +352,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           </SafeSection>
 
           <SafeSection name="AxesSection">
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} />
           </SafeSection>
 
           <SafeSection name="SignatureSection">

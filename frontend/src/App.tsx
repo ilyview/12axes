@@ -958,6 +958,22 @@ function MainApp() {
     }
   }
 
+  // Simulação livre: carrega os resultados de uma combinação de eixos escolhida na mão (o mesmo vetor do link, eixo ausente fica nulo).
+  async function simulateAxes(leftPercents: Record<string, number>) {
+    if (!result) {
+      return;
+    }
+    try {
+      const vector = resultVector(result.axes.map((axis) => ({ axisId: axis.axisId, leftPercent: leftPercents[axis.axisId] ?? axis.leftPercent })));
+      const next = await fetchSharedResult(vector, religion);
+      setResult(next);
+      window.history.replaceState(null, '', sharedResultUrl(next, religion));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
   async function openEditAnswers() {
     if (!editableAnswers) {
       return;
@@ -1426,6 +1442,7 @@ function MainApp() {
             onShare={() => void downloadResultsPng()}
             religion={religion}
             onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
+            onSimulate={simulateAxes}
             premiumAnswers={editableAnswers}
           />
         </Suspense>
