@@ -4794,5 +4794,39 @@
       "moral": 9.8,
       "tecnologia": 61.9
     }
+  },
+  {
+    "partyId": "nop-polonia",
+    "vector": {
+      "estrutura": 20.1,
+      "representacao": 32.9,
+      "poder": 81.0,
+      "imigracao": 94.2,
+      "diplomacia": 78.0,
+      "intervencao": 51.5,
+      "economia": 74.6,
+      "controle": 75.9,
+      "comercio": 93.5,
+      "religiao": 9.4,
+      "moral": 5.4,
+      "tecnologia": 14.9
+    }
+  },
+  {
+    "partyId": "pfr-rsi",
+    "vector": {
+      "estrutura": 5.8,
+      "representacao": 10.8,
+      "poder": 94.9,
+      "imigracao": 94.6,
+      "diplomacia": 93.6,
+      "intervencao": 6.2,
+      "economia": 79.6,
+      "controle": 79.8,
+      "comercio": 93.5,
+      "religiao": 33.9,
+      "moral": 12.8,
+      "tecnologia": 72.0
+    }
   }
 ]

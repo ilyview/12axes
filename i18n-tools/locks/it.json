@@ -8715,6 +8715,14 @@
     "partido-whig-eua": {
       "name": "531dae628d55",
       "description": "00a771393827"
+    },
+    "nop-polonia": {
+      "name": "985b8ad6f80d",
+      "description": "042bb794fb20"
+    },
+    "pfr-rsi": {
+      "name": "59e64bd79797",
+      "description": "713b7fb56dfe"
     }
   },
   "personalities": {
@@ -13641,6 +13649,26 @@
       "role": "ac079047227c",
       "lifespan": "3e971b29be75",
       "description": "5325aec69e2a"
+    },
+    "gadi-eisenkot": {
+      "name": "c7f5be2ac9ff",
+      "role": "7f5a09ceb354",
+      "description": "52fb1e5b43d1"
+    },
+    "vaush": {
+      "name": "a8fa3f87ba4e",
+      "role": "7b4963db6d18",
+      "description": "454b8f1e9840"
+    },
+    "asmongold": {
+      "name": "df0070bc5fa0",
+      "role": "274979a4e0f7",
+      "description": "07e227b3d4e9"
+    },
+    "destiny": {
+      "name": "5e0f712195f5",
+      "role": "c71818fb8484",
+      "description": "cc236ebc2302"
     }
   }
 }
