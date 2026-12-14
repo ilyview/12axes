@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-11T19:41:56Z",
+  "lastUpdated": "2026-12-14T00:01:52Z",
   "personality": {
-    "totalProfiles": 889,
+    "totalProfiles": 893,
     "pending": [],
     "done": [
       "lenin",
@@ -893,7 +893,11 @@
       "charles-coughlin",
       "hilaire-belloc",
       "adam-doboszynski",
-      "albert-jay-nock"
+      "albert-jay-nock",
+      "gadi-eisenkot",
+      "vaush",
+      "destiny",
+      "asmongold"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1561,7 +1565,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 274,
+    "totalProfiles": 276,
     "pending": [],
     "done": [
       "nsdap",
@@ -1837,7 +1841,9 @@
       "samoobrona",
       "ruch-narodowy",
       "ccf",
-      "partido-whig-eua"
+      "partido-whig-eua",
+      "nop-polonia",
+      "pfr-rsi"
     ]
   }
 }

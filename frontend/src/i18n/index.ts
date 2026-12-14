@@ -293,6 +293,8 @@ export interface Strings {
   peopleYou: string;
   peopleOther: string;
   peopleBoth: string;
+  peopleGroup: string;
+  compareGroup: string;
   compareBoth: string;
   peopleShare: string;
   shareCompareLabel: string;
@@ -308,6 +310,9 @@ export interface Strings {
   peopleBlocked: string;
   peopleRename: (name: string) => string;
   peopleAddTitle: string;
+  peopleAddTabPerson: string;
+  peopleAddTabCatalog: string;
+  peopleCatalogError: string;
   peopleAdd: string;
   peopleRemove: (name: string) => string;
   peoplePageTitleMany: string;
@@ -396,6 +401,9 @@ export interface Strings {
   navOnThisPage: string;
   resultsNavReport: string;
   resultsNavPremiumGroup: string;
+  resultsNavCompareGroup: string;
+  resultsNavOtherPerson: string;
+  resultsNavCompareAnalysis: string;
   resultsNavAxisByAxis: string;
   resultsNavDisagree: string;
   resultsNavGovernment: string;
