@@ -75,7 +75,8 @@ const json = (value) => JSON.stringify(value, (key, item) => (UNUSED_PROPS.test(
 function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current }) {
   const head = catalogHead(L, { site, basePath, title, description, ogType, ogImage, css: '/wiki-shell.css', jsonLd, gaSnippet, escapeHtml }).replace(
     '</head>',
-    `${assets.css.map((href) => `<link rel="stylesheet" href="${href}" />`).join('\n    ')}
+    `<script>try{if(localStorage.getItem('12axes:quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
+    ${assets.css.map((href) => `<link rel="stylesheet" href="${href}" />`).join('\n    ')}
     <script>window.__WIKI_LANG=${json(L.locale)}</script>
     <script type="module" src="${assets.js}"></script>
   </head>`
@@ -85,7 +86,7 @@ function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, 
 <html lang="${L.s.htmlLang}">
   ${head}
   <body>
-${siteHeader({ L, basePath, current, webView })}
+${siteHeader({ L, basePath, current, webView, themeToggle: true })}
 <div id="wiki-root">${body}</div>
 <script type="application/json" id="wiki-props">${json(props)}</script>
 <footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>12axes.vercel.app</p></div></footer>
@@ -216,8 +217,6 @@ const filterAxes = (catalogs) => catalogs.axes.map((a) => ({ id: a.id, label: a.
 const polesOf = (vector, catalogs) =>
   catalogs.axes.map((axis) => (vector?.[axis.id] == null ? '-' : vector[axis.id] >= 57.5 ? 'L' : vector[axis.id] <= 42.5 ? 'R' : '-')).join('');
 
-const RELIGION_OPTIONS = ['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism', 'other', 'none'];
-
 /** Polos, religião e (nos partidos) época de cada item, e as seções extras do filtro. */
 function withFilters(list, kind, L, catalogs, filterText) {
   const source = { personality: catalogs.personalities, ideology: catalogs.ideologies, country: catalogs.countries, party: catalogs.parties }[kind];
@@ -227,9 +226,13 @@ function withFilters(list, kind, L, catalogs, filterText) {
     const religions = (entry.religions ?? []).filter((r) => r !== 'only');
     const tags = { religion: religions.length > 0 ? religions : ['none'] };
     if (kind === 'party') tags.era = [entry.historical ? 'historical' : 'current'];
-    return { ...item, poles: polesOf(catalogs.vectors[kind].get(item.id), catalogs), tags };
+    const next = { ...item, poles: polesOf(catalogs.vectors[kind].get(item.id), catalogs), tags };
+    // Países não têm região; ideologias universais têm lista vazia (aparecem em todas).
+    if (kind !== 'country') next.regions = entry.regions ?? [];
+    return next;
   });
-  const sections = [{ id: 'religion', label: filterText.religion, options: RELIGION_OPTIONS.map((id) => ({ id, label: filterText.religions[id] })) }];
+  // Religião e região ficam em botões ao lado do filtro; o painel guarda só os eixos (e a época dos partidos).
+  const sections = [];
   if (kind === 'party') {
     sections.push({ id: 'era', label: filterText.era, options: [{ id: 'current', label: filterText.current }, { id: 'historical', label: filterText.historical }] });
   }

@@ -653,7 +653,7 @@ para um único perfil novo (não um lote de 15):
    do README, preenchendo os metadados que você acabou de criar no passo 1 (não os do i18n em
    inglês — o prompt de auditoria sempre usa os metadados em português, como os outros perfis).
    Salve em `profile-audit/prompts/<catalog>/<id>.txt`. O prompt termina com o bloco das
-   **perguntas de arquétipo** (`python profile-audit/profile_vector.py --prompt-block`): o perfil
+   **perguntas de arquétipo** (`python profile-audit/profile_vector.py --prompt-block`, as 9 árvores do quiz: uma folha por tema, peso 2): o perfil
    responde as 275 perguntas **e** o arquétipo, como um usuário do quiz, e as duas partes entram no
    vetor (ver "Perguntas de arquétipo" no README).
    **Só para `country`:** Responda como o REGIME. O prompt de cada país deve conter (já está no template de `profile-audit/README.md`) a instrução de que o subagente responde como o governo/regime em exercício (ou, em país histórico, o regime daquele período) responderia, pela sua prática institucional real, e não pelo que a população, a oposição ou a Constituição afirmam. Em `representacao`, eleição formal, parlamento e Constituição democráticos não contam quando há fraude, oposição excluída ou perseguida, imprensa controlada, Judiciário submisso, partido/dinastia/Exército que não perde o poder ou ausência de eleições. As perguntas de `representacao` são normativas, e sem essa regra o subagente responde pelo ideal da sociedade e deixa regimes autoritários ou híbridos em 55–90. Em democracias reais o regime responde democraticamente. Para país com regime contestado ou híbrido, acrescente no prompt um parágrafo "FATO PÚBLICO DE CONTEXTO" (Democracy Index/Freedom House/V-Dem e histórico recente) como contexto, nunca como alvo numérico.
@@ -736,10 +736,22 @@ para um único perfil novo (não um lote de 15):
    - `QuizFlowAutomationTest`, `SharedResultsTest`: contrato geral da API, garantem que nada mais
      quebrou.
 
-3. Se algum teste falhar, **não ignore nem pule** — volte ao passo correspondente (metadados,
+3. **Regenere o gabarito de paridade da wiki** (`frontend/test/fixtures/backend-results.json`). Criar ou reauditar
+   um perfil muda os resultados de outros perfis, e esse arquivo é uma cópia dos resultados do backend; se ficar
+   desatualizado, o CI falha em `WikiParityFixtureTest` ("backend-results.json desatualizado") e em
+   `frontend/src/wiki/engine/parity.test.ts` ("N divergências"). Regenere no mesmo commit do perfil:
+
+   ```powershell
+   cd backend
+   ..\.tools\apache-maven-3.9.15\bin\mvn.cmd test -Dtest=WikiParityFixtureTest -Dwiki.fixture=true
+   ```
+
+   Depois confirme: `WikiParityFixtureTest` sem a flag e `cd frontend && npx vitest run src/wiki/engine/parity.test.ts`.
+
+4. Se algum teste falhar, **não ignore nem pule** — volte ao passo correspondente (metadados,
    imagem, ou vetor) e corrija a causa raiz antes de prosseguir.
 
-4. Depois que os testes passarem, rode a aplicação localmente e verifique visualmente o novo
+5. Depois que os testes passarem, rode a aplicação localmente e verifique visualmente o novo
    perfil aparecendo corretamente no fluxo de resultado, se você tiver acesso a rodar o
    frontend/backend juntos neste ambiente. Se não tiver, diga isso explicitamente ao usuário em vez
    de alegar que testou visualmente.

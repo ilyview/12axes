@@ -15427,5 +15427,294 @@
       "metodo": 53.8,
       "distribuicao": 11.2
     }
+  },
+  {
+    "personalityId": "raphael-glucksmann",
+    "vector": {
+      "estrutura": 33.8,
+      "representacao": 87.0,
+      "poder": 46.3,
+      "imigracao": 45.9,
+      "diplomacia": 53.8,
+      "intervencao": 38.7,
+      "economia": 72.4,
+      "controle": 67.4,
+      "comercio": 68.1,
+      "religiao": 83.0,
+      "moral": 75.8,
+      "tecnologia": 40.6
+    }
+  },
+  {
+    "personalityId": "gabriel-attal",
+    "vector": {
+      "estrutura": 21.6,
+      "representacao": 82.0,
+      "poder": 63.6,
+      "imigracao": 69.1,
+      "diplomacia": 58.5,
+      "intervencao": 30.3,
+      "economia": 35.0,
+      "controle": 36.2,
+      "comercio": 32.3,
+      "religiao": 74.3,
+      "moral": 67.6,
+      "tecnologia": 63.2
+    }
+  },
+  {
+    "personalityId": "gerald-darmanin",
+    "vector": {
+      "estrutura": 24.0,
+      "representacao": 78.4,
+      "poder": 68.3,
+      "imigracao": 75.0,
+      "diplomacia": 55.0,
+      "intervencao": 26.8,
+      "economia": 37.6,
+      "controle": 38.6,
+      "comercio": 41.8,
+      "religiao": 53.5,
+      "moral": 47.3,
+      "tecnologia": 66.8
+    }
+  },
+  {
+    "personalityId": "francois-ruffin",
+    "vector": {
+      "estrutura": 23.1,
+      "representacao": 92.0,
+      "poder": 38.7,
+      "imigracao": 45.9,
+      "diplomacia": 43.1,
+      "intervencao": 50.8,
+      "economia": 91.6,
+      "controle": 85.0,
+      "comercio": 88.1,
+      "religiao": 75.9,
+      "moral": 71.7,
+      "tecnologia": 23.9
+    }
+  },
+  {
+    "personalityId": "jack-layton",
+    "vector": {
+      "estrutura": 58.9,
+      "representacao": 88.4,
+      "poder": 30.4,
+      "imigracao": 19.7,
+      "diplomacia": 23.0,
+      "intervencao": 58.7,
+      "economia": 77.1,
+      "controle": 64.7,
+      "comercio": 67.0,
+      "religiao": 67.6,
+      "moral": 78.6,
+      "tecnologia": 49.0
+    }
+  },
+  {
+    "personalityId": "avi-lewis",
+    "vector": {
+      "estrutura": 56.5,
+      "representacao": 88.4,
+      "poder": 25.6,
+      "imigracao": 13.7,
+      "diplomacia": 20.0,
+      "intervencao": 63.0,
+      "economia": 87.6,
+      "controle": 82.7,
+      "comercio": 73.9,
+      "religiao": 81.9,
+      "moral": 84.1,
+      "tecnologia": 40.6
+    }
+  },
+  {
+    "personalityId": "henry-clay",
+    "vector": {
+      "estrutura": 44.5,
+      "representacao": 79.9,
+      "poder": 38.0,
+      "imigracao": 54.7,
+      "diplomacia": 45.5,
+      "intervencao": 48.4,
+      "economia": 30.7,
+      "controle": 45.9,
+      "comercio": 74.7,
+      "religiao": 47.6,
+      "moral": 14.8,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "daniel-webster",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 70.4,
+      "poder": 48.7,
+      "imigracao": 72.5,
+      "diplomacia": 37.5,
+      "intervencao": 57.2,
+      "economia": 28.1,
+      "controle": 41.1,
+      "comercio": 73.5,
+      "religiao": 29.8,
+      "moral": 12.0,
+      "tecnologia": 64.5
+    }
+  },
+  {
+    "personalityId": "ioannis-kapodistrias",
+    "vector": {
+      "estrutura": 16.6,
+      "representacao": 34.0,
+      "poder": 67.6,
+      "imigracao": 56.0,
+      "diplomacia": 38.7,
+      "intervencao": 57.2,
+      "economia": 64.8,
+      "controle": 66.9,
+      "comercio": 59.0,
+      "religiao": 26.1,
+      "moral": 22.5,
+      "tecnologia": 52.1
+    }
+  },
+  {
+    "personalityId": "charles-coughlin",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 39.7,
+      "poder": 77.7,
+      "imigracao": 83.4,
+      "diplomacia": 54.5,
+      "intervencao": 63.7,
+      "economia": 74.9,
+      "controle": 86.3,
+      "comercio": 80.5,
+      "religiao": 4.7,
+      "moral": 5.7,
+      "tecnologia": 45.3
+    }
+  },
+  {
+    "personalityId": "hilaire-belloc",
+    "vector": {
+      "estrutura": 65.6,
+      "representacao": 44.6,
+      "poder": 54.1,
+      "imigracao": 73.2,
+      "diplomacia": 62.3,
+      "intervencao": 33.4,
+      "economia": 64.9,
+      "controle": 51.0,
+      "comercio": 78.2,
+      "religiao": 7.8,
+      "moral": 9.9,
+      "tecnologia": 18.4
+    }
+  },
+  {
+    "personalityId": "adam-doboszynski",
+    "vector": {
+      "estrutura": 37.6,
+      "representacao": 69.2,
+      "poder": 51.8,
+      "imigracao": 89.1,
+      "diplomacia": 61.0,
+      "intervencao": 41.2,
+      "economia": 68.9,
+      "controle": 61.9,
+      "comercio": 87.3,
+      "religiao": 5.7,
+      "moral": 4.2,
+      "tecnologia": 17.4
+    }
+  },
+  {
+    "personalityId": "albert-jay-nock",
+    "vector": {
+      "estrutura": 82.8,
+      "representacao": 76.7,
+      "poder": 11.0,
+      "imigracao": 25.7,
+      "diplomacia": 18.2,
+      "intervencao": 88.0,
+      "economia": 20.9,
+      "controle": 11.1,
+      "comercio": 8.4,
+      "religiao": 73.6,
+      "moral": 49.5,
+      "tecnologia": 53.9
+    }
+  },
+  {
+    "personalityId": "gadi-eisenkot",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 84.6,
+      "poder": 49.2,
+      "imigracao": 69.6,
+      "diplomacia": 77.1,
+      "intervencao": 30.2,
+      "economia": 52.4,
+      "controle": 48.5,
+      "comercio": 36.4,
+      "religiao": 40.6,
+      "moral": 45.8,
+      "tecnologia": 71.1
+    }
+  },
+  {
+    "personalityId": "vaush",
+    "vector": {
+      "estrutura": 58.3,
+      "representacao": 92.5,
+      "poder": 23.6,
+      "imigracao": 12.7,
+      "diplomacia": 32.3,
+      "intervencao": 64.5,
+      "economia": 87.5,
+      "controle": 71.5,
+      "comercio": 55.7,
+      "religiao": 87.7,
+      "moral": 92.8,
+      "tecnologia": 75.6
+    }
+  },
+  {
+    "personalityId": "destiny",
+    "vector": {
+      "estrutura": 39.2,
+      "representacao": 87.1,
+      "poder": 29.7,
+      "imigracao": 37.7,
+      "diplomacia": 50.9,
+      "intervencao": 36.8,
+      "economia": 49.8,
+      "controle": 48.5,
+      "comercio": 26.1,
+      "religiao": 84.8,
+      "moral": 78.6,
+      "tecnologia": 77.9
+    }
+  },
+  {
+    "personalityId": "asmongold",
+    "vector": {
+      "estrutura": 46.1,
+      "representacao": 55.2,
+      "poder": 39.2,
+      "imigracao": 91.2,
+      "diplomacia": 77.8,
+      "intervencao": 33.5,
+      "economia": 44.3,
+      "controle": 45.9,
+      "comercio": 60.1,
+      "religiao": 43.6,
+      "moral": 37.5,
+      "tecnologia": 66.0
+    }
   }
 ]

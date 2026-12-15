@@ -1666,5 +1666,41 @@
     "name": "Union of Right Forces (SPS)",
     "category": "Party",
     "description": "Russian liberal-conservative party created in 1999 by Chubais, Nemtsov, Kiriyenko and Gaidar, tied to the market reforms and privatisations of the 1990s. It backed economic liberalisation and dissolved in 2008."
+  },
+  {
+    "id": "samoobrona",
+    "name": "Self-Defence (Samoobrona)",
+    "category": "Party",
+    "description": "Agrarian populist and nationalist party of Andrzej Lepper, born from farmers' protests against the Balcerowicz Plan. With road blockades and an anti-liberal, Eurosceptic message, it joined the government with PiS and the LPR in 2006."
+  },
+  {
+    "id": "ruch-narodowy",
+    "name": "National Movement (Ruch Narodowy)",
+    "category": "Party",
+    "description": "Radical-right nationalist party that emerged in 2012 from the Independence March, heir to Dmowski's National Democracy. It opposes immigration, the EU and LGBT rights, and works with Krzysztof Bosak inside the Confederation."
+  },
+  {
+    "id": "ccf",
+    "name": "Co-operative Commonwealth Federation (CCF)",
+    "category": "Party",
+    "description": "Canadian democratic socialist party founded in 1932, whose Regina Manifesto (1933) called for planning and public ownership. It governed Saskatchewan under Tommy Douglas and created public health insurance, before becoming the NDP in 1961."
+  },
+  {
+    "id": "partido-whig-eua",
+    "name": "Whig Party",
+    "category": "Party",
+    "description": "Party formed in 1833 by Henry Clay, Daniel Webster and opponents of Jackson. It defended the American System (protective tariffs, a national bank and federal public works), a strong Congress against the executive, and Protestant moral reform. It dissolved in 1854 over slavery."
+  },
+  {
+    "id": "nop-polonia",
+    "name": "National Rebirth of Poland (NOP)",
+    "category": "Party",
+    "description": "Polish ultranationalist party founded in 1981, claiming to be the heir of the pre-war National Radical Camp. It champions the Third Position, corporatism, distributism and traditional Catholicism, and opposes the EU, capitalism and Zionism."
+  },
+  {
+    "id": "pfr-rsi",
+    "name": "Republican Fascist Party (PFR)",
+    "category": "Party",
+    "description": "Sole party of the Italian Social Republic, founded by Mussolini in 1943 as successor to the PNF, under Nazi occupation. Through the Verona Manifesto it called for a republic, the end of the monarchy, socialization of enterprises and war alongside Germany."
   }
 ]

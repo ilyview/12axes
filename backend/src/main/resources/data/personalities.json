@@ -15452,5 +15452,289 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "Eurodeputado do Place Publique",
+    "category": "politico",
+    "lifespan": "1979–",
+    "description": "Eurodeputado e cofundador do Place Publique, defende social-democracia ecológica, uma Europa mais federal e apoio firme à Ucrânia contra a Rússia. Ex-ensaísta e crítico do populismo, lançou em 2026 sua candidatura à presidência pela esquerda não insubmissa.",
+    "imagePath": "/personalities/portraits/raphael-glucksmann.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+    "imageNote": "Retrato de Raphaël Glucksmann via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Ex-primeiro-ministro da França",
+    "category": "politico",
+    "lifespan": "1989–",
+    "description": "Mais jovem primeiro-ministro da França, em 2024, dirige o Renaissance e defende reformas liberais, mais trabalho e menos assistência, firmeza em segurança e imigração e um Estado menor. Em 2026 passou a disputar a herança macronista para 2027.",
+    "imagePath": "/personalities/portraits/gabriel-attal.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Gabriel_Attal",
+    "imageNote": "Retrato de Gabriel Attal via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "Ministro da Justiça da França",
+    "category": "politico",
+    "lifespan": "1982–",
+    "description": "Ministro da Justiça e ex-ministro do Interior, vindo da direita (LR) para o macronismo, é conhecido pela linha dura em segurança e imigração, com proposta de pausa na imigração legal. Em 2026 desistiu de disputar a presidência e apoiou Édouard Philippe.",
+    "imagePath": "/personalities/portraits/gerald-darmanin.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/G%C3%A9rald_Darmanin",
+    "imageNote": "Retrato de Gérald Darmanin via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "Deputado e cineasta francês",
+    "category": "politico",
+    "lifespan": "1975–",
+    "description": "Deputado da Somme, jornalista e cineasta (Merci Patron!), fundou o jornal Fakir. Defende uma esquerda patriótica, proteção industrial e valorização dos trabalhadores essenciais; rompeu com Mélenchon e a LFI e disputa a presidência em 2027.",
+    "imagePath": "/personalities/portraits/francois-ruffin.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ruffin",
+    "imageNote": "Retrato de François Ruffin via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Líder do NDP canadense",
+    "category": "politico",
+    "lifespan": "1950–2011",
+    "description": "Líder do Novo Partido Democrático de 2003 a 2011, levou o NDP à oposição oficial em 2011. Social-democrata urbano, defendeu saúde pública, ação climática, a retirada das tropas do Afeganistão e a Declaração de Sherbrooke, com 50%+1 para Quebec.",
+    "imagePath": "/personalities/portraits/jack-layton.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Jack_Layton",
+    "imageNote": "Retrato de Jack Layton via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "Líder do NDP desde 2026",
+    "category": "politico",
+    "lifespan": "1976–",
+    "description": "Cineasta, jornalista e ativista climático, eleito líder do NDP em março de 2026. Defende Green New Deal, \"linhas de transmissão, não oleodutos\", imposto sobre fortuna, estatais de alimentos, bancos e telecomunicações e casas públicas, e critica Israel em Gaza.",
+    "imagePath": "/personalities/portraits/avi-lewis.jpg",
+    "imageSourceName": "Google Imagens (imagem indicada pelo autor do projeto)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW7lg4npZArgAuja-lcYYuaFYf1YRlmJZLCjlqBDGG5Q-LIGWbp8HhWrQ&s=10",
+    "imageNote": "Retrato de Avi Lewis indicado pelo autor do projeto; redimensionado e recomprimido.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Pai do Sistema Americano",
+    "category": "politico",
+    "lifespan": "1777–1852",
+    "description": "Presidente da Câmara e senador pelo Kentucky, três vezes derrotado na corrida presidencial, formulou o Sistema Americano: tarifa protetora, Banco dos EUA e obras federais. Articulou os compromissos de 1820, 1833 e 1850 para conter a crise da escravidão.",
+    "imagePath": "/personalities/portraits/henry-clay.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Henry_Clay",
+    "imageNote": "Retrato de Henry Clay via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Defensor da União",
+    "category": "politico",
+    "lifespan": "1782–1852",
+    "description": "Senador por Massachusetts, secretário de Estado e grande orador whig, defendeu a União e a Constituição contra a nulificação, além de tarifas protetoras, bancos e empresas. Apoiou o Compromisso de 1850 e a Lei do Escravo Fugitivo para evitar a secessão.",
+    "imagePath": "/personalities/portraits/daniel-webster.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Daniel_Webster",
+    "imageNote": "Retrato de Daniel Webster via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "ioannis-kapodistrias",
+    "name": "Ioannis Kapodistrias",
+    "role": "1º Governador da Grécia",
+    "category": "politico",
+    "lifespan": "1776–1831",
+    "description": "Diplomata corfiota, ministro das Relações Exteriores do czar Alexandre I e primeiro governante da Grécia independente (1827–1831). Centralizou o Estado nascente, enfrentou os notáveis locais e foi assassinado em Náuplia.",
+    "imagePath": "/personalities/portraits/ioannis-kapodistrias.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Ioannis_Kapodistrias",
+    "imageNote": "Retrato de Ioannis Kapodistrias via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "orthodox"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "charles-coughlin",
+    "name": "Charles Coughlin",
+    "role": "Padre radialista de Detroit",
+    "category": "religioso",
+    "lifespan": "1891–1979",
+    "description": "Padre católico canadense-americano, o «padre do rádio» alcançou milhões de ouvintes nos anos 1930. Apoiou o New Deal e depois o atacou, propôs reforma monetária e corporativismo, e passou ao antissemitismo até ser silenciado pela Igreja em 1942.",
+    "imagePath": "/personalities/portraits/charles-coughlin.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Charles_Coughlin",
+    "imageNote": "Retrato de Charles Coughlin via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "adam-doboszynski",
+    "name": "Adam Doboszyński",
+    "role": "Líder do ataque a Myślenice",
+    "category": "ativista",
+    "lifespan": "1904–1949",
+    "description": "Engenheiro, escritor e nacionalista católico polonês do Partido Nacional, autor de Gospodarka narodowa, que atacava capitalismo e coletivismo. Liderou em 1936 a tomada armada de Myślenice e foi executado pelo regime comunista em 1949.",
+    "imagePath": "/personalities/portraits/adam-doboszynski.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Adam_Doboszy%C5%84ski",
+    "imageNote": "Retrato de Adam Doboszyński via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "albert-jay-nock",
+    "name": "Albert Jay Nock",
+    "role": "Pioneiro do libertarianismo",
+    "category": "intelectual",
+    "lifespan": "1870–1945",
+    "description": "Escritor e editor americano, um dos primeiros a se declarar libertário. Opôs-se ao New Deal e, em Nosso Inimigo, o Estado, separou poder social de poder estatal, visto como força parasita. Georgista e elitista cultural.",
+    "imagePath": "/personalities/portraits/albert-jay-nock.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Albert_Jay_Nock",
+    "imageNote": "Retrato de Albert Jay Nock via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "hilaire-belloc",
+    "name": "Hilaire Belloc",
+    "role": "Autor de O Estado Servil",
+    "category": "intelectual",
+    "lifespan": "1870–1953",
+    "description": "Escritor franco-britânico, deputado liberal (1906–1910) e católico fervoroso, cofundador do distributismo com Chesterton. Em O Estado Servil, previu que capitalismo e socialismo levariam à servidão e defendeu a propriedade amplamente difundida.",
+    "imagePath": "/personalities/portraits/hilaire-belloc.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Hilaire_Belloc",
+    "imageNote": "Retrato de Hilaire Belloc via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "gadi-eisenkot",
+    "name": "Gadi Eisenkot",
+    "role": "Primeiro-ministro de Israel",
+    "category": "politico",
+    "lifespan": "1960–",
+    "description": "Ex-chefe do Estado-Maior das Forças de Defesa de Israel, líder do Yashar e primeiro-ministro desde dezembro de 2026. Defende segurança forte, serviço nacional para todos, Judiciário independente e comissão de inquérito do 7 de outubro; rejeita um Estado palestino.",
+    "imagePath": "/personalities/portraits/gadi-eisenkot.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+    "imageNote": "Retrato de Gadi Eisenkot via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "judaism"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "vaush",
+    "name": "Vaush",
+    "role": "Streamer socialista libertário",
+    "category": "ativista",
+    "lifespan": "1994–",
+    "description": "Youtuber e streamer americano de esquerda, ligado ao BreadTube, que se define como socialista libertário de mercado. Defende a abolição do capitalismo, os direitos LGBT e o voto democrata como redução de danos; combate o autoritarismo de esquerda.",
+    "imagePath": "/personalities/portraits/vaush.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Vaush",
+    "imageNote": "Retrato de Vaush via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "destiny",
+    "name": "Destiny",
+    "role": "Debatedor político e streamer",
+    "category": "ativista",
+    "lifespan": "1988–",
+    "description": "Streamer e debatedor político americano, nascido Steven Bonnell II, de liberalismo social e economia de mercado, que passou do libertarianismo ao liberalismo. Apoia Israel e a Ucrânia, defende o Partido Democrata e opõe-se à direita radical e à esquerda autoritária.",
+    "imagePath": "/personalities/portraits/destiny.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Destiny_(streamer)",
+    "imageNote": "Retrato de Destiny via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "asmongold",
+    "name": "Asmongold",
+    "role": "Streamer conservador",
+    "category": "ativista",
+    "lifespan": "1990–",
+    "description": "Streamer e youtuber americano, nascido Zack Hoyt, que passou de World of Warcraft ao comentário político conservador e anti-woke. Defende imigração dura, contra a esquerda e os liberais, é cético com os conservadores e vê Trump com ressalvas.",
+    "imagePath": "/personalities/portraits/asmongold.jpg",
+    "imageSourceName": "mn2s.com",
+    "imageSourceUrl": "https://mn2s.com/wp-content/uploads/2023/07/Asmongold.png",
+    "imageNote": "Retrato de Asmongold via mn2s.com.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

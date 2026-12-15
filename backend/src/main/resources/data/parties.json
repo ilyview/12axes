@@ -146,7 +146,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -445,7 +445,7 @@
     "period": "1930–1945",
     "religions": [],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -464,7 +464,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -483,7 +483,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -502,7 +502,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -1354,7 +1354,7 @@
       "buddhism"
     ],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -1822,7 +1822,7 @@
       "buddhism"
     ],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2100,7 +2100,7 @@
     "period": "1968–2003",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2117,7 +2117,7 @@
     "period": "1963–2024",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2134,7 +2134,7 @@
     "period": "1925–1979",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2151,7 +2151,7 @@
     "period": "1975–1978",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2244,7 +2244,7 @@
     "period": "1966–1979",
     "religions": [],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -2613,7 +2613,7 @@
     "period": "1949–1976",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2865,7 +2865,7 @@
     "period": "1963–1980",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -2904,7 +2904,7 @@
       "protestant"
     ],
     "regions": [
-      "europe"
+      "global"
     ]
   },
   {
@@ -3457,7 +3457,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -3474,7 +3474,7 @@
     "period": "1873–1937",
     "religions": [],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -4194,7 +4194,7 @@
     "period": "1990–2000",
     "religions": [],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -4468,7 +4468,7 @@
     "period": "1949–1953",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -4485,7 +4485,7 @@
     "period": "1941–1983",
     "religions": [],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -4504,7 +4504,7 @@
       "shia"
     ],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -4559,7 +4559,7 @@
       "sunni"
     ],
     "regions": [
-      "europe"
+      "asia"
     ]
   },
   {
@@ -4778,7 +4778,7 @@
       "catholic"
     ],
     "regions": [
-      "europe"
+      "latam"
     ]
   },
   {
@@ -5027,6 +5027,119 @@
     "regions": [
       "europe",
       "asia"
+    ]
+  },
+  {
+    "id": "samoobrona",
+    "name": "Autodefesa (Samoobrona)",
+    "category": "Partido",
+    "description": "Partido populista agrário e nacionalista de Andrzej Lepper, nascido de protestos de agricultores contra o Plano Balcerowicz. Com bloqueios de estradas e discurso antiliberal e eurocético, chegou ao governo com o PiS e a LPR em 2006.",
+    "logoPath": "/parties/logos/samoobrona.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Samoobrona_Rzeczpospolitej_Polskiej_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": true,
+    "period": "2001–2007",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "ruch-narodowy",
+    "name": "Movimento Nacional (Ruch Narodowy)",
+    "category": "Partido",
+    "description": "Partido nacionalista de direita radical surgido em 2012 da Marcha da Independência, herdeiro da Democracia Nacional de Dmowski. Opõe-se à imigração, à UE e aos direitos LGBT e atua com Krzysztof Bosak dentro da Confederação.",
+    "logoPath": "/parties/logos/ruch-narodowy.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:National_Movement_(Poland)_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "ccf",
+    "name": "Federação da Commonwealth Cooperativa (CCF)",
+    "category": "Partido",
+    "description": "Partido socialista democrático canadense fundado em 1932, com o Manifesto de Regina (1933) pedindo planejamento e propriedade pública. Governou Saskatchewan com Tommy Douglas e criou o seguro de saúde público, antes de virar o NDP em 1961.",
+    "logoPath": "/parties/logos/ccf.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/Co-operative_Commonwealth_Federation",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": true,
+    "period": "1932–1961",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "partido-whig-eua",
+    "name": "Partido Whig",
+    "category": "Partido",
+    "description": "Partido formado em 1833 por Henry Clay, Daniel Webster e opositores de Jackson, defendia o Sistema Americano (tarifa protetora, banco nacional e obras federais), um Congresso forte contra o Executivo e reformas morais protestantes. Dissolveu-se em 1854 pela escravidão.",
+    "logoPath": "/parties/logos/partido-whig-eua.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/Whig_Party_(United_States)",
+    "logoNote": "O Partido Whig não teve logo oficial; usada a faixa política whig mostrada no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "estados-unidos",
+    "historical": true,
+    "period": "1833–1854",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "nop-polonia",
+    "name": "Renascimento Nacional da Polônia (NOP)",
+    "category": "Partido",
+    "description": "Partido ultranacionalista polonês fundado em 1981, que se diz herdeiro do Acampamento Nacional-Radical pré-guerra. Defende a Terceira Posição, corporativismo, distributismo e catolicismo tradicional, e se opõe à UE, ao capitalismo e ao sionismo.",
+    "logoPath": "/parties/logos/nop-polonia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:NOP_P%C5%82omie%C5%84_Symbol.svg",
+    "logoNote": "Símbolo oficial (chama) mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "pfr-rsi",
+    "name": "Partido Fascista Republicano (PFR)",
+    "category": "Partido",
+    "description": "Partido único da República Social Italiana, fundado por Mussolini em 1943 como sucessor do PNF, sob ocupação nazista. Pelo Manifesto de Verona, defendia a república, o fim da monarquia, a socialização das empresas e a guerra ao lado da Alemanha.",
+    "logoPath": "/parties/logos/pfr-rsi.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Republican_Fascist_Party_symbol_1.svg",
+    "logoNote": "Símbolo do partido mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "republica-social-italiana",
+    "historical": true,
+    "period": "1943–1945",
+    "religions": [
+      "catholic",
+      "other"
+    ],
+    "regions": [
+      "europe"
     ]
   }
 ]

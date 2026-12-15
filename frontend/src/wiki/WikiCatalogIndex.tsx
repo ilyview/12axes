@@ -3,6 +3,7 @@ import { SafeImg } from '../components/editorial/primitives';
 import { localCatStyle } from '../utils/ideologyColors';
 import { personalityInitials } from '../utils/personalityImage';
 import type { WikiFilterText, WikiListText, WikiText } from './strings';
+import { DEFAULT_PREFS, matchesPrefs, WikiPrefs, type WikiPrefsState } from './WikiPrefs';
 import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
 
 /** Um item da lista. Ideologias viram o cartão de "Outras ideologias"; os demais, a caixa de "Também próximos". */
@@ -25,6 +26,8 @@ export interface WikiListItem {
   poles?: string;
   /** O que o item tem em cada seção extra do filtro (religião, época). */
   tags?: Record<string, string[]>;
+  /** Regiões do quiz do item (vazio = universal, aparece em todas); sem o campo, a lista não tem regiões (países). */
+  regions?: string[];
 }
 
 export type WikiSort = 'az' | 'recent';
@@ -48,9 +51,9 @@ export const PAGE_SIZE = 24;
 const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 /** Filtro por grupo e busca por nome ou subtítulo (sem acento, sem caixa). */
-export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiListItem[] {
+export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER, prefs: WikiPrefsState = DEFAULT_PREFS): WikiListItem[] {
   const needle = fold(query.trim());
-  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
+  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && matchesPrefs(item, prefs) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
 }
 
 /** A–Z mantém a ordem recebida (já por nome); "recent" põe os adicionados por último no topo. */
@@ -60,6 +63,7 @@ export function sortItems(items: WikiListItem[], sort: WikiSort): WikiListItem[]
 
 export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes, sections, filterText }: WikiCatalogIndexProps) {
   const [filter, setFilter] = useState<WikiFilterState>(EMPTY_FILTER);
+  const [prefs, setPrefs] = useState<WikiPrefsState>(DEFAULT_PREFS);
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -79,7 +83,7 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
     window.history.replaceState(null, '', url);
   };
 
-  const filtered = useMemo(() => sortItems(filterItems(items, group, query, filter), sort), [items, group, query, filter, sort]);
+  const filtered = useMemo(() => sortItems(filterItems(items, group, query, filter, prefs), sort), [items, group, query, filter, prefs, sort]);
   const shown = filtered.slice(0, limit);
 
   const pick = (next: string | null) => {
@@ -114,6 +118,17 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
                   text={filterText}
                   onChange={(next) => {
                     setFilter(next);
+                    setLimit(PAGE_SIZE);
+                  }}
+                />
+              )}
+              {filterText && (
+                <WikiPrefs
+                  value={prefs}
+                  text={filterText}
+                  showRegion={items.some((item) => item.regions !== undefined)}
+                  onChange={(next) => {
+                    setPrefs(next);
                     setLimit(PAGE_SIZE);
                   }}
                 />

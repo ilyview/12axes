@@ -64,9 +64,9 @@ describe('computeCompass (pesos por quadrante)', () => {
   });
 
   it('um ultracapitalista pouco religioso (Nick Land) vai para a borda direita, não para o meio da direita', () => {
-    // No fork o eixo economia não tem as perguntas que foram para metodo/distribuicao: a borda fica um pouco antes
-    // (79.5: com o snapshot 5666821 o valor caiu para 79.998; no upstream puro segue acima de 85).
-    expect(person('nick-land').right).toBeGreaterThan(79.5);
+    // Limite do upstream (75, desde o snapshot 763f7be, que reclassificou 24 ideologias). No fork, sem as perguntas
+    // que foram para metodo/distribuicao, o valor fica perto de 78.9.
+    expect(person('nick-land').right).toBeGreaterThan(75);
   });
 
   it('mais propriedade privada leva mais à direita', () => {

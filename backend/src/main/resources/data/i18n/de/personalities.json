@@ -5846,5 +5846,120 @@
     "name": "Markus Persson (Notch)",
     "role": "Schöpfer von Minecraft",
     "description": "Schwedischer Programmierer, der Minecraft erschuf und Mojang 2014 an Microsoft verkaufte. Er verteidigt Piraterie und Stop Killing Games und wurde durch antifeministische, gegen Trans-Anliegen gerichtete und QAnon-freundliche Posts bekannt."
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "Europaabgeordneter",
+    "lifespan": "1979–",
+    "description": "Europaabgeordneter und Mitgründer von Place Publique: ökologische Sozialdemokratie, ein föderaleres Europa, klare Unterstützung der Ukraine gegen Russland. Der frühere Essayist und Populismuskritiker trat 2026 außerhalb der Insoumise-Linken zur Präsidentschaftswahl an."
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Ex-Premierminister Frankreichs",
+    "lifespan": "1989–",
+    "description": "Frankreichs jüngster Premierminister (2024). Er führt Renaissance und vertritt liberale Reformen, mehr Arbeit und weniger Sozialstaat, Härte bei Sicherheit und Migration sowie einen schlankeren Staat. 2026 wollte er das macronistische Erbe für 2027 beanspruchen."
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "Frankreichs Justizminister",
+    "lifespan": "1982–",
+    "description": "Justizminister und Ex-Innenminister, von der Rechten (LR) zum Macronismus gewechselt. Bekannt für harte Linie bei Sicherheit und Migration, etwa mit dem Vorschlag einer Pause legaler Einwanderung. 2026 gab er seine Kandidatur auf und unterstützte Édouard Philippe."
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "Abgeordneter und Filmemacher",
+    "lifespan": "1975–",
+    "description": "Abgeordneter der Somme, Journalist und Filmemacher (Merci Patron!), Gründer der Zeitung Fakir. Er vertritt eine patriotische Linke, Industrieschutz und Anerkennung systemrelevanter Beschäftigter; er brach mit Mélenchon und LFI und kandidiert 2027 für das Präsidentenamt."
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Kanadischer NDP-Chef",
+    "lifespan": "1950–2011",
+    "description": "Von 2003 bis 2011 NDP-Chef, führte sie 2011 in die offizielle Opposition. Als urbaner Sozialdemokrat verteidigte er öffentliche Gesundheitsversorgung, Klimaschutz, den Truppenabzug aus Afghanistan und die Sherbrooke-Erklärung (50 % + 1 für Quebec)."
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "NDP-Chef seit 2026",
+    "lifespan": "1976–",
+    "description": "Filmemacher, Journalist und Klimaaktivist, im März 2026 zum NDP-Chef gewählt. Er steht für Green New Deal, „Stromleitungen statt Pipelines“, Vermögensteuer, öffentliche Supermarkt-, Bank- und Telekomkonzerne sowie öffentlichen Wohnungsbau und kritisiert Israel wegen Gaza."
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Vater des American System",
+    "lifespan": "1777–1852",
+    "description": "Sprecher des Repräsentantenhauses, Senator aus Kentucky, dreimal bei der Präsidentschaftswahl unterlegen. Er entwarf das American System: Schutzzölle, Nationalbank, Bundesbauten. Er vermittelte die Kompromisse von 1820, 1833 und 1850 gegen die Sklavereikrise."
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Verteidiger der Union",
+    "lifespan": "1782–1852",
+    "description": "Senator aus Massachusetts, Außenminister und großer Redner der Whigs. Er verteidigte Union und Verfassung gegen die Nullifikation sowie Schutzzölle, Banken und Wirtschaft. Er unterstützte den Kompromiss von 1850 und das Gesetz über flüchtige Sklaven, um die Sezession abzuwenden."
+  },
+  {
+    "id": "ioannis-kapodistrias",
+    "name": "Ioannis Kapodistrias",
+    "role": "1. Gouverneur Griechenlands",
+    "lifespan": "1776–1831",
+    "description": "Diplomat von Korfu, Außenminister von Zar Alexander I. und erster Herrscher des unabhängigen Griechenlands (1827–1831). Er zentralisierte den entstehenden Staat, stellte sich gegen die lokalen Notabeln und wurde in Nauplia ermordet."
+  },
+  {
+    "id": "charles-coughlin",
+    "name": "Charles Coughlin",
+    "role": "Radiopriester aus Detroit",
+    "lifespan": "1891–1979",
+    "description": "Kanadisch-amerikanischer katholischer Priester, dessen Radiopredigten in den 1930ern Millionen erreichten. Er unterstützte den New Deal, wandte sich dann dagegen, forderte Geldreform und Korporatismus und glitt in den Antisemitismus ab, bis die Kirche ihn 1942 verstummen ließ."
+  },
+  {
+    "id": "adam-doboszynski",
+    "name": "Adam Doboszyński",
+    "role": "Anführer des Myślenice-Raids",
+    "lifespan": "1904–1949",
+    "description": "Polnischer Ingenieur, Schriftsteller und katholischer Nationalist der Nationalpartei, Autor von Gospodarka narodowa, das Kapitalismus und Kollektivismus angriff. Er führte 1936 die bewaffnete Besetzung von Myślenice an und wurde 1949 vom kommunistischen Regime hingerichtet."
+  },
+  {
+    "id": "albert-jay-nock",
+    "name": "Albert Jay Nock",
+    "role": "Früher US-Libertärer",
+    "lifespan": "1870–1945",
+    "description": "Amerikanischer Schriftsteller und Herausgeber, einer der Ersten, die sich libertär nannten. Er lehnte den New Deal ab und stellte in Our Enemy, the State die soziale Macht der Staatsmacht gegenüber, die er als parasitär sah. Georgist und Kulturelitist."
+  },
+  {
+    "id": "hilaire-belloc",
+    "name": "Hilaire Belloc",
+    "role": "Autor von The Servile State",
+    "lifespan": "1870–1953",
+    "description": "Französisch-britischer Schriftsteller, liberaler Abgeordneter (1906–1910), gläubiger Katholik und mit Chesterton Mitbegründer des Distributismus. In The Servile State sah er Kapitalismus und Sozialismus in die Knechtschaft führen und verteidigte breit gestreutes Eigentum."
+  },
+  {
+    "id": "gadi-eisenkot",
+    "name": "Gadi Eisenkot",
+    "role": "Premierminister Israels",
+    "description": "Ehemaliger Generalstabschef der israelischen Streitkräfte, Yashar-Chef und seit Dezember 2026 Premierminister. Er setzt auf starke Sicherheit, Nationaldienst für alle, eine unabhängige Justiz und eine Untersuchung des 7. Oktober; einen palästinensischen Staat lehnt er ab."
+  },
+  {
+    "id": "vaush",
+    "name": "Vaush",
+    "role": "Libertärsozialist, Streamer",
+    "description": "Linker US-YouTuber und Streamer der BreadTube-Szene, der sich libertärer Marktsozialist nennt. Er will den Kapitalismus abschaffen, befürwortet LGBT-Rechte und Stimmen für die Demokraten als Schadensminderung und bekämpft die autoritäre Linke."
+  },
+  {
+    "id": "destiny",
+    "name": "Destiny",
+    "role": "Debattierer und Streamer",
+    "description": "US-Streamer und politischer Debattierer (geboren als Steven Bonnell II), für Sozialliberalismus und Marktwirtschaft, vom Libertarismus zum Liberalismus gewechselt. Unterstützt Israel, die Ukraine und die Demokraten, lehnt die extreme Rechte und die autoritäre Linke ab."
+  },
+  {
+    "id": "asmongold",
+    "name": "Asmongold",
+    "role": "Konservativer Streamer",
+    "description": "US-Streamer und YouTuber, geboren als Zack Hoyt, der von World of Warcraft zu konservativem Anti-Woke-Politikkommentar wechselte. Er befürwortet eine harte Einwanderungspolitik, lehnt Linke und Liberale ab, misstraut Konservativen und sieht Trump skeptisch."
   }
 ]

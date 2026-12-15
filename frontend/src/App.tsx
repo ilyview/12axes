@@ -30,6 +30,7 @@ import {
   clearProgress,
   loadProgress,
   restoreQuiz,
+  restoreQuizForEdit,
   saveProgress,
   type SavedAnswers,
   type SavedProgress
@@ -339,6 +340,18 @@ function QuizSkeleton({ message }: { message: string }) {
   );
 }
 
+/** A pergunta nova herda a resposta da removida que ela substituiu, sem a pessoa ver diferença. */
+function remapAnswers(answers: Record<string, StoredAnswer>, replacements: Record<string, string>): Record<string, StoredAnswer> {
+  const next = { ...answers };
+  for (const [oldId, newId] of Object.entries(replacements)) {
+    if (answers[oldId]) {
+      next[newId] = answers[oldId];
+    }
+    delete next[oldId];
+  }
+  return next;
+}
+
 function buildQuizForVariant(payload: QuizPayload, variant: QuizVariant): QuizPayload {
   // Eixos desligados nas configurações: as perguntas deles saem do teste (e o eixo, do resultado).
   const enabled = new Set(enabledAxisIds(payload.axes.map((axis) => axis.id)));
@@ -381,7 +394,7 @@ function MainApp() {
   const [error, setError] = useState<string | null>(null);
   const [archetypeIndex, setArchetypeIndex] = useState(0);
   const [archetypeChoices, setArchetypeChoices] = useState<Record<string, string>>({});
-  const quizTheme = useQuizTheme(screen === 'quiz' || screen === 'archetype');
+  const quizTheme = useQuizTheme(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   // Quiz deixado pela metade em outra visita (ou antes de um erro/recarga).
   const [savedProgress, setSavedProgress] = useState<SavedProgress | null>(() =>
@@ -394,6 +407,7 @@ function MainApp() {
   const [editOpen, setEditOpen] = useState(false);
   const [editQuiz, setEditQuiz] = useState<QuizPayload | null>(null);
   const [editLoadError, setEditLoadError] = useState(false);
+  const [editReplacements, setEditReplacements] = useState<Record<string, string>>({});
   const [isSavingEdit, setIsSavingEdit] = useState(false);
   const [editError, setEditError] = useState<string | null>(null);
   const advanceTimerRef = useRef<number | null>(null);
@@ -944,6 +958,22 @@ function MainApp() {
     }
   }
 
+  // Simulação livre: carrega os resultados de uma combinação de eixos escolhida na mão (o mesmo vetor do link, eixo ausente fica nulo).
+  async function simulateAxes(leftPercents: Record<string, number>) {
+    if (!result) {
+      return;
+    }
+    try {
+      const vector = resultVector(result.axes.map((axis) => ({ axisId: axis.axisId, leftPercent: leftPercents[axis.axisId] ?? axis.leftPercent })));
+      const next = await fetchSharedResult(vector, religion);
+      setResult(next);
+      window.history.replaceState(null, '', sharedResultUrl(next, religion));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
   async function openEditAnswers() {
     if (!editableAnswers) {
       return;
@@ -957,13 +987,14 @@ function MainApp() {
     try {
       const payload = poolRef.current ?? (await fetchQuiz(editableAnswers.variant));
       poolRef.current = payload;
-      const restored = restoreQuiz(payload, editableAnswers);
+      // Se o conteúdo mudou depois de um deploy, as perguntas removidas dão lugar a outras do mesmo eixo, sem resposta.
+      const restored = restoreQuizForEdit(payload, editableAnswers);
       if (!restored) {
-        // As perguntas mudaram depois de um deploy: as respostas guardadas não servem mais.
         setEditLoadError(true);
         return;
       }
-      setEditQuiz(restored);
+      setEditReplacements(restored.replacements);
+      setEditQuiz(restored.quiz);
     } catch {
       setEditLoadError(true);
     }
@@ -972,6 +1003,7 @@ function MainApp() {
   function closeEditAnswers() {
     setEditOpen(false);
     setEditQuiz(null);
+    setEditReplacements({});
     setEditLoadError(false);
     setEditError(null);
   }
@@ -990,7 +1022,7 @@ function MainApp() {
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
-        questionIds: editableAnswers.questionIds,
+        questionIds: editQuiz.questions.map((question) => question.id),
         answers: edited.answers,
         archetypeChoices: choices
       });
@@ -1113,7 +1145,10 @@ function MainApp() {
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <LangToggle />
+                <div className="e-nav-prefs">
+                  <LangToggle />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
               </NavLinks>
               <div className="e-nav-actions">
                 <SettingsButton />
@@ -1135,7 +1170,7 @@ function MainApp() {
           )}
           {(screen === 'quiz' || screen === 'archetype') && (
             <div className="e-nav-actions">
-              <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => changeQuizPrefs({ region })} onReligion={(value) => changeQuizPrefs({ religion: value })} />
+              <PrefsBar languageOnly region={headerRegion} religion={headerReligion} onRegion={(region) => changeQuizPrefs({ region })} onReligion={(value) => changeQuizPrefs({ religion: value })} />
               <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
                 {t.restartQuiz} <ArrowIcon />
@@ -1146,6 +1181,7 @@ function MainApp() {
             <div className="e-nav-actions">
               <SettingsButton />
               <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
+              <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
                 {t.redoQuiz} <ArrowIcon />
               </button>
@@ -1406,6 +1442,7 @@ function MainApp() {
             onShare={() => void downloadResultsPng()}
             religion={religion}
             onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
+            onSimulate={simulateAxes}
             premiumAnswers={editableAnswers}
           />
         </Suspense>
@@ -1419,7 +1456,7 @@ function MainApp() {
               axes={homeAxes}
               axisResults={resultByAxis}
               religion={religion}
-              initial={{ answers: editableAnswers.answers, archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
+              initial={{ answers: remapAnswers(editableAnswers.answers, editReplacements), archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
               buildSteps={(choices) => buildArchetypeSteps(editQuiz.archetypeQuestions, choices)}
               normalizeChoices={(choices) => keepShownChoices(withoutStaleBranches(choices), editQuiz.archetypeQuestions ?? [])}
               isSaving={isSavingEdit}

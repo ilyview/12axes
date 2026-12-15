@@ -5878,5 +5878,120 @@
     "name": "Markus Persson (Notch)",
     "role": "Creator of Minecraft",
     "description": "Swedish programmer who created Minecraft and sold Mojang to Microsoft in 2014. He defends piracy and Stop Killing Games and became known for anti-feminist posts, posts against trans causes and support for QAnon."
+  },
+  {
+    "id": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "role": "MEP, Place Publique founder",
+    "lifespan": "1979–",
+    "description": "MEP and co-founder of Place Publique, he champions ecological social democracy, a more federal Europe and firm support for Ukraine against Russia. A former essayist and critic of populism, he launched a 2026 presidential bid from outside the Insoumise left."
+  },
+  {
+    "id": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "role": "Former French prime minister",
+    "lifespan": "1989–",
+    "description": "France's youngest prime minister, in 2024, he leads Renaissance and defends liberal reforms, more work and less welfare, firmness on security and immigration, and a smaller state. In 2026 he moved to claim the Macronist legacy for 2027."
+  },
+  {
+    "id": "gerald-darmanin",
+    "name": "Gérald Darmanin",
+    "role": "French Justice Minister",
+    "lifespan": "1982–",
+    "description": "Justice Minister and former Interior Minister, who moved from the right (LR) to Macronism, known for a hard line on security and immigration, including a proposed pause on legal immigration. In 2026 he dropped his presidential bid and backed Édouard Philippe."
+  },
+  {
+    "id": "francois-ruffin",
+    "name": "François Ruffin",
+    "role": "French MP and filmmaker",
+    "lifespan": "1975–",
+    "description": "MP for the Somme, a journalist and filmmaker (Merci Patron!), he founded the newspaper Fakir. He defends a patriotic left, industrial protection and recognition of essential workers; he broke with Mélenchon and LFI and is running for president in 2027."
+  },
+  {
+    "id": "jack-layton",
+    "name": "Jack Layton",
+    "role": "Canadian NDP leader",
+    "lifespan": "1950–2011",
+    "description": "Leader of the New Democratic Party from 2003 to 2011, he led the NDP to Official Opposition in 2011. An urban social democrat, he defended public health care, climate action, withdrawal of troops from Afghanistan and the Sherbrooke Declaration, with 50%+1 for Quebec."
+  },
+  {
+    "id": "avi-lewis",
+    "name": "Avi Lewis",
+    "role": "NDP leader since 2026",
+    "lifespan": "1976–",
+    "description": "Filmmaker, journalist and climate activist, elected NDP leader in March 2026. He champions a Green New Deal, \"powerlines, not pipelines\", a wealth tax, public grocery, banking and telecom corporations and public housing, and criticizes Israel over Gaza."
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Father of the American System",
+    "lifespan": "1777–1852",
+    "description": "Speaker of the House and senator from Kentucky, three times defeated for president, he devised the American System: protective tariffs, a national bank and federal public works. He brokered the compromises of 1820, 1833 and 1850 to contain the slavery crisis."
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Defender of the Union",
+    "lifespan": "1782–1852",
+    "description": "Senator from Massachusetts, Secretary of State and the great Whig orator, he defended the Union and the Constitution against nullification, along with protective tariffs, banks and business. He backed the Compromise of 1850 and the Fugitive Slave Act to avert secession."
+  },
+  {
+    "id": "ioannis-kapodistrias",
+    "name": "Ioannis Kapodistrias",
+    "role": "1st Governor of Greece",
+    "lifespan": "1776–1831",
+    "description": "Corfiot diplomat, foreign minister to Tsar Alexander I and first ruler of independent Greece (1827–1831). He centralized the nascent state, confronted the local notables and was assassinated in Nafplio."
+  },
+  {
+    "id": "charles-coughlin",
+    "name": "Charles Coughlin",
+    "role": "Detroit radio priest",
+    "lifespan": "1891–1979",
+    "description": "Canadian-American Catholic priest whose radio sermons reached millions in the 1930s. He backed the New Deal, then turned on it, urged monetary reform and corporatism, and slid into antisemitism until the Church silenced him in 1942."
+  },
+  {
+    "id": "adam-doboszynski",
+    "name": "Adam Doboszyński",
+    "role": "Leader of the Myślenice raid",
+    "lifespan": "1904–1949",
+    "description": "Polish engineer, writer and Catholic nationalist of the National Party, author of Gospodarka narodowa, which attacked capitalism and collectivism. He led the armed seizure of Myślenice in 1936 and was executed by the communist regime in 1949."
+  },
+  {
+    "id": "albert-jay-nock",
+    "name": "Albert Jay Nock",
+    "role": "Early American libertarian",
+    "lifespan": "1870–1945",
+    "description": "American writer and editor, one of the first to call himself a libertarian. He opposed the New Deal and, in Our Enemy, the State, set social power against state power, seen as a parasitic force. A Georgist and cultural elitist."
+  },
+  {
+    "id": "hilaire-belloc",
+    "name": "Hilaire Belloc",
+    "role": "Author of The Servile State",
+    "lifespan": "1870–1953",
+    "description": "Franco-British writer, Liberal MP (1906–1910) and devout Catholic, co-founder of distributism with Chesterton. In The Servile State he predicted that capitalism and socialism would lead to servitude and defended widely spread property."
+  },
+  {
+    "id": "gadi-eisenkot",
+    "name": "Gadi Eisenkot",
+    "role": "Prime Minister of Israel",
+    "description": "Former chief of staff of the Israel Defense Forces, leader of Yashar and prime minister since December 2026. He backs strong security, national service for all, an independent judiciary and an inquiry into October 7; he rejects a Palestinian state."
+  },
+  {
+    "id": "vaush",
+    "name": "Vaush",
+    "role": "Libertarian socialist streamer",
+    "description": "American left-wing YouTuber and streamer in the BreadTube scene, who calls himself a libertarian market socialist. He favors abolishing capitalism and LGBT rights, backs Democratic votes as harm reduction, and fights authoritarian leftism."
+  },
+  {
+    "id": "destiny",
+    "name": "Destiny",
+    "role": "Political debater and streamer",
+    "description": "American streamer and political debater, born Steven Bonnell II, of social liberalism and market economics, who moved from libertarianism to liberalism. He backs Israel and Ukraine and the Democratic Party, and opposes the far right and the authoritarian left."
+  },
+  {
+    "id": "asmongold",
+    "name": "Asmongold",
+    "role": "Conservative streamer",
+    "description": "American streamer and YouTuber, born Zack Hoyt, who went from World of Warcraft to conservative, anti-woke political commentary. He backs hardline immigration policy, opposes the left and liberals, distrusts conservatives, and views Trump with reservations."
   }
 ]
