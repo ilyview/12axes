@@ -1194,8 +1194,8 @@
   {
     "id": "conservadorismo-americano",
     "name": "Conservadurismo estadounidense",
-    "description": "Plataforma del Partido Republicano que combina seguridad fronteriza y deportaciones, aranceles y proteccionismo industrial, recortes de impuestos y desregulación, derecho a portar armas, valores cristianos y devolver el aborto a los estados.",
-    "phrase": "Quiero una frontera segura con deportaciones, aranceles que protejan la industria, recortes de impuestos, derecho a portar armas y valores cristianos como bandera nacional.",
+    "description": "Plataforma del Partido Republicano, que combina seguridad fronteriza y deportaciones, aranceles y proteccionismo industrial, rebajas de impuestos y desregulación, derecho a portar armas, valores religiosos tradicionales y la devolución del aborto a los estados.",
+    "phrase": "Quiero una frontera segura con deportaciones, aranceles que protejan la industria, rebajas de impuestos, derecho a las armas y valores religiosos como bandera nacional.",
     "category": "Derecha",
     "eli5": "Es la idea del Partido Republicano de Estados Unidos hoy: fronteras fuertes, menos inmigración, impuestos a los productos extranjeros para proteger las fábricas estadounidenses y valores tradicionales."
   },
@@ -1722,8 +1722,8 @@
   {
     "id": "republicanismo-confederal",
     "name": "Republicanismo confederal",
-    "description": "Tradición de repúblicas formadas por provincias o cantones soberanos, como la República Neerlandesa y la antigua Confederación Suiza, con autogobierno local, comercio abierto, neutralidad armada y fe protestante arraigada.",
-    "phrase": "Quiero provincias soberanas unidas por un pacto republicano, comercio abierto, milicias locales y fe protestante.",
+    "description": "Tradición de repúblicas formadas por provincias o cantones soberanos, como la República Neerlandesa y la antigua Confederación Suiza, con autogobierno local, comercio abierto, neutralidad armada y una intensa vida religiosa local.",
+    "phrase": "Quiero provincias soberanas unidas por un pacto republicano, comercio abierto, milicias locales y una fe arraigada en cada provincia.",
     "category": "Derecha",
     "eli5": "Varias regiones casi independientes se unen para formar un país, pero cada una sigue dirigiendo casi todo por su cuenta. Como la antigua Suiza con sus cantones."
   },
@@ -1842,8 +1842,8 @@
   {
     "id": "feudalismo",
     "name": "Feudalismo",
-    "description": "Orden medieval basado en vínculos personales de vasallaje entre señor y vasallos, con tierras concedidas como feudos, una nobleza guerrera hereditaria, siervos atados a la tierra, la Iglesia como autoridad moral y el poder fragmentado entre señores locales.",
-    "phrase": "Quiero señores y vasallos unidos por la fidelidad, la Iglesia en el centro y cada cual en su estamento: quienes rezan, luchan o labran.",
+    "description": "Orden medieval basado en vínculos personales de vasallaje entre señor y vasallos, con la tierra concedida en feudo, nobleza guerrera hereditaria, siervos atados a la tierra, el clero como autoridad moral y el poder fragmentado entre señores locales.",
+    "phrase": "Quiero señores y vasallos unidos por la fidelidad, con el clero en el centro y cada uno en su estamento: rezar, guerrear o labrar.",
     "category": "Derecha",
     "eli5": "En la Edad Media, el rey daba tierras a los nobles, y los campesinos trabajaban esas tierras a cambio de protección. Cada uno nacía en su lugar y se quedaba ahí: el hijo de un campesino era campesino y el de un noble, noble."
   },
@@ -2241,8 +2241,8 @@
   },
   {
     "id": "nacionalismo-messianico",
-    "name": "Nacionalismo mesiánico",
-    "description": "Nacionalismo que ve a la nación como pueblo elegido, con una misión histórica y religiosa de guiar a otros pueblos, que une fe, Estado fuerte, asimilación cultural, expansión de influencia y una economía dirigida al destino nacional.",
+    "name": "Nacionalismo religioso",
+    "description": "Nacionalismo que funde identidad nacional y religión, viendo a la nación como guardiana de la fe, con la misión histórica de guiar a otros pueblos, y que lo combina con Estado fuerte, asimilación cultural, expansión de influencia y una economía dirigida al destino nacional.",
     "phrase": "Quiero una nación que se sienta elegida para una misión histórica y de fe, con Estado fuerte, asimilación cultural, influencia creciente y economía dirigida.",
     "category": "Derecha",
     "eli5": "Estas personas creen que su país fue elegido por Dios o por la historia para una misión especial: guiar y enseñar a los demás pueblos. Por eso quieren un gobierno fuerte, que todos compartan la misma cultura y fe, y que el país extienda su influencia por el mundo."
