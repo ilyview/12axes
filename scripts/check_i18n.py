@@ -90,6 +90,20 @@ for label, path in help_sources:
                 errors.append(f"{label}: {qid} has an empty {field}")
         if ("agreeExample" in entry) != ("disagreeExample" in entry):
             errors.append(f"{label}: {qid} needs both examples or neither")
+# "Explain like I'm 5": every ideology needs one in the source (pt), in English and in every generated
+# language. The backend falls back to the Portuguese text, so a missing translation would show pt to the reader.
+ideologies = read_items(ROOT / "ideologies.json")
+for profile_id, item in ideologies.items():
+    if not isinstance(item.get("eli5"), str) or not item["eli5"].strip():
+        errors.append(f"ideologies: {profile_id} missing eli5")
+for locale_dir in sorted(d for d in (ROOT / "i18n").iterdir() if d.is_dir()):
+    path = locale_dir / "ideologies.json"
+    overlay = read_items(path) if path.exists() else {}
+    for profile_id in sorted(ideologies):
+        value = overlay.get(profile_id, {}).get("eli5")
+        if not isinstance(value, str) or not value.strip():
+            errors.append(f"{locale_dir.name}/ideologies: {profile_id} missing eli5")
+
 for term_id, entry in glossary.items():
     if not entry.get("match"):
         errors.append(f"glossary: {term_id} has no match in the source language")
