@@ -8586,5 +8586,62 @@
       "pt": "",
       "en": ""
     }
+  },
+  {
+    "personalityId": "shintaro-ishihara",
+    "title": {
+      "pt": "The Japan That Can Say No",
+      "en": "The Japan That Can Say No",
+      "es": "The Japan That Can Say No",
+      "de": "The Japan That Can Say No",
+      "it": "The Japan That Can Say No",
+      "ru": "The Japan That Can Say No",
+      "fr": "The Japan That Can Say No",
+      "zh": "The Japan That Can Say No",
+      "hi": "The Japan That Can Say No"
+    },
+    "year": 1989,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "joshua-wong",
+    "title": {
+      "pt": "Unfree Speech",
+      "en": "Unfree Speech",
+      "es": "Unfree Speech",
+      "de": "Unfree Speech",
+      "it": "Unfree Speech",
+      "ru": "Unfree Speech",
+      "fr": "Unfree Speech",
+      "zh": "Unfree Speech",
+      "hi": "Unfree Speech"
+    },
+    "year": 2020,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
+  },
+  {
+    "personalityId": "huey-long",
+    "title": {
+      "pt": "Every Man a King",
+      "en": "Every Man a King",
+      "es": "Every Man a King",
+      "de": "Every Man a King",
+      "it": "Every Man a King",
+      "ru": "Every Man a King",
+      "fr": "Every Man a King",
+      "zh": "Every Man a King",
+      "hi": "Every Man a King"
+    },
+    "year": 1933,
+    "url": {
+      "pt": "",
+      "en": ""
+    }
   }
 ]

@@ -5003,5 +5003,150 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "pkk",
+    "name": "Partido dos Trabalhadores do Curdistão (PKK)",
+    "category": "Organização armada",
+    "description": "Organização curda fundada por Abdullah Öcalan em 1978, que passou do marxismo-leninismo separatista ao confederalismo democrático, com autogoverno local, feminismo e ecologia. Lutou contra a Turquia até anunciar a dissolução em 2025.",
+    "logoPath": "/parties/logos/pkk.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kurdistan_Workers'_Party.svg",
+    "logoNote": "Bandeira do PKK, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": true,
+    "period": "1978–2025",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "houthis",
+    "name": "Houthis (Ansar Allah)",
+    "category": "Organização armada",
+    "description": "Movimento armado zaidita do norte do Iêmen que controla Sanaa desde 2014. Defende governo religioso guiado por descendentes do Profeta, hostilidade a Estados Unidos, Israel e Arábia Saudita e alinhamento ao eixo liderado pelo Irã.",
+    "logoPath": "/parties/logos/houthis.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Slogan_of_the_Houthi_Movement.svg",
+    "logoNote": "Bandeira com o lema do movimento, em formato quadrado 1:1.",
+    "countryId": "iemen",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "shia"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "oun-b",
+    "name": "Organização dos Nacionalistas Ucranianos (OUN-B)",
+    "category": "Organização armada",
+    "description": "Ala radical do nacionalismo ucraniano liderada por Stepan Bandera. Defendia um Estado independente sob partido único por meio de luta armada, colaborou com a Alemanha nazista em 1941 e teve membros ligados a massacres de poloneses e judeus.",
+    "logoPath": "/parties/logos/oun-b.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:OUN-B-01.svg",
+    "logoNote": "Bandeira da ala de Bandera, em formato quadrado 1:1.",
+    "countryId": "ucrania",
+    "historical": true,
+    "period": "1940–1959",
+    "religions": [
+      "catholic",
+      "orthodox",
+      "other"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "o-sul-e-o-meu-pais",
+    "name": "O Sul é o Meu País",
+    "category": "Movimento",
+    "description": "Movimento fundado em 1992 que defende a autodeterminação do Paraná, de Santa Catarina e do Rio Grande do Sul como país independente, por via pacífica e democrática, com consultas populares informais como o Plebisul.",
+    "logoPath": "/parties/logos/o-sul-e-o-meu-pais.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandeira_do_movimento_O_Sul_É_o_Meu_País.svg",
+    "logoNote": "Bandeira do movimento, em formato quadrado 1:1.",
+    "countryId": "brasil",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "komeito",
+    "name": "Komeito",
+    "category": "Partido",
+    "description": "Partido fundado em 1964 com apoio do movimento budista Soka Gakkai. Centrista, defende bem-estar social, pacifismo e cautela na revisão constitucional. Governou por décadas com o PLD e rompeu a aliança em 2025.",
+    "logoPath": "/parties/logos/komeito.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_Komeito.svg",
+    "logoNote": "Logo do partido, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "buddhism"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "partido-socialista-do-japao",
+    "name": "Partido Socialista do Japão",
+    "category": "Partido",
+    "description": "Principal oposição japonesa na Guerra Fria, reunia socialistas e marxistas. Defendia economia planejada, sindicatos fortes, neutralidade desarmada, a Constituição pacifista e o fim da aliança militar com os Estados Unidos.",
+    "logoPath": "/parties/logos/partido-socialista-do-japao.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:日本社会党党旗.svg",
+    "logoNote": "Bandeira do partido, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": true,
+    "period": "1945–1996",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "tpp",
+    "name": "Partido do Povo de Taiwan (TPP)",
+    "category": "Partido",
+    "description": "Partido fundado em 2019 por Ko Wen-je como alternativa ao KMT e ao DPP. Pragmático e tecnocrático, defende transparência, política baseada em dados, diálogo com Pequim sem unificação e reformas do sistema de governo.",
+    "logoPath": "/parties/logos/tpp.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Emblem_of_Taiwan_People's_Party_2019.svg",
+    "logoNote": "Emblema do partido, em formato quadrado 1:1.",
+    "countryId": "taiwan",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "dab",
+    "name": "Aliança Democrática pela Melhoria de Hong Kong (DAB)",
+    "category": "Partido",
+    "description": "Maior partido pró-Pequim de Hong Kong, fundado em 1992. Apoia o governo central, a lei de segurança nacional e o princípio de patriotas governando a cidade, com políticas sociais voltadas à base popular e ao comércio local.",
+    "logoPath": "/parties/logos/dab.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Democratic_Alliance_for_the_Betterment_and_Progress_of_Hong_Kong.svg",
+    "logoNote": "Logo do partido, em formato quadrado 1:1.",
+    "countryId": "hong-kong",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
