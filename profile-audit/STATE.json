@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 924,
+    "totalProfiles": 931,
     "pending": [],
     "done": [
       "lenin",
@@ -904,14 +904,21 @@
       "gadi-eisenkot",
       "vaush",
       "destiny",
-      "asmongold"
+      "asmongold",
+      "abdul-malik-al-houthi",
+      "stepan-bandera",
+      "muqtada-al-sadr",
+      "joshua-wong",
+      "jimmy-lai",
+      "shintaro-ishihara",
+      "huey-long"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 328,
+    "totalProfiles": 335,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1197,7 +1204,14 @@
       "liberalismo-modernizador",
       "nacionalismo-xintoista",
       "nacionalismo-social-liberal",
-      "nacional-anarquismo"
+      "nacional-anarquismo",
+      "republicanismo-tradicional",
+      "republicanismo-federal",
+      "militarismo-progressista",
+      "social-democracia-securitaria",
+      "socialismo-marcial",
+      "social-democracia-federalista",
+      "nacionalismo-federalista"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
@@ -1575,7 +1589,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 284,
+    "totalProfiles": 292,
     "pending": [],
     "done": [
       "nsdap",
@@ -1855,7 +1869,15 @@
       "ccf",
       "partido-whig-eua",
       "nop-polonia",
-      "pfr-rsi"
+      "pfr-rsi",
+      "pkk",
+      "houthis",
+      "oun-b",
+      "o-sul-e-o-meu-pais",
+      "komeito",
+      "partido-socialista-do-japao",
+      "tpp",
+      "dab"
     ]
   }
 }

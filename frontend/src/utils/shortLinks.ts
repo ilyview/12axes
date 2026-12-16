@@ -9,7 +9,7 @@ export const PUBLIC_ORIGIN = 'https://12axes.vercel.app';
 /** Caminho do link curto de resultado: /r?v=70-80-20-… (um valor por eixo, % do polo esquerdo, separados por traço). */
 export const SHORT_RESULT_PATH = '/r';
 
-/** Religião em uma letra no link curto (o QR code fica menor). Ortodoxo é "o", sunita "s", xiita "a", "só muçulmano" "i" e "outra religião" "x". */
+/** Religião em uma letra no link curto (o QR code fica menor). Ortodoxo é "o", sunita "s", xiita "a", "só muçulmano" "i", "só cristão" "n" e "outra religião" "x". */
 const RELIGION_CODES: Record<Religion, string> = {
   catholic: 'c',
   protestant: 'p',
@@ -20,7 +20,8 @@ const RELIGION_CODES: Record<Religion, string> = {
   shia: 'a',
   buddhism: 'b',
   hinduism: 'h',
-  other: 'x'
+  other: 'x',
+  christianity: 'n'
 };
 
 /** Aceita o código de uma letra ("c") e o nome inteiro ("catholic"), dos links já espalhados. */

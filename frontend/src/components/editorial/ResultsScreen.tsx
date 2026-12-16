@@ -25,7 +25,8 @@ import { ResultsNav } from '../results/ResultsNav';
 import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGovernmentPicks, saveGovernmentSwaps, type GovernmentPicks, type GovernmentSwaps } from '../../utils/governmentSwaps';
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
-import { PoliticalValuesSection } from '../results/PoliticalValuesSection';
+import { ArchetypeSection } from '../results/ArchetypeSection';
+import { findArchetypes } from '../../utils/archetype';
 import { SpectraSection } from '../results/SpectraSection';
 import { computeCompass } from '../../utils/politicalCompass';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -39,7 +40,8 @@ import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
 import { LockIcon } from '../results/LockIcon';
 import { SectionShareButton, type ShareKind } from '../results/SectionShareButton';
-import { DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
@@ -112,14 +114,14 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     [PAYWALL_ENABLED]
   );
   const showParties = PARTIES_ENABLED && (result.topPartyMatches?.length ?? 0) > 0;
-  const politicalValues = result.politicalValues ?? [];
   const compass = computeCompass(axisResults);
+  const archetypes = findArchetypes(axisResults);
   const [printingPdf, setPrintingPdf] = useState(false);
   // Eleição mostrada na seção "Eleições" (o seletor de país ao lado do compartilhar escolhe qual).
   const [electionIndex, setElectionIndex] = useState(0);
   const elections = result.elections ?? [];
   const shownElection = elections[electionIndex % Math.max(elections.length, 1)];
-  // Cartão de compartilhamento de uma seção (países, personalidades, partidos ou valores e bússola). O módulo do cartão (e o
+  // Cartão de compartilhamento de uma seção (países, personalidades, partidos ou arquétipo). O módulo do cartão (e o
   // html-to-image) só carrega no clique.
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
   // Região aberta no mapa: é a que o cartão do mapa mostra.
@@ -136,7 +138,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'personalities') await (await import('../../utils/personalitiesShareCard')).exportPersonalitiesShare(result, sharedReligion);
       else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(result, sharedReligion);
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
-      else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
+      else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
       else if (shownReport) {
         // As seções do relatório pago usam o relatório que já está carregado na página, com as trocas do governo ideal que o usuário fez.
@@ -310,16 +312,19 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     };
   }, [printingPdf, pdfMap]);
 
-  // Compartilhar, baixar o PDF e exportar a planilha: logo depois do cartão do resultado e, com acesso, de novo no fim.
+  // Compartilhar e baixar o PDF ficam logo depois do cartão do resultado; com acesso, o PDF e a planilha voltam no fim do relatório.
+  const pdfButton = (
+    <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={handlePdf} disabled={printingPdf || (hasPremium && !shownReport)}>
+      {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
+      {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
+    </button>
+  );
   const actions = (
     <div className="e-actions">
       <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
         {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
       </button>
-      <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={handlePdf} disabled={printingPdf || (hasPremium && !shownReport)}>
-        {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
-        {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
-      </button>
+      {pdfButton}
     </div>
   );
 
@@ -374,9 +379,12 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               category={top.category}
               ideologyId={top.ideologyId}
               moralAxis={axes.find((axis) => axis.id === 'moral')}
-              footer={shareButton('compass')}
             />
           )}
+          </SafeSection>
+
+          <SafeSection name="ArchetypeSection">
+          {archetypes && <ArchetypeSection primary={archetypes[0]} secondary={archetypes[1]} footer={shareButton('archetype')} />}
           </SafeSection>
 
           <SafeSection name="PersonalitiesSection">
@@ -456,9 +464,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           )}
           </SafeSection>
 
-          <SafeSection name="PoliticalValuesSection">
-          <PoliticalValuesSection values={politicalValues} category={top.category} ideologyId={top.ideologyId} religion={religion} footer={shareButton('compass')} />
-          </SafeSection>
 
           <SafeSection name="SpectraSection">
           <SpectraSection vector={premiumVector} religion={religion ?? null} />
@@ -499,6 +504,16 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           )}
           </SafeSection>
 
+          {/* Fim do relatório (depois de "Guarde o seu acesso"): o PDF de novo e a planilha do ranking completo. */}
+          {hasPremium && shownReport && (
+            <div className="e-actions">
+              {pdfButton}
+              <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
+                {t.exportCsv} <CsvIcon />
+              </button>
+            </div>
+          )}
+
 
           <SafeSection name="celebrating-UnlockCelebra">
           {celebrating && <UnlockCelebration name={top.name} category={top.category} token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)} onClose={() => setCelebrationClosed(true)} />}
@@ -537,7 +552,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
         <aside className="e-side" aria-label={t.resultsSummaryAria}>
           <SafeSection name="ResultsNav">
-          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} />
+          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasArchetype={archetypes !== null} />
           </SafeSection>
         </aside>
       </div>

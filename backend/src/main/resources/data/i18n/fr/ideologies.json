@@ -2595,5 +2595,61 @@
     "phrase": "Je veux un peuple libre et armé, qui se gouverne en assemblées et en fédérations, sans État ni patrons, et défend sa terre et sa culture face à la machine.",
     "eli5": "Pas de gouvernement ni de chefs : chaque communauté se gouverne elle-même et s'allie aux autres quand elle le veut. Mais le peuple défend ensemble, avec ses propres armes, sa terre et sa culture, sans croire qu'une race vaut plus qu'une autre.",
     "category": "Anarchiste"
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Républicanisme traditionnel",
+    "description": "Républicanisme de l’État laïque et des institutions représentatives qui garde des mœurs conservatrices : vertu civique, famille, école publique et devoir patriotique, avec des réformes graduelles, à la manière de Juárez, Giolitti et la Troisième République.",
+    "phrase": "Je veux une république laïque de citoyens, avec école publique, famille et devoir civique, qui réforme pas à pas et protège son économie.",
+    "category": "Centre",
+    "eli5": "Le pays est une république : personne ne naît roi et les gens choisissent qui gouverne. Mais le gouvernement veut aussi enseigner les bonnes mœurs, valoriser la famille et l'amour de la patrie, et il change les choses lentement, pas à pas."
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Républicanisme fédéral",
+    "description": "Doctrine de Francisco Pi y Margall et des républicains fédéraux du XIXe siècle : république laïque où la souveraineté monte par des pactes entre communes et États, avec suffrage universel, libertés civiles, réforme sociale et sans privilèges.",
+    "phrase": "Je veux une république pactisée par la base, avec communes et États souverains, pleines libertés, paix et justice pour les travailleurs.",
+    "category": "Gauche",
+    "eli5": "Il n'y a pas de roi, et le pouvoir part d'en bas : chaque ville et chaque région se gouverne et passe des accords avec les autres pour former le pays. Tout le monde vote, personne n'a de privilège et le gouvernement aide ceux qui travaillent."
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Militarisme progressiste",
+    "description": "Courant qui voit dans le citoyen en armes et les forces armées un moteur de progrès : nation démocratique et laïque, modernisation, droits sociaux, protection de l’économie nationale et intégration civique, dans la tradition des volontaires de Garibaldi.",
+    "phrase": "Je veux un peuple de citoyens-soldats qui défende la république laïque, modernise la nation et garantisse droits et travail à tous.",
+    "category": "Gauche",
+    "eli5": "L'armée et les citoyens qui savent se défendre aident le pays à devenir moderne. Le peuple choisit le gouvernement, la religion reste hors de la politique, et chacun reçoit des droits, du travail et une place dans la nation."
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Social-démocratie sécuritaire",
+    "description": "Social-démocratie qui unit État-providence, syndicats et économie mixte à une défense forte, l’identité nationale, une immigration maîtrisée avec intégration exigeante et la fermeté en sécurité publique, comme dans le Danemark de Mette Frederiksen.",
+    "phrase": "Je veux une protection sociale et des syndicats forts dans une nation sûre : défense solide, frontières contrôlées et intégration exigée.",
+    "category": "Gauche",
+    "eli5": "Le gouvernement prend soin de tous avec des écoles, des médecins et des aides, et les travailleurs ont des syndicats forts. En même temps, le pays garde bien ses frontières, a une police et une défense solides et demande aux nouveaux venus d'apprendre à vivre comme ceux d'ici."
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Socialisme martial",
+    "description": "Socialisme du citoyen-soldat : redistribution des terres et des richesses, propriété publique des secteurs stratégiques, participation populaire et un peuple armé et discipliné pour défendre la nation, des Gracques au travaillisme pionnier de Ben Gourion.",
+    "phrase": "Je veux des terres et des richesses partagées entre citoyens armés et disciplinés, qui décident ensemble et défendent leur nation.",
+    "category": "Gauche",
+    "eli5": "La terre et la richesse sont partagées entre tous, et les choses les plus importantes du pays appartiennent au peuple. En échange, chaque citoyen apprend à être soldat, avec discipline, pour protéger la nation qu'ils ont bâtie ensemble."
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Social-démocratie fédéraliste",
+    "description": "Social-démocratie de nations et régions autonomes : État-providence, syndicats et économie mixte gérés par des gouvernements régionaux forts, qui défendent leur langue et leur culture et veulent plus d’autonomie, comme en Catalogne et au Québec.",
+    "phrase": "Je veux une protection sociale et des syndicats forts gérés par des nations autonomes, avec leur langue, de larges libertés et une voix locale.",
+    "category": "Gauche",
+    "eli5": "Le gouvernement prend soin de tous avec des écoles, des médecins et des aides, mais c'est le gouvernement de la région qui décide, pas un gouvernement lointain. Chaque région protège sa langue et sa culture et veut décider davantage pour elle-même."
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Nationalisme fédéraliste",
+    "description": "Nationalisme à base régionale qui veut un pouvoir décentralisé et n’exclut pas la sécession : fierté et identité culturelle propres, autonomie politique et développementisme économique, avec industrie, crédit et protection au service de la nation.",
+    "phrase": "Je veux que ma terre se gouverne elle-même, protège sa culture et son industrie et puisse suivre sa propre voie s’il le faut.",
+    "category": "Centre",
+    "eli5": "Ma région a son propre peuple, sa langue et sa culture, et veut se gouverner elle-même, peut-être même devenir un pays. Le gouvernement d'ici doit aider les usines et les entreprises locales à grandir pour notre peuple."
   }
 ]

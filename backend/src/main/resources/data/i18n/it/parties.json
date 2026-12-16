@@ -1702,5 +1702,53 @@
     "name": "Partito Fascista Repubblicano (PFR)",
     "description": "Partito unico della Repubblica Sociale Italiana, fondato da Mussolini nel 1943 come successore del PNF, sotto occupazione nazista. Con il Manifesto di Verona chiedeva una repubblica, la fine della monarchia, la socializzazione delle imprese e la guerra al fianco della Germania.",
     "category": "Partito"
+  },
+  {
+    "id": "pkk",
+    "name": "Partito dei Lavoratori del Kurdistan (PKK)",
+    "description": "Organizzazione curda fondata da Abdullah Öcalan nel 1978, passata dal marxismo-leninismo separatista al confederalismo democratico, con autogoverno locale, femminismo ed ecologia. Ha combattuto la Turchia fino ad annunciare lo scioglimento nel 2025.",
+    "category": "Organizzazione armata"
+  },
+  {
+    "id": "houthis",
+    "name": "Huthi (Ansar Allah)",
+    "description": "Movimento armato zaydita del nord dello Yemen che controlla Sanaa dal 2014. Sostiene un governo religioso guidato dai discendenti del Profeta, l’ostilità a Stati Uniti, Israele e Arabia Saudita e l’allineamento con l’asse guidato dall’Iran.",
+    "category": "Organizzazione armata"
+  },
+  {
+    "id": "oun-b",
+    "name": "Organizzazione dei Nazionalisti Ucraini (OUN-B)",
+    "description": "Ala radicale del nazionalismo ucraino guidata da Stepan Bandera. Cercò uno Stato indipendente a partito unico con la lotta armata, collaborò con la Germania nazista nel 1941 ed ebbe membri coinvolti in massacri di polacchi ed ebrei.",
+    "category": "Organizzazione armata"
+  },
+  {
+    "id": "o-sul-e-o-meu-pais",
+    "name": "Il Sud è il mio Paese",
+    "description": "Movimento fondato nel 1992 che cerca l’autodeterminazione dei tre stati del sud del Brasile come paese indipendente, con mezzi pacifici e democratici, tramite consultazioni popolari informali come il Plebisul.",
+    "category": "Movimento"
+  },
+  {
+    "id": "komeito",
+    "name": "Komeito",
+    "description": "Partito fondato nel 1964 con il sostegno del movimento buddista Soka Gakkai. Centrista, difende il welfare, il pacifismo e la cautela sulla revisione costituzionale. Ha governato per decenni con il PLD e ha lasciato l’alleanza nel 2025.",
+    "category": "Partito"
+  },
+  {
+    "id": "partido-socialista-do-japao",
+    "name": "Partito Socialista Giapponese",
+    "description": "Principale opposizione giapponese durante la Guerra fredda, riuniva socialisti e marxisti. Sosteneva la pianificazione economica, sindacati forti, la neutralità disarmata, la Costituzione pacifista e la fine dell’alleanza militare con gli Stati Uniti.",
+    "category": "Partito"
+  },
+  {
+    "id": "tpp",
+    "name": "Partito Popolare di Taiwan (TPP)",
+    "description": "Partito fondato nel 2019 da Ko Wen-je come alternativa al KMT e al DPP. Pragmatico e tecnocratico, difende la trasparenza, politiche basate sui dati, il dialogo con Pechino senza unificazione e riforme del sistema di governo.",
+    "category": "Partito"
+  },
+  {
+    "id": "dab",
+    "name": "Alleanza Democratica per Hong Kong (DAB)",
+    "description": "Il maggiore partito filo-Pechino di Hong Kong, fondato nel 1992. Sostiene il governo centrale, la legge sulla sicurezza nazionale e il principio del governo dei patrioti, con politiche sociali rivolte alla base popolare e al commercio locale.",
+    "category": "Partito"
   }
 ]

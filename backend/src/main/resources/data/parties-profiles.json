@@ -4828,5 +4828,141 @@
       "moral": 12.8,
       "tecnologia": 72.0
     }
+  },
+  {
+    "partyId": "pkk",
+    "vector": {
+      "estrutura": 88.3,
+      "representacao": 84.1,
+      "poder": 28.2,
+      "imigracao": 13.9,
+      "diplomacia": 26.6,
+      "intervencao": 72.5,
+      "economia": 83.2,
+      "controle": 72.5,
+      "comercio": 75.2,
+      "religiao": 84.1,
+      "moral": 65.6,
+      "tecnologia": 26.6
+    }
+  },
+  {
+    "partyId": "houthis",
+    "vector": {
+      "estrutura": 19.8,
+      "representacao": 21.8,
+      "poder": 83.0,
+      "imigracao": 74.3,
+      "diplomacia": 82.2,
+      "intervencao": 32.7,
+      "economia": 60.5,
+      "controle": 71.5,
+      "comercio": 79.3,
+      "religiao": 3.7,
+      "moral": 8.2,
+      "tecnologia": 37.4
+    }
+  },
+  {
+    "partyId": "oun-b",
+    "vector": {
+      "estrutura": 14.2,
+      "representacao": 29.5,
+      "poder": 84.6,
+      "imigracao": 89.1,
+      "diplomacia": 85.6,
+      "intervencao": 41.8,
+      "economia": 71.1,
+      "controle": 76.1,
+      "comercio": 77.3,
+      "religiao": 35.0,
+      "moral": 10.1,
+      "tecnologia": 56.1
+    }
+  },
+  {
+    "partyId": "o-sul-e-o-meu-pais",
+    "vector": {
+      "estrutura": 91.7,
+      "representacao": 87.5,
+      "poder": 38.2,
+      "imigracao": 55.0,
+      "diplomacia": 30.3,
+      "intervencao": 65.1,
+      "economia": 41.3,
+      "controle": 34.4,
+      "comercio": 37.5,
+      "religiao": 57.5,
+      "moral": 40.8,
+      "tecnologia": 54.0
+    }
+  },
+  {
+    "partyId": "komeito",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 82.5,
+      "poder": 47.3,
+      "imigracao": 35.5,
+      "diplomacia": 21.4,
+      "intervencao": 61.8,
+      "economia": 54.8,
+      "controle": 61.0,
+      "comercio": 40.9,
+      "religiao": 50.9,
+      "moral": 49.6,
+      "tecnologia": 47.2
+    }
+  },
+  {
+    "partyId": "partido-socialista-do-japao",
+    "vector": {
+      "estrutura": 55.5,
+      "representacao": 88.8,
+      "poder": 36.3,
+      "imigracao": 29.3,
+      "diplomacia": 8.0,
+      "intervencao": 79.8,
+      "economia": 92.2,
+      "controle": 83.8,
+      "comercio": 68.4,
+      "religiao": 82.5,
+      "moral": 65.6,
+      "tecnologia": 33.5
+    }
+  },
+  {
+    "partyId": "tpp",
+    "vector": {
+      "estrutura": 40.4,
+      "representacao": 83.6,
+      "poder": 46.0,
+      "imigracao": 48.0,
+      "diplomacia": 42.3,
+      "intervencao": 51.8,
+      "economia": 52.2,
+      "controle": 52.7,
+      "comercio": 43.2,
+      "religiao": 66.6,
+      "moral": 58.4,
+      "tecnologia": 62.0
+    }
+  },
+  {
+    "partyId": "dab",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 39.7,
+      "poder": 78.2,
+      "imigracao": 64.4,
+      "diplomacia": 48.0,
+      "intervencao": 59.8,
+      "economia": 54.9,
+      "controle": 58.8,
+      "comercio": 26.1,
+      "religiao": 65.5,
+      "moral": 30.6,
+      "tecnologia": 59.7
+    }
   }
 ]

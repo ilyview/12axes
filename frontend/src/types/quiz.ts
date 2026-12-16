@@ -175,16 +175,6 @@ export interface CountryMatch {
 }
 
 /** Valor político do usuário em uma categoria (econômicos, ...), derivado dos eixos. */
-export interface PoliticalValue {
-  categoryId: string;
-  categoryLabel: string;
-  valueId: string;
-  name: string;
-  description: string;
-  /** Verdadeiro quando o valor é o neutro da categoria (usuário perto do centro nos eixos dela). */
-  neutral: boolean;
-}
-
 export type PersonalityCategory =
   | 'politico'
   | 'religioso'
@@ -295,7 +285,6 @@ export interface QuizResult {
   /** Os 3 mais distantes, do menos ao mais distante. */
   bottomPartyMatches?: PartyMatch[];
   /** Um valor político nomeado por categoria, derivado só dos eixos. */
-  politicalValues?: PoliticalValue[];
   /** Eleições ativas para o idioma, com os candidatos do mais ao menos compatível; vazio quando não há nenhuma. */
   elections?: ElectionResult[];
 }

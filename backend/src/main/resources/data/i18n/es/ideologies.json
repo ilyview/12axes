@@ -2622,5 +2622,61 @@
     "phrase": "Quiero un pueblo libre y armado, gobernado en asambleas y federaciones, sin Estado ni patrones, que defiende su tierra y su cultura frente a la máquina.",
     "eli5": "Nada de gobierno ni de jefes: cada comunidad se gobierna sola y se une a las demás cuando quiere. Pero el pueblo defiende unido, con sus propias armas, su tierra y su cultura, sin creer que una raza vale más que otra.",
     "category": "Anarquista"
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Republicanismo Tradicional",
+    "description": "Republicanismo de Estado laico e instituciones representativas que conserva costumbres conservadoras: virtud cívica, familia, escuela pública y deber patriótico, con reformas graduales, al estilo de Juárez, Giolitti y la Tercera República francesa.",
+    "phrase": "Quiero una república laica de ciudadanos, con escuela pública, familia y deber cívico, que reforme poco a poco y proteja su economía.",
+    "category": "Centro",
+    "eli5": "El país es una república: nadie nace rey y la gente elige quién gobierna. Pero el gobierno también quiere enseñar buenas costumbres, valorar la familia y el amor a la patria, y cambia las cosas despacio, paso a paso."
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Republicanismo Federal",
+    "description": "Doctrina de Francisco Pi y Margall y de los republicanos federales del siglo XIX: república laica en la que la soberanía asciende mediante pactos de municipios y estados, con sufragio universal, libertades civiles, reforma social y sin privilegios.",
+    "phrase": "Quiero una república pactada desde abajo, con municipios y estados soberanos, libertades plenas, paz y justicia para quien trabaja.",
+    "category": "Izquierda",
+    "eli5": "No hay rey, y el poder empieza desde abajo: cada ciudad y cada región se gobierna y hace acuerdos con las demás para formar el país. Todos votan, nadie tiene privilegios especiales y el gobierno ayuda a quien trabaja."
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Militarismo Progresista",
+    "description": "Corriente que ve en el ciudadano armado y en las fuerzas armadas un motor de progreso: nación democrática y laica, modernización, derechos sociales, protección de la economía nacional e integración cívica, en la tradición de los voluntarios de Garibaldi.",
+    "phrase": "Quiero un pueblo de ciudadanos soldados que defienda la república laica, modernice la nación y garantice derechos y trabajo a todos.",
+    "category": "Izquierda",
+    "eli5": "El ejército y los ciudadanos que saben defenderse ayudan al país a modernizarse. El pueblo elige al gobierno, la religión queda fuera de la política y todos reciben derechos, trabajo y un lugar en la nación."
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Socialdemocracia Securitaria",
+    "description": "Socialdemocracia que une Estado de bienestar, sindicatos y economía mixta con una defensa fuerte, identidad nacional, inmigración controlada con integración exigente y firmeza en seguridad pública, como en la Dinamarca de Mette Frederiksen.",
+    "phrase": "Quiero bienestar y sindicatos fuertes en una nación segura, con defensa sólida, fronteras controladas e integración exigida.",
+    "category": "Izquierda",
+    "eli5": "El gobierno cuida de todos con escuelas, médicos y ayudas, y los trabajadores tienen sindicatos fuertes. Al mismo tiempo, el país vigila bien sus fronteras, tiene policía y defensa firmes y pide a quien llega que aprenda a vivir como los de aquí."
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Socialismo Marcial",
+    "description": "Socialismo del ciudadano soldado: redistribución de tierra y riqueza, propiedad pública de los sectores estratégicos, participación popular y un pueblo armado y disciplinado que defiende la nación, de los hermanos Graco al laborismo pionero de Ben-Gurión.",
+    "phrase": "Quiero tierra y riqueza repartidas entre ciudadanos armados y disciplinados, que decidan juntos y defiendan la nación que construyen.",
+    "category": "Izquierda",
+    "eli5": "La tierra y la riqueza se reparten entre todos, y lo más importante del país pertenece al pueblo. A cambio, cada ciudadano aprende a ser soldado, con disciplina, para proteger la nación que construyeron juntos."
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Socialdemocracia Federalista",
+    "description": "Socialdemocracia de naciones y regiones autónomas: Estado de bienestar, sindicatos y economía mixta gestionados por gobiernos regionales fuertes, que defienden su lengua y cultura y buscan más autogobierno, como en Cataluña y Quebec.",
+    "phrase": "Quiero bienestar y sindicatos fuertes en manos de naciones autónomas, con lengua propia, amplias libertades y voz para quienes viven allí.",
+    "category": "Izquierda",
+    "eli5": "El gobierno cuida de todos con escuelas, médicos y ayudas, pero quien decide es el gobierno de la propia región, no uno lejano. Cada región protege su lengua y su cultura y quiere mandar más en sí misma."
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Nacionalismo Federalista",
+    "description": "Nacionalismo de base regional que quiere poder descentralizado y no descarta la secesión: orgullo e identidad cultural propios, autogobierno político y desarrollismo económico, con industria, crédito y protección al servicio de la propia nación.",
+    "phrase": "Quiero que mi tierra se gobierne sola, con su cultura e industria protegidas y el derecho a seguir su camino si es necesario.",
+    "category": "Centro",
+    "eli5": "Mi región tiene su propio pueblo, lengua y cultura, y quiere gobernarse sola, quizá incluso convertirse en un país. El gobierno de aquí debe ayudar a crecer a las fábricas y negocios locales para nuestra gente."
   }
 ]

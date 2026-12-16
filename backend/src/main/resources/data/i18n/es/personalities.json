@@ -5961,5 +5961,47 @@
     "name": "Asmongold",
     "role": "Streamer conservador",
     "description": "Streamer y YouTuber estadounidense, nacido Zack Hoyt, que pasó de World of Warcraft al comentario político conservador y antiwoke. Apoya una política migratoria dura, se opone a la izquierda y a los liberales, desconfía de los conservadores y ve a Trump con reservas."
+  },
+  {
+    "id": "abdul-malik-al-houthi",
+    "name": "Abdul-Malik al-Huti",
+    "role": "Líder de los hutíes",
+    "description": "Líder de Ansar Allah desde 2004, comanda a los hutíes en el norte de Yemen. Predica el liderazgo religioso zaidí, la resistencia armada a Estados Unidos, Israel y Arabia Saudí y la solidaridad con Irán y Palestina."
+  },
+  {
+    "id": "stepan-bandera",
+    "name": "Stepán Bandera",
+    "role": "Líder nacionalista ucraniano",
+    "description": "Encabezó el ala radical de la Organización de Nacionalistas Ucranianos, buscó la independencia por las armas y un Estado de partido único, cooperó con los alemanes, fue encarcelado por ellos y asesinado por el KGB en Múnich."
+  },
+  {
+    "id": "muqtada-al-sadr",
+    "name": "Muqtada al-Sadr",
+    "role": "Clérigo chií iraquí",
+    "description": "Clérigo chií que dirigió el Ejército del Mahdi contra la ocupación estadounidense. Nacionalista populista, ataca la corrupción, rechaza la tutela de Estados Unidos y de Irán y defiende la religión en la vida pública iraquí."
+  },
+  {
+    "id": "joshua-wong",
+    "name": "Joshua Wong",
+    "role": "Activista prodemocracia",
+    "description": "Lideró protestas estudiantiles y el Movimiento de los Paraguas y cofundó el partido Demosisto. Defiende el sufragio universal, las libertades civiles y la autodeterminación de Hong Kong. Está encarcelado bajo la ley de seguridad nacional."
+  },
+  {
+    "id": "jimmy-lai",
+    "name": "Jimmy Lai",
+    "role": "Editor y empresario",
+    "description": "Fundador del periódico Apple Daily, defiende el libre mercado, la libertad de prensa y la democracia frente al control de Pekín, buscando apoyo occidental. Fue condenado en virtud de la ley de seguridad nacional."
+  },
+  {
+    "id": "shintaro-ishihara",
+    "name": "Shintarō Ishihara",
+    "role": "Exgobernador de Tokio",
+    "description": "Novelista y político nacionalista, gobernó Tokio de 1999 a 2012. Defendía el rearme, la reforma constitucional, la independencia frente a Estados Unidos, la mano dura con China y restricciones a la inmigración."
+  },
+  {
+    "id": "huey-long",
+    "name": "Huey Long",
+    "role": "Gobernador de Luisiana",
+    "description": "Gobernador y senador de Luisiana, un populista que propuso Share Our Wealth: límites a las fortunas, renta mínima y pensiones. Construyó carreteras y escuelas, concentró el poder en su estado y rechazó las guerras en el extranjero."
   }
 ]

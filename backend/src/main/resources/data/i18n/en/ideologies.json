@@ -2628,5 +2628,61 @@
     "description": "Left-wing anarchism that joins individual liberties, federative self-government and the armed defense of a people and its culture by popular militias. A nationalism of liberation, with no state, hierarchy or racial ethnocentrism; unlike right-wing national-anarchism.",
     "phrase": "I want a free, armed people governing itself through assemblies and federations, with no state or bosses, defending its land and culture against the machine.",
     "eli5": "No government and no bosses: each community runs itself and teams up with others when it wants. But the people stand together, with their own weapons, to defend their land and their culture, without thinking one race is worth more than another."
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Traditional Republicanism",
+    "category": "Center",
+    "description": "A republicanism of secular state and representative institutions that keeps conservative customs: civic virtue, family, public schooling and patriotic duty, with gradual reform, in the mould of Juárez, Giolitti and the French Third Republic.",
+    "phrase": "I want a secular republic of citizens, with public schools, family and civic duty, reforming step by step and protecting its economy.",
+    "eli5": "The country is a republic: nobody is born a king and people choose who governs. But the government also wants to teach good manners, value the family and love of country, and it changes things slowly, one step at a time."
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Federal Republicanism",
+    "category": "Left",
+    "description": "The doctrine of Francisco Pi y Margall and the federal republicans of the nineteenth century: a secular republic where sovereignty rises through pacts among towns and states, with universal suffrage, civil liberties, social reform and no privileges.",
+    "phrase": "I want a republic built by pacts from below, with sovereign towns and states, full liberties, peace and justice for working people.",
+    "eli5": "There is no king, and power starts from the bottom: each town and each region runs itself and makes agreements with the others to form the country. Everyone votes, nobody gets special privileges, and the government helps working people."
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Progressive Militarism",
+    "category": "Left",
+    "description": "A current that sees the armed citizen and the armed forces as engines of progress: a democratic, secular nation with modernisation, social rights, protection of the national economy and civic integration, in the tradition of Garibaldi's republican volunteers.",
+    "phrase": "I want a people of citizen-soldiers who defend the secular republic, modernise the nation and guarantee rights and work for all.",
+    "eli5": "The army and citizens who know how to defend themselves help the country become modern. The people choose the government, religion stays out of politics, and everyone gets rights, work and a place in the nation."
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Security Social Democracy",
+    "category": "Left",
+    "description": "A social democracy that joins the welfare state, trade unions and a mixed economy to strong defence, national identity, controlled immigration with demanding integration and firm public safety, as in Mette Frederiksen's Denmark.",
+    "phrase": "I want strong welfare and unions within a secure nation, with robust defence, controlled borders and integration expected of newcomers.",
+    "eli5": "The government looks after everyone with schools, doctors and help, and workers have strong unions. At the same time, the country guards its borders well, has firm police and defense, and asks newcomers to learn to live like the people already there."
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Martial Socialism",
+    "category": "Left",
+    "description": "A socialism of the citizen-soldier: redistribution of land and wealth, public ownership of strategic sectors, popular participation and an armed, disciplined people defending the nation, from the Gracchi brothers to Ben-Gurion's pioneering labour movement.",
+    "phrase": "I want land and wealth shared among armed, disciplined citizens who decide together and defend the nation they build.",
+    "eli5": "Land and wealth are shared among everyone, and the country's most important things belong to the people. In return, every citizen learns to be a soldier, with discipline, to protect the nation they built together."
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Federalist Social Democracy",
+    "category": "Left",
+    "description": "A social democracy of autonomous nations and regions: welfare state, trade unions and a mixed economy run by strong regional governments, defending their own language and culture and seeking more self-government, as in Catalonia and Quebec.",
+    "phrase": "I want strong welfare and unions run by self-governing nations, with their own language, broad liberties and a voice for those who live there.",
+    "eli5": "The government looks after everyone with schools, doctors and help, but the decisions are made by the region's own government, not a faraway one. Each region protects its language and culture and wants more say over its own affairs."
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Federalist Nationalism",
+    "category": "Center",
+    "description": "A regionally rooted nationalism that wants decentralised power and does not rule out secession: cultural pride and identity, political self-government and developmental economics, with industry, credit and protection serving its own nation.",
+    "phrase": "I want my land ruling itself, with its own culture and industry protected, and the right to go its own way if it must.",
+    "eli5": "My region has its own people, language and culture, and it wants to run itself, maybe even become its own country. The local government should help local factories and businesses grow for our people."
   }
 ]
