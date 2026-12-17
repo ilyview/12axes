@@ -95,7 +95,7 @@ public class CountryDimensionMatcherService {
         List<Country> countries = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .filter(country -> !excludedIds.contains(country.id()))
                 .filter(pool)
-                .filter(country -> ReligionFilter.allows(country.religions(), religion))
+                .filter(country -> ReligionFilter.allows(country.religions(), country.regions(), religion))
                 .filter(country -> CatalogVisibility.visible(country.id()))
                 .toList();
         if (countries.isEmpty()) {

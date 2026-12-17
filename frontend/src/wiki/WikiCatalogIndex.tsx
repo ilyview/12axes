@@ -1,17 +1,22 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { SafeImg } from '../components/editorial/primitives';
-import { localCatStyle } from '../utils/ideologyColors';
+import { splitName } from '../utils/countryMapData';
 import { personalityInitials } from '../utils/personalityImage';
 import type { WikiFilterText, WikiListText, WikiText } from './strings';
 import { DEFAULT_PREFS, matchesPrefs, WikiPrefs, type WikiPrefsState } from './WikiPrefs';
 import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
 
-/** Um item da lista. Ideologias viram o cartão de "Outras ideologias"; os demais, a caixa de "Também próximos". */
+/** Um item da lista: na página, é o nome com o link, dentro do grupo dele. */
 export interface WikiListItem {
   id: string;
   name: string;
   /** Cargo, tipo de regime, país do partido... (vai na busca também). */
   subtitle: string;
+  /** A linha embaixo do nome nos países: o período, nos históricos (o `subtitle` inteiro continua valendo na busca). */
+  caption?: string;
+  /** O país, na coluna dele (só nos partidos). */
+  country?: string;
+  countryFlag?: string;
   group: string;
   groupLabel: string;
   href: string;
@@ -45,8 +50,6 @@ export interface WikiCatalogIndexProps {
   filterText?: WikiFilterText;
 }
 
-export const PAGE_SIZE = 24;
-
 // Sem acento e em minúsculas, para a busca achar "Lênin" digitando "lenin".
 const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -61,12 +64,18 @@ export function sortItems(items: WikiListItem[], sort: WikiSort): WikiListItem[]
   return sort === 'recent' ? [...items].sort((a, b) => (b.added ?? -1) - (a.added ?? -1)) : items;
 }
 
+/** Os itens já filtrados, separados pelos grupos da lista (na ordem dela); grupo vazio não aparece. */
+function byGroup(items: WikiListItem[], groups: WikiCatalogIndexProps['groups']) {
+  if (groups.length === 0) return items.length > 0 ? [{ id: '', label: '', items }] : [];
+  return groups.map((group) => ({ id: group.id, label: group.label, items: items.filter((item) => item.group === group.id) })).filter((group) => group.items.length > 0);
+}
+
+/** Lista de um catálogo no jeito de uma enciclopédia: grupos ao lado e, em cada um, os nomes em colunas. */
 export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes, sections, filterText }: WikiCatalogIndexProps) {
   const [filter, setFilter] = useState<WikiFilterState>(EMPTY_FILTER);
   const [prefs, setPrefs] = useState<WikiPrefsState>(DEFAULT_PREFS);
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
-  const [limit, setLimit] = useState(PAGE_SIZE);
   const [sort, setSort] = useState<WikiSort>('az');
 
   // ?sort=recent na URL (a página é estática: lê depois de hidratar).
@@ -76,7 +85,6 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
 
   const changeSort = (next: WikiSort) => {
     setSort(next);
-    setLimit(PAGE_SIZE);
     const url = new URL(window.location.href);
     if (next === 'recent') url.searchParams.set('sort', 'recent');
     else url.searchParams.delete('sort');
@@ -84,122 +92,131 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
   };
 
   const filtered = useMemo(() => sortItems(filterItems(items, group, query, filter, prefs), sort), [items, group, query, filter, prefs, sort]);
-  const shown = filtered.slice(0, limit);
-
-  const pick = (next: string | null) => {
-    setGroup(next);
-    setLimit(PAGE_SIZE);
-  };
+  // "Recentes": uma lista só, sem grupos, para os novos ficarem no topo.
+  const shown = useMemo(() => (sort === 'recent' ? byGroup(filtered, []) : byGroup(filtered, groups)), [filtered, groups, sort]);
+  const tint = (id: string) => ({ '--group': groupColors?.[id] ?? 'var(--floresta)' }) as CSSProperties;
 
   return (
-    <main className="ed e-res e-wiki">
-      <div className="e-wrap">
-        <header className="e-wiki-list-head">
-          <h1>{list.title}</h1>
-          <p>{list.lead(items.length)}</p>
-          <div className="e-wiki-tools">
-            <div className="e-wiki-searchrow">
-              <input
-                className="e-wiki-search"
-                type="search"
-                placeholder={list.search}
-                aria-label={list.search}
-                value={query}
-                onChange={(event) => {
-                  setQuery(event.target.value);
-                  setLimit(PAGE_SIZE);
-                }}
-              />
-              {axes && filterText && (
-                <WikiFilter
-                  axes={axes}
-                  sections={sections}
-                  value={filter}
-                  text={filterText}
-                  onChange={(next) => {
-                    setFilter(next);
-                    setLimit(PAGE_SIZE);
-                  }}
-                />
-              )}
-              {filterText && (
-                <WikiPrefs
-                  value={prefs}
-                  text={filterText}
-                  showRegion={items.some((item) => item.regions !== undefined)}
-                  onChange={(next) => {
-                    setPrefs(next);
-                    setLimit(PAGE_SIZE);
-                  }}
-                />
-              )}
-              <label className="e-wiki-sort">
-                <span>{text.sortLabel}</span>
-                <select value={sort} aria-label={text.sortLabel} onChange={(event) => changeSort(event.target.value as WikiSort)}>
-                  <option value="az">{text.sortAz}</option>
-                  <option value="recent">{text.sortRecent}</option>
-                </select>
-              </label>
-            </div>
-            <div className="e-wiki-chips" role="group">
-              <button type="button" aria-pressed={group === null} onClick={() => pick(null)}>
-                {text.all}
-                <small>{items.length}</small>
-              </button>
-              {groups.map((item) => (
-                <button key={item.id} type="button" aria-pressed={group === item.id} onClick={() => pick(item.id)}>
-                  {groupColors?.[item.id] && <i className="e-wiki-dot" style={{ background: groupColors[item.id] }} />}
-                  {item.label}
-                  <small>{item.count}</small>
-                </button>
-              ))}
-            </div>
+    <main className="ed e-res e-wiki e-wiki-index">
+      <header className="e-wiki-band">
+        <div className="e-wrap">
+          <div className="e-wiki-band-text">
+            <h1>{list.title}</h1>
+            <p>{list.lead(items.length)}</p>
           </div>
-        </header>
+          <div className="e-wiki-searchrow">
+            <input className="e-wiki-search" type="search" placeholder={list.search} aria-label={list.search} value={query} onChange={(event) => setQuery(event.target.value)} />
+            {axes && filterText && <WikiFilter axes={axes} sections={sections} value={filter} text={filterText} onChange={setFilter} />}
+            {filterText && <WikiPrefs value={prefs} text={filterText} showRegion={items.some((item) => item.regions !== undefined)} onChange={setPrefs} />}
+            <label className="e-wiki-sort">
+              <span>{text.sortLabel}</span>
+              <select value={sort} aria-label={text.sortLabel} onChange={(event) => changeSort(event.target.value as WikiSort)}>
+                <option value="az">{text.sortAz}</option>
+                <option value="recent">{text.sortRecent}</option>
+              </select>
+            </label>
+          </div>
+        </div>
+      </header>
 
-        <section className="e-panel">
-          <h2>{list.panel}</h2>
-          <p className="e-wiki-count">{text.showing(shown.length, filtered.length)}</p>
-          {shown.length === 0 ? (
-            <p>{list.empty}</p>
-          ) : (
-            <ul className="e-wiki-grid">
-              {shown.map((item) =>
-                item.image === undefined ? (
-                  <li key={item.id}>
-                    <a className="e-ocard e-wiki-ocard" href={item.href} style={localCatStyle(item.category ?? '', item.id) as CSSProperties}>
-                      <span className="e-tag e-osolid">{item.groupLabel}</span>
-                      <h3>{item.name}</h3>
-                    </a>
-                  </li>
-                ) : (
-                  <li key={item.id}>
-                    <a className="e-dim-row" href={item.href}>
-                      <SafeImg
-                        className={item.imageShape === 'flag' ? 'e-wiki-flag' : item.imageShape === 'logo' ? 'e-wiki-logo' : 'e-wiki-face'}
-                        src={item.image}
-                        alt=""
-                        fallback={personalityInitials(item.name)}
-                      />
-                      <div>
-                        <span className="e-dim">{item.groupLabel}</span>
-                        <strong>{item.name}</strong>
-                        {item.subtitle && <em>{item.subtitle}</em>}
-                      </div>
-                    </a>
-                  </li>
-                )
+      <div className="e-wrap e-wiki-columns">
+        <nav className="e-wiki-groups" aria-label={list.panel}>
+          <button type="button" aria-pressed={group === null} onClick={() => setGroup(null)}>
+            {text.all}
+            <small>{items.length}</small>
+          </button>
+          {groups.map((item) => (
+            <button key={item.id} type="button" aria-pressed={group === item.id} onClick={() => setGroup(item.id)} style={tint(item.id)}>
+              <i aria-hidden="true" />
+              {item.label}
+              <small>{item.count}</small>
+            </button>
+          ))}
+        </nav>
+
+        <div className="e-wiki-list">
+          {filtered.length < items.length && <p className="e-wiki-count">{text.showing(filtered.length, items.length)}</p>}
+          {shown.length === 0 && <p>{list.empty}</p>}
+          {shown.map((section) => (
+            <section key={section.id} style={tint(section.id)}>
+              {section.label && (
+                <h2>
+                  {section.label} <small>{section.items.length}</small>
+                </h2>
               )}
-            </ul>
-          )}
-          {shown.length < filtered.length && (
-            <div className="e-wiki-more">
-              <button className="e-btn e-btn-ghost" type="button" onClick={() => setLimit(limit + PAGE_SIZE)}>
-                {text.more}
-              </button>
-            </div>
-          )}
-        </section>
+              {section.items[0].imageShape === 'flag' ? (
+                // Países: a bandeira ao lado do nome e, embaixo dele, o período (históricos) ou o país (subregiões).
+                <ul className="e-wiki-flags">
+                  {section.items.map((item) => {
+                    // Subregiões como nos resultados: o nome e, embaixo, o país ("Flórida" / "Estados Unidos").
+                    const { main, sub } = splitName({ name: item.name, region: item.group === 'region' });
+                    const caption = sub ?? item.caption;
+                    return (
+                      <li key={item.id}>
+                        <a href={item.href}>
+                          <SafeImg className="e-wiki-flag-img" src={item.image ?? ''} alt="" fallback="" />
+                          <span>
+                            <strong>{main}</strong>
+                            {caption && <em>{caption}</em>}
+                          </span>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              ) : section.items[0].imageShape === 'logo' ? (
+                // Partidos: uma linha por partido, com o logo, o nome (a sigla ao lado), o país e o período.
+                <ul className="e-wiki-rows">
+                  {section.items.map((item) => {
+                    const [, name, acronym] = /^(.*?)\s*\(([^()]+)\)$/.exec(item.name) ?? [null, item.name, ''];
+                    return (
+                      <li key={item.id}>
+                        <a href={item.href}>
+                          <SafeImg className="e-wiki-row-logo" src={item.image ?? ''} alt="" fallback={personalityInitials(item.name)} />
+                          <strong>
+                            {name}
+                            {acronym && <small> {acronym}</small>}
+                          </strong>
+                          <span className="e-wiki-row-country">
+                            <SafeImg className="e-wiki-row-flag" src={item.countryFlag ?? ''} alt="" fallback="" />
+                            {item.country}
+                          </span>
+                          <span>{item.caption}</span>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              ) : section.items[0].imageShape === 'round' ? (
+                // Personalidades: a foto quadrada ao lado da área, do nome e do cargo.
+                <ul className="e-wiki-people">
+                  {section.items.map((item) => (
+                    <li key={item.id}>
+                      <a href={item.href}>
+                        <SafeImg className="e-wiki-person-img" src={item.image ?? ''} alt="" fallback={personalityInitials(item.name)} />
+                        <span>
+                          <span className="e-wiki-person-area">{item.groupLabel}</span>
+                          <strong>{item.name}</strong>
+                          {item.subtitle && <em>{item.subtitle}</em>}
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <ul>
+                  {section.items.map((item) => (
+                    <li key={item.id}>
+                      <a href={item.href} title={item.subtitle || undefined}>
+                        {item.name}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))}
+        </div>
       </div>
     </main>
   );

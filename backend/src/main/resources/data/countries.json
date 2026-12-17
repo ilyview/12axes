@@ -8,7 +8,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "estados-unidos",
@@ -19,7 +22,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "mexico",
@@ -30,7 +36,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "chile",
@@ -41,7 +50,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "bolivia",
@@ -52,7 +64,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "venezuela",
@@ -63,7 +78,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "cuba",
@@ -74,7 +92,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "costa-rica",
@@ -87,6 +108,9 @@
     "vector": null,
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -98,7 +122,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "suecia",
@@ -109,7 +136,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "alemanha",
@@ -120,7 +150,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "franca",
@@ -131,7 +164,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "uniao-europeia",
@@ -142,7 +178,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "reino-unido",
@@ -153,7 +192,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "hungria",
@@ -167,6 +209,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -180,6 +225,10 @@
     "vector": null,
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -191,7 +240,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "coreia-do-sul",
@@ -202,7 +254,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "coreia-do-sul-de-park-chung-hee",
@@ -217,7 +272,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg",
     "flagNote": "O regime de Park Chung Hee manteve a bandeira nacional sul-coreana.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "china",
@@ -228,7 +286,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "coreia-do-norte",
@@ -239,7 +300,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "singapura",
@@ -250,7 +314,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "vietna",
@@ -261,7 +328,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "indonesia",
@@ -275,6 +345,9 @@
     "religions": [
       "sunni",
       "hinduism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -288,6 +361,10 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -301,6 +378,9 @@
     "vector": null,
     "religions": [
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -314,6 +394,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -327,6 +410,9 @@
     "vector": null,
     "religions": [
       "judaism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -338,7 +424,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "atenas-democratica",
@@ -355,6 +444,9 @@
     "flagNote": "Não havia bandeira nacional moderna documentada para esse recorte; usa símbolo, estandarte ou reconstrução histórica como referência visual.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -372,6 +464,9 @@
     "flagNote": "Reconstrução histórica usada como referência visual para o período.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -389,6 +484,11 @@
     "flagNote": "Símbolo solar associado à dinastia argéada usado como referência visual; não representa uma bandeira estatal moderna.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -408,6 +508,11 @@
       "catholic",
       "orthodox",
       "other"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -426,6 +531,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -441,7 +549,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Venice.svg",
     "flagNote": "",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "imperio-otomano",
@@ -458,6 +570,11 @@
     "flagNote": "",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -475,6 +592,12 @@
     "flagNote": "O Reino Unido vitoriano usava a Union Jack de 1801, ainda em uso.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -492,6 +615,9 @@
     "flagNote": "",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -511,6 +637,9 @@
       "catholic",
       "protestant",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -528,6 +657,10 @@
     "flagNote": "A Itália fascista manteve a bandeira nacional do Reino da Itália.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ]
   },
   {
@@ -545,6 +678,9 @@
     "flagNote": "O regime de Pinochet manteve a bandeira chilena.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -560,7 +696,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg",
     "flagNote": "",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "china-maoista",
@@ -575,7 +715,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
     "flagNote": "A China maoísta usava a bandeira da República Popular da China adotada em 1949.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "camboja-do-khmer-vermelho-pol-pot",
@@ -590,7 +733,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Democratic_Kampuchea.svg",
     "flagNote": "",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
@@ -605,7 +751,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_CNT-FAI.svg",
     "flagNote": "",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "argentina-peronista",
@@ -622,6 +771,9 @@
     "flagNote": "O primeiro peronismo manteve a bandeira argentina.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -637,7 +789,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Republic_(1958%E2%80%931971),_Flag_of_Syria_(1980%E2%80%932024).svg",
     "flagNote": "",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia",
+      "global"
+    ]
   },
   {
     "id": "africa-do-sul-do-apartheid",
@@ -654,6 +810,9 @@
     "flagNote": "",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -670,7 +829,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "argentina",
@@ -685,7 +847,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "liechtenstein",
@@ -700,7 +865,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "rojava",
@@ -716,7 +884,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rojava.svg",
     "flagNote": "Bandeira do movimento/administração autônoma usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "iugoslavia-socialista",
@@ -731,7 +902,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Yugoslavia_(1946-1992).svg",
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "espanha-franquista",
@@ -748,6 +922,10 @@
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ]
   },
   {
@@ -766,6 +944,9 @@
     "religions": [
       "catholic",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -784,6 +965,9 @@
     "religions": [
       "sunni",
       "hinduism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -801,6 +985,11 @@
     "flagNote": "O Estado Novo manteve a bandeira nacional portuguesa de 1911; usada como referência visual do período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -816,7 +1005,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Prussia_(1801-1803).svg",
     "flagNote": "Bandeira histórica do Reino da Prússia usada como referência visual para o período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "polonia",
@@ -833,6 +1025,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -848,7 +1043,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:RPAU_flag.svg",
     "flagNote": "Estandarte do Exército Insurgente Revolucionário da Ucrânia (Makhnovistas) usado como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "brasil-era-vargas",
@@ -865,6 +1063,9 @@
     "flagNote": "Bandeira nacional brasileira (lema “Ordem e Progresso”) usada como referência visual do período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -880,7 +1081,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-california",
@@ -896,7 +1100,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_California.svg",
     "flagNote": "Bandeira do estado da Califórnia (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-texas",
@@ -915,6 +1122,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -931,7 +1141,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_York_(state).svg",
     "flagNote": "Bandeira do estado de Nova York (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-new-hampshire",
@@ -947,7 +1160,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Hampshire.svg",
     "flagNote": "Bandeira do estado de New Hampshire (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-washington-dc",
@@ -963,7 +1179,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington,_D.C..svg",
     "flagNote": "Bandeira do Distrito de Columbia (Washington, D.C., Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-massachusetts",
@@ -979,7 +1198,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Massachusetts.svg",
     "flagNote": "Bandeira do estado de Massachusetts (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "canada",
@@ -990,7 +1212,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "paises-baixos",
@@ -1001,7 +1226,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "italia",
@@ -1012,7 +1240,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "espanha",
@@ -1023,7 +1254,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "noruega",
@@ -1034,7 +1268,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "dinamarca",
@@ -1045,7 +1282,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "australia",
@@ -1056,7 +1296,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "nova-zelandia",
@@ -1067,7 +1310,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "irlanda",
@@ -1078,7 +1324,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "ucrania",
@@ -1089,7 +1338,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "bielorrussia",
@@ -1102,6 +1354,9 @@
     "vector": null,
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1115,6 +1370,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1130,6 +1388,9 @@
       "catholic",
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1147,6 +1408,9 @@
     "flagNote": "Bandeira nacional de três estrelas, restabelecida após a queda do regime Assad.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1160,6 +1424,9 @@
     "vector": null,
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1173,6 +1440,9 @@
     "vector": null,
     "religions": [
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1187,6 +1457,9 @@
     "religions": [
       "sunni",
       "hinduism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1198,7 +1471,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "el-salvador",
@@ -1212,6 +1488,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -1223,7 +1502,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "uruguai",
@@ -1234,7 +1516,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "japao-meiji",
@@ -1252,6 +1537,9 @@
     "religions": [
       "other",
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1269,6 +1557,12 @@
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1284,7 +1578,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(3-2_aspect_ratio).svg",
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "gra-colombia",
@@ -1299,7 +1596,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gran_Colombia.svg",
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "vaticano",
@@ -1313,6 +1613,9 @@
     "religions": [
       "catholic",
       "only"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1324,7 +1627,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "estonia",
@@ -1335,7 +1641,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "luxemburgo",
@@ -1346,7 +1655,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-florida",
@@ -1361,6 +1673,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1379,6 +1694,9 @@
     "religions": [
       "other",
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1396,6 +1714,9 @@
     "flagNote": "Bandeira histórica usada como referência visual para o período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1414,6 +1735,9 @@
     "religions": [
       "buddhism",
       "hinduism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -1432,6 +1756,11 @@
     "religions": [
       "other",
       "only"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1447,7 +1776,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Red_flag.svg",
     "flagNote": "Bandeira vermelha da Comuna usada como referência visual do movimento.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "catalunha",
@@ -1463,7 +1795,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Estelada_blava.svg",
     "flagNote": "Estelada, bandeira do movimento independentista catalão, usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "florenca-renascentista",
@@ -1480,6 +1815,9 @@
     "flagNote": "Bandeira com o giglio de Florença usada como referência visual para o período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1497,6 +1835,11 @@
     "flagNote": "Vexilo com a sigla SPQR usado como referência visual para o período.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1512,7 +1855,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary_(1957-1989).svg",
     "flagNote": "Bandeira da República Popular da Hungria (1957–1989).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "chile-de-allende",
@@ -1527,7 +1873,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg",
     "flagNote": "O governo da Unidade Popular manteve a bandeira chilena.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "burkina-faso-de-sankara",
@@ -1542,7 +1891,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg",
     "flagNote": "Bandeira adotada em 1984 pelo governo Sankara, mantida até hoje.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "eua-confederados",
@@ -1559,6 +1911,9 @@
     "flagNote": "Primeira bandeira nacional confederada ('Stars and Bars'), 1861–1863.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1575,7 +1930,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Macau.svg",
     "flagNote": "Bandeira oficial da RAE de Macau.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "estados-papais",
@@ -1593,6 +1951,9 @@
     "religions": [
       "catholic",
       "only"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1611,6 +1972,11 @@
     "religions": [
       "catholic",
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1628,6 +1994,12 @@
     "flagNote": "Cruz de Borgonha usada como referencia visual da monarquia hispanica dos Habsburgos.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1645,6 +2017,10 @@
     "flagNote": "Tricolor russo historico usado como referencia visual do Imperio Russo.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -1662,6 +2038,9 @@
     "flagNote": "Bandeira de Genebra usada como referencia visual da cidade reformada.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1679,6 +2058,12 @@
     "flagNote": "Bandeira historica portuguesa usada como referencia visual do imperio ultramarino.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1694,7 +2079,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg",
     "flagNote": "Bandeira nacional da Áustria.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "imperio-alemao",
@@ -1712,6 +2100,11 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -1727,7 +2120,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
     "flagNote": "Bandeira nacional de Portugal.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "alemanha-oriental",
@@ -1742,7 +2138,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Germany.svg",
     "flagNote": "Bandeira da República Democrática Alemã usada de 1959 a 1990.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "islandia",
@@ -1757,7 +2156,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg",
     "flagNote": "Bandeira nacional da Islândia.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "finlandia",
@@ -1772,7 +2174,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
     "flagNote": "Bandeira nacional da Finlândia.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "imperio-mongol",
@@ -1789,6 +2194,10 @@
     "flagNote": "Bandeira conjectural marcada no Commons como especulativa; usada apenas como referência visual por falta de bandeira estatal comprovada para o período.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -1806,6 +2215,9 @@
     "flagNote": "O regime manteve a bandeira nacional brasileira.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -1821,7 +2233,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico_(1934-1968).svg",
     "flagNote": "Bandeira mexicana com o escudo do período 1934–1968.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "confederacao-helvetica",
@@ -1839,6 +2254,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1854,7 +2272,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Imperial_Standard_of_Napol%C3%A9on_I.svg",
     "flagNote": "Estandarte Imperial de Napoleão I, com a águia dourada, símbolo do Primeiro Império Francês (1804–1815).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "armenia",
@@ -1868,7 +2289,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg",
     "flagNote": "Bandeira tricolor da Armênia, adotada em 1990, com vermelho, azul e laranja.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "georgia",
@@ -1884,6 +2309,10 @@
     "flagNote": "Bandeira da Cruz de São Jorge com quatro cruzes de Bolnisi, readotada pela Geórgia em 2004.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -1899,7 +2328,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
     "flagNote": "Bandeira nacional tricolor da Bélgica.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "panama",
@@ -1914,7 +2346,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg",
     "flagNote": "Bandeira nacional do Panamá.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "peru",
@@ -1929,7 +2364,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
     "flagNote": "Bandeira nacional do Peru.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "paraguai",
@@ -1946,6 +2384,9 @@
     "flagNote": "Bandeira nacional do Paraguai.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -1961,7 +2402,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg",
     "flagNote": "Bandeira nacional da Eslovênia.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eslovaquia",
@@ -1978,6 +2422,9 @@
     "flagNote": "Bandeira nacional da Eslováquia.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1995,6 +2442,9 @@
     "flagNote": "Bandeira da Rodésia usada entre 1968 e 1979.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2011,7 +2461,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Canton_of_Zug.svg",
     "flagNote": "Bandeira do cantão de Zug (Suíça) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "chiapas",
@@ -2027,7 +2480,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Ej%C3%A9rcito_Zapatista_de_Liberaci%C3%B3n_Nacional,_Flag.svg",
     "flagNote": "Bandeira do Exército Zapatista de Libertação Nacional (EZLN) usada como referência visual do movimento.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "baviera",
@@ -2046,6 +2502,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2062,7 +2521,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg",
     "flagNote": "Bandeira oficial de Porto Rico usada como referência visual do território.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "eua-wyoming",
@@ -2078,7 +2540,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg",
     "flagNote": "Bandeira do estado de Wyoming (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "peru-fujimorista",
@@ -2093,7 +2558,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
     "flagNote": "O regime manteve a bandeira nacional peruana.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "palestina",
@@ -2109,6 +2577,9 @@
     "flagNote": "Bandeira oficial da Palestina usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2125,7 +2596,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Scotland.svg",
     "flagNote": "Bandeira da Escócia (Saltire) usada como referência visual da nação.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "sao-paulo",
@@ -2141,7 +2615,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_S%C3%A3o_Paulo.svg",
     "flagNote": "Bandeira do estado de São Paulo (Brasil) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "rio-de-janeiro",
@@ -2157,7 +2634,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_Rio_de_Janeiro.svg",
     "flagNote": "Bandeira do estado do Rio de Janeiro (Brasil) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "santa-catarina",
@@ -2176,6 +2656,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2195,6 +2678,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2211,7 +2697,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rio_Grande_do_Sul.svg",
     "flagNote": "Bandeira do estado do Rio Grande do Sul (Brasil) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "minas-gerais",
@@ -2227,7 +2716,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Minas_Gerais.svg",
     "flagNote": "Bandeira do estado de Minas Gerais (Brasil) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "reino-de-jerusalem",
@@ -2244,6 +2736,9 @@
     "flagNote": "Estandarte com a cruz de Jerusalém em ouro sobre prata.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2259,7 +2754,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Republic_(1958%E2%80%931971),_Flag_of_Syria_(1980%E2%80%932024).svg",
     "flagNote": "Bandeira nacional de duas estrelas verdes usada pela República Árabe Síria de 1980 até 2024.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "ira-pahlavi",
@@ -2274,7 +2772,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:State_flag_of_Iran_(1933%E2%80%931964).svg",
     "flagNote": "Bandeira estatal com o leão e o sol, na versão usada entre 1933 e 1964.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "libia-de-gaddafi",
@@ -2291,6 +2792,9 @@
     "flagNote": "Bandeira verde usada de 1977 a 2011; o regime utilizou outras bandeiras entre 1969 e 1977.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2309,6 +2813,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2322,10 +2829,16 @@
     "vector": null,
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
-    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Standard_of_the_King_of_France.svg",
-    "flagNote": "Estandarte real usado aproximadamente de 1638 a 1790; representa apenas a fase final do reino.",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Kingdom_of_France_flag.png",
+    "flagNote": "Três flores-de-lis, armas reais usadas a partir do fim do século XIV; não representa todo o período do reino.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -2343,6 +2856,11 @@
     "flagNote": "Estandarte histórico da Coroa de Castela; representa uma fase do longo período.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam",
+      "europe",
+      "asia"
     ]
   },
   {
@@ -2360,6 +2878,9 @@
     "flagNote": "Senyera histórica associada à Coroa de Aragão; não representa uniformemente todos os seus territórios.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2378,6 +2899,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2396,6 +2920,10 @@
     "religions": [
       "other",
       "only"
+    ],
+    "regions": [
+      "asia",
+      "global"
     ]
   },
   {
@@ -2411,6 +2939,9 @@
       "sunni",
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2424,6 +2955,10 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia",
+      "global"
     ]
   },
   {
@@ -2438,6 +2973,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2451,6 +2989,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2465,6 +3006,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2476,7 +3020,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "califado-abassida",
@@ -2494,6 +3041,10 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "asia",
+      "global"
     ]
   },
   {
@@ -2508,6 +3059,9 @@
     "religions": [
       "buddhism",
       "hinduism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2521,6 +3075,9 @@
     "vector": null,
     "religions": [
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2532,7 +3089,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "turquia-de-ataturk",
@@ -2547,7 +3107,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg",
     "flagNote": "A bandeira vermelha com crescente e estrela, herdada do Império Otomano, foi mantida pela república kemalista.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "daguestao",
@@ -2561,6 +3125,10 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -2573,7 +3141,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "japao-tokugawa",
@@ -2590,6 +3161,9 @@
     "flagNote": "Brasão mitsuba-aoi do clã Tokugawa, símbolo do xogunato; o Japão Tokugawa não tinha bandeira nacional.",
     "religions": [
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2603,6 +3177,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2616,6 +3193,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2629,6 +3209,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -2646,6 +3229,9 @@
     "flagNote": "Bandeira do Dragão Amarelo, adotada oficialmente pela dinastia Qing em 1889.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2659,6 +3245,9 @@
     "vector": null,
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2672,6 +3261,9 @@
     "vector": null,
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2683,7 +3275,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "tibete",
@@ -2701,6 +3296,9 @@
     "religions": [
       "buddhism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2719,6 +3317,9 @@
     "religions": [
       "judaism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2735,7 +3336,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_England.svg",
     "flagNote": "Cruz de São Jorge, bandeira da Inglaterra, usada como referência visual da nação.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-vermont",
@@ -2751,7 +3355,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vermont.svg",
     "flagNote": "Bandeira do estado de Vermont (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-utah",
@@ -2771,6 +3378,9 @@
       "catholic",
       "protestant",
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2787,7 +3397,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Alaska.svg",
     "flagNote": "Bandeira do estado do Alasca (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "treze-colonias",
@@ -2804,6 +3417,9 @@
     "flagNote": "Grand Union Flag (Continental Colors), usada pelas colônias em 1775–1776; as colônias não tinham bandeira comum antes disso, e esta é a mais próxima do período.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2820,7 +3436,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Pennsylvania.svg",
     "flagNote": "Bandeira do estado da Pensilvânia (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-illinois",
@@ -2836,7 +3455,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg",
     "flagNote": "Bandeira do estado de Illinois (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "vice-reino-da-nova-espanha",
@@ -2853,6 +3475,10 @@
     "flagNote": "Cruz de Borgonha, estandarte militar da Coroa espanhola usado em todo o império, inclusive na Nova Espanha; o vice-reino não teve bandeira própria.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam",
+      "europe"
     ]
   },
   {
@@ -2869,7 +3495,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Greenland.svg",
     "flagNote": "Bandeira da Groenlândia (Erfalasorput), território autônomo do Reino da Dinamarca.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "lituania",
@@ -2884,7 +3513,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg",
     "flagNote": "Bandeira nacional da Lituânia.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "letonia",
@@ -2899,7 +3531,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg",
     "flagNote": "Bandeira nacional da Letônia.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "romenia",
@@ -2916,6 +3551,9 @@
     "flagNote": "Bandeira nacional da Romênia.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2931,7 +3569,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg",
     "flagNote": "Bandeira nacional da Bulgária.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "croacia",
@@ -2948,6 +3589,9 @@
     "flagNote": "Bandeira nacional da Croácia.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2965,6 +3609,10 @@
     "flagNote": "Bandeira nacional de Chipre (a república reconhecida internacionalmente).",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -2982,6 +3630,9 @@
     "flagNote": "Bandeira do Império Sueco (cruz dourada em campo azul, com cauda de andorinha) usada como referência visual para o período.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2999,6 +3650,9 @@
     "flagNote": "Bandeira de Estado sueca com cauda de andorinha, a mesma cruz dourada sobre azul do período, usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3015,7 +3669,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
     "flagNote": "Shenzhen não tem bandeira municipal oficial; usa a bandeira nacional da China como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "chongqing",
@@ -3031,7 +3688,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
     "flagNote": "Chongqing não tem bandeira municipal oficial; usa a bandeira nacional da China como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "imperio-austriaco",
@@ -3048,6 +3708,9 @@
     "flagNote": "Bandeira preta e dourada da Monarquia dos Habsburgos, usada pelo Império Austríaco; via Wikimedia Commons.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3060,7 +3723,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "pais-basco",
@@ -3072,7 +3738,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "reino-da-irlanda",
@@ -3089,6 +3758,9 @@
     "flagNote": "Estandarte real com a harpa, usado como referência visual; o reino não teve uma bandeira estatal oficial única.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3106,6 +3778,9 @@
     "flagNote": "Tridente dinástico de Volodymyr, baseado em moedas e selos dos séculos X–XI; símbolo histórico, não bandeira estatal documentada.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3124,6 +3799,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3142,6 +3820,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3160,6 +3841,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3177,6 +3861,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3195,6 +3882,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3214,6 +3904,9 @@
       "sunni",
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3232,6 +3925,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3250,6 +3946,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3265,7 +3964,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "iemen",
@@ -3283,6 +3986,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3301,6 +4007,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3319,6 +4028,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3337,6 +4049,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3355,6 +4070,10 @@
     "religions": [
       "shia",
       "only"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -3372,6 +4091,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3389,6 +4111,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3404,7 +4129,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "camboja",
@@ -3421,6 +4149,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3438,6 +4169,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3453,7 +4187,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "tadjiquistao",
@@ -3468,7 +4205,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "timor-leste",
@@ -3485,6 +4225,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3502,6 +4245,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3520,6 +4266,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3538,6 +4287,9 @@
     "religions": [
       "protestant",
       "catholic"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3555,6 +4307,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3573,6 +4328,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3588,7 +4346,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "ruanda",
@@ -3603,7 +4364,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "zimbabue",
@@ -3620,6 +4384,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3637,6 +4404,9 @@
     "flagNote": "Bandeira com o Leão de Judá usada entre 1897–1936 e 1941–1974, no auge do império.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3652,7 +4422,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "tanzania",
@@ -3671,6 +4444,9 @@
       "catholic",
       "protestant",
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3688,6 +4464,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3706,6 +4485,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -3724,6 +4506,9 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3741,6 +4526,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3758,6 +4546,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3773,7 +4564,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "macedonia-do-norte",
@@ -3788,7 +4582,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
     "flagNote": "Bandeira oficial usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "reino-da-bulgaria",
@@ -3805,6 +4602,9 @@
     "flagNote": "Tricolor búlgaro branco-verde-vermelho, usado desde 1879 e durante o Reino da Bulgária (1908–1946); o brasão do período é diferente do atual.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3822,6 +4622,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -3840,6 +4643,9 @@
     "religions": [
       "protestant",
       "hinduism"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -3857,6 +4663,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -3875,6 +4684,11 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -3890,7 +4704,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_France_(1794–1815).svg",
     "flagNote": "Tricolor francês adotado em 1794 e usado pela República e depois pelo Império.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam",
+      "europe"
+    ]
   },
   {
     "id": "polonia-lituania",
@@ -3908,6 +4726,9 @@
     "religions": [
       "catholic",
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3921,6 +4742,9 @@
     "vector": null,
     "religions": [
       "shia"
+    ],
+    "regions": [
+      "asia"
     ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:State_flag_of_Persia_(1907%E2%80%931933).svg",
@@ -3939,6 +4763,9 @@
     "religions": [
       "catholic"
     ],
+    "regions": [
+      "europe"
+    ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Civil_Flag_and_Civil_Ensign_of_the_Kingdom_of_Sardinia_(1816-1848).svg",
     "flagNote": "Bandeira civil e pavilhão do Reino da Sardenha.",
@@ -3955,6 +4782,9 @@
     "vector": null,
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Grand_Duchy_of_Tuscany_(1840).svg",
@@ -3973,6 +4803,9 @@
     "religions": [
       "catholic"
     ],
+    "regions": [
+      "europe"
+    ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bavaria_(striped).svg",
     "flagNote": "Bandeira listrada tradicional do Reino da Baviera.",
@@ -3989,6 +4822,9 @@
     "vector": null,
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_K%C3%B6nigreich_Sachsen_(1815-1918).svg",
@@ -4007,6 +4843,9 @@
     "religions": [
       "catholic"
     ],
+    "regions": [
+      "europe"
+    ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_the_Two_Sicilies_(1860).svg",
     "flagNote": "Bandeira histórica do Reino de Nápoles e Duas Sicílias.",
@@ -4023,6 +4862,10 @@
     "vector": null,
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy_(1861%E2%80%931946).svg",
@@ -4041,6 +4884,9 @@
     "religions": [
       "protestant"
     ],
+    "regions": [
+      "europe"
+    ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg",
     "flagNote": "Dannebrog, bandeira do Reino da Dinamarca e Noruega.",
@@ -4057,6 +4903,9 @@
     "vector": null,
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ],
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hanover_(1692).svg",
@@ -4078,6 +4927,9 @@
     "vector": null,
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4096,6 +4948,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4114,6 +4969,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4132,6 +4990,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -4151,6 +5012,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4170,6 +5034,9 @@
       "hinduism",
       "buddhism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4188,6 +5055,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4206,6 +5076,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4224,6 +5097,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4243,6 +5119,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4262,6 +5141,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4281,6 +5163,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4301,6 +5186,9 @@
       "other",
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4321,6 +5209,9 @@
       "sunni",
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4340,6 +5231,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4355,7 +5249,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg",
     "flagNote": "Bandeira de Cuba, a mesma usada durante toda a era Castro, como referência visual do período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "venezuela-de-chavez",
@@ -4370,7 +5267,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg",
     "flagNote": "Bandeira da Venezuela com oito estrelas, adotada em 2006 sob Chávez, como referência visual do período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "terceira-republica-francesa",
@@ -4385,7 +5285,12 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
     "flagNote": "Tricolor francês, usado durante toda a Terceira República, como referência visual do período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
+    ]
   },
   {
     "id": "burkina-faso",
@@ -4398,6 +5303,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -4415,6 +5323,9 @@
     "flagNote": "Bandeira dos Estados Unidos com 48 estrelas, usada de 1912 a 1959.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4432,6 +5343,9 @@
     "flagNote": "Bandeira dos Estados Unidos com 38 estrelas, usada de 1877 a 1890.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4448,7 +5362,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wales.svg",
     "flagNote": "Bandeira oficial do País de Gales (Y Ddraig Goch).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "segunda-republica-espanhola",
@@ -4463,7 +5380,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain_(1931%E2%80%931939).svg",
     "flagNote": "Bandeira oficial da Segunda República Espanhola com a coroa mural.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "global"
+    ]
   },
   {
     "id": "brasil-republica-velha",
@@ -4478,7 +5399,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil_(1889%E2%80%931960).svg",
     "flagNote": "Bandeira republicana com 21 estrelas adotada em novembro de 1889.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "franca-de-vichy",
@@ -4495,6 +5419,11 @@
     "flagNote": "Estandarte do Marechal Pétain com a francisca e sete estrelas de marechal.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -4512,6 +5441,10 @@
     "flagNote": "Bandeira da Commonwealth com a Cruz de São Jorge e a Harpa irlandesa.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam",
+      "europe"
     ]
   },
   {
@@ -4530,6 +5463,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4548,6 +5484,9 @@
     "flagNote": "Bandeira de Alabama (Estados Unidos) usada como referência visual da região.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4564,7 +5503,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg",
     "flagNote": "Bandeira de Arizona (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-minnesota",
@@ -4580,7 +5522,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg",
     "flagNote": "Bandeira de Minnesota (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-oregon",
@@ -4596,7 +5541,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg",
     "flagNote": "Bandeira de Oregon (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "bahia",
@@ -4616,6 +5564,9 @@
       "catholic",
       "protestant",
       "other"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -4632,7 +5583,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandeira_de_Pernambuco.svg",
     "flagNote": "Bandeira de Pernambuco (Brasil) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "ceara",
@@ -4650,6 +5604,9 @@
     "flagNote": "Bandeira de Ceará (Brasil) usada como referência visual da região.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -4669,6 +5626,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -4685,7 +5645,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Flanders.svg",
     "flagNote": "Bandeira de Flandres (Bélgica) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "veneto",
@@ -4703,6 +5666,9 @@
     "flagNote": "Bandeira de Veneto (Itália) usada como referência visual da região.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4721,6 +5687,9 @@
     "flagNote": "Bandeira de Dubai (Emirados Árabes Unidos) usada como referência visual da região.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4738,6 +5707,9 @@
     "flagNote": "O governo Kubitschek manteve a bandeira nacional brasileira.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -4753,7 +5725,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
     "flagNote": "O Japão do pós-guerra manteve a mesma bandeira nacional (Hinomaru).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "taiwan-do-kuomintang",
@@ -4768,7 +5743,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
     "flagNote": "A República da China em Taiwan manteve a bandeira nacional.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "indonesia-de-suharto",
@@ -4785,6 +5763,9 @@
     "flagNote": "A Nova Ordem manteve a bandeira nacional indonésia.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4802,6 +5783,9 @@
     "flagNote": "Bandeira dos Estados Unidos com 50 estrelas, em uso desde 1960 e a mesma de hoje.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4819,6 +5803,9 @@
     "flagNote": "Bandeira dos Estados Unidos de 13 listras e 13 estrelas, adotada pelo Congresso em 14 de junho de 1777 e usada até 1795.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4834,7 +5821,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
     "flagNote": "Bandeira tricolor da França, a mesma da Quinta República.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "global"
+    ]
   },
   {
     "id": "africa-do-sul-de-mandela",
@@ -4849,7 +5840,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
     "flagNote": "Bandeira adotada em 1994, a mesma da África do Sul atual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "romenia-legionaria",
@@ -4866,6 +5860,9 @@
     "flagNote": "Bandeira da Guarda de Ferro (Legião do Arcanjo Miguel), usada como referência visual do regime.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4883,6 +5880,9 @@
     "flagNote": "Bandeira de Estado da Áustria Federal usada de 1934 a 1938.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -4900,6 +5900,10 @@
     "flagNote": "Bandeira da Espanha monárquica usada até 1931.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ]
   },
   {
@@ -4916,7 +5920,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg",
     "flagNote": "Bandeira do estado de Nevada (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "nova-zelandia-de-roger-douglas",
@@ -4931,7 +5938,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
     "flagNote": "O período manteve a bandeira da Nova Zelândia, a mesma de hoje.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "argentina-regime-militar",
@@ -4948,6 +5958,9 @@
     "flagNote": "O regime manteve a bandeira argentina.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -4963,7 +5976,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg",
     "flagNote": "A Tanzânia de Nyerere usou a bandeira adotada em 1964, a mesma de hoje.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "brasil-de-fernando-henrique-cardoso",
@@ -4978,7 +5994,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
     "flagNote": "O período de Cardoso na Fazenda e na Presidência manteve a bandeira nacional brasileira.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "polonia-socialista",
@@ -4993,7 +6012,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg",
     "flagNote": "A República Popular da Polônia manteve a bandeira branca e vermelha, a mesma de hoje.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "mocambique-de-samora-machel",
@@ -5008,7 +6030,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique_(1975%E2%80%931983).svg",
     "flagNote": "Bandeira da República Popular de Moçambique (1975–1983), usada na maior parte do período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "andaluzia",
@@ -5024,7 +6049,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Andalusia.svg",
     "flagNote": "Bandeira da Andaluzia (Espanha) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "comunidade-valenciana",
@@ -5042,6 +6070,9 @@
     "flagNote": "Bandeira da Comunidade Valenciana (Espanha) usada como referência visual da região.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5058,7 +6089,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Berlin.svg",
     "flagNote": "Bandeira de Berlim (Alemanha) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "saxonia",
@@ -5074,7 +6108,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saxony.svg",
     "flagNote": "Bandeira da Saxônia (Alemanha) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "baden-wurttemberg",
@@ -5090,7 +6127,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Baden-Württemberg_(state,_lesser_arms).svg",
     "flagNote": "Bandeira estadual de Baden-Württemberg (Alemanha) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "londres",
@@ -5106,7 +6146,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_City_of_London_(5x3).svg",
     "flagNote": "Bandeira da cidade de Londres (Reino Unido) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "lombardia",
@@ -5124,6 +6167,9 @@
     "flagNote": "Bandeira da Lombardia (Itália) usada como referência visual da região.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5142,6 +6188,9 @@
     "flagNote": "Bandeira da Sicília (Itália) usada como referência visual da região.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5153,7 +6202,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "republica-unbothered",
@@ -5164,7 +6216,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "corporatia",
@@ -5175,7 +6230,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "senium",
@@ -5188,6 +6246,9 @@
     "vector": null,
     "religions": [
       "other"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -5199,7 +6260,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "db-staat-2",
@@ -5210,7 +6274,10 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "russia-de-yeltsin",
@@ -5225,7 +6292,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia_(1991%E2%80%931993).svg",
     "flagNote": "Bandeira da Rússia usada entre 1991 e 1993 (domínio público).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "nicaragua",
@@ -5243,6 +6314,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -5260,6 +6334,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "global"
     ]
   },
   {
@@ -5277,6 +6354,9 @@
     "flagNote": "Bandeira oficial usada como referência visual.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -5293,7 +6373,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Alberta.svg",
     "flagNote": "Bandeira de Alberta (Canadá) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "cidade-do-mexico",
@@ -5309,7 +6392,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico_City.svg",
     "flagNote": "Bandeira da Cidade do México (México) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "tchetchenia",
@@ -5327,6 +6413,10 @@
     "flagNote": "Bandeira da Tchetchênia (Rússia) usada como referência visual da região.",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -5343,7 +6433,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg",
     "flagNote": "Bandeira do estado do Colorado (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "santa-cruz-bolivia",
@@ -5362,6 +6455,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -5378,7 +6474,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandera_de_la_Ciudad_de_Buenos_Aires.svg",
     "flagNote": "Bandeira da Cidade de Buenos Aires (Argentina) usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "patagonia-argentina",
@@ -5394,7 +6493,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Patagonia.svg",
     "flagNote": "Bandeira não oficial da Patagônia usada como referência visual da região.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "guiana-francesa",
@@ -5410,7 +6512,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_French_Guiana.svg",
     "flagNote": "Bandeira usada como referência visual da região (bandeira guianense, não oficial).",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "guatemala",
@@ -5428,6 +6533,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -5446,6 +6554,9 @@
     "religions": [
       "catholic",
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -5464,6 +6575,9 @@
     "religions": [
       "other",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5481,6 +6595,9 @@
     "flagNote": "Bandeira atribuída aos safávidas (leão e sol), usada como referência visual; não havia bandeira nacional no sentido moderno.",
     "religions": [
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5499,6 +6616,10 @@
     "religions": [
       "sunni",
       "only"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ]
   },
   {
@@ -5516,6 +6637,9 @@
     "flagNote": "Bandeira usada entre 1931 e 1973 (domínio público).",
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5534,6 +6658,9 @@
     "religions": [
       "catholic",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5552,6 +6679,9 @@
     "religions": [
       "buddhism",
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5568,7 +6698,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Unofficial_County_Flag_of_Greater_Manchester.svg",
     "flagNote": "Bandeira do condado (não oficial), usada como referência visual.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "hong-kong-britanico",
@@ -5583,7 +6716,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong_(1959%E2%80%931997).svg",
     "flagNote": "Bandeira colonial de 1959 a 1997.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "eua-de-wilson",
@@ -5600,6 +6736,9 @@
     "flagNote": "Bandeira de 48 estrelas, em uso de 1912 a 1959.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5617,6 +6756,11 @@
     "flagNote": "Union Jack, em uso desde 1801.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -5634,6 +6778,11 @@
     "flagNote": "Union Jack, em uso desde 1801.",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe",
+      "asia",
+      "global"
     ]
   },
   {
@@ -5651,6 +6800,9 @@
     "flagNote": "Bandeira estatal do reino.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5668,6 +6820,9 @@
     "flagNote": "Tricolor usado pelo reino.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5685,6 +6840,10 @@
     "flagNote": "Tricolor belga, em uso desde 1831.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe",
+      "global"
     ]
   },
   {
@@ -5702,6 +6861,9 @@
     "flagNote": "Bandeira da República da China.",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5719,6 +6881,9 @@
     "flagNote": "Bandeira polonesa de 1928.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5734,7 +6899,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg",
     "flagNote": "Bandeira da República Federal da Alemanha, adotada em 1949 e mantida após a reunificação.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "nova-franca",
@@ -5751,6 +6919,9 @@
     "flagNote": "Pavilhão real francês, usado na colônia durante o Antigo Regime.",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5763,7 +6934,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "china-ming",
@@ -5780,6 +6954,9 @@
     "flagNote": "Bandeira ilustrativa moderna com o caractere Ming (a dinastia não tinha bandeira nacional).",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5798,6 +6975,9 @@
     "religions": [
       "buddhism",
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5816,6 +6996,9 @@
     "religions": [
       "other",
       "buddhism"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -5831,7 +7014,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_China_%281912%E2%80%931928%29.svg",
     "flagNote": "Bandeira das cinco cores.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "reino-da-iugoslavia",
@@ -5848,6 +7034,9 @@
     "flagNote": "Bandeira tricolor do reino.",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5861,6 +7050,9 @@
     "vector": null,
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "global"
     ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
@@ -5879,6 +7071,9 @@
     "religions": [
       "catholic"
     ],
+    "regions": [
+      "europe"
+    ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg",
@@ -5894,6 +7089,9 @@
     "period": "1901–1942",
     "vector": null,
     "religions": [],
+    "regions": [
+      "asia"
+    ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(1903–1908).svg",
@@ -5909,6 +7107,9 @@
     "period": "1920–1939",
     "vector": null,
     "religions": [],
+    "regions": [
+      "europe"
+    ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Free_City_of_Danzig.svg",
@@ -5925,6 +7126,9 @@
     "vector": null,
     "religions": [
       "judaism"
+    ],
+    "regions": [
+      "asia"
     ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
@@ -5943,6 +7147,9 @@
     "vector": null,
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -5955,7 +7162,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "gaza-do-hamas",
@@ -5968,6 +7178,9 @@
     "vector": null,
     "religions": [
       "sunni"
+    ],
+    "regions": [
+      "asia"
     ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
@@ -5984,6 +7197,9 @@
     "period": "1948–1994",
     "vector": null,
     "religions": [],
+    "regions": [
+      "asia"
+    ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(1948–1992).svg",
@@ -5999,6 +7215,9 @@
     "period": "1959–1990",
     "vector": null,
     "religions": [],
+    "regions": [
+      "asia"
+    ],
     "flagKind": "historical-flag",
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
@@ -6014,7 +7233,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "prospera",
@@ -6026,7 +7248,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "ilhas-cayman",
@@ -6040,6 +7265,9 @@
     "vector": null,
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -6052,7 +7280,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "tibete-china",
@@ -6064,7 +7295,10 @@
     "region": true,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "eua-dakota-do-sul",
@@ -6078,6 +7312,9 @@
     "vector": null,
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -6093,7 +7330,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg",
     "flagNote": "Bandeira dos Estados Unidos com 50 estrelas, a mesma no período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "eua-de-clinton",
@@ -6108,7 +7348,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg",
     "flagNote": "Bandeira dos Estados Unidos com 50 estrelas, a mesma no período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "reino-unido-de-tony-blair",
@@ -6123,7 +7366,10 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom.svg",
     "flagNote": "Bandeira do Reino Unido, a mesma no período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "china-de-deng-xiaoping",
@@ -6138,6 +7384,45 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
     "flagNote": "Bandeira da República Popular da China, a mesma no período.",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "suica-republica-liberal",
+    "name": "Suíça da República Liberal",
+    "category": "República federal liberal-radical",
+    "description": "Primeiras décadas do Estado federal criado em 1848 sob os radicais: república parlamentar e cantonal, mercado interno unificado, livre comércio, neutralidade armada, exército de milícia e conflito com o catolicismo ultramontano.",
+    "flagPath": "/countries/flags/suica.gif",
+    "historical": true,
+    "period": "1848–1874",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+    "flagNote": "A Suíça já usava a cruz branca sobre vermelho no período.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "argentina-republica-liberal",
+    "name": "Argentina da República Liberal",
+    "category": "República liberal-oligárquica agroexportadora",
+    "description": "República da Constituição de 1853 até o golpe de 1930: elites liberais, federalismo com intervenções do centro, economia agroexportadora aberta ao capital estrangeiro, imigração europeia em massa, ensino laico e sufrágio ampliado em 1912.",
+    "flagPath": "/countries/flags/argentina.png",
+    "historical": true,
+    "period": "1853–1930",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+    "flagNote": "A Argentina já usava a bandeira celeste e branca no período.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]
