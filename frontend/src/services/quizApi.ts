@@ -77,8 +77,29 @@ function formatApiError(message: string, status: number): string {
 // arquétipo e o quiz curto com 2 perguntas por eixo) para quem já abriu o quiz não ficar com o antigo.
 const QUIZ_VERSION = 17;
 
+// Uma requisição por variante (e configuração de perfis de brincadeira): a página inicial já busca o quiz em segundo plano
+// (prefetchQuiz), e o clique em "Começar" reaproveita a mesma resposta em vez de esperar o servidor. Cada chamada recebe uma
+// cópia, porque montar o quiz altera o objeto.
+const quizRequests = new Map<string, Promise<QuizPayload>>();
+
 export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
-  return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}&rv=${QUIZ_VERSION}`);
+  const path = `/api/quiz?variant=${variant}&lang=${LANG}&rv=${QUIZ_VERSION}`;
+  const key = `${path}|${jokesQueryParam() ?? ''}`;
+  let pending = quizRequests.get(key);
+  if (!pending) {
+    pending = request<QuizPayload>(path);
+    quizRequests.set(key, pending);
+    pending.catch(() => quizRequests.delete(key));
+  }
+  return pending.then((payload) => structuredClone(payload));
+}
+
+/** Busca o quiz antes do clique (e acorda o servidor, se estiver dormindo). Erros ficam para o clique mostrar. */
+export function prefetchQuiz(variant: QuizVariant = 'short'): Promise<void> {
+  return fetchQuiz(variant).then(
+    () => undefined,
+    () => undefined
+  );
 }
 
 export function submitResults(

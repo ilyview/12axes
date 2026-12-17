@@ -5,7 +5,7 @@ import { SettingsButton } from './components/SettingsButton';
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
-import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
+import { fetchQuiz, fetchSharedResult, prefetchQuiz, submitResults } from './services/quizApi';
 import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
 import { keepShownChoices, scoredArchetypeChoices, themesSteps } from './utils/archetypeChoices';
 import type { ArchetypeQuestion, QuestionIcon, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
@@ -440,6 +440,27 @@ function MainApp() {
       : undefined),
     [flow, archetypeSteps, archetypeThemeIds, quiz, flowIndex, selectedVariant]
   );
+
+  // Na página inicial, o quiz (e as telas dele) já carregam em segundo plano: o clique em "Começar" abre na hora.
+  useEffect(() => {
+    if (SHARED_RESULT_VALUES || FULL_MODE || COMPARE_MODE || COMPARE_PEOPLE_MODE) {
+      return;
+    }
+    const warm = () => {
+      void import('./components/ProgressHeader');
+      void import('./components/QuestionCard');
+      void prefetchQuiz('short')
+        .then(() => prefetchQuiz('extended'))
+        .then(() => prefetchQuiz('extreme'));
+    };
+    const idle = window.requestIdleCallback;
+    if (idle) {
+      const id = idle(warm, { timeout: 2000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = window.setTimeout(warm, 800);
+    return () => window.clearTimeout(id);
+  }, []);
 
   useEffect(() => {
     if (SHARED_RESULT_VALUES) {
