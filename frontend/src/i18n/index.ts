@@ -490,6 +490,9 @@ export interface Strings {
   countriesSectionTitle: string;
   countryCurrentTab: string;
   countryHistoricalTab: string;
+  countryGroupCurrent: string;
+  countryGroupHistorical: string;
+  countryGroupRegion: string;
   countriesDistantTitle: string;
   partiesSectionTitle: string;
   partyCurrentTab: string;
@@ -498,6 +501,8 @@ export interface Strings {
   partyLogoAlt: (name: string) => string;
   partyLogoUnavailable: string;
   personalitiesSectionTitle: string;
+  personalityCurrentTab: string;
+  personalityHistoricalTab: string;
   personalitiesByAreaTitle: string;
   dimensionsTitle: string;
   dimensionLabels: Record<ProfileDimension, string>;

@@ -15835,5 +15835,56 @@
       "moral": 21.4,
       "tecnologia": 55.0
     }
+  },
+  {
+    "personalityId": "thomas-sowell",
+    "vector": {
+      "estrutura": 66.8,
+      "representacao": 79.1,
+      "poder": 45.9,
+      "imigracao": 71.8,
+      "diplomacia": 73.7,
+      "intervencao": 35.9,
+      "economia": 14.9,
+      "controle": 7.5,
+      "comercio": 13.0,
+      "religiao": 57.3,
+      "moral": 34.1,
+      "tecnologia": 66.3
+    }
+  },
+  {
+    "personalityId": "karl-popper",
+    "vector": {
+      "estrutura": 45.2,
+      "representacao": 84.6,
+      "poder": 41.0,
+      "imigracao": 35.5,
+      "diplomacia": 49.8,
+      "intervencao": 49.3,
+      "economia": 57.2,
+      "controle": 51.6,
+      "comercio": 28.4,
+      "religiao": 72.0,
+      "moral": 61.8,
+      "tecnologia": 64.3
+    }
+  },
+  {
+    "personalityId": "leopoldo-ii-da-belgica",
+    "vector": {
+      "estrutura": 19.8,
+      "representacao": 31.6,
+      "poder": 69.1,
+      "imigracao": 67.5,
+      "diplomacia": 72.5,
+      "intervencao": 26.6,
+      "economia": 41.2,
+      "controle": 56.3,
+      "comercio": 55.9,
+      "religiao": 46.1,
+      "moral": 26.9,
+      "tecnologia": 67.7
+    }
   }
 ]
