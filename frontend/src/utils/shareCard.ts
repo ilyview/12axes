@@ -821,7 +821,7 @@ const COMPASS_SIDE = 392;
 const COMPASS_MARKER = 42;
 
 /** A bússola política: o mesmo degradê da página (compassBlendCells), a grade, os eixos e o "X" de onde a pessoa está. */
-function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }): HTMLElement {
+export function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }, side: number = COMPASS_SIDE): HTMLElement {
   const box = shareBox({ flex: '1 1 0', minWidth: '0', padding: '22px 22px 18px' });
   box.append(shareBoxTitle(t.compassTitle, color.bg));
 
@@ -829,8 +829,8 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
     flex: '1 1 auto',
     minHeight: '0',
     display: 'grid',
-    gridTemplateColumns: `22px ${COMPASS_SIDE}px 22px`,
-    gridTemplateRows: `auto ${COMPASS_SIDE}px auto`,
+    gridTemplateColumns: `22px ${side}px 22px`,
+    gridTemplateRows: `auto ${side}px auto`,
     gap: '10px 8px',
     alignContent: 'center',
     justifyContent: 'center',
@@ -858,11 +858,11 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
     return node;
   };
 
-  const grid = el('div', { gridColumn: '2', gridRow: '2', position: 'relative', width: `${COMPASS_SIDE}px`, height: `${COMPASS_SIDE}px` });
+  const grid = el('div', { gridColumn: '2', gridRow: '2', position: 'relative', width: `${side}px`, height: `${side}px` });
   const blend = svgEl('svg', {
     viewBox: `0 0 ${COMPASS_CELLS} ${COMPASS_CELLS}`,
-    width: COMPASS_SIDE,
-    height: COMPASS_SIDE,
+    width: side,
+    height: side,
     preserveAspectRatio: 'none',
     'shape-rendering': 'crispEdges'
   });
@@ -872,8 +872,8 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
   // As duas linhas do "+": a cor do espectro do cartão, 50% mais escura.
   const axisInk = mixHex(color.base, '#000000', 0.5);
   const mark = (style: Style) => el('i', { position: 'absolute', display: 'block', ...style });
-  const lines = svgEl('svg', { viewBox: `0 0 ${COMPASS_SIDE} ${COMPASS_SIDE}`, width: COMPASS_SIDE, height: COMPASS_SIDE });
-  lines.append(svgEl('path', { d: compassGridPath(COMPASS_SIDE), stroke: gridLine, 'stroke-width': 1, fill: 'none' }));
+  const lines = svgEl('svg', { viewBox: `0 0 ${side} ${side}`, width: side, height: side });
+  lines.append(svgEl('path', { d: compassGridPath(side), stroke: gridLine, 'stroke-width': 1, fill: 'none' }));
   Object.assign(lines.style, { position: 'absolute', inset: '0' });
   grid.append(
     blend,
@@ -1004,7 +1004,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'logofit' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1026,7 +1026,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   const slots = collectImageSlots(target);
   // Carrega as imagens em paralelo com o render do DOM.
   const imagesPromise = Promise.all(
-    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'mosaic' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
+    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'mosaic' || slot.kind === 'panel' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
   );
   // O mosaico da época mais compatível tem 4 imagens: o `src` dele é uma lista JSON de { src, fit }.
   const mosaicsPromise = Promise.all(slots.map((slot) => (slot.kind === 'mosaic' ? loadMosaic(slot.src) : Promise.resolve(null))));
@@ -1055,6 +1055,29 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   slots.forEach((slot, index) => {
     if (slot.kind === 'portrait') {
       drawPortrait(ctx, images[index], slot.rect, base);
+    } else if (slot.kind === 'phototop') {
+      // Embaixo do DOM, só com os cantos de cima arredondados: a etiqueta sobre a foto é texto do cartão.
+      ctx.save();
+      roundedTopPath(ctx, slot.rect, 36);
+      ctx.clip();
+      ctx.fillStyle = mixHex(base, '#000000', 0.6);
+      ctx.fillRect(slot.rect.x, slot.rect.y, slot.rect.width, slot.rect.height);
+      const picture = images[index];
+      if (picture) drawCover(ctx, picture, slot.rect, 0.15);
+      ctx.restore();
+    } else if (slot.kind === 'panel') {
+      // A caixa e a bandeira ficam embaixo do DOM, para a etiqueta sobre a bandeira ser texto do cartão.
+      ctx.save();
+      roundedRectPath(ctx, slot.rect, 36);
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.22)';
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = rgba(SHARE_COLORS.papel, 0.14);
+      ctx.stroke();
+      ctx.restore();
+    } else if (slot.kind === 'flagunder') {
+      const picture = images[index];
+      if (picture) drawFlagCover(ctx, picture, slot.rect);
     } else if (slot.kind === 'tint') {
       // Fica embaixo do DOM: o texto do cartão é desenhado por cima do degradê.
       drawTintCard(ctx, slot.rect, slot.tint ?? base);
@@ -1075,7 +1098,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       return;
     }
     const image = images[index];
-    if (!image || slot.kind === 'portrait' || slot.kind === 'tint') {
+    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'tint') {
       return;
     }
     ctx.save();
@@ -1086,6 +1109,15 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
       if (slot.kind === 'photofade') drawBottomFade(ctx, slot.rect, slot.tint ?? base);
+    } else if (slot.kind === 'logofit') {
+      // O logo inteiro, sem deformar, sobre branco (que cobre a inicial usada quando o logo não carrega).
+      const { x, y, width, height } = slot.rect;
+      const scale = Math.min(width / image.naturalWidth, height / image.naturalHeight);
+      const logoWidth = image.naturalWidth * scale;
+      const logoHeight = image.naturalHeight * scale;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(x, y, width, height);
+      ctx.drawImage(image, x + (width - logoWidth) / 2, y + (height - logoHeight) / 2, logoWidth, logoHeight);
     } else if (slot.kind === 'flagfit') {
       drawFlagFit(ctx, image, slot.rect);
     } else if (slot.kind === 'flagcover') {
@@ -1162,7 +1194,7 @@ function collectImageSlots(root: HTMLElement): ShareImageSlot[] {
       const kind = frame.dataset.shareImage as ShareImageKind;
       const src = frame.dataset.shareSrc ?? '';
       const rect = frame.getBoundingClientRect();
-      if ((!src && kind !== 'tint') || rect.width <= 0 || rect.height <= 0) {
+      if ((!src && kind !== 'tint' && kind !== 'panel') || rect.width <= 0 || rect.height <= 0) {
         return null;
       }
       return {

@@ -711,6 +711,15 @@ export interface Strings {
   shareYourAxes: string;
   shareOtherPersonalities: string;
   shareNearbyCountries: string;
+  shareCountryCurrent: string;
+  shareCountryHistorical: string;
+  shareCountryRegion: string;
+  shareElectionsParty: string;
+  shareSpectraCta: string;
+  shareSpectraClosest: string;
+  shareSpectraFilePrefix: string;
+  shareSpectraTitle: string;
+  shareSpectraMessage: (spectrum: string, pct: number) => string;
   shareFooterCta: string;
   shareFooterUrl: string;
   supportTitle: string;
