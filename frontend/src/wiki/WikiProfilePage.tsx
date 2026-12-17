@@ -54,6 +54,8 @@ export interface WikiSubject {
   /** Título do cartão da frase e a nota abaixo dela ([antes, nome, depois]). */
   phraseTitle?: string;
   phraseNote?: [string, string, string];
+  /** "Explique como se eu tivesse 5 anos" da ideologia, abaixo da descrição. */
+  eli5?: string;
   /** Sem imagem (ideologias), o cabeçalho ocupa a largura toda. */
   image?: WikiImage;
   /** Categoria e id da ideologia que dão a cor da página (a da própria ideologia, nas ideologias). */
@@ -236,6 +238,15 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
               <blockquote className="e-whero-phrase">“{subject.phrase}”</blockquote>
             )}
             <p className="e-wiki-desc">{subject.description}</p>
+            {subject.eli5 && (
+              <div className="e-whero-eli5">
+                <span className="e-whero-e5" aria-hidden="true">5</span>
+                <div>
+                  <p className="e-whero-eli5-title">{t.eli5Title}</p>
+                  <p>{subject.eli5}</p>
+                </div>
+              </div>
+            )}
             <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
           </div>
           <aside className="e-rhero-side">

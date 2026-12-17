@@ -274,6 +274,10 @@ html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
 .e-whero .e-rhero-eyebrow .e-tag{background:rgba(255,255,255,.16);color:#fff;font-size:11.5px;letter-spacing:.04em;text-transform:none;white-space:normal}
 .ed .e-whero .e-whero-phrase{margin:18px 0 0;font-family:var(--font-display);font-size:clamp(17px,1.7vw,21px);font-weight:600;line-height:1.45;color:#fff;max-width:62ch}
 .ed .e-whero .e-wiki-desc{margin:14px 0 0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.88);max-width:66ch}
+.ed .e-whero .e-whero-eli5{margin:18px 0 0;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;max-width:66ch;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.12)}
+.ed .e-whero .e-whero-e5{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--cat);font-family:var(--font-display);font-weight:700;font-size:19px;line-height:1}
+.ed .e-whero .e-whero-eli5 p{margin:0;font-size:15px;line-height:1.6;color:#fff}
+.ed .e-whero .e-whero-eli5 .e-whero-eli5-title{margin-bottom:4px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75)}
 .e-whero-photo{flex:none;width:210px;margin:0}
 .e-whero-img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:20px}
 .e-whero-photo.is-country{width:240px}

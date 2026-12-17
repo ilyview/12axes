@@ -139,6 +139,7 @@ function subjectOf(kind, L, item, catalogs) {
       ...base,
       tags: [{ label: item.category, solid: true }],
       phrase: item.phrase || undefined,
+      eli5: item.eli5 || undefined,
       phraseTitle: t.phraseTitle,
       phraseNote: t.phraseNote(item.name),
       colorCategory: item.category,
