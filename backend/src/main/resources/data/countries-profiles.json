@@ -920,18 +920,18 @@
   {
     "countryId": "islandia-medieval",
     "vector": {
-      "estrutura": 98.8,
-      "representacao": 76.2,
-      "poder": 15,
-      "imigracao": 66.2,
-      "diplomacia": 32.5,
-      "intervencao": 80,
-      "economia": 21.2,
-      "controle": 15,
-      "comercio": 27.5,
-      "religiao": 28.7,
-      "moral": 15,
-      "tecnologia": 23.8
+      "estrutura": 70.6,
+      "representacao": 72.8,
+      "poder": 17.8,
+      "imigracao": 76.9,
+      "diplomacia": 28.5,
+      "intervencao": 72.5,
+      "economia": 26.9,
+      "controle": 32.7,
+      "comercio": 29.5,
+      "religiao": 21.1,
+      "moral": 13.5,
+      "tecnologia": 25.3
     }
   },
   {
@@ -1362,18 +1362,18 @@
   {
     "countryId": "libano",
     "vector": {
-      "estrutura": 82.5,
-      "representacao": 70,
-      "poder": 42.5,
-      "imigracao": 46.2,
-      "diplomacia": 27.5,
-      "intervencao": 67.5,
-      "economia": 35,
-      "controle": 35,
-      "comercio": 31.2,
-      "religiao": 38.8,
-      "moral": 37.5,
-      "tecnologia": 50
+      "estrutura": 28.2,
+      "representacao": 69.0,
+      "poder": 61.7,
+      "imigracao": 62.7,
+      "diplomacia": 34.1,
+      "intervencao": 67.9,
+      "economia": 30.5,
+      "controle": 40.0,
+      "comercio": 36.4,
+      "religiao": 32.7,
+      "moral": 25.5,
+      "tecnologia": 51.8
     }
   },
   {
@@ -4269,18 +4269,18 @@
   {
     "countryId": "polonia-lituania",
     "vector": {
-      "estrutura": 78.0,
-      "representacao": 81.7,
-      "poder": 40.0,
-      "imigracao": 31.4,
-      "diplomacia": 47.4,
-      "intervencao": 55.0,
-      "economia": 22.0,
-      "controle": 24.2,
-      "comercio": 24.4,
-      "religiao": 22.2,
-      "moral": 9.9,
-      "tecnologia": 32.4
+      "estrutura": 72.1,
+      "representacao": 72.6,
+      "poder": 40.9,
+      "imigracao": 36.3,
+      "diplomacia": 46.2,
+      "intervencao": 52.6,
+      "economia": 23.2,
+      "controle": 29.3,
+      "comercio": 26.6,
+      "religiao": 21.1,
+      "moral": 13.1,
+      "tecnologia": 32.1
     }
   },
   {
@@ -6389,6 +6389,176 @@
       "religiao": 65.5,
       "moral": 21.1,
       "tecnologia": 73.3
+    }
+  },
+  {
+    "countryId": "estado-wa",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 7.9,
+      "poder": 88.0,
+      "imigracao": 59.4,
+      "diplomacia": 68.1,
+      "intervencao": 52.7,
+      "economia": 52.7,
+      "controle": 67.0,
+      "comercio": 50.2,
+      "religiao": 86.0,
+      "moral": 31.4,
+      "tecnologia": 64.0
+    }
+  },
+  {
+    "countryId": "prospera",
+    "vector": {
+      "estrutura": 86.4,
+      "representacao": 47.1,
+      "poder": 21.6,
+      "imigracao": 28.6,
+      "diplomacia": 23.5,
+      "intervencao": 66.2,
+      "economia": 6.5,
+      "controle": 12.1,
+      "comercio": 8.4,
+      "religiao": 67.9,
+      "moral": 56.1,
+      "tecnologia": 85.1
+    }
+  },
+  {
+    "countryId": "ilhas-cayman",
+    "vector": {
+      "estrutura": 45.1,
+      "representacao": 80.5,
+      "poder": 52.1,
+      "imigracao": 65.0,
+      "diplomacia": 26.0,
+      "intervencao": 61.8,
+      "economia": 32.7,
+      "controle": 32.3,
+      "comercio": 31.8,
+      "religiao": 28.1,
+      "moral": 25.5,
+      "tecnologia": 47.2
+    }
+  },
+  {
+    "countryId": "transnistria",
+    "vector": {
+      "estrutura": 23.9,
+      "representacao": 36.2,
+      "poder": 80.5,
+      "imigracao": 56.5,
+      "diplomacia": 52.5,
+      "intervencao": 51.8,
+      "economia": 50.0,
+      "controle": 64.3,
+      "comercio": 59.3,
+      "religiao": 48.4,
+      "moral": 17.5,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "countryId": "tibete-china",
+    "vector": {
+      "estrutura": 7.9,
+      "representacao": 13.9,
+      "poder": 89.7,
+      "imigracao": 77.5,
+      "diplomacia": 66.6,
+      "intervencao": 44.6,
+      "economia": 69.3,
+      "controle": 77.3,
+      "comercio": 60.5,
+      "religiao": 88.2,
+      "moral": 37.5,
+      "tecnologia": 46.0
+    }
+  },
+  {
+    "countryId": "eua-dakota-do-sul",
+    "vector": {
+      "estrutura": 68.0,
+      "representacao": 83.7,
+      "poder": 47.9,
+      "imigracao": 67.3,
+      "diplomacia": 71.5,
+      "intervencao": 29.0,
+      "economia": 19.1,
+      "controle": 18.9,
+      "comercio": 52.3,
+      "religiao": 25.9,
+      "moral": 16.4,
+      "tecnologia": 57.2
+    }
+  },
+  {
+    "countryId": "eua-de-obama",
+    "vector": {
+      "estrutura": 46.0,
+      "representacao": 82.5,
+      "poder": 47.9,
+      "imigracao": 30.9,
+      "diplomacia": 47.5,
+      "intervencao": 28.9,
+      "economia": 49.6,
+      "controle": 58.9,
+      "comercio": 37.5,
+      "religiao": 58.6,
+      "moral": 70.0,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "countryId": "eua-de-clinton",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 81.5,
+      "poder": 55.0,
+      "imigracao": 37.7,
+      "diplomacia": 51.0,
+      "intervencao": 25.5,
+      "economia": 33.4,
+      "controle": 47.8,
+      "comercio": 22.7,
+      "religiao": 50.9,
+      "moral": 43.6,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "countryId": "reino-unido-de-tony-blair",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 72.5,
+      "poder": 64.2,
+      "imigracao": 45.7,
+      "diplomacia": 58.9,
+      "intervencao": 23.2,
+      "economia": 42.5,
+      "controle": 36.3,
+      "comercio": 19.3,
+      "religiao": 45.0,
+      "moral": 60.9,
+      "tecnologia": 62.0
+    }
+  },
+  {
+    "countryId": "china-de-deng-xiaoping",
+    "vector": {
+      "estrutura": 27.8,
+      "representacao": 15.9,
+      "poder": 88.8,
+      "imigracao": 68.5,
+      "diplomacia": 58.2,
+      "intervencao": 63.2,
+      "economia": 59.1,
+      "controle": 70.5,
+      "comercio": 55.2,
+      "religiao": 91.6,
+      "moral": 34.1,
+      "tecnologia": 77.7
     }
   }
 ]

@@ -2254,5 +2254,65 @@
     "name": "Singapore di Lee Kuan Yew",
     "description": "Governo di Lee Kuan Yew: dominio del PAP, opposizione e stampa limitate, leggi severe, industrializzazione trainata da capitali esteri, porto franco, edilizia pubblica di massa e servizio militare obbligatorio.",
     "category": "Autoritarismo sviluppista"
+  },
+  {
+    "id": "estado-wa",
+    "name": "Stato Wa (Myanmar)",
+    "description": "Zona autonoma al confine cinese, governata dal Partito dello Stato Wa Unito, di matrice maoista, con un proprio esercito, senza elezioni, terra statale e un'economia di miniere, gomma e commercio con la Cina.",
+    "category": "Partito-Stato armato autonomo"
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "description": "Zona economica privata sull'isola di Roatán gestita da un'azienda straniera, con regolamentazione a scelta, tasse basse, arbitrato privato, adesione per contratto e uso di bitcoin, in disputa legale con l'Honduras.",
+    "category": "Zona privata libertaria"
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Isole Cayman (Regno Unito)",
+    "description": "Territorio britannico autogovernato nei Caraibi senza imposte su reddito, profitti o successioni, polo mondiale di fondi e banche offshore, con parlamento eletto, maggioranza cristiana e molti lavoratori stranieri.",
+    "category": "Centro finanziario offshore"
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistria (Moldavia)",
+    "description": "Territorio separatista non riconosciuto della Moldavia, sostenuto da truppe russe, con simboli sovietici, economia dominata dal conglomerato Sheriff, opposizione contenuta e forte presenza dello Stato.",
+    "category": "Regione separatista neosovietica"
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tibet (Cina)",
+    "description": "Regione autonoma governata dal Partito Comunista Cinese, con forte sorveglianza, buddhismo tibetano controllato dallo Stato, assimilazione al mandarino, repressione del separatismo e un'economia trainata da progetti centrali e sussidi.",
+    "category": "Regione autonoma controllata dal partito"
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "Dakota del Sud (Stati Uniti)",
+    "description": "Stato rurale delle Grandi Pianure a dominio repubblicano, senza imposta sul reddito, con agricoltura e allevamento, un settore finanziario attratto dalla deregolamentazione, divieto quasi totale di aborto e ampi diritti sulle armi.",
+    "category": "Regione conservatrice a bassa tassazione"
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Stati Uniti di Obama",
+    "description": "Gli Stati Uniti sotto Obama: stimolo e nuova regolamentazione finanziaria dopo la crisi del 2008, copertura sanitaria estesa, agenda socialmente liberale, diplomazia multilaterale e guerra con i droni all'estero.",
+    "category": "Repubblica liberale riformista"
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Stati Uniti di Clinton",
+    "description": "Gli Stati Uniti sotto Clinton: centrismo della Terza via, bilanci in pareggio, libero scambio, deregolamentazione finanziaria, una riforma restrittiva del welfare, leggi penali severe e interventi nei Balcani.",
+    "category": "Repubblica liberale della Terza via"
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Regno Unito di Tony Blair",
+    "description": "Il Regno Unito sotto il New Labour: economia di mercato con più spesa per sanità e istruzione, Banca d'Inghilterra indipendente, devolution a Scozia e Galles, dure leggi sulla sicurezza e interventi all'estero.",
+    "category": "Monarchia parlamentare della Terza via"
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "La Cina di Deng Xiaoping",
+    "description": "La Cina delle riforme e dell'apertura: il Partito Comunista mantiene il monopolio del potere mentre decollettivizza l'agricoltura, crea zone economiche speciali, attira capitali stranieri e modernizza scienza e industria.",
+    "category": "Socialismo di riforma e apertura"
   }
 ]

@@ -2254,5 +2254,65 @@
     "name": "Singapur unter Lee Kuan Yew",
     "description": "Regierung Lee Kuan Yews: PAP-Dominanz, eingeschränkte Opposition und Presse, harte Gesetze, von Auslandskapital getriebene Industrialisierung, Freihafen, sozialer Massenwohnungsbau und Wehrpflicht.",
     "category": "Entwicklungsorientierter Autoritarismus"
+  },
+  {
+    "id": "estado-wa",
+    "name": "Wa-Staat (Myanmar)",
+    "description": "Autonomes Gebiet an der Grenze zu China, regiert von der maoistisch geprägten United Wa State Party, mit eigener Armee, ohne Wahlen, mit Staatsland und einer Wirtschaft aus Bergbau, Kautschuk und Chinahandel.",
+    "category": "Autonomer bewaffneter Parteistaat"
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "description": "Private Wirtschaftszone auf der Insel Roatán, betrieben von einem ausländischen Unternehmen, mit wählbarer Regulierung, niedrigen Steuern, privater Schiedsgerichtsbarkeit, Mitgliedschaft per Vertrag und Bitcoin-Nutzung, im Rechtsstreit mit Honduras.",
+    "category": "Libertäre Privatzone"
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Kaimaninseln (Vereinigtes Königreich)",
+    "description": "Britisches Gebiet mit Selbstverwaltung in der Karibik ohne Einkommen-, Gewinn- oder Erbschaftsteuer, globales Zentrum für Offshore-Fonds und -Banken, mit gewähltem Parlament, christlicher Mehrheit und vielen ausländischen Arbeitskräften.",
+    "category": "Offshore-Finanzzentrum"
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistrien (Moldau)",
+    "description": "Nicht anerkanntes abtrünniges Gebiet Moldaus, gestützt von russischen Truppen, mit sowjetischen Symbolen, vom Sheriff-Konzern dominierter Wirtschaft, gezügelter Opposition und starker staatlicher Präsenz.",
+    "category": "Neosowjetische abtrünnige Region"
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tibet (China)",
+    "description": "Von der Kommunistischen Partei Chinas regierte autonome Region mit starker Überwachung, staatlich kontrolliertem tibetischem Buddhismus, Assimilation durch Mandarin, Unterdrückung des Separatismus und einer von Zentralprojekten und Subventionen getragenen Wirtschaft.",
+    "category": "Parteikontrollierte autonome Region"
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "South Dakota (Vereinigte Staaten)",
+    "description": "Ländlicher Bundesstaat der Great Plains unter republikanischer Dominanz, ohne Einkommensteuer, mit Ackerbau und Viehzucht, durch Deregulierung angezogenem Finanzsektor, fast vollständigem Abtreibungsverbot und starkem Waffenrecht.",
+    "category": "Konservative Niedrigsteuerregion"
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Obamas Vereinigte Staaten",
+    "description": "Die Vereinigten Staaten unter Obama: Konjunkturpaket und neue Finanzregulierung nach der Krise von 2008, breitere Krankenversicherung, gesellschaftsliberale Agenda, multilaterale Diplomatie und Drohnenkrieg im Ausland.",
+    "category": "Liberale Reformrepublik"
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Clintons Vereinigte Staaten",
+    "description": "Die Vereinigten Staaten unter Clinton: Zentrismus des Dritten Weges, ausgeglichene Haushalte, Freihandel, Finanzderegulierung, restriktive Sozialhilfereform, harte Strafgesetze und Interventionen auf dem Balkan.",
+    "category": "Liberale Republik des Dritten Weges"
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Tony Blairs Vereinigtes Königreich",
+    "description": "Das Vereinigte Königreich unter New Labour: Marktwirtschaft mit mehr Geld für Gesundheit und Bildung, unabhängige Bank of England, Devolution für Schottland und Wales, harte Sicherheitsgesetze und Interventionen im Ausland.",
+    "category": "Parlamentarische Monarchie des Dritten Weges"
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "China unter Deng Xiaoping",
+    "description": "China der Reform und Öffnung: Die Kommunistische Partei behält das Machtmonopol, entkollektiviert die Landwirtschaft, schafft Sonderwirtschaftszonen, zieht ausländisches Kapital an und modernisiert Wissenschaft und Industrie.",
+    "category": "Reform-und-Öffnungs-Sozialismus"
   }
 ]
