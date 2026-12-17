@@ -20,8 +20,8 @@
   var MAX_LEVEL = 3;
   var script = document.currentScript;
   var BASE = script && script.src ? script.src.replace(/[^/]*$/, '') : '/cute/';
-  var API = ((script && script.getAttribute('data-api')) || 'https://one2axes-backend.onrender.com').replace(/\/+$/, '');
-  if (API.indexOf('%') >= 0) API = 'https://one2axes-backend.onrender.com'; // unreplaced Vite placeholder
+  var API = ((script && script.getAttribute('data-api')) || 'https://one2axes-mzql.onrender.com').replace(/\/+$/, '');
+  if (API.indexOf('%') >= 0) API = 'https://one2axes-mzql.onrender.com'; // unreplaced Vite placeholder
   var root = document.documentElement;
   var reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
