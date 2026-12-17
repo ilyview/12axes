@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T17:38:57Z",
+  "lastUpdated": "2026-12-16T23:30:01Z",
   "personality": {
-    "totalProfiles": 900,
+    "totalProfiles": 903,
     "pending": [],
     "done": [
       "lenin",
@@ -904,7 +904,10 @@
       "joshua-wong",
       "jimmy-lai",
       "shintaro-ishihara",
-      "huey-long"
+      "huey-long",
+      "thomas-sowell",
+      "karl-popper",
+      "leopoldo-ii-da-belgica"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1206,7 +1209,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 366,
+    "totalProfiles": 376,
     "pending": [],
     "done": [
       "brasil",
@@ -1574,12 +1577,22 @@
       "japao-muromachi",
       "japao-yamato",
       "china-de-beiyang",
-      "reino-da-iugoslavia"
+      "reino-da-iugoslavia",
+      "congo-belga",
+      "monaco-belle-epoque",
+      "australia-federacao",
+      "cidade-livre-de-danzig",
+      "israel-trabalhista",
+      "eua-arkansas",
+      "eua-connecticut",
+      "gaza-do-hamas",
+      "coreia-do-norte-de-kim-il-sung",
+      "singapura-de-lee-kuan-yew"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 284,
+    "totalProfiles": 289,
     "pending": [],
     "done": [
       "nsdap",
@@ -1865,7 +1878,12 @@
       "komeito",
       "partido-socialista-do-japao",
       "tpp",
-      "dab"
+      "dab",
+      "partido-verde-ecologista-do-mexico",
+      "etnocacerismo",
+      "movimento-larouche",
+      "panteras-negras",
+      "fatah"
     ]
   }
 }

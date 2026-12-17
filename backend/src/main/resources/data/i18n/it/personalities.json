@@ -5801,5 +5801,23 @@
     "name": "Huey Long",
     "role": "Governatore della Louisiana",
     "description": "Governatore e senatore della Louisiana, populista che propose Share Our Wealth: tetto ai patrimoni, reddito minimo e pensioni. Costruì strade e scuole, concentrò il potere nel suo stato e rifiutò le guerre all’estero."
+  },
+  {
+    "id": "thomas-sowell",
+    "name": "Thomas Sowell",
+    "role": "Autore di Basic Economics",
+    "description": "Economista statunitense legato alla Scuola di Chicago e alla Hoover Institution. Ex marxista, difende il libero mercato, critica le azioni positive, i controlli sui prezzi e i grandi piani intellettuali, e sottolinea incentivi e cultura."
+  },
+  {
+    "id": "karl-popper",
+    "name": "Karl Popper",
+    "role": "Teorico della società aperta",
+    "description": "Filosofo della scienza austro-britannico che propose la falsificabilità. Difese la società aperta, la democrazia liberale e le riforme graduali, e attaccò lo storicismo e il totalitarismo che vedeva in Platone, Hegel e Marx."
+  },
+  {
+    "id": "leopoldo-ii-da-belgica",
+    "name": "Leopoldo II del Belgio",
+    "role": "Padrone del Congo Libero",
+    "description": "Re dei Belgi che trasformò lo Stato Libero del Congo in un dominio personale, estraendo gomma e avorio con lavoro forzato, mutilazioni e milioni di morti. In patria regnò sotto una costituzione e costruì monumenti."
   }
 ]

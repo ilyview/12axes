@@ -250,6 +250,12 @@ export interface PartyDimensionMatch {
   match: PartyMatch;
 }
 
+export interface CountryGroup {
+  group: 'current' | 'historical' | 'region';
+  top: CountryMatch;
+  dimensions: CountryDimensionMatch[];
+}
+
 export interface QuizResult {
   axes: AxisResult[];
   topMatch: IdeologyMatch;
@@ -259,8 +265,11 @@ export interface QuizResult {
   topCountryMatches: CountryMatch[];
   topHistoricalCountryMatch: CountryMatch;
   countryDimensionMatches: CountryDimensionMatch[];
+  /** As abas da seção de países; o motor da wiki não as calcula. */
+  countryGroups?: CountryGroup[];
   bottomCountryMatches: CountryMatch[];
   topPersonalityMatch: PersonalityMatch;
+  contrastPersonalityMatch?: PersonalityMatch | null;
   personalityMatches: PersonalityMatch[];
   dimensionMatches: DimensionMatch[];
   bottomPersonalityMatches: PersonalityMatch[];
