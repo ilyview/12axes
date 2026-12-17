@@ -2254,5 +2254,65 @@
     "name": "Singapour de Lee Kuan Yew",
     "description": "Gouvernement de Lee Kuan Yew, marqué par l’hégémonie du PAP, l’opposition et la presse bridées, des lois sévères, l’industrialisation par capitaux étrangers, un port franc, le logement public massif et le service militaire obligatoire.",
     "category": "Autoritarisme développementiste"
+  },
+  {
+    "id": "estado-wa",
+    "name": "État Wa (Birmanie)",
+    "description": "Zone autonome à la frontière chinoise, dirigée par le Parti uni de l’État Wa, d’origine maoïste, avec sa propre armée, sans élections, des terres d’État et une économie minière, de caoutchouc et de commerce avec la Chine.",
+    "category": "Parti-État armé autonome"
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "description": "Zone économique privée sur l’île de Roatán gérée par une entreprise étrangère, avec réglementation au choix, impôts faibles, arbitrage privé, adhésion par contrat et usage du bitcoin, en litige juridique avec le Honduras.",
+    "category": "Zone privée libertarienne"
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Îles Caïmans (Royaume-Uni)",
+    "description": "Territoire britannique autonome des Caraïbes sans impôt sur le revenu, les bénéfices ou les successions, pôle mondial des fonds et banques offshore, avec un parlement élu, une majorité chrétienne et de nombreux travailleurs étrangers.",
+    "category": "Centre financier offshore"
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistrie (Moldavie)",
+    "description": "Territoire séparatiste non reconnu de Moldavie, soutenu par des troupes russes, avec des symboles soviétiques, une économie dominée par le conglomérat Sheriff, une opposition bridée et une forte présence de l’État.",
+    "category": "Région séparatiste néosoviétique"
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tibet (Chine)",
+    "description": "Région autonome dirigée par le Parti communiste chinois : forte surveillance, bouddhisme tibétain contrôlé par l’État, assimilation par le mandarin, répression du séparatisme et économie portée par des projets centraux et des subventions.",
+    "category": "Région autonome contrôlée par le parti"
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "Dakota du Sud (États-Unis)",
+    "description": "État rural des Grandes Plaines dominé par les républicains, sans impôt sur le revenu, avec agriculture et élevage, un secteur financier attiré par la déréglementation, une interdiction quasi totale de l’avortement et un large droit aux armes.",
+    "category": "Région conservatrice à faible fiscalité"
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Les États-Unis d’Obama",
+    "description": "Les États-Unis sous Obama : relance et nouvelle régulation financière après la crise de 2008, couverture santé élargie, programme socialement libéral, diplomatie multilatérale et guerre des drones à l’étranger.",
+    "category": "République libérale réformiste"
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Les États-Unis de Clinton",
+    "description": "Les États-Unis sous Clinton : centrisme de la troisième voie, budgets équilibrés, libre-échange, déréglementation financière, réforme restrictive de l’aide sociale, lois pénales sévères et interventions dans les Balkans.",
+    "category": "République libérale de la troisième voie"
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Le Royaume-Uni de Tony Blair",
+    "description": "Le Royaume-Uni sous le New Labour : économie de marché, plus de dépenses pour la santé et l’éducation, Banque d’Angleterre indépendante, dévolution à l’Écosse et au pays de Galles, lois sécuritaires dures et interventions extérieures.",
+    "category": "Monarchie parlementaire de la troisième voie"
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "La Chine de Deng Xiaoping",
+    "description": "La Chine de la réforme et de l’ouverture : le Parti communiste garde le monopole du pouvoir tout en décollectivisant l’agriculture, en créant des zones économiques spéciales, en attirant des capitaux étrangers et en modernisant science et industrie.",
+    "category": "Socialisme de réforme et d’ouverture"
   }
 ]

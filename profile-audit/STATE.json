@@ -1219,7 +1219,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 382,
+    "totalProfiles": 392,
     "pending": [],
     "done": [
       "brasil",
@@ -1597,7 +1597,17 @@
       "eua-connecticut",
       "gaza-do-hamas",
       "coreia-do-norte-de-kim-il-sung",
-      "singapura-de-lee-kuan-yew"
+      "singapura-de-lee-kuan-yew",
+      "estado-wa",
+      "prospera",
+      "ilhas-cayman",
+      "transnistria",
+      "tibete-china",
+      "eua-dakota-do-sul",
+      "eua-de-obama",
+      "eua-de-clinton",
+      "reino-unido-de-tony-blair",
+      "china-de-deng-xiaoping"
     ]
   },
   "totalProfiles": 1207,
