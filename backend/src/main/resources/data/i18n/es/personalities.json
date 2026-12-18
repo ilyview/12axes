@@ -6093,5 +6093,29 @@
     "name": "Wu Jinglian",
     "role": "Economista de la reforma china",
     "description": "Economista chino apodado “Wu Mercado”. Asesor de las reformas, defiende la economía de mercado, la competencia, la apertura y el Estado de derecho, frente a la planificación central y el capitalismo de amigos."
+  },
+  {
+    "id": "gilles-deleuze",
+    "name": "Gilles Deleuze",
+    "role": "Coautor de El Anti Edipo",
+    "description": "Filósofo posestructuralista francés, Deleuze convirtió la diferencia y el deseo en fuerzas creativas. Con Guattari criticó el capitalismo, el Estado y el psicoanálisis en El Anti Edipo y Mil mesetas, y propuso la micropolítica, el nomadismo y el rizoma."
+  },
+  {
+    "id": "eduardo-bolsonaro",
+    "name": "Eduardo Bolsonaro",
+    "role": "Exdiputado, hijo de Bolsonaro",
+    "description": "Exdiputado por São Paulo e hijo de Jair Bolsonaro, vive en EE. UU. desde 2025 e instó a Washington a sancionar a Brasil; perdió el escaño por ausencias y fue condenado por coacción. Defiende las armas, los valores cristianos, Israel y a Trump."
+  },
+  {
+    "id": "ricardo-almeida",
+    "name": "Ricardo Almeida",
+    "role": "Coordinador nacional del MBL",
+    "description": "Filósofo, doctorando de la USP, exalumno de Olavo de Carvalho, coordinador nacional del MBL y director de su Livro Amarelo, vinculado al partido Missão. Reaccionario y musulmán declarado, apoyó a Erdogan y Palestina y defiende un liberalismo pragmático guiado por el Estado."
+  },
+  {
+    "id": "yan-xishan",
+    "name": "Yan Xishan",
+    "role": "Caudillo de Shanxi",
+    "description": "Gobernador de Shanxi durante casi cuatro décadas, el «Gobernador Modelo» manejó la provincia como un feudo y se mantuvo oportunistamente neutral entre los caudillos. Combatió el opio, amplió la escuela para niños y niñas y creó industria estatal, hasta huir a Taiwán en 1949."
   }
 ]

@@ -6093,5 +6093,29 @@
     "name": "Wu Jinglian",
     "role": "Economista delle riforme",
     "description": "Economista cinese soprannominato “Wu Mercato”. Consigliere delle riforme, sostiene economia di mercato, concorrenza, apertura e Stato di diritto, contro la pianificazione centrale e il capitalismo clientelare."
+  },
+  {
+    "id": "gilles-deleuze",
+    "name": "Gilles Deleuze",
+    "role": "Coautore dell'Anti-Edipo",
+    "description": "Filosofo poststrutturalista francese, Deleuze fece di differenza e desiderio forze creative. Con Guattari criticò capitalismo, Stato e psicoanalisi nell'Anti-Edipo e in Mille piani, proponendo micropolitica, nomadismo e rizoma."
+  },
+  {
+    "id": "eduardo-bolsonaro",
+    "name": "Eduardo Bolsonaro",
+    "role": "Ex deputato, figlio di Jair",
+    "description": "Ex deputato di San Paolo e figlio di Jair Bolsonaro, negli USA dal 2025, ha sollecitato sanzioni americane contro il Brasile; ha perso il seggio per assenze ed è stato condannato per coercizione. Sostiene armi, valori cristiani, Israele e Trump."
+  },
+  {
+    "id": "ricardo-almeida",
+    "name": "Ricardo Almeida",
+    "role": "Coordinatore nazionale MBL",
+    "description": "Filosofo e dottorando all'USP, ex allievo di Olavo de Carvalho, coordinatore nazionale MBL e direttore del Livro Amarelo, vicino al partito Missão. Reazionario e musulmano dichiarato, ha sostenuto Erdogan e Palestina e difende un liberalismo pragmatico guidato dallo Stato."
+  },
+  {
+    "id": "yan-xishan",
+    "name": "Yan Xishan",
+    "role": "Warlord dello Shanxi",
+    "description": "Governatore dello Shanxi per quasi quarant'anni, il «Governatore modello» gestì la provincia come un feudo, restando opportunisticamente neutrale tra i warlord. Combatté l'oppio, estese l'istruzione a ragazzi e ragazze e creò industria statale, fino alla fuga a Taiwan nel 1949."
   }
 ]
