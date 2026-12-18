@@ -630,9 +630,12 @@ export const de: DeepPartial<Strings> = {
   resultsNavParties: 'Parteien',
   resultsNavIdeologies: 'Ideologien',
   resultsNavCompass: 'Kompass',
+  resultsNavValues: 'Werte',
   resultsNavSpectra: 'Spektren',
   spectraTitle: 'Politische Spektren',
   spectraClosest: (ideology) => `Nächste Ideologie: ${ideology}`,
+  valuesSectionTitle: 'Deine Werte',
+  valuesNeutralTag: 'Ausgewogene Position',
   valueInfoAria: (name) => `Details zu ${name}`,
   compassTitle: 'Politischer Kompass',
   compassAuthoritarian: 'Autorität',
@@ -906,6 +909,7 @@ export const de: DeepPartial<Strings> = {
   shareElectionsTitle: 'Der Kandidat, der meinem Profil am nächsten steht | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? ` (${party})` : ''}: ${percent}% Übereinstimmung mit mir. Mach den Test und finde deinen: 12axes.vercel.app`,
   sharePartiesCta: 'Parteien teilen',
+  shareCompassCta: 'Werte und Kompass teilen',
   shareMapCta: 'Karte teilen',
   shareMapFilePrefix: '12axes-karte',
   shareMapTitle: 'Meine Übereinstimmungskarte | 12axes.vercel.app',
@@ -942,6 +946,7 @@ export const de: DeepPartial<Strings> = {
     `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
   shareNearbyPersonalities: 'NAHE PERSÖNLICHKEITEN',
   shareNearbyParties: 'NAHE PARTEIEN',
+  shareValuesCompass: 'WERTE UND KOMPASS',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'Die Persönlichkeiten, die meinem Profil am nächsten sind | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -955,6 +960,12 @@ export const de: DeepPartial<Strings> = {
     `Sieh dir die Parteien an, die meinem politischen Profil am nächsten sind, im 12 Axes Politiktest!\n\n` +
     `🏛️ Am besten passende heutige Partei:\n` +
     `${name} - ${percent}% Übereinstimmung\n\n` +
+    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'Meine Werte und mein politischer Kompass | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Sieh dir meine Werte und meinen politischen Kompass im 12 Axes Politiktest an!\n\n` +
+    `💡 Meine Ideologie:\n${ideology}\n\n` +
     `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Ich habe mein ideologisches Profil im 12 Axes Politiktest entdeckt!\n\n` +

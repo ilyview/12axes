@@ -2718,5 +2718,13 @@
     "phrase": "Ich will eine Republik freier Kleinbauern mit begrenzter Zentralregierung, starken Bundesstaaten, Gewissensfreiheit und Misstrauen gegenüber Banken und Privilegien.",
     "category": "Libertär",
     "eli5": "Das sind die Ideen von Thomas Jefferson, einem der Gründer der USA. Er wollte ein Land aus freien kleinen Bauern, mit einer kleinen Zentralregierung und Bundesstaaten mit viel Macht. Er fand, jeder sollte die Religion haben dürfen, die er will, und er misstraute großen Banken und allen, die zu viel Macht sammeln."
+  },
+  {
+    "id": "socialismo-bukharinista",
+    "name": "Bucharinismus",
+    "description": "Bolschewistische Strömung, die die NEP verteidigt: schrittweiser Sozialismus mit Märkten und einem Bündnis mit der Bauernschaft, Industrie finanziert durch die Landwirtschaft, Ablehnung der Zwangskollektivierung und der starren Planung des Stalinismus.",
+    "phrase": "Ich will den Sozialismus schrittweise aufbauen, mit Märkten, Genossenschaften und einem Bündnis mit der Bauernschaft, ohne Zwangskollektivierung und ohne Terror.",
+    "category": "Linke",
+    "eli5": "Bucharin meinte, der Sozialismus solle langsam kommen, Schritt für Schritt. Bauern durften verkaufen, was sie anbauten, und Geld verdienen, während der Staat die großen Fabriken führte. Er war dagegen, den Menschen ihre Höfe mit Gewalt wegzunehmen."
   }
 ]

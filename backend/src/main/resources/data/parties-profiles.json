@@ -5049,5 +5049,124 @@
       "moral": 19.0,
       "tecnologia": 47.2
     }
+  },
+  {
+    "partyId": "tisza",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 87.8,
+      "poder": 45.2,
+      "imigracao": 76.9,
+      "diplomacia": 41.9,
+      "intervencao": 53.9,
+      "economia": 49.0,
+      "controle": 42.7,
+      "comercio": 42.0,
+      "religiao": 46.1,
+      "moral": 38.2,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "partyId": "mi-hazank",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 84.8,
+      "poder": 51.1,
+      "imigracao": 93.0,
+      "diplomacia": 51.9,
+      "intervencao": 56.0,
+      "economia": 61.5,
+      "controle": 59.7,
+      "comercio": 82.1,
+      "religiao": 19.1,
+      "moral": 9.2,
+      "tecnologia": 30.6
+    }
+  },
+  {
+    "partyId": "mszp",
+    "vector": {
+      "estrutura": 30.1,
+      "representacao": 86.7,
+      "poder": 36.3,
+      "imigracao": 42.3,
+      "diplomacia": 32.8,
+      "intervencao": 51.6,
+      "economia": 56.2,
+      "controle": 48.5,
+      "comercio": 33.0,
+      "religiao": 73.4,
+      "moral": 68.4,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "partyId": "jobbik-era-radical",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 65.8,
+      "poder": 79.8,
+      "imigracao": 92.2,
+      "diplomacia": 61.1,
+      "intervencao": 44.5,
+      "economia": 67.3,
+      "controle": 68.5,
+      "comercio": 85.2,
+      "religiao": 20.2,
+      "moral": 6.6,
+      "tecnologia": 31.5
+    }
+  },
+  {
+    "partyId": "partido-socialista-chile",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 86.7,
+      "poder": 39.0,
+      "imigracao": 33.2,
+      "diplomacia": 28.2,
+      "intervencao": 58.4,
+      "economia": 76.5,
+      "controle": 63.1,
+      "comercio": 48.9,
+      "religiao": 69.5,
+      "moral": 75.3,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "partyId": "pdc-chile",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 82.5,
+      "poder": 42.5,
+      "imigracao": 41.1,
+      "diplomacia": 35.0,
+      "intervencao": 52.7,
+      "economia": 66.4,
+      "controle": 58.9,
+      "comercio": 51.1,
+      "religiao": 38.4,
+      "moral": 30.4,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "partyId": "renovacion-nacional",
+    "vector": {
+      "estrutura": 24.5,
+      "representacao": 82.5,
+      "poder": 56.6,
+      "imigracao": 61.6,
+      "diplomacia": 46.4,
+      "intervencao": 53.9,
+      "economia": 27.4,
+      "controle": 26.4,
+      "comercio": 20.5,
+      "religiao": 36.1,
+      "moral": 35.6,
+      "tecnologia": 72.0
+    }
   }
 ]

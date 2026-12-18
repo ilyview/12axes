@@ -2724,5 +2724,13 @@
     "description": "Doctrine of Thomas Jefferson that defends a republic of small farmers, limited federal government, states' rights, individual liberties, separation of church and state and distrust of banks and concentrated power.",
     "phrase": "I want a republic of free small farmers, with limited central government, strong states, freedom of conscience and distrust of banks and privilege.",
     "eli5": "These are the ideas of Thomas Jefferson, one of the founders of the United States. He wanted a country of free small farmers, with a small central government and states with a lot of power. He believed everyone should be free to follow any religion and he distrusted big banks and anyone who gathers too much power."
+  },
+  {
+    "id": "socialismo-bukharinista",
+    "name": "Bukharinism",
+    "category": "Left",
+    "description": "Bolshevik current that defends the NEP: gradual socialism with markets and an alliance with the peasantry, industry funded by agriculture, and rejection of forced collectivization and the rigid planning of Stalinism.",
+    "phrase": "I want to build socialism gradually, with markets, cooperatives and an alliance with the peasantry, without forced collectivization or terror.",
+    "eli5": "Bukharin thought socialism should come slowly, step by step. Farmers could sell what they grew and earn money, while the government ran the big factories. He was against taking farms away from people by force."
   }
 ]

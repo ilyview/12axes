@@ -2718,5 +2718,13 @@
     "phrase": "Quiero una república de pequeños agricultores libres, con gobierno central limitado, estados fuertes, libertad de conciencia y desconfianza hacia los bancos y los privilegios.",
     "category": "Libertario",
     "eli5": "Son las ideas de Thomas Jefferson, uno de los fundadores de Estados Unidos. Quería un país de pequeños agricultores libres, con un gobierno central pequeño y estados con mucho poder. Creía que cada uno debía poder seguir la religión que quisiera y desconfiaba de los grandes bancos y de quien junta demasiado poder."
+  },
+  {
+    "id": "socialismo-bukharinista",
+    "name": "Bujarinismo",
+    "description": "Corriente bolchevique que defiende la NEP: socialismo gradual con mercados y alianza con el campesinado, industria financiada por la agricultura y rechazo de la colectivización forzosa y de la planificación rígida del estalinismo.",
+    "phrase": "Quiero construir el socialismo de forma gradual, con mercados, cooperativas y una alianza con el campesinado, sin colectivización forzosa ni terror.",
+    "category": "Izquierda",
+    "eli5": "Bujarin pensaba que el socialismo debía llegar despacio, paso a paso. Los campesinos podían vender lo que cultivaban y ganar dinero, mientras el gobierno dirigía las grandes fábricas. Estaba en contra de quitarle las granjas a la gente por la fuerza."
   }
 ]

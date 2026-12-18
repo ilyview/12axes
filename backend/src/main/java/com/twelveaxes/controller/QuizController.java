@@ -27,6 +27,7 @@ import com.twelveaxes.service.CountryMatcherService;
 import com.twelveaxes.service.CountryDimensionMatcherService;
 import com.twelveaxes.service.IdeologyMatcherService;
 import com.twelveaxes.service.PartyMatcherService;
+import com.twelveaxes.service.PoliticalValuesService;
 import com.twelveaxes.service.PartyDimensionMatcherService;
 import com.twelveaxes.service.PersonalityMatcherService;
 import com.twelveaxes.service.QuizDataService;
@@ -65,6 +66,7 @@ public class QuizController {
     private final AxisTensionService axisTensionService;
     private final BookRecommendationService bookRecommendationService;
     private final DimensionMatcherService dimensionMatcherService;
+    private final PoliticalValuesService politicalValuesService;
     private final ElectionService electionService;
 
     public QuizController(
@@ -80,6 +82,7 @@ public class QuizController {
             AxisTensionService axisTensionService,
             DimensionMatcherService dimensionMatcherService,
             BookRecommendationService bookRecommendationService,
+            PoliticalValuesService politicalValuesService,
             ElectionService electionService
     ) {
         this.dataService = dataService;
@@ -94,6 +97,7 @@ public class QuizController {
         this.axisTensionService = axisTensionService;
         this.dimensionMatcherService = dimensionMatcherService;
         this.bookRecommendationService = bookRecommendationService;
+        this.politicalValuesService = politicalValuesService;
         this.electionService = electionService;
     }
 
@@ -291,6 +295,7 @@ public class QuizController {
                 topHistoricalParty,
                 partyDimensionMatches,
                 partyMatcherService.findBottomMatches(axes, lang, religion),
+                politicalValuesService.resolve(axes, lang, religion),
                 electionService.findActive(axes, lang)
         );
     }

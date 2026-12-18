@@ -2691,5 +2691,13 @@
     "phrase": "Je veux une république de petits agriculteurs libres, avec un gouvernement central limité, des États forts, la liberté de conscience et de la méfiance envers les banques et les privilèges.",
     "category": "Libertarien",
     "eli5": "Ce sont les idées de Thomas Jefferson, l'un des fondateurs des États-Unis. Il voulait un pays de petits agriculteurs libres, avec un petit gouvernement central et des États qui ont beaucoup de pouvoir. Il pensait que chacun devait pouvoir suivre la religion de son choix et il se méfiait des grandes banques et de ceux qui accumulent trop de pouvoir."
+  },
+  {
+    "id": "socialismo-bukharinista",
+    "name": "Boukharinisme",
+    "description": "Courant bolchevique qui défend la NEP : socialisme graduel avec marchés et alliance avec la paysannerie, industrie financée par l’agriculture, et rejet de la collectivisation forcée et de la planification rigide du stalinisme.",
+    "phrase": "Je veux construire le socialisme progressivement, avec des marchés, des coopératives et une alliance avec la paysannerie, sans collectivisation forcée ni terreur.",
+    "category": "Gauche",
+    "eli5": "Boukharine pensait que le socialisme devait arriver lentement, étape par étape. Les paysans pouvaient vendre ce qu'ils cultivaient et gagner de l'argent, tandis que l'État dirigeait les grandes usines. Il était contre le fait de prendre les fermes aux gens par la force."
   }
 ]

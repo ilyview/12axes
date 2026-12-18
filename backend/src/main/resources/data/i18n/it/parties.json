@@ -1780,5 +1780,47 @@
     "name": "Fatah",
     "description": "Movimento nazionalista palestinese fondato da Yasser Arafat alla fine degli anni Cinquanta. Forza principale dell'OLP, passò dalla lotta armata ai negoziati con Israele e alla soluzione dei due Stati, e governa l'Autorità Palestinese.",
     "category": "Partito"
+  },
+  {
+    "id": "tisza",
+    "name": "Rispetto e Libertà (Tisza)",
+    "description": "Partito di Péter Magyar, al governo dalle elezioni del 2026, in cui ha ottenuto due terzi del Parlamento. Di centrodestra e filoeuropeo, promette di combattere la corruzione del sistema di Orbán, garantire l'indipendenza della magistratura e adottare l'euro.",
+    "category": "Partito"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Movimento La Nostra Patria (Mi Hazánk)",
+    "description": "Partito di estrema destra fondato nel 2018 da László Toroczkai, dissidente del Jobbik. Difende il nazionalismo ungherese, il conservatorismo cristiano e restrizioni radicali all'immigrazione, e si oppone all'Unione Europea e agli aiuti militari all'Ucraina.",
+    "category": "Partito"
+  },
+  {
+    "id": "mszp",
+    "name": "Partito Socialista Ungherese (MSZP)",
+    "description": "Erede socialdemocratico del partito comunista, uno dei due maggiori partiti ungheresi fino al 2010. Ha governato nel 1994–1998 e nel 2002–2010, ha portato il paese nell'Unione Europea nel 2004 e ha adottato austerità fiscale e riforme di mercato.",
+    "category": "Partito"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (era radicale)",
+    "description": "Movimento nazionalista radicale diventato la terza forza dell'Ungheria nel 2010. Difendeva il nazionalismo etnico, la revisione del Trattato del Trianon, l'euroscetticismo e una retorica ostile verso rom ed ebrei, con legami con la Guardia Ungherese.",
+    "category": "Partito"
+  },
+  {
+    "id": "partido-socialista-chile",
+    "name": "Partito Socialista (PS)",
+    "description": "Partito di Salvador Allende, fondato nel 1933, marxista e poi socialdemocratico. Fece parte dell'Unità Popolare (1970–73), fu centrale nella Concertación ed elesse Ricardo Lagos e Michelle Bachelet, difendendo i diritti sociali e uno Stato forte.",
+    "category": "Partito"
+  },
+  {
+    "id": "pdc-chile",
+    "name": "Partito Democratico Cristiano (PDC)",
+    "description": "Partito di centro fondato nel 1957, di ispirazione cristiana e sociale. Governò con Eduardo Frei Montalva (1964–70) e guidò la Concertación con Aylwin e Frei Ruiz-Tagle, difendendo riforme graduali, giustizia sociale, economia sociale di mercato e democrazia.",
+    "category": "Partito"
+  },
+  {
+    "id": "renovacion-nacional",
+    "name": "Rinnovamento Nazionale (RN)",
+    "description": "Partito di centrodestra nato nel 1987, erede della destra che sostenne il regime di Pinochet e poi accettò la democrazia. Elesse Sebastián Piñera (2010–14, 2018–22) e difende il libero mercato, l'ordine pubblico, i valori tradizionali e la democrazia liberale.",
+    "category": "Partito"
   }
 ]
