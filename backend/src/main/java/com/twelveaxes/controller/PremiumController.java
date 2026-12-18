@@ -101,25 +101,29 @@ public class PremiumController {
         }
 
         String normalizedReligion = ReligionFilter.normalize(religion, region);
+        ResultRequest answers = answersFor(request, values, lang);
+        return answers == null
+                ? premiumReportService.report(axes, lang, normalizedReligion)
+                : premiumReportService.report(answers, lang, normalizedReligion);
+    }
+
+    /**
+     * As respostas so entram se ainda produzirem exatamente estes valores: o relatorio de um resultado nao mostra o
+     * que pesou nas respostas de outro. Quando nao batem, sao ignoradas em vez de recusadas: o navegador guarda o que
+     * foi respondido no dia do quiz, e o banco de perguntas muda depois. Recusar trancava quem ja pagou.
+     */
+    private ResultRequest answersFor(PremiumRequest request, List<Double> values, String lang) {
         if (request.answers() == null || request.answers().isEmpty()) {
-            return premiumReportService.report(axes, lang, normalizedReligion);
+            return null;
         }
-        // Com respostas, elas precisam produzir exatamente estes 12 valores: o relatorio de um resultado nao
-        // mostra o que pesou nas respostas de outro.
         ResultRequest answers = new ResultRequest(request.answers(), "short", request.archetype());
-        List<Double> fromAnswers;
         try {
-            fromAnswers = scoringService.positionalValues(scoringService.score(answers, lang));
-        } catch (ResponseStatusException invalidAnswers) {
-            fromAnswers = List.of();
+            List<Double> fromAnswers = scoringService.positionalValues(scoringService.score(answers, lang));
+            return EntitlementToken.hashOf(fromAnswers).equals(EntitlementToken.hashOf(values)) ? answers : null;
+        } catch (ResponseStatusException e) {
+            LOG.info("Respostas antigas ignoradas no relatorio: {}", e.getReason());
+            return null;
         }
-        if (!EntitlementToken.hashOf(fromAnswers).equals(EntitlementToken.hashOf(values))) {
-            // Respostas guardadas de outra versao do quiz (ex.: antes dos eixos metodo e distribuicao) ou de outro
-            // resultado: o relatorio sai so pelos valores, sem o detalhe das respostas, em vez de falhar.
-            LOG.info("Relatorio sem respostas: elas nao correspondem aos valores informados");
-            return premiumReportService.report(axes, lang, normalizedReligion);
-        }
-        return premiumReportService.report(answers, lang, normalizedReligion);
     }
 
     /**

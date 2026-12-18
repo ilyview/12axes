@@ -1230,7 +1230,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 394,
+    "totalProfiles": 396,
     "pending": [],
     "done": [
       "brasil",
@@ -1620,7 +1620,9 @@
       "reino-unido-de-tony-blair",
       "china-de-deng-xiaoping",
       "suica-republica-liberal",
-      "argentina-republica-liberal"
+      "argentina-republica-liberal",
+      "mexico-de-porfirio-diaz",
+      "confederacao-germanica"
     ]
   },
   "totalProfiles": 1207,
