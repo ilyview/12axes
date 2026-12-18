@@ -15536,5 +15536,73 @@
       "moral": 41.1,
       "tecnologia": 62.0
     }
+  },
+  {
+    "personalityId": "gilles-deleuze",
+    "vector": {
+      "estrutura": 80.8,
+      "representacao": 85.4,
+      "poder": 16.0,
+      "imigracao": 11.8,
+      "diplomacia": 19.8,
+      "intervencao": 75.8,
+      "economia": 74.3,
+      "controle": 58.9,
+      "comercio": 44.3,
+      "religiao": 87.0,
+      "moral": 88.4,
+      "tecnologia": 70.0
+    }
+  },
+  {
+    "personalityId": "eduardo-bolsonaro",
+    "vector": {
+      "estrutura": 53.9,
+      "representacao": 74.6,
+      "poder": 51.1,
+      "imigracao": 78.4,
+      "diplomacia": 65.5,
+      "intervencao": 35.2,
+      "economia": 16.8,
+      "controle": 17.8,
+      "comercio": 35.0,
+      "religiao": 12.3,
+      "moral": 7.3,
+      "tecnologia": 70.9
+    }
+  },
+  {
+    "personalityId": "ricardo-almeida",
+    "vector": {
+      "estrutura": 35.8,
+      "representacao": 76.9,
+      "poder": 68.8,
+      "imigracao": 61.8,
+      "diplomacia": 53.6,
+      "intervencao": 47.3,
+      "economia": 52.2,
+      "controle": 64.3,
+      "comercio": 70.0,
+      "religiao": 15.7,
+      "moral": 10.7,
+      "tecnologia": 63.5
+    }
+  },
+  {
+    "personalityId": "yan-xishan",
+    "vector": {
+      "estrutura": 66.1,
+      "representacao": 15.7,
+      "poder": 83.4,
+      "imigracao": 78.7,
+      "diplomacia": 69.3,
+      "intervencao": 53.9,
+      "economia": 65.9,
+      "controle": 83.6,
+      "comercio": 81.6,
+      "religiao": 38.2,
+      "moral": 17.7,
+      "tecnologia": 63.5
+    }
   }
 ]
