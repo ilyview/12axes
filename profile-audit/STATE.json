@@ -1635,7 +1635,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 304,
+    "totalProfiles": 307,
     "pending": [],
     "done": [
       "nsdap",
@@ -1935,7 +1935,10 @@
       "jobbik-era-radical",
       "partido-socialista-chile",
       "pdc-chile",
-      "renovacion-nacional"
+      "renovacion-nacional",
+      "partido-liberal-colombia",
+      "partido-conservador-colombia",
+      "cambio-radical"
     ]
   }
 }
