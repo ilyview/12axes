@@ -4,7 +4,7 @@ import { splitName } from '../utils/countryMapData';
 import { personalityInitials } from '../utils/personalityImage';
 import type { WikiFilterText, WikiListText, WikiText } from './strings';
 import { DEFAULT_PREFS, matchesPrefs, WikiPrefs, type WikiPrefsState } from './WikiPrefs';
-import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
+import { countFilters, EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
 
 /** Um item da lista: na página, é o nome com o link, dentro do grupo dele. */
 export interface WikiListItem {
@@ -94,6 +94,14 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
   const filtered = useMemo(() => sortItems(filterItems(items, group, query, filter, prefs), sort), [items, group, query, filter, prefs, sort]);
   // "Recentes": uma lista só, sem grupos, para os novos ficarem no topo.
   const shown = useMemo(() => (sort === 'recent' ? byGroup(filtered, []) : byGroup(filtered, groups)), [filtered, groups, sort]);
+  // "Limpar filtros" zera tudo de uma vez: busca, grupo, eixos, região e religião.
+  const dirty = query !== '' || group !== null || countFilters(filter) > 0 || prefs.region !== DEFAULT_PREFS.region || prefs.religion !== DEFAULT_PREFS.religion;
+  const clearAll = () => {
+    setQuery('');
+    setGroup(null);
+    setFilter(EMPTY_FILTER);
+    setPrefs(DEFAULT_PREFS);
+  };
   const tint = (id: string) => ({ '--group': groupColors?.[id] ?? 'var(--floresta)' }) as CSSProperties;
 
   return (
@@ -135,7 +143,16 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
         </nav>
 
         <div className="e-wiki-list">
-          {filtered.length < items.length && <p className="e-wiki-count">{text.showing(filtered.length, items.length)}</p>}
+          {(dirty || filtered.length < items.length) && (
+            <p className="e-wiki-count">
+              {text.showing(filtered.length, items.length)}
+              {dirty && filterText && (
+                <button type="button" className="e-wiki-clear" onClick={clearAll}>
+                  {filterText.clear}
+                </button>
+              )}
+            </p>
+          )}
           {shown.length === 0 && <p>{list.empty}</p>}
           {shown.map((section) => (
             <section key={section.id} style={tint(section.id)}>

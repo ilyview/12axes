@@ -932,7 +932,8 @@
       "yan-xishan",
       "aleksandr-bogdanov",
       "anatoli-lunacharsky",
-      "nikolai-bukharin"
+      "nikolai-bukharin",
+      "imperador-jimmu"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 512,
@@ -1238,7 +1239,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 396,
+    "totalProfiles": 397,
     "pending": [],
     "done": [
       "brasil",
@@ -1630,7 +1631,8 @@
       "suica-republica-liberal",
       "argentina-republica-liberal",
       "mexico-de-porfirio-diaz",
-      "confederacao-germanica"
+      "confederacao-germanica",
+      "reino-de-goryeo"
     ]
   },
   "totalProfiles": 1211,

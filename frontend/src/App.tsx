@@ -39,6 +39,8 @@ import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
 import { applyGoatMode } from './utils/goatism';
 import { getRegion, REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion, type Region } from './utils/region';
+import { ReligionFilterContext } from './components/results/ReligionFilterToggle';
+import { isReligionFilterOn, setReligionFilterOn } from './utils/religionFilter';
 import { PrefsBar, type RegionPref, type ReligionPref } from './components/editorial/PrefsBar';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
@@ -383,6 +385,8 @@ function MainApp() {
   const [isLoading, setIsLoading] = useState(FULL_MODE || SHARED_RESULT_VALUES !== null);
   const [isSharedView, setIsSharedView] = useState(false);
   const [religion, setReligion] = useState<Religion | null>(SHARED_RELIGION);
+  const [religionFilterOn, setReligionFilterState] = useState(isReligionFilterOn);
+  const [isTogglingFilter, setIsTogglingFilter] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isAdvancing, setIsAdvancing] = useState(false);
   // Toggle do desktop; no mobile fica escondido e sempre ligado.
@@ -1044,7 +1048,7 @@ function MainApp() {
     const saved = editableAnswers;
     setRegion(nextRegion);
     try {
-      const next = await fetchSharedResult(result.axes.map((axis) => axis.leftPercent), nextReligion);
+      const next = await fetchSharedResult(resultVector(result.axes), nextReligion);
       setResult(next);
       setReligion(nextReligion);
       const url = sharedResultUrl(next, nextReligion);
@@ -1059,6 +1063,25 @@ function MainApp() {
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
+  // Liga ou desliga o filtro de religião no resultado todo: recalcula os rankings sem mudar a religião escolhida.
+  async function toggleReligionFilter() {
+    if (!result) {
+      return;
+    }
+    const nextOn = !religionFilterOn;
+    setIsTogglingFilter(true);
+    setReligionFilterOn(nextOn);
+    try {
+      setResult(await fetchSharedResult(resultVector(result.axes), religion, result.topMatch.ideologyId === 'hatred'));
+      setReligionFilterState(nextOn);
+    } catch (err) {
+      setReligionFilterOn(!nextOn);
+      setError(err instanceof Error ? err.message : t.errCalc);
+    } finally {
+      setIsTogglingFilter(false);
     }
   }
 
@@ -1538,21 +1561,23 @@ function MainApp() {
 
       {screen === 'results' && result && (quiz || isSharedView) && (
         <Suspense fallback={<QuizSkeleton message={t.loadingAnalysis} />}>
-          <ResultsScreen
-            key={`${religion ?? 'none'}|${getRegion() ?? 'global'}`}
-            result={result}
-            quiz={quiz}
-            axes={resultAxes}
-            axisResults={resultByAxis}
-            isSharing={isSharing}
-            error={error}
-            onShare={() => void downloadResultsPng()}
-            religion={religion}
-            onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
-            onSimulate={simulateAxes}
-            premiumAnswers={editableAnswers}
-            continueQuiz={continueProps()}
-          />
+          <ReligionFilterContext.Provider value={religion ? { on: religionFilterOn, busy: isTogglingFilter, onToggle: () => void toggleReligionFilter() } : null}>
+            <ResultsScreen
+              key={`${religion ?? 'none'}|${religionFilterOn}|${getRegion() ?? 'global'}`}
+              result={result}
+              quiz={quiz}
+              axes={resultAxes}
+              axisResults={resultByAxis}
+              isSharing={isSharing}
+              error={error}
+              onShare={() => void downloadResultsPng()}
+              religion={religion}
+              onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
+              onSimulate={simulateAxes}
+              premiumAnswers={editableAnswers}
+              continueQuiz={continueProps()}
+            />
+          </ReligionFilterContext.Provider>
         </Suspense>
       )}
 
