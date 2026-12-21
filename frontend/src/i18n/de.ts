@@ -168,7 +168,7 @@ export const de: DeepPartial<Strings> = {
       comercio: { left: 'Unterstützung für den Schutz der nationalen Industrie', right: 'Unterstützung für die Öffnung für den internationalen Handel' },
       religiao: { left: 'eine Präferenz für die Trennung von Religion und Politik', right: 'Unterstützung für mehr Religion im öffentlichen Leben' },
       moral: { left: 'progressive gesellschaftliche Werte', right: 'traditionelle gesellschaftliche Werte' },
-      tecnologia: { left: 'Vertrauen in Technologie und Industrie', right: 'eine Präferenz für natürlichere, biologische Lösungen' },
+      tecnologia: { left: 'Vertrauen in Technologie und Industrie', right: 'eine Präferenz für natürlichere Lösungen' },
       metodo: { left: 'eine Präferenz für schrittweisen Wandel über die Institutionen', right: 'Bereitschaft zu Umbruch und direkter Aktion' },
       distribuicao: { left: 'Einsatz für mehr Gleichheit und Umverteilung', right: 'Einsatz für Leistung und die Ungleichheit, die daraus entsteht' }
     }
@@ -328,23 +328,23 @@ export const de: DeepPartial<Strings> = {
     moral:
       'Bewertet kulturellen Progressivismus, Bürgerrechte und gesellschaftlichen Wandel im Gegensatz zu Tradition, Familie, Sitten und moralischem Konservatismus.',
     tecnologia:
-      'Misst die Begeisterung für Technologie, KI, Gentechnik und technische Entwicklung im Verhältnis zu biologischer, ökologischer und bewahrender Vorsicht.',
+      'Misst die Begeisterung für Technologie, KI, Gentechnik und technische Entwicklung im Verhältnis zu ökologischer und bewahrender Vorsicht.',
     metodo: 'Misst, ob politischer Wandel schrittweise kommen soll, über Wahlen, Gesetze und Einigung, oder durch Umbruch, direkte Aktion, Ungehorsam und im Extremfall Revolution. Gemessen wird das Mittel, nicht die Richtung des Wandels.',
     distribuicao: 'Misst, wie viel Ungleichheit akzeptabel ist: progressive Steuern, Steuern auf Vermögen und Erbschaften und Ergebnisgleichheit gegenüber Leistung, einem einheitlichen Steuersatz und Einkommensunterschieden, die als gerecht gelten.'
   },
   homeAxes: {
-    estrutura: { label: 'Struktur', leftPole: 'Föderal', rightPole: 'Zentralistisch' },
+    estrutura: { label: 'Struktur', leftPole: 'Dezentralismus', rightPole: 'Zentralismus' },
     representacao: { label: 'Repräsentation', leftPole: 'Demokratisch', rightPole: 'Autokratisch' },
-    poder: { label: 'Macht', leftPole: 'Sicherheitsorientiert', rightPole: 'Freiheitlich' },
+    poder: { label: 'Macht', leftPole: 'Ordnung', rightPole: 'Freiheit' },
     imigracao: { label: 'Einwanderung', leftPole: 'Assimilierend', rightPole: 'Multikulturell' },
-    diplomacia: { label: 'Diplomatie', leftPole: 'Militaristisch', rightPole: 'Pazifistisch' },
-    intervencao: { label: 'Intervention', leftPole: 'Nichteinmischend', rightPole: 'Nationalistisch' },
+    diplomacia: { label: 'Diplomatie', leftPole: 'Militarismus', rightPole: 'Pazifismus' },
+    intervencao: { label: 'Intervention', leftPole: 'Nichteinmischung', rightPole: 'Intervention' },
     economia: { label: 'Wirtschaft', leftPole: 'Staatlich', rightPole: 'Privat' },
-    controle: { label: 'Kontrolle', leftPole: 'Planwirtschaftlich', rightPole: 'Marktwirtschaftlich' },
-    comercio: { label: 'Handel', leftPole: 'Protektionistisch', rightPole: 'Globalistisch' },
-    religiao: { label: 'Religion', leftPole: 'Areligiös', rightPole: 'Religiös' },
-    moral: { label: 'Moral', leftPole: 'Progressiv', rightPole: 'Traditionalistisch' },
-    tecnologia: { label: 'Technologie', leftPole: 'Technologisch', rightPole: 'Biologisch' },
+    controle: { label: 'Kontrolle', leftPole: 'Regulierung', rightPole: 'Freier Markt' },
+    comercio: { label: 'Handel', leftPole: 'Protektionismus', rightPole: 'Freihandel' },
+    religiao: { label: 'Religion', leftPole: 'Säkular', rightPole: 'Religiös' },
+    moral: { label: 'Moral', leftPole: 'Progressivismus', rightPole: 'Traditionalismus' },
+    tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Natur' },
     metodo: { label: 'Methode', leftPole: 'Gradualismus', rightPole: 'Umbruch' },
     distribuicao: { label: 'Verteilung', leftPole: 'Egalitär', rightPole: 'Meritokratisch' }
   },
@@ -463,7 +463,7 @@ export const de: DeepPartial<Strings> = {
     },
     {
       question: 'Hat 12 Axes einen politischen Kompass?',
-      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und Autorität × Freiheit, mit einer Leiste progressiv × traditionalistisch. Er fasst deine 14 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
+      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und Autorität × Freiheit, mit einer Leiste Progressivismus × Traditionalismus. Er fasst deine 14 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
     },
     {
       question: 'Wie finde ich meine passende politische Ideologie?',
@@ -648,8 +648,8 @@ export const de: DeepPartial<Strings> = {
   compassLibertarian: 'Freiheit',
   compassLeft: 'Links',
   compassRight: 'Rechts',
-  compassProgressive: 'Progressiv',
-  compassTraditionalist: 'Traditionalistisch',
+  compassProgressive: 'Progressivismus',
+  compassTraditionalist: 'Traditionalismus',
   compassQuadrants: {
     authLeft: 'Autoritäre Linke',
     authRight: 'Autoritäre Rechte',

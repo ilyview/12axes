@@ -168,7 +168,7 @@ export const pt: Strings = {
       comercio: { left: 'defesa da proteção à indústria nacional', right: 'defesa da abertura ao comércio internacional' },
       religiao: { left: 'preferência por separar religião e política', right: 'defesa de mais religião na vida pública' },
       moral: { left: 'valores sociais progressistas', right: 'valores sociais tradicionais' },
-      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais e biológicas' },
+      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais' },
       metodo: { left: 'preferência por mudanças graduais, pelas instituições', right: 'disposição para rupturas e ação direta' },
       distribuicao: { left: 'defesa de mais igualdade e redistribuição', right: 'defesa do mérito e da desigualdade que vem dele' }
     }
@@ -330,7 +330,7 @@ export const pt: Strings = {
     moral:
       'Avalia progressismo cultural, direitos civis e mudanças sociais em contraste com tradição, família, costumes e conservadorismo moral.',
     tecnologia:
-      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela biológica, ambiental e preservacionista.',
+      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela ambiental e preservacionista.',
     metodo: 'Mede se a mudança política deve vir aos poucos, pelo voto, pela lei e pelo acordo, ou por ruptura, ação direta, desobediência e, no limite, revolução. Mede o meio, e não a direção da mudança.',
     distribuicao: 'Mede quanta desigualdade é aceitável: impostos progressivos, taxação de fortunas e heranças e igualdade de resultados contra mérito, imposto igual para todos e diferenças de renda vistas como justas.'
   },
@@ -450,7 +450,7 @@ export const pt: Strings = {
     },
     {
       question: 'O 12 Axes tem bússola política (political compass)?',
-      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra progressista × tradicionalista. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
+      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra de progressismo × tradicionalismo. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
     },
     {
       question: 'Como descobrir minha ideologia política compatível?',
@@ -635,8 +635,8 @@ export const pt: Strings = {
   compassLibertarian: 'Liberdade',
   compassLeft: 'Esquerda',
   compassRight: 'Direita',
-  compassProgressive: 'Progressista',
-  compassTraditionalist: 'Tradicionalista',
+  compassProgressive: 'Progressismo',
+  compassTraditionalist: 'Tradicionalismo',
   compassQuadrants: {
     authLeft: 'Esquerda autoritária',
     authRight: 'Direita autoritária',

@@ -168,7 +168,7 @@ export const it: DeepPartial<Strings> = {
       comercio: { left: "sostegno alla protezione dell'industria nazionale", right: "sostegno all'apertura al commercio internazionale" },
       religiao: { left: 'una preferenza per la separazione tra religione e politica', right: 'sostegno a più religione nella vita pubblica' },
       moral: { left: 'valori sociali progressisti', right: 'valori sociali tradizionali' },
-      tecnologia: { left: "fiducia nella tecnologia e nell'industria", right: 'una preferenza per soluzioni più naturali e biologiche' },
+      tecnologia: { left: "fiducia nella tecnologia e nell'industria", right: 'una preferenza per soluzioni più naturali' },
       metodo: { left: 'una preferenza per cambiamenti graduali, attraverso le istituzioni', right: "una disponibilità alla rottura e all'azione diretta" },
       distribuicao: { left: 'il sostegno a più uguaglianza e redistribuzione', right: 'il sostegno al merito e alla disuguaglianza che ne deriva' }
     }
@@ -328,23 +328,23 @@ export const it: DeepPartial<Strings> = {
     moral:
       'Valuta progressismo culturale, diritti civili e cambiamento sociale in contrasto con tradizione, famiglia, costumi e conservatorismo morale.',
     tecnologia:
-      "Misura l'entusiasmo per tecnologia, IA, ingegneria genetica e sviluppo tecnico rispetto alla cautela biologica, ambientale e conservazionista.",
+      "Misura l'entusiasmo per tecnologia, IA, ingegneria genetica e sviluppo tecnico rispetto alla cautela ambientale e conservazionista.",
     metodo: "Misura se il cambiamento politico debba arrivare gradualmente, con il voto, la legge e l'accordo, o con la rottura, l'azione diretta, la disobbedienza e, al limite, la rivoluzione. Misura il mezzo, non la direzione del cambiamento.",
     distribuicao: "Misura quanta disuguaglianza è accettabile: tasse progressive, tasse su patrimoni ed eredità e uguaglianza dei risultati contro merito, un'aliquota unica per tutti e differenze di reddito considerate giuste."
   },
   homeAxes: {
-    estrutura: { label: 'Struttura', leftPole: 'Federale', rightPole: 'Unitario' },
+    estrutura: { label: 'Struttura', leftPole: 'Decentramento', rightPole: 'Accentramento' },
     representacao: { label: 'Rappresentanza', leftPole: 'Democrazia', rightPole: 'Autocrazia' },
-    poder: { label: 'Potere', leftPole: 'Sicurezza', rightPole: 'Libertà' },
+    poder: { label: 'Potere', leftPole: 'Ordine', rightPole: 'Libertà' },
     imigracao: { label: 'Immigrazione', leftPole: 'Assimilazione', rightPole: 'Multiculturalismo' },
-    diplomacia: { label: 'Diplomazia', leftPole: 'Militarista', rightPole: 'Pacifista' },
-    intervencao: { label: 'Intervento', leftPole: 'Non interventista', rightPole: 'Nazionalista' },
+    diplomacia: { label: 'Diplomazia', leftPole: 'Militarismo', rightPole: 'Pacifismo' },
+    intervencao: { label: 'Intervento', leftPole: 'Non intervento', rightPole: 'Intervento' },
     economia: { label: 'Economia', leftPole: 'Pubblico', rightPole: 'Privato' },
-    controle: { label: 'Controllo', leftPole: 'Pianificazione', rightPole: 'Libero mercato' },
-    comercio: { label: 'Commercio', leftPole: 'Protezionismo', rightPole: 'Globalismo' },
-    religiao: { label: 'Religione', leftPole: 'Irreligioso', rightPole: 'Religioso' },
-    moral: { label: 'Morale', leftPole: 'Progressista', rightPole: 'Tradizionalista' },
-    tecnologia: { label: 'Tecnologia', leftPole: 'Tecnologia', rightPole: 'Biologia' },
+    controle: { label: 'Controllo', leftPole: 'Regolazione', rightPole: 'Libero mercato' },
+    comercio: { label: 'Commercio', leftPole: 'Protezionismo', rightPole: 'Libero scambio' },
+    religiao: { label: 'Religione', leftPole: 'Laico', rightPole: 'Religioso' },
+    moral: { label: 'Morale', leftPole: 'Progressismo', rightPole: 'Tradizionalismo' },
+    tecnologia: { label: 'Tecnologia', leftPole: 'Tecnologia', rightPole: 'Natura' },
     metodo: { label: 'Metodo', leftPole: 'Gradualismo', rightPole: 'Rottura' },
     distribuicao: { label: 'Distribuzione', leftPole: 'Egualitario', rightPole: 'Meritocratico' }
   },
@@ -463,7 +463,7 @@ export const it: DeepPartial<Strings> = {
     },
     {
       question: 'Ha una bussola politica?',
-      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autorità × libertà, con una barra progressista × tradizionalista. Riassume visivamente i tuoi 14 assi, ma non sostituisce l'analisi completa."
+      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autorità × libertà, con una barra progressismo × tradizionalismo. Riassume visivamente i tuoi 14 assi, ma non sostituisce l'analisi completa."
     },
     {
       question: 'Come trovo la mia ideologia politica compatibile?',
@@ -648,8 +648,8 @@ export const it: DeepPartial<Strings> = {
   compassLibertarian: 'Libertà',
   compassLeft: 'Sinistra',
   compassRight: 'Destra',
-  compassProgressive: 'Progressista',
-  compassTraditionalist: 'Tradizionalista',
+  compassProgressive: 'Progressismo',
+  compassTraditionalist: 'Tradizionalismo',
   compassQuadrants: {
     authLeft: 'Sinistra autoritaria',
     authRight: 'Destra autoritaria',

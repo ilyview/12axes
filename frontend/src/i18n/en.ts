@@ -168,7 +168,7 @@ export const en: Strings = {
       comercio: { left: 'support for protecting national industry', right: 'support for opening up to international trade' },
       religiao: { left: 'a preference for separating religion from politics', right: 'support for more religion in public life' },
       moral: { left: 'progressive social values', right: 'traditional social values' },
-      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural, biological solutions' },
+      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural solutions' },
       metodo: { left: 'a preference for gradual change through institutions', right: 'a readiness for rupture and direct action' },
       distribuicao: { left: 'support for more equality and redistribution', right: 'support for merit and the inequality that comes from it' }
     }
@@ -328,23 +328,23 @@ export const en: Strings = {
     moral:
       'Evaluates cultural progressivism, civil rights, and social change in contrast with tradition, family, customs, and moral conservatism.',
     tecnologia:
-      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against biological, environmental, and preservationist caution.',
+      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against environmental, and preservationist caution.',
     metodo: 'Measures whether political change should come gradually, through voting, law and agreement, or through rupture, direct action, disobedience and, at the limit, revolution. It measures the means, not the direction of change.',
     distribuicao: 'Measures how much inequality is acceptable: progressive taxes, taxes on fortunes and inheritances and equal outcomes versus merit, a single tax rate for all and income differences seen as fair.'
   },
   homeAxes: {
-    estrutura: { label: 'Structure', leftPole: 'Federal', rightPole: 'Unitary' },
+    estrutura: { label: 'Structure', leftPole: 'Decentralization', rightPole: 'Centralization' },
     representacao: { label: 'Representation', leftPole: 'Democracy', rightPole: 'Autocracy' },
-    poder: { label: 'Power', leftPole: 'Security', rightPole: 'Liberty' },
+    poder: { label: 'Power', leftPole: 'Order', rightPole: 'Liberty' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalism' },
-    diplomacia: { label: 'Diplomacy', leftPole: 'Militarist', rightPole: 'Pacifist' },
-    intervencao: { label: 'Intervention', leftPole: 'Non-interventionist', rightPole: 'Nationalist' },
+    diplomacia: { label: 'Diplomacy', leftPole: 'Militarism', rightPole: 'Pacifism' },
+    intervencao: { label: 'Intervention', leftPole: 'Non-intervention', rightPole: 'Intervention' },
     economia: { label: 'Economy', leftPole: 'Public', rightPole: 'Private' },
-    controle: { label: 'Control', leftPole: 'Planning', rightPole: 'Free market' },
-    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Globalism' },
-    religiao: { label: 'Religion', leftPole: 'Irreligious', rightPole: 'Religious' },
-    moral: { label: 'Morality', leftPole: 'Progressive', rightPole: 'Traditionalist' },
-    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Biology' },
+    controle: { label: 'Control', leftPole: 'Regulation', rightPole: 'Free market' },
+    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Free trade' },
+    religiao: { label: 'Religion', leftPole: 'Secular', rightPole: 'Religious' },
+    moral: { label: 'Morality', leftPole: 'Progressivism', rightPole: 'Traditionalism' },
+    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Nature' },
     metodo: { label: 'Method', leftPole: 'Gradualism', rightPole: 'Rupture' },
     distribuicao: { label: 'Distribution', leftPole: 'Egalitarian', rightPole: 'Meritocratic' }
   },
@@ -463,7 +463,7 @@ export const en: Strings = {
     },
     {
       question: 'Does 12 Axes have a political compass?',
-      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressive × traditionalist bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
+      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressivism × traditionalism bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
     },
     {
       question: 'How do I find my compatible political ideology?',
@@ -648,8 +648,8 @@ export const en: Strings = {
   compassLibertarian: 'Liberty',
   compassLeft: 'Left',
   compassRight: 'Right',
-  compassProgressive: 'Progressive',
-  compassTraditionalist: 'Traditionalist',
+  compassProgressive: 'Progressivism',
+  compassTraditionalist: 'Traditionalism',
   compassQuadrants: {
     authLeft: 'Authoritarian left',
     authRight: 'Authoritarian right',
