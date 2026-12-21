@@ -15,7 +15,7 @@ import { AnswerModeToggle } from './components/AnswerModeToggle';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from './components/editorial/SiteNav';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { QuizThemeToggle } from './components/QuizThemeToggle';
@@ -1285,14 +1285,17 @@ function MainApp() {
           <Logo onClick={goHome} />
           {screen === 'home' && (
             <>
+              <div className="e-nav-right">
+              <div className="e-nav-actions">
+                <div className="e-pref-group">
+                  <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
+              </div>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <div className="e-nav-prefs">
-                  <LangToggle />
-                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
-                </div>
               </NavLinks>
               <div className="e-nav-actions">
                 <SettingsButton />
@@ -1301,6 +1304,7 @@ function MainApp() {
                 </button>
               </div>
               <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
+              </div>
             </>
           )}
           {screen === 'variant' && (

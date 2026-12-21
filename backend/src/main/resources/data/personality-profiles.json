@@ -89,15 +89,15 @@
     "vector": {
       "estrutura": 12.5,
       "representacao": 12.5,
-      "poder": 81.2,
+      "poder": 97.0,
       "imigracao": 87.5,
       "diplomacia": 81.2,
-      "intervencao": 16.2,
+      "intervencao": 36.0,
       "economia": 83.4,
-      "controle": 80.0,
-      "comercio": 68.8,
-      "religiao": 53.8,
-      "moral": 36.8,
+      "controle": 88.4,
+      "comercio": 94.1,
+      "religiao": 84.8,
+      "moral": 37.2,
       "tecnologia": 60.0
     }
   },
@@ -314,11 +314,11 @@
       "imigracao": 81.2,
       "diplomacia": 80.0,
       "intervencao": 22.5,
-      "economia": 44.4,
+      "economia": 73.4,
       "controle": 72.5,
       "comercio": 81.2,
       "religiao": 8.8,
-      "moral": 13.2,
+      "moral": 15.2,
       "tecnologia": 48.8
     }
   },
@@ -464,14 +464,14 @@
       "estrutura": 5.0,
       "representacao": 3.8,
       "poder": 88.8,
-      "imigracao": 52.5,
+      "imigracao": 82.3,
       "diplomacia": 76.2,
       "intervencao": 12.5,
       "economia": 54.2,
-      "controle": 72.5,
+      "controle": 81.3,
       "comercio": 80.0,
       "religiao": 1.2,
-      "moral": 7.4,
+      "moral": 9.7,
       "tecnologia": 60.0
     }
   },
@@ -1230,14 +1230,14 @@
       "representacao": 78.8,
       "poder": 3.8,
       "imigracao": 12.5,
-      "diplomacia": 7.5,
+      "diplomacia": 15.3,
       "intervencao": 90,
       "economia": 78.8,
       "controle": 70,
-      "comercio": 56.3,
+      "comercio": 36.8,
       "religiao": 88.8,
       "moral": 81.3,
-      "tecnologia": 41.3
+      "tecnologia": 67.5
     }
   },
   {
@@ -3218,15 +3218,15 @@
       "estrutura": 13.8,
       "representacao": 23.8,
       "poder": 76.2,
-      "imigracao": 75.0,
+      "imigracao": 46.8,
       "diplomacia": 82.5,
       "intervencao": 13.8,
       "economia": 37.5,
       "controle": 60.0,
-      "comercio": 66.2,
+      "comercio": 60.5,
       "religiao": 31.2,
-      "moral": 38.2,
-      "tecnologia": 68.8
+      "moral": 38.9,
+      "tecnologia": 74.3
     }
   },
   {
@@ -5714,17 +5714,17 @@
   {
     "personalityId": "voltaire",
     "vector": {
-      "estrutura": 22.5,
-      "representacao": 25.0,
+      "estrutura": 23.3,
+      "representacao": 53.2,
       "poder": 27.5,
-      "imigracao": 68.8,
+      "imigracao": 34.3,
       "diplomacia": 26.2,
       "intervencao": 72.5,
       "economia": 31.9,
       "controle": 30.0,
       "comercio": 25.0,
       "religiao": 80.0,
-      "moral": 67.6,
+      "moral": 67.2,
       "tecnologia": 67.5
     }
   },
@@ -6871,16 +6871,16 @@
     "personalityId": "auguste-blanqui",
     "vector": {
       "estrutura": 19.9,
-      "representacao": 41.2,
-      "poder": 32.6,
+      "representacao": 44.3,
+      "poder": 46.0,
       "imigracao": 41.4,
       "diplomacia": 80.2,
       "intervencao": 38.8,
-      "economia": 86.4,
+      "economia": 86.3,
       "controle": 77.0,
       "comercio": 66.9,
       "religiao": 98.8,
-      "moral": 57.3,
+      "moral": 57.4,
       "tecnologia": 77.2
     }
   },
