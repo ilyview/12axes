@@ -1637,7 +1637,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 307,
+    "totalProfiles": 308,
     "pending": [],
     "done": [
       "nsdap",
@@ -1940,7 +1940,8 @@
       "renovacion-nacional",
       "partido-liberal-colombia",
       "partido-conservador-colombia",
-      "cambio-radical"
+      "cambio-radical",
+      "acao-imperial-patrianovista-brasileira"
     ]
   }
 }
