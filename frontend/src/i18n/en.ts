@@ -621,6 +621,7 @@ export const en: Strings = {
   resultsNavAxes: '14 axes',
   resultsNavSignature: 'Distinction',
   resultsNavCountries: 'Countries',
+  resultsNavConflicts: 'Conflicts',
   resultsNavMap: 'Map',
   mapTitle: 'Compatibility map',
   mapRegions: { world: 'World', 'south-america': 'South America', 'north-america': 'North America', europe: 'Europe', asia: 'Asia', 'middle-east': 'Middle East', africa: 'Africa', oceania: 'Oceania' },

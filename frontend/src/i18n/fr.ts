@@ -601,6 +601,7 @@ export const fr: DeepPartial<Strings> = {
   resultsNavAxes: '14 axes',
   resultsNavSignature: 'Distinction',
   resultsNavCountries: 'Pays',
+  resultsNavConflicts: 'Conflits',
   resultsNavMap: 'Carte',
   mapTitle: 'Carte de compatibilité',
   mapRegions: { world: 'Monde', 'south-america': 'Amérique du Sud', 'north-america': 'Amérique du Nord', europe: 'Europe', asia: 'Asie', 'middle-east': 'Moyen-Orient', africa: 'Afrique', oceania: 'Océanie' },

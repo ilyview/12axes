@@ -608,6 +608,7 @@ export const pt: Strings = {
   resultsNavAxes: '14 eixos',
   resultsNavSignature: 'Distinção',
   resultsNavCountries: 'Países',
+  resultsNavConflicts: 'Conflitos',
   resultsNavMap: 'Mapa',
   mapTitle: 'Mapa de compatibilidade',
   mapRegions: { world: 'Mundo', 'south-america': 'América do Sul', 'north-america': 'América do Norte', europe: 'Europa', asia: 'Ásia', 'middle-east': 'Oriente Médio', africa: 'África', oceania: 'Oceania' },

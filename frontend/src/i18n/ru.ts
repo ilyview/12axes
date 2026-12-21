@@ -612,6 +612,7 @@ export const ru: Strings = {
   resultsNavAxes: '14 осей',
   resultsNavSignature: 'Различия',
   resultsNavCountries: 'Страны',
+  resultsNavConflicts: 'Конфликты',
   resultsNavMap: 'Карта',
   mapTitle: 'Карта совместимости',
   mapRegions: { world: 'Мир', 'south-america': 'Южная Америка', 'north-america': 'Северная Америка', europe: 'Европа', asia: 'Азия', 'middle-east': 'Ближний Восток', africa: 'Африка', oceania: 'Океания' },
