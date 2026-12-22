@@ -1,12 +1,12 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, selectAndBalanceQuestions } from './utils/quizSelection';
+import { extendQuestions, pickReplacement, replacementCandidates, selectAllQuestionsBalanced, selectAndBalanceQuestions } from './utils/quizSelection';
 import { enabledAxisIds, useSettings } from './utils/settings';
 import { SettingsButton } from './components/SettingsButton';
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
 import { fetchQuiz, fetchSharedResult, prefetchQuiz, submitResults } from './services/quizApi';
-import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
+import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, continuedCount, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
 import { keepShownChoices, scoredArchetypeChoices, themesSteps } from './utils/archetypeChoices';
 import type { ArchetypeQuestion, QuestionIcon, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
@@ -15,7 +15,8 @@ import { AnswerModeToggle } from './components/AnswerModeToggle';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { HeaderSearch } from './components/editorial/HeaderSearch';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { QuizThemeToggle } from './components/QuizThemeToggle';
@@ -39,6 +40,8 @@ import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
 import { applyGoatMode } from './utils/goatism';
 import { getRegion, REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion, type Region } from './utils/region';
+import { ReligionFilterContext } from './components/results/ReligionFilterToggle';
+import { isReligionFilterOn, setReligionFilterOn } from './utils/religionFilter';
 import { PrefsBar, type RegionPref, type ReligionPref } from './components/editorial/PrefsBar';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
@@ -131,6 +134,9 @@ function parseSharedEgg(): boolean {
 
 // O easter egg Hatred não cabe nos 12 percentuais: o marcador evita que reload e link compartilhado percam o resultado.
 const SHARED_EGG = parseSharedEgg();
+
+/** Os eixos de um resultado numa chave: diz se o resultado na tela ainda é o simulado. */
+const axesKey = (result: QuizResult) => result.axes.map((axis) => `${axis.axisId}:${Math.round(axis.leftPercent)}`).join(',');
 
 function sharedResultUrl(result: QuizResult, religion: Religion | null = null): string {
   // Uma chave por eixo do resultado, pelo id (eixo desligado não entra no link).
@@ -354,12 +360,16 @@ function remapAnswers(answers: Record<string, StoredAnswer>, replacements: Recor
   return next;
 }
 
-function buildQuizForVariant(payload: QuizPayload, variant: QuizVariant): QuizPayload {
-  // Eixos desligados nas configurações: as perguntas deles saem do teste (e o eixo, do resultado).
+// Eixos desligados nas configurações: as perguntas deles saem do teste (e o eixo, do resultado).
+function enabledPool(payload: QuizPayload): QuizPayload {
   const enabled = new Set(enabledAxisIds(payload.axes.map((axis) => axis.id)));
-  const pool = enabled.size === payload.axes.length
+  return enabled.size === payload.axes.length
     ? payload
     : { ...payload, questions: payload.questions.filter((question) => enabled.has(question.axisId)) };
+}
+
+function buildQuizForVariant(payload: QuizPayload, variant: QuizVariant): QuizPayload {
+  const pool = enabledPool(payload);
   const built = variant === 'extreme' ? selectAllQuestionsBalanced(pool) : selectAndBalanceQuestions(pool);
   return { ...built, questionCount: built.questions.length };
 }
@@ -376,9 +386,12 @@ function MainApp() {
   const [screen, setScreen] = useState<Screen>('home');
   const [selectedVariant, setSelectedVariant] = useState<QuizVariant>(INITIAL_VARIANT);
   const [result, setResult] = useState<QuizResult | null>(null);
+  const [simulation, setSimulation] = useState<{ result: QuizResult; url: string; religion: Religion | null; simulatedKey: string } | null>(null);
   const [isLoading, setIsLoading] = useState(FULL_MODE || SHARED_RESULT_VALUES !== null);
   const [isSharedView, setIsSharedView] = useState(false);
   const [religion, setReligion] = useState<Religion | null>(SHARED_RELIGION);
+  const [religionFilterOn, setReligionFilterState] = useState(isReligionFilterOn);
+  const [isTogglingFilter, setIsTogglingFilter] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isAdvancing, setIsAdvancing] = useState(false);
   // Toggle do desktop; no mobile fica escondido e sempre ligado.
@@ -396,6 +409,7 @@ function MainApp() {
   const [error, setError] = useState<string | null>(null);
   const [archetypeIndex, setArchetypeIndex] = useState(0);
   const [archetypeChoices, setArchetypeChoices] = useState<Record<string, string>>({});
+  const regionStartTrackedRef = useRef(false);
   const quizTheme = useQuizTheme(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   // Quiz deixado pela metade em outra visita (ou antes de um erro/recarga).
@@ -412,6 +426,8 @@ function MainApp() {
   const [editReplacements, setEditReplacements] = useState<Record<string, string>>({});
   const [isSavingEdit, setIsSavingEdit] = useState(false);
   const [editError, setEditError] = useState<string | null>(null);
+  // Quiz em andamento é a continuação de um resultado: o avanço pula o que já foi respondido.
+  const [continuing, setContinuing] = useState(false);
   const advanceTimerRef = useRef<number | null>(null);
   const isAdvancingRef = useRef(false);
   // Pool completo (275 perguntas) recebido do backend, guardado para poder
@@ -433,13 +449,22 @@ function MainApp() {
   const flowIndex = flowPosition(flow, here);
   // O contador mostra o número que a versão anuncia (42, 70 ou 275), e os 12 nós da barra fecham a cada 1/12 dele: cada
   // tema começa um nó, junto das perguntas comuns dele. As perguntas seguintes de um tema não avançam o número.
-  const counter = useMemo(
+  const flowCounter = useMemo(
     () => flowProgress(flow, archetypeSteps, archetypeThemeIds, quiz?.questions.length ?? 0, flowIndex, quiz && new Set(quiz.questions.map((question) => question.axisId)).size === quiz.axes.length
       ? ADVERTISED_QUESTIONS[quiz.variant ?? selectedVariant]
       // Com eixos desligados nas configurações o número anunciado não vale: conta as telas de verdade.
       : undefined),
     [flow, archetypeSteps, archetypeThemeIds, quiz, flowIndex, selectedVariant]
   );
+  // Na continuação o contador segue o mesmo número do botão do resultado (36/60, 60/240), não a posição na sequência.
+  const counter = useMemo(() => {
+    if (!continuing || !quiz || (quiz.variant !== 'extended' && quiz.variant !== 'extreme')) {
+      return flowCounter;
+    }
+    const total = ADVERTISED_QUESTIONS[quiz.variant];
+    const done = continuedCount(quiz.variant, quiz.questions.filter((question) => !answers[question.id]).length);
+    return { current: Math.min(total, done + 1), total, before: done / total };
+  }, [continuing, quiz, answers, flowCounter]);
 
   // Na página inicial, o quiz (e as telas dele) já carregam em segundo plano: o clique em "Começar" abre na hora.
   useEffect(() => {
@@ -580,9 +605,10 @@ function MainApp() {
       answers,
       archetypeChoices,
       stage: screen === 'archetype' ? 'archetype' : 'quiz',
+      continues: continuing || undefined,
       index: screen === 'archetype' ? archetypeIndex : currentIndex
     });
-  }, [quiz, screen, answers, archetypeChoices, currentIndex, archetypeIndex, selectedVariant]);
+  }, [quiz, screen, answers, archetypeChoices, currentIndex, archetypeIndex, selectedVariant, continuing]);
 
   const resultByAxis = useMemo(() => {
     if (!result) {
@@ -661,6 +687,8 @@ function MainApp() {
     clearPendingAdvance();
     resetSharedUrl();
     clearProgress();
+    regionStartTrackedRef.current = false;
+    setContinuing(false);
     setSavedProgress(null);
     setSwappedIds(new Set());
     setSelectedVariant(variant);
@@ -693,6 +721,9 @@ function MainApp() {
     const restoredChoices = keepShownChoices(saved.archetypeChoices, restored.archetypeQuestions ?? []);
     const archetypeCount = buildArchetypeSteps(restored.archetypeQuestions, restoredChoices).length;
     setSelectedVariant(saved.variant);
+    setContinuing(saved.continues === true);
+    // Retomar um teste que já passou da pergunta de região não conta outro início.
+    regionStartTrackedRef.current = saved.stage !== 'archetype' || saved.index > 0;
     setSwappedIds(new Set());
     setQuiz(restored);
     setAnswers(saved.answers);
@@ -719,7 +750,12 @@ function MainApp() {
     setIsLoading(true);
     try {
       const payload = await fetchQuiz(savedProgress.variant);
-      const restored = restoreQuiz(payload, savedProgress);
+      let restored = restoreQuiz(payload, savedProgress);
+      // A continuação não vence: se uma pergunta saiu do banco, outra entra no lugar em vez de perder tudo.
+      if (!restored && savedProgress.continues && savedProgress.variant !== 'short') {
+        const questions = extendQuestions(enabledPool(payload).questions, savedProgress.questionIds, savedProgress.variant);
+        restored = { ...payload, variant: savedProgress.variant, questions, questionCount: questions.length };
+      }
       if (!restored) {
         // As perguntas mudaram depois de um deploy: não dá para continuar com segurança.
         clearProgress();
@@ -731,6 +767,49 @@ function MainApp() {
       resetSharedUrl();
       applyProgress(restored, savedProgress);
       setSavedProgress(null);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : '';
+      setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
+    } finally {
+      setIsLoading(false);
+    }
+  }
+
+  // A próxima entrada da sequência. Na continuação, é a próxima ainda sem resposta.
+  function nextEntry(entries: FlowEntry[], from: number, steps: ArchetypeQuestion[], nextAnswers: Record<string, StoredAnswer>, choices: Record<string, string>): FlowEntry | undefined {
+    if (!continuing) {
+      return entries[from + 1];
+    }
+    return entries.slice(from + 1).find((entry) =>
+      entry.kind === 'question' ? !nextAnswers[quiz!.questions[entry.index].id] : choices[steps[entry.index].id] === undefined
+    );
+  }
+
+  // "Continuar para 60/240": retoma a continuação guardada ou monta uma nova a partir das respostas deste resultado.
+  async function continueQuiz() {
+    const saved = editableAnswers;
+    const pending = loadProgress();
+    const inProgress = pending?.continues ? pending : null;
+    if (!saved || saved.variant === 'extreme') {
+      return;
+    }
+    const variant = inProgress?.variant ?? (saved.variant === 'short' ? 'extended' : 'extreme');
+    clearPendingAdvance();
+    setError(null);
+    setIsLoading(true);
+    try {
+      const payload = await fetchQuiz(variant);
+      const choices = inProgress?.archetypeChoices ?? saved.archetypeChoices;
+      const given = inProgress?.answers ?? saved.answers;
+      const questions = extendQuestions(enabledPool(payload).questions, inProgress?.questionIds ?? saved.questionIds, variant as 'extended' | 'extreme');
+      const first = questions.findIndex((question) => !given[question.id]);
+      poolRef.current = payload;
+      resetSharedUrl();
+      applyProgress(
+        { ...payload, variant, questions, questionCount: questions.length },
+        { v: 2, savedAt: Date.now(), continues: true, variant, questionIds: questions.map((question) => question.id), answers: given, archetypeChoices: choices, stage: 'quiz', index: Math.max(0, first) }
+      );
+      track('quiz_continue', { variant });
     } catch (err) {
       const msg = err instanceof Error ? err.message : '';
       setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
@@ -779,9 +858,11 @@ function MainApp() {
     }
     clearPendingAdvance();
     setNavDirection('forward');
-    const next = flow[flowIndex + 1];
+    const next = nextEntry(flow, flowIndex, archetypeSteps, answers, archetypeChoices);
     if (next) {
       goToEntry(next);
+    } else if (continuing) {
+      void submitQuiz();
     }
   }
 
@@ -820,8 +901,11 @@ function MainApp() {
       return;
     }
 
-    const next = flow[flowIndex + 1];
+    const next = nextEntry(flow, flowIndex, archetypeSteps, nextAnswers, archetypeChoices);
     if (!next) {
+      if (continuing) {
+        void submitQuiz(nextAnswers);
+      }
       return;
     }
 
@@ -882,10 +966,16 @@ function MainApp() {
     if (!quiz) {
       return;
     }
+    // A região só é conhecida ao sair da primeira pergunta: o início por região é contado aqui, uma vez por teste.
+    if (archetypeSteps[archetypeIndex]?.id === REGION_STEP_ID && !regionStartTrackedRef.current) {
+      regionStartTrackedRef.current = true;
+      track(`quiz_start_${regionFromChoices(choices) ?? 'global'}`, { variant: quiz.variant ?? selectedVariant });
+    }
     // As perguntas seguintes dependem das escolhas (o nível seguinte de um tema, a vertente cristã), então a
     // sequência é refeita com as novas escolhas. Depois da última entrada, calcula o resultado.
-    const nextFlow = buildFlow(quiz.questions.length, buildArchetypeSteps(quiz.archetypeQuestions, choices), archetypeThemeIds);
-    const next = nextFlow[flowPosition(nextFlow, { kind: 'step', index: archetypeIndex }) + 1];
+    const nextSteps = buildArchetypeSteps(quiz.archetypeQuestions, choices);
+    const nextFlow = buildFlow(quiz.questions.length, nextSteps, archetypeThemeIds);
+    const next = nextEntry(nextFlow, flowPosition(nextFlow, { kind: 'step', index: archetypeIndex }), nextSteps, answers, choices);
     if (!next) {
       void submitQuiz(answers, choices);
       return;
@@ -963,7 +1053,7 @@ function MainApp() {
     const saved = editableAnswers;
     setRegion(nextRegion);
     try {
-      const next = await fetchSharedResult(result.axes.map((axis) => axis.leftPercent), nextReligion);
+      const next = await fetchSharedResult(resultVector(result.axes), nextReligion);
       setResult(next);
       setReligion(nextReligion);
       const url = sharedResultUrl(next, nextReligion);
@@ -981,6 +1071,25 @@ function MainApp() {
     }
   }
 
+  // Liga ou desliga o filtro de religião no resultado todo: recalcula os rankings sem mudar a religião escolhida.
+  async function toggleReligionFilter() {
+    if (!result) {
+      return;
+    }
+    const nextOn = !religionFilterOn;
+    setIsTogglingFilter(true);
+    setReligionFilterOn(nextOn);
+    try {
+      setResult(await fetchSharedResult(resultVector(result.axes), religion, result.topMatch.ideologyId === 'hatred'));
+      setReligionFilterState(nextOn);
+    } catch (err) {
+      setReligionFilterOn(!nextOn);
+      setError(err instanceof Error ? err.message : t.errCalc);
+    } finally {
+      setIsTogglingFilter(false);
+    }
+  }
+
   // Simulação livre: carrega os resultados de uma combinação de eixos escolhida na mão (o mesmo vetor do link, eixo ausente fica nulo).
   async function simulateAxes(leftPercents: Record<string, number>) {
     if (!result) {
@@ -989,12 +1098,47 @@ function MainApp() {
     try {
       const vector = resultVector(result.axes.map((axis) => ({ axisId: axis.axisId, leftPercent: leftPercents[axis.axisId] ?? axis.leftPercent })));
       const next = await fetchSharedResult(vector, religion);
+      // Guarda o resultado real só na primeira simulação: as seguintes partem de um já simulado.
+      const original = simulation && axesKey(result) === simulation.simulatedKey ? simulation : { result, url: window.location.href, religion };
+      setSimulation({ result: original.result, url: original.url, religion: original.religion, simulatedKey: axesKey(next) });
       setResult(next);
       window.history.replaceState(null, '', sharedResultUrl(next, religion));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err) {
       setError(err instanceof Error ? err.message : t.errCalc);
     }
+  }
+
+  // Volta ao resultado de antes das simulações. Se a religião mudou nesse meio tempo, os mesmos eixos são recalculados com ela.
+  async function revertSimulation() {
+    if (!simulation) {
+      return;
+    }
+    try {
+      const sameReligion = simulation.religion === religion;
+      const original = sameReligion
+        ? simulation.result
+        : await fetchSharedResult(resultVector(simulation.result.axes), religion, simulation.result.topMatch.ideologyId === 'hatred');
+      setResult(original);
+      setSimulation(null);
+      window.history.replaceState(null, '', sameReligion ? simulation.url : sharedResultUrl(original, religion));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
+  // O botão do cabeçalho: com o que já conta como feito na versão maior.
+  function continueProps() {
+    if (!editableAnswers || editableAnswers.variant === 'extreme') {
+      return null;
+    }
+    const pending = loadProgress();
+    const inProgress = pending?.continues ? pending : null;
+    const variant = inProgress?.variant ?? (editableAnswers.variant === 'short' ? 'extended' : 'extreme');
+    const unanswered = inProgress ? inProgress.questionIds.length - savedAnsweredCount(inProgress) : Infinity;
+    const done = continuedCount(variant as 'extended' | 'extreme', unanswered);
+    return { total: ADVERTISED_QUESTIONS[variant], done, busy: isLoading, onContinue: () => void continueQuiz() };
   }
 
   async function openEditAnswers() {
@@ -1043,6 +1187,8 @@ function MainApp() {
       const chosenReligion = resolveReligion(choices);
       setRegion(regionFromChoices(edited.archetypeChoices));
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
+      // Uma continuação pela metade partia das respostas antigas.
+      if (loadProgress()?.continues) clearProgress();
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
         questionIds: editQuiz.questions.map((question) => question.id),
@@ -1083,6 +1229,7 @@ function MainApp() {
         chosenReligion
       );
       clearProgress();
+      setContinuing(false);
       showFinishedResult(nextResult, chosenReligion, {
         variant: quiz.variant ?? selectedVariant,
         questionIds: quiz.questions.map((question) => question.id),
@@ -1091,6 +1238,7 @@ function MainApp() {
       });
       setScreen('results');
       track('quiz_complete', { variant: quiz.variant ?? selectedVariant });
+      track(`quiz_complete_${regionFromChoices(archetype) ?? 'global'}`, { variant: quiz.variant ?? selectedVariant });
     } catch (err) {
       setError(err instanceof Error ? err.message : t.errCalc);
     } finally {
@@ -1164,14 +1312,18 @@ function MainApp() {
           <Logo onClick={goHome} />
           {screen === 'home' && (
             <>
+              <div className="e-nav-right e-nav-results">
+              <HeaderSearch />
+              <div className="e-nav-actions">
+                <div className="e-pref-group">
+                  <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
+              </div>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <div className="e-nav-prefs">
-                  <LangToggle />
-                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
-                </div>
               </NavLinks>
               <div className="e-nav-actions">
                 <SettingsButton />
@@ -1180,6 +1332,7 @@ function MainApp() {
                 </button>
               </div>
               <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
+              </div>
             </>
           )}
           {screen === 'variant' && (
@@ -1203,15 +1356,22 @@ function MainApp() {
             </div>
           )}
           {screen === 'results' && (
-            <div className="e-nav-actions">
-              <SettingsButton />
-              <div className="e-pref-group">
-                <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
-                <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+            <div className="e-nav-right e-nav-results">
+              <HeaderSearch />
+              <div className="e-nav-actions">
+                <SettingsButton />
+                <div className="e-pref-group">
+                  <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
+                <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
+                  {t.redoQuiz} <ArrowIcon />
+                </button>
               </div>
-              <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
-                {t.redoQuiz} <ArrowIcon />
-              </button>
+              <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
+                <CatalogLinks />
+              </NavLinks>
+              <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
             </div>
           )}
         </div>
@@ -1440,20 +1600,24 @@ function MainApp() {
 
       {screen === 'results' && result && (quiz || isSharedView) && (
         <Suspense fallback={<QuizSkeleton message={t.loadingAnalysis} />}>
-          <ResultsScreen
-            key={`${religion ?? 'none'}|${getRegion() ?? 'global'}`}
-            result={result}
-            quiz={quiz}
-            axes={resultAxes}
-            axisResults={resultByAxis}
-            isSharing={isSharing}
-            error={error}
-            onShare={() => void downloadResultsPng()}
-            religion={religion}
-            onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
-            onSimulate={simulateAxes}
-            premiumAnswers={editableAnswers}
-          />
+          <ReligionFilterContext.Provider value={religion ? { on: religionFilterOn, busy: isTogglingFilter, onToggle: () => void toggleReligionFilter() } : null}>
+            <ResultsScreen
+              key={`${religion ?? 'none'}|${religionFilterOn}|${getRegion() ?? 'global'}`}
+              result={result}
+              quiz={quiz}
+              axes={resultAxes}
+              axisResults={resultByAxis}
+              isSharing={isSharing}
+              error={error}
+              onShare={() => void downloadResultsPng()}
+              religion={religion}
+              onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
+              onSimulate={simulateAxes}
+              onRevertSimulation={simulation && result && axesKey(result) === simulation.simulatedKey ? () => void revertSimulation() : undefined}
+              premiumAnswers={editableAnswers}
+              continueQuiz={continueProps()}
+            />
+          </ReligionFilterContext.Provider>
         </Suspense>
       )}
 

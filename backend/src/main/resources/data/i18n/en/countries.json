@@ -2362,5 +2362,65 @@
     "name": "Liberal Argentina",
     "category": "Liberal-oligarchic agro-export republic",
     "description": "Republic from the 1853 Constitution to the 1930 coup: liberal elites, federalism with central intervention, an agro-export economy open to foreign capital, mass European immigration, secular schooling and wider suffrage from 1912."
+  },
+  {
+    "id": "mexico-de-porfirio-diaz",
+    "name": "Porfirio Díaz's Mexico",
+    "category": "Liberal modernizing autocracy",
+    "description": "The Porfiriato kept Díaz in power through managed elections, repression and loyal bosses, under the motto \"order and progress\": positivism, railways, foreign capital and land concentration."
+  },
+  {
+    "id": "confederacao-germanica",
+    "name": "German Confederation",
+    "category": "Restorationist monarchical confederation",
+    "description": "League of sovereign states created at Vienna, presided over by Austria and contested by Prussia. Its Frankfurt Diet suppressed liberals and nationalists under Metternich's monarchical order."
+  },
+  {
+    "id": "reino-de-goryeo",
+    "name": "Kingdom of Goryeo",
+    "category": "Centralised Buddhist monarchy",
+    "description": "Goryeo unified the Korean peninsula and gave Korea its name. A Kaesong monarchy with an exam bureaucracy and aristocratic clans, it made Buddhism the faith of the state, lived under Choe military rule and resisted Khitans and Mongols."
+  },
+  {
+    "id": "china-tang",
+    "name": "Tang China",
+    "category": "Cosmopolitan dynastic empire",
+    "description": "Empire of Chang'an that reunified China: an aristocracy and exam bureaucracy, equal-field land system, flourishing Buddhism, Silk Road trade, expanding armies, and the An Lushan rebellion of 755 that weakened the dynasty."
+  },
+  {
+    "id": "china-song",
+    "name": "Song China",
+    "category": "Mercantile scholar-official dynastic empire",
+    "description": "Dynasty of cities and examinations: civil government by Neo-Confucian scholars, paper money, maritime trade, gunpowder and printing, and a weak army against the Liao, Jin and Mongols. Wang Anshi's reforms and the fall to Kublai."
+  },
+  {
+    "id": "silla-unificada",
+    "name": "Unified Silla",
+    "category": "Aristocratic Buddhist monarchy",
+    "description": "Silla unified most of the peninsula in 668 with Tang support: a Gyeongju monarchy with a bloodline-rank system (golpum), Buddhism as the state faith, temples like Bulguksa, and decline through revolts of local lords."
+  },
+  {
+    "id": "goguryeo",
+    "name": "Goguryeo",
+    "category": "Northern militarist kingdom",
+    "description": "Warrior kingdom of the northern peninsula and Manchuria, with its capital at Pyongyang, a military aristocracy and fortresses. It defeated the Sui invasions, subdued neighbours and fell in 668 to Silla and Tang China."
+  },
+  {
+    "id": "imperio-inca",
+    "name": "Inca Empire",
+    "category": "Andean theocratic empire",
+    "description": "Tawantinsuyu: an empire ruled from Cusco by the Sapa Inca, child of the Sun, with a redistributive economy lacking markets and money, compulsory labour (mit'a), roads and quipus, until Pizarro's conquest."
+  },
+  {
+    "id": "imperio-asteca",
+    "name": "Aztec Empire",
+    "category": "Mesoamerican theocratic empire",
+    "description": "Triple Alliance of Tenochtitlan, Texcoco and Tlacopan: a tributary empire of vassal cities, a society of nobles, warriors and peasants, a religion of human sacrifice, the Tlatelolco market, and the fall to Cortés in 1521."
+  },
+  {
+    "id": "cartago",
+    "name": "Carthage",
+    "category": "Maritime mercantile republic",
+    "description": "Phoenician city of North Africa: an oligarchic republic with suffetes and a senate of merchants, a Mediterranean trading and naval empire, a mercenary army, the Punic Wars against Rome and destruction in 146 BC."
   }
 ]

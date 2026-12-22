@@ -4,15 +4,11 @@
   "framework": "vite",
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [
-    { "source": "/values", "destination": "/archetype", "permanent": true },
-    { "source": "/:lang(en|es|de|it|ru|fr|zh|hi)/values", "destination": "/:lang/archetype", "permanent": true }
-  ],
   "rewrites": [{ "source": "/((?!assets/)[^.]*)", "destination": "/" }],
   "headers": [
     {
       "source": "/tree-data/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800" }]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400" }]
     },
     {
       "source": "/tree/:path*",

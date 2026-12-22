@@ -103,6 +103,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Tensão interna',
     tensionUnique: `${k.none} do catálogo junta essas duas posições.`,
     tensionRareShort: (count, total) => `Só ${count} de ${total} ${k.plural} juntam essas duas posições.`,
+    tensionSentence: (count, a, b) => `Apenas ${count} ${k.plural} juntam ${a} e ${b}: um traço incomum de ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} do catálogo junta ${a} e ${b}: um traço único de ${n}.`,
+    signatureCommonLead: (axis) => `A posição de ${n} em ${axis} é praticamente a mediana do catálogo.`,
     closenessYou: n,
     countriesSectionTitle: 'Países mais próximos',
     personalitiesSectionTitle: 'Personalidades mais próximas',
@@ -127,6 +130,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Internal tension',
     tensionUnique: `${k.none} in the catalog holds both of these positions.`,
     tensionRareShort: (count, total) => `Only ${count} of ${total} ${k.plural} hold both of these positions.`,
+    tensionSentence: (count, a, b) => `Only ${count} ${k.plural} hold both ${a} and ${b}: an unusual trait of ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} in the catalog holds both ${a} and ${b}: a unique trait of ${n}.`,
+    signatureCommonLead: (axis) => `${n}'s position on ${axis} sits almost exactly at the catalog median.`,
     closenessYou: n,
     countriesSectionTitle: 'Closest countries',
     personalitiesSectionTitle: 'Closest figures',
@@ -151,6 +157,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Tensión interna',
     tensionUnique: `${k.none} del catálogo mantiene ambas posiciones.`,
     tensionRareShort: (count, total) => `Solo ${count} de ${total} ${k.plural} mantienen ambas posiciones.`,
+    tensionSentence: (count, a, b) => `Solo ${count} ${k.plural} unen ${a} y ${b}: un rasgo poco común de ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} del catálogo une ${a} y ${b}: un rasgo único de ${n}.`,
+    signatureCommonLead: (axis) => `La posición de ${n} en ${axis} está casi exactamente en la mediana del catálogo.`,
     closenessYou: n,
     countriesSectionTitle: 'Países más cercanos',
     personalitiesSectionTitle: 'Personalidades más cercanas',
@@ -175,6 +184,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Innere Spannung',
     tensionUnique: `${k.none} im Katalog vertritt beide dieser Positionen.`,
     tensionRareShort: (count, total) => `Nur ${count} von ${total} ${k.plural} vertreten beide dieser Positionen.`,
+    tensionSentence: (count, a, b) => `Nur ${count} ${k.plural} vereinen ${a} und ${b}: ein ungewöhnlicher Zug von ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} im Katalog vereint ${a} und ${b}: ein einzigartiger Zug von ${n}.`,
+    signatureCommonLead: (axis) => `Die Position von ${n} bei ${axis} liegt fast genau beim Median des Katalogs.`,
     closenessYou: n,
     countriesSectionTitle: 'Nächste Länder',
     personalitiesSectionTitle: 'Nächste Persönlichkeiten',
@@ -199,6 +211,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Tensione interna',
     tensionUnique: `${k.none} del catalogo sostiene entrambe queste posizioni.`,
     tensionRareShort: (count, total) => `Solo ${count} ${k.plural} su ${total} sostengono entrambe queste posizioni.`,
+    tensionSentence: (count, a, b) => `Solo ${count} ${k.plural} uniscono ${a} e ${b}: un tratto insolito di ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} del catalogo unisce ${a} e ${b}: un tratto unico di ${n}.`,
+    signatureCommonLead: (axis) => `La posizione di ${n} sull'asse ${axis} si colloca quasi esattamente sulla mediana del catalogo.`,
     closenessYou: n,
     countriesSectionTitle: 'Paesi più vicini',
     personalitiesSectionTitle: 'Personalità più vicine',
@@ -223,6 +238,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Tension interne',
     tensionUnique: `${k.none} du catalogue ne tient ces deux positions.`,
     tensionRareShort: (count, total) => `${k.only ?? 'Seuls'} ${count} ${k.plural} sur ${total} tiennent ces deux positions.`,
+    tensionSentence: (count, a, b) => `${k.only ?? 'Seuls'} ${count} ${k.plural} associent ${a} et ${b} : un trait inhabituel de ${n}.`,
+    tensionSentenceUnique: (a, b) => `${k.none} du catalogue n’associe ${a} et ${b} : un trait unique de ${n}.`,
+    signatureCommonLead: (axis) => `La position de ${n} sur ${axis} se situe presque exactement à la médiane du catalogue.`,
     closenessYou: n,
     countriesSectionTitle: 'Pays les plus proches',
     personalitiesSectionTitle: 'Personnalités les plus proches',
@@ -247,6 +265,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'Внутреннее противоречие',
     tensionUnique: `${k.none} каталога не разделяет обе эти позиции.`,
     tensionRareShort: (count, total) => `Обе эти позиции разделяют лишь ${count} из ${total} ${k.plural}.`,
+    tensionSentence: (count, a, b) => `Сочетание «${a}» и «${b}» есть лишь у ${count} ${k.plural}: необычная черта ${n}.`,
+    tensionSentenceUnique: (a, b) => `Сочетания «${a}» и «${b}» нет ни у одного профиля каталога: уникальная черта ${n}.`,
+    signatureCommonLead: (axis) => `Позиция ${n} по оси «${axis}» находится почти точно на медиане каталога.`,
     closenessYou: n,
     countriesSectionTitle: 'Ближайшие страны',
     personalitiesSectionTitle: 'Ближайшие личности',
@@ -271,6 +292,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: '内在张力',
     tensionUnique: `资料库中${k.none}同时持有这两种立场。`,
     tensionRareShort: (count, total) => `${total}个${k.plural}中只有${count}个同时持有这两种立场。`,
+    tensionSentence: (count, a, b) => `只有${count}个${k.plural}同时具备“${a}”和“${b}”：这是${n}的不常见特点。`,
+    tensionSentenceUnique: (a, b) => `资料库中没有任何${k.plural}同时具备“${a}”和“${b}”：这是${n}独有的特点。`,
+    signatureCommonLead: (axis) => `${n}在“${axis}”上的位置几乎正好等于资料库的中位数。`,
     closenessYou: n,
     countriesSectionTitle: '最接近的国家',
     personalitiesSectionTitle: '最接近的人物',
@@ -295,6 +319,9 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     tensionLabel: 'भीतरी तनाव',
     tensionUnique: `सूची में ${k.none} में ये दोनों रुख़ एक साथ नहीं मिलते।`,
     tensionRareShort: (count, total) => `${total} में से सिर्फ़ ${count} ${k.plural} में ये दोनों रुख़ मिलते हैं।`,
+    tensionSentence: (count, a, b) => `सिर्फ़ ${count} ${k.plural} ${a} और ${b} दोनों रखते हैं: ${n} की एक असामान्य विशेषता।`,
+    tensionSentenceUnique: (a, b) => `${k.none} ${a} और ${b} दोनों नहीं रखता: ${n} की एक अनोखी विशेषता।`,
+    signatureCommonLead: (axis) => `${axis} पर ${n} का रुख़ लगभग ठीक सूची की माध्यिका पर है।`,
     closenessYou: n,
     countriesSectionTitle: 'सबसे क़रीबी देश',
     personalitiesSectionTitle: 'सबसे क़रीबी व्यक्तित्व',
@@ -346,6 +373,11 @@ export interface WikiText {
   compare: string;
   /** Só aparece para quem já fez o teste neste navegador. */
   compareYou: string;
+  /** A seção do cartão de compartilhamento (só nas personalidades), o rótulo dele e o título da caixa dos eixos. */
+  cardSection: string;
+  cardLabel: string;
+  cardAxes: string;
+  cardIdeology: string;
   ctaTitle: string;
   ctaText: (name: string) => string;
   ctaButton: string;
@@ -360,54 +392,90 @@ export interface WikiText {
 
 export const WIKI_TEXT: Record<WikiLang, WikiText> = {
   pt: {
+    cardSection: 'Cartão de personalidade',
+    cardLabel: 'Personalidade',
+    cardIdeology: 'Ideologia aproximada',
+    cardAxes: '12 eixos',
     nearestSpectrum: 'Espectro mais próximo', nearestIdeology: 'Ideologia mais próxima', nearestPerson: 'Personalidade mais próxima',
     nearestCountry: 'País mais próximo', compare: 'Comparar com outro perfil', compareYou: 'Comparar com seu resultado', ctaTitle: 'E você, com quem se parece?',
     ctaText: (n) => `Responda ao quiz e veja sua compatibilidade com ${n}, ideologias, países e personalidades nos 14 eixos.`,
     ctaButton: 'Fazer o teste', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar mais', sortLabel: 'Ordenar', sortAz: 'A–Z', sortRecent: 'Adicionados recentemente'
   },
   en: {
+    cardSection: 'Personality card',
+    cardLabel: 'Personality',
+    cardIdeology: 'Approximate ideology',
+    cardAxes: '12 axes',
     nearestSpectrum: 'Closest spectrum', nearestIdeology: 'Closest ideology', nearestPerson: 'Closest figure',
     nearestCountry: 'Closest country', compare: 'Compare with another profile', compareYou: 'Compare with your result', ctaTitle: 'And you, who are you like?',
     ctaText: (n) => `Take the quiz and see how you match ${n}, ideologies, countries and figures on the 14 axes.`,
     ctaButton: 'Take the test', all: 'All', showing: (s, t) => `Showing ${s} of ${t}`, more: 'Show more', sortLabel: 'Sort', sortAz: 'A–Z', sortRecent: 'Recently added'
   },
   es: {
+    cardSection: 'Tarjeta de personalidad',
+    cardLabel: 'Personalidad',
+    cardIdeology: 'Ideología aproximada',
+    cardAxes: '12 ejes',
     nearestSpectrum: 'Espectro más cercano', nearestIdeology: 'Ideología más cercana', nearestPerson: 'Personalidad más cercana',
     nearestCountry: 'País más cercano', compare: 'Comparar con otro perfil', compareYou: 'Comparar con tu resultado', ctaTitle: 'Y tú, ¿a quién te pareces?',
     ctaText: (n) => `Responde el test y ve tu compatibilidad con ${n}, ideologías, países y personalidades en los 14 ejes.`,
     ctaButton: 'Hacer el test', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar más', sortLabel: 'Ordenar', sortAz: 'A–Z', sortRecent: 'Añadidos recientemente'
   },
   de: {
+    cardSection: 'Persönlichkeitskarte',
+    cardLabel: 'Persönlichkeit',
+    cardIdeology: 'Ungefähre Ideologie',
+    cardAxes: '12 Achsen',
     nearestSpectrum: 'Nächstes Spektrum', nearestIdeology: 'Nächste Ideologie', nearestPerson: 'Nächste Persönlichkeit',
     nearestCountry: 'Nächstes Land', compare: 'Mit anderem Profil vergleichen', compareYou: 'Mit deinem Ergebnis vergleichen', ctaTitle: 'Und wem ähnelst du?',
     ctaText: (n) => `Mach das Quiz und sieh deine Übereinstimmung mit ${n}, Ideologien, Ländern und Persönlichkeiten auf den 14 Achsen.`,
     ctaButton: 'Zum Test', all: 'Alle', showing: (s, t) => `${s} von ${t}`, more: 'Mehr anzeigen', sortLabel: 'Sortieren', sortAz: 'A–Z', sortRecent: 'Zuletzt hinzugefügt'
   },
   it: {
+    cardSection: 'Scheda della personalità',
+    cardLabel: 'Personalità',
+    cardIdeology: 'Ideologia approssimativa',
+    cardAxes: '12 assi',
     nearestSpectrum: 'Spettro più vicino', nearestIdeology: 'Ideologia più vicina', nearestPerson: 'Personalità più vicina',
     nearestCountry: 'Paese più vicino', compare: 'Confronta con un altro profilo', compareYou: 'Confronta con il tuo risultato', ctaTitle: 'E tu, a chi somigli?',
     ctaText: (n) => `Fai il quiz e scopri la tua compatibilità con ${n}, ideologie, paesi e personalità sui 14 assi.`,
     ctaButton: 'Fai il test', all: 'Tutti', showing: (s, t) => `${s} di ${t}`, more: 'Mostra altri', sortLabel: 'Ordina', sortAz: 'A–Z', sortRecent: 'Aggiunti di recente'
   },
   fr: {
+    cardSection: 'Carte de la personnalité',
+    cardLabel: 'Personnalité',
+    cardIdeology: 'Idéologie approximative',
+    cardAxes: '12 axes',
     nearestSpectrum: 'Spectre le plus proche', nearestIdeology: 'Idéologie la plus proche', nearestPerson: 'Personnalité la plus proche',
     nearestCountry: 'Pays le plus proche', compare: 'Comparer avec un autre profil', compareYou: 'Comparer avec votre résultat', ctaTitle: 'Et vous, à qui ressemblez-vous ?',
     ctaText: (n) => `Répondez au quiz et voyez votre compatibilité avec ${n}, des idéologies, des pays et des personnalités sur les 14 axes.`,
     ctaButton: 'Faire le test', all: 'Tous', showing: (s, t) => `${s} sur ${t}`, more: 'Afficher plus', sortLabel: 'Trier', sortAz: 'A–Z', sortRecent: 'Ajoutés récemment'
   },
   ru: {
+    cardSection: 'Карточка личности',
+    cardLabel: 'Личность',
+    cardIdeology: 'Примерная идеология',
+    cardAxes: '12 осей',
     nearestSpectrum: 'Ближайший спектр', nearestIdeology: 'Ближайшая идеология', nearestPerson: 'Ближайшая личность',
     nearestCountry: 'Ближайшая страна', compare: 'Сравнить с другим профилем', compareYou: 'Сравнить с вашим результатом', ctaTitle: 'А на кого похожи вы?',
     ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 14 осям.`,
     ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё', sortLabel: 'Сортировка', sortAz: 'А–Я', sortRecent: 'Недавно добавленные'
   },
   zh: {
+    cardSection: '人物卡片',
+    cardLabel: '人物',
+    cardIdeology: '近似意识形态',
+    cardAxes: '12 个坐标轴',
     nearestSpectrum: '最接近的光谱', nearestIdeology: '最接近的意识形态', nearestPerson: '最接近的人物',
     nearestCountry: '最接近的国家', compare: '与其他档案对比', compareYou: '与你的结果对比', ctaTitle: '那你和谁相像？',
     ctaText: (n) => `做个测试，看看你在14条轴上与${n}以及各种意识形态、国家和人物的匹配度。`,
     ctaButton: '开始测试', all: '全部', showing: (s, t) => `显示${s} / ${t}`, more: '显示更多', sortLabel: '排序', sortAz: '按字母', sortRecent: '最近添加'
   },
   hi: {
+    cardSection: 'व्यक्तित्व कार्ड',
+    cardLabel: 'व्यक्तित्व',
+    cardIdeology: 'अनुमानित विचारधारा',
+    cardAxes: '12 अक्ष',
     nearestSpectrum: 'सबसे क़रीबी स्पेक्ट्रम', nearestIdeology: 'सबसे क़रीबी विचारधारा', nearestPerson: 'सबसे क़रीबी व्यक्तित्व',
     nearestCountry: 'सबसे क़रीबी देश', compare: 'किसी अन्य प्रोफ़ाइल से तुलना करें', compareYou: 'अपने नतीजे से तुलना करें', ctaTitle: 'और आप किससे मिलते हैं?',
     ctaText: (n) => `प्रश्नोत्तरी दें और 14 अक्षों पर ${n}, विचारधाराओं, देशों और व्यक्तित्वों से अपनी अनुकूलता देखें।`,
@@ -494,6 +562,19 @@ export const WIKI_ARCHETYPES_TEXT: Record<WikiLang, { title: string; lead: strin
   hi: { title: "राजनीतिक आर्केटाइप", lead: "{n} आर्केटाइप जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह किसे महत्व देता है।", pageTitle: "राजनीतिक आर्केटाइप: 12 Axes की {n} प्रोफ़ाइलें | 12 Axes", pageDescription: "12 Axes के {n} राजनीतिक आर्केटाइप जानें और देखें कि हर एक राजनीति, समाज और अर्थव्यवस्था में किसे महत्व देता है। मुफ़्त टेस्ट में अपना खोजें।" }
 };
 
+/** Textos da página /ideal-country; `{n}` é o número de países ideais. */
+export const WIKI_IDEAL_COUNTRIES_TEXT: Record<WikiLang, { title: string; lead: string; pageTitle: string; pageDescription: string }> = {
+  pt: { title: "País ideal", lead: "Os {n} países ideais que o resultado pode apontar para você. Clique em um para ver como é essa sociedade.", pageTitle: "Países ideais: as {n} sociedades do 12 Axes | 12 Axes", pageDescription: "Conheça os {n} países ideais do 12 Axes, sociedades imaginadas a partir das combinações dos 12 eixos políticos. Descubra o seu no teste grátis." },
+  en: { title: "Ideal country", lead: "The {n} ideal countries your result can point to. Click one to see what that society is like.", pageTitle: "Ideal countries: the {n} societies of 12 Axes | 12 Axes", pageDescription: "Meet the {n} ideal countries of 12 Axes, imagined societies built from the combinations of the 12 political axes. Find yours in the free test." },
+  es: { title: "País ideal", lead: "Los {n} países ideales a los que puede apuntar tu resultado. Haz clic en uno para ver cómo es esa sociedad.", pageTitle: "Países ideales: las {n} sociedades de 12 Axes | 12 Axes", pageDescription: "Conoce los {n} países ideales de 12 Axes, sociedades imaginadas a partir de las combinaciones de los 12 ejes políticos. Descubre el tuyo en el test gratuito." },
+  de: { title: "Idealland", lead: "Die {n} Idealländer, auf die dein Ergebnis hinweisen kann. Klicke auf eines, um zu sehen, wie diese Gesellschaft aussieht.", pageTitle: "Idealländer: die {n} Gesellschaften von 12 Axes | 12 Axes", pageDescription: "Lerne die {n} Idealländer von 12 Axes kennen, erdachte Gesellschaften aus den Kombinationen der 12 politischen Achsen. Finde deines im kostenlosen Test." },
+  fr: { title: "Pays idéal", lead: "Les {n} pays idéaux que peut indiquer ton résultat. Clique sur l’un d’eux pour voir à quoi ressemble cette société.", pageTitle: "Pays idéaux : les {n} sociétés de 12 Axes | 12 Axes", pageDescription: "Découvre les {n} pays idéaux de 12 Axes, des sociétés imaginées à partir des combinaisons des 12 axes politiques. Trouve le tien avec le test gratuit." },
+  it: { title: "Paese ideale", lead: "I {n} paesi ideali a cui può indicare il tuo risultato. Clicca su uno per vedere com’è quella società.", pageTitle: "Paesi ideali: le {n} società di 12 Axes | 12 Axes", pageDescription: "Scopri i {n} paesi ideali di 12 Axes, società immaginate dalle combinazioni dei 12 assi politici. Trova il tuo con il test gratuito." },
+  ru: { title: "Идеальная страна", lead: "{n} идеальных стран, на которые может указать ваш результат. Нажмите на любую, чтобы увидеть, каково это общество.", pageTitle: "Идеальные страны: {n} обществ 12 Axes | 12 Axes", pageDescription: "Познакомьтесь с {n} идеальными странами 12 Axes, вымышленными обществами, построенными из сочетаний 12 политических осей. Узнайте свою в бесплатном тесте." },
+  zh: { title: "理想国家", lead: "测试结果可能指向的{n}个理想国家。点击任意一个，看看那是怎样的社会。", pageTitle: "理想国家：12 Axes 的{n}种社会 | 12 Axes", pageDescription: "认识 12 Axes 的{n}个理想国家，它们是根据12个政治轴的组合构想出的社会。到免费测试中找出你的理想国家。" },
+  hi: { title: "आदर्श देश", lead: "{n} आदर्श देश जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह समाज कैसा है।", pageTitle: "आदर्श देश: 12 Axes के {n} समाज | 12 Axes", pageDescription: "12 Axes के {n} आदर्श देश जानें, जो 12 राजनीतिक अक्षों के संयोजनों से गढ़े गए काल्पनिक समाज हैं। मुफ़्त टेस्ट में अपना खोजें।" }
+};
+
 /** Textos do botão "Filtrar" das listas. */
 export interface WikiFilterText {
   title: string;
@@ -519,4 +600,23 @@ export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
   fr: { title: 'Filtrer', archetype: 'Archétype', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', regionLabel: 'Région', regions: { latam: 'Amérique latine', europe: 'Amérique du Nord et Europe', asia: 'Asie et Australie', global: 'Le monde entier' }, religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
   zh: { title: '筛选', archetype: '原型', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', regionLabel: '地区', regions: { latam: '拉丁美洲', europe: '北美和欧洲', asia: '亚洲和澳大利亚', global: '全世界' }, religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } },
   hi: { title: 'फ़िल्टर', archetype: 'आर्केटाइप', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', regionLabel: 'क्षेत्र', regions: { latam: 'लैटिन अमेरिका', europe: 'उत्तरी अमेरिका और यूरोप', asia: 'एशिया और ऑस्ट्रेलिया', global: 'पूरी दुनिया' }, religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } }
+};
+
+
+/** Lista e metadados da página de valores (/values): sem perfil individual, o cartão traz a descrição e as réguas. */
+export interface WikiValuesText extends WikiListText {
+  pageTitle: (count: number, categories: number) => string;
+  pageDescription: (count: number, categories: number) => string;
+}
+
+export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
+  pt: { title: 'Valores políticos', lead: (c) => `Todos os ${c} valores que o resultado pode apontar para você, em 8 categorias, com a posição de cada um nos eixos.`, search: 'Buscar valor', panel: 'Todos os valores', empty: 'Nenhum valor encontrado.', pageTitle: (c, k) => `Valores políticos: ${c} valores em ${k} categorias | 12 Axes`, pageDescription: (c, k) => `Todos os ${c} valores políticos do 12 Axes em ${k} categorias, com a posição de cada um nos eixos. Descubra os seus no teste, grátis.` },
+  en: { title: 'Political values', lead: (c) => `All ${c} values your result can point to, in 8 categories, with each one's position on the axes.`, search: 'Search value', panel: 'All values', empty: 'No value found.', pageTitle: (c, k) => `Political values: ${c} values in ${k} categories | 12 Axes`, pageDescription: (c, k) => `All ${c} political values in 12 Axes across ${k} categories, with each one's position on the axes. Find yours in the free test.` },
+  es: { title: 'Valores políticos', lead: (c) => `Los ${c} valores a los que puede apuntar tu resultado, en 8 categorías, con la posición de cada uno en los ejes.`, search: 'Buscar valor', panel: 'Todos los valores', empty: 'No se encontró ningún valor.', pageTitle: (c, k) => `Valores políticos: ${c} valores en ${k} categorías | 12 Axes`, pageDescription: (c, k) => `Los ${c} valores políticos de 12 Axes en ${k} categorías, con la posición de cada uno en los ejes. Descubre los tuyos en el test gratuito.` },
+  de: { title: 'Politische Werte', lead: (c) => `Alle ${c} Werte, auf die dein Ergebnis hinweisen kann, in 8 Kategorien, mit der Position jedes Werts auf den Achsen.`, search: 'Wert suchen', panel: 'Alle Werte', empty: 'Kein Wert gefunden.', pageTitle: (c, k) => `Politische Werte: ${c} Werte in ${k} Kategorien | 12 Axes`, pageDescription: (c, k) => `Alle ${c} politischen Werte von 12 Axes in ${k} Kategorien, mit der Position jedes Werts auf den Achsen. Finde deine im kostenlosen Test.` },
+  it: { title: 'Valori politici', lead: (c) => `Tutti i ${c} valori a cui può indicare il tuo risultato, in 8 categorie, con la posizione di ciascuno sugli assi.`, search: 'Cerca valore', panel: 'Tutti i valori', empty: 'Nessun valore trovato.', pageTitle: (c, k) => `Valori politici: ${c} valori in ${k} categorie | 12 Axes`, pageDescription: (c, k) => `Tutti i ${c} valori politici di 12 Axes in ${k} categorie, con la posizione di ciascuno sugli assi. Scopri i tuoi nel test gratuito.` },
+  fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
+  ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
+  zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` },
+  hi: { title: 'राजनीतिक मूल्य', lead: (c) => `सभी ${c} मूल्य जिनकी ओर आपका नतीजा इशारा कर सकता है, 8 श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ।`, search: 'मूल्य खोजें', panel: 'सभी मूल्य', empty: 'कोई मूल्य नहीं मिला।', pageTitle: (c, k) => `राजनीतिक मूल्य: ${k} श्रेणियों में ${c} मूल्य | 12 Axes`, pageDescription: (c, k) => `12 Axes के सभी ${c} राजनीतिक मूल्य ${k} श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ। मुफ़्त टेस्ट में अपने मूल्य जानें।` }
 };

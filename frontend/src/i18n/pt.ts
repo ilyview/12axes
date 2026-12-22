@@ -16,6 +16,7 @@ export const pt: Strings = {
   resumeTitle: 'Continue de onde parou',
   resumeBody: (answered, total) => `Você já respondeu ${answered} de ${total} perguntas. Suas respostas estão guardadas neste navegador.`,
   resumeContinue: 'Continuar',
+  continueTo: (total) => `Continuar para ${total} perguntas`,
   resumeDiscard: 'Começar de novo',
   resumeUnavailable: 'Não foi possível retomar o quiz anterior. Comece um novo.',
   heroYourResult: 'Seu resultado',
@@ -31,6 +32,7 @@ export const pt: Strings = {
   editAnswersButton: 'Editar respostas',
   simulateButton: 'Simular livremente',
   simulateApply: 'Aplicar',
+  simulateRevert: 'Reverter alterações',
   simulateCancel: 'Cancelar',
   editAnswersTitle: 'Editar respostas',
   editAnswersGroupsAria: 'Eixos',
@@ -52,6 +54,14 @@ export const pt: Strings = {
   navFaq: 'FAQ',
   navBooks: 'Livros',
   navArchetypes: 'Arquétipos',
+  navIdealCountry: 'País ideal',
+  headerSearchPlaceholder: 'Buscar perfis…',
+  headerSearchParty: 'Movimento',
+  navValues: 'Valores',
+  peopleValuesTitle: 'Valores',
+  peopleSharedValuesTitle: 'Valores em comum',
+  peopleNavValues: 'Valores',
+  peopleNavSharedValues: 'Em comum',
   navIdeologies: 'Ideologias',
   navPersonalities: 'Personalidades',
   navCountries: 'Países',
@@ -69,6 +79,7 @@ export const pt: Strings = {
   regionHelp: "Escolha a região para o resultado mostrar só personalidades, partidos e países dela, como políticos do seu país. A Europa inclui a Rússia e a América do Norte; a Ásia inclui o Oriente Médio e a Oceania. Ideologias de outros lugares (como o peronismo ou o socialismo chinês) também ficam de fora. Em Mundo todo, você vê todo o catálogo, inclusive a África.",
   regionNames: { latam: "Apenas América Latina", europe: "Apenas América do Norte e Europa", asia: "Apenas Ásia e Oceania", global: "Mundo todo" },
   religionLabel: 'Religião',
+  religionFilterToggle: 'Filtro de religião',
   religionQuestion: 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',
   religionNone: 'Sem religião, agnóstico ou ateu',
   religionNames: {
@@ -161,7 +172,7 @@ export const pt: Strings = {
       comercio: { left: 'defesa da proteção à indústria nacional', right: 'defesa da abertura ao comércio internacional' },
       religiao: { left: 'preferência por separar religião e política', right: 'defesa de mais religião na vida pública' },
       moral: { left: 'valores sociais progressistas', right: 'valores sociais tradicionais' },
-      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais e biológicas' },
+      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais' },
       metodo: { left: 'preferência por mudanças graduais, pelas instituições', right: 'disposição para rupturas e ação direta' },
       distribuicao: { left: 'defesa de mais igualdade e redistribuição', right: 'defesa do mérito e da desigualdade que vem dele' }
     }
@@ -202,6 +213,7 @@ export const pt: Strings = {
   compareOptionAria: (name, type) => `${name}, ${type}`,
   comparePageDocTitle: 'Comparar perfis | 12 Axes',
   comparePageTitle: 'Lado a lado, nos 14 eixos',
+  comparePageLead: 'Escolha de 2 a 3 perfis, entre ideologias, personalidades, países e partidos, e veja lado a lado os 14 eixos, a bússola política e a compatibilidade entre eles.',
   comparePageProfilesTitle: 'Perfis',
   comparePageNeedMore: 'Escolha mais um perfil para comparar.',
   comparePageFull: 'Até 3 perfis. Remova um para escolher outro.',
@@ -323,7 +335,7 @@ export const pt: Strings = {
     moral:
       'Avalia progressismo cultural, direitos civis e mudanças sociais em contraste com tradição, família, costumes e conservadorismo moral.',
     tecnologia:
-      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela biológica, ambiental e preservacionista.',
+      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela ambiental e preservacionista.',
     metodo: 'Mede se a mudança política deve vir aos poucos, pelo voto, pela lei e pelo acordo, ou por ruptura, ação direta, desobediência e, no limite, revolução. Mede o meio, e não a direção da mudança.',
     distribuicao: 'Mede quanta desigualdade é aceitável: impostos progressivos, taxação de fortunas e heranças e igualdade de resultados contra mérito, imposto igual para todos e diferenças de renda vistas como justas.'
   },
@@ -443,7 +455,7 @@ export const pt: Strings = {
     },
     {
       question: 'O 12 Axes tem bússola política (political compass)?',
-      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra progressista × tradicionalista. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
+      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra de progressismo × tradicionalismo. Ela resume seus 14 eixos de forma visual, mas não substitui a análise completa.'
     },
     {
       question: 'Como descobrir minha ideologia política compatível?',
@@ -603,6 +615,7 @@ export const pt: Strings = {
   resultsNavAxes: '14 eixos',
   resultsNavSignature: 'Distinção',
   resultsNavCountries: 'Países',
+  resultsNavConflicts: 'Conflitos',
   resultsNavMap: 'Mapa',
   mapTitle: 'Mapa de compatibilidade',
   mapRegions: { world: 'Mundo', 'south-america': 'América do Sul', 'north-america': 'América do Norte', europe: 'Europa', asia: 'Ásia', 'middle-east': 'Oriente Médio', africa: 'África', oceania: 'Oceania' },
@@ -618,17 +631,20 @@ export const pt: Strings = {
   resultsNavParties: 'Partidos',
   resultsNavIdeologies: 'Ideologias',
   resultsNavCompass: 'Bússola',
+  resultsNavValues: 'Valores',
   resultsNavSpectra: 'Espectros',
   spectraTitle: 'Espectros políticos',
   spectraClosest: (ideology) => `Ideologia mais próxima: ${ideology}`,
+  valuesSectionTitle: 'Seus valores',
+  valuesNeutralTag: 'Posição equilibrada',
   valueInfoAria: (name) => `Ver detalhes de ${name}`,
   compassTitle: 'Bússola política',
   compassAuthoritarian: 'Autoridade',
   compassLibertarian: 'Liberdade',
   compassLeft: 'Esquerda',
   compassRight: 'Direita',
-  compassProgressive: 'Progressista',
-  compassTraditionalist: 'Tradicionalista',
+  compassProgressive: 'Progressismo',
+  compassTraditionalist: 'Tradicionalismo',
   compassQuadrants: {
     authLeft: 'Esquerda autoritária',
     authRight: 'Direita autoritária',
@@ -810,8 +826,8 @@ export const pt: Strings = {
   dimensionsTitleShort: 'Também próximos, por dimensão',
   phraseNote: (ideology) => `É assim que alguém do ${ideology} resumiria a sociedade que quer.`,
   signatureTitle: 'O que te distingue',
-  signatureUnusualLabel: 'Sua posição mais incomum',
-  signatureCommonLabel: 'Sua posição mais comum',
+  signatureUnusualLabel: 'Posição mais incomum',
+  signatureCommonLabel: 'Posição mais comum',
   signatureUnusualLead: (pole, percent) => `Você puxa mais para ${pole.toLowerCase()} que ${Math.round(percent)}% das ideologias do catálogo.`,
   signatureUnusualLeadMax: (pole) => `Nenhuma ideologia do catálogo puxa tanto para ${pole.toLowerCase()} quanto você.`,
   signatureUnusualLeadBalanced: (axis, pole, percent) =>
@@ -832,6 +848,8 @@ export const pt: Strings = {
   signatureAtMedian: 'Na mediana',
   signatureAtCentre: 'No centro',
   tensionRareShort: (count, total) => `Só ${count} de ${total} ideologias juntam essas duas posições.`,
+  tensionSentence: (c, a, b) => `Apenas ${c} ${c === 1 ? 'ideologia junta' : 'ideologias juntam'} ${a} e ${b}: um traço incomum do seu pensamento.`,
+  tensionSentenceUnique: (a, b) => `Nenhuma ideologia do catálogo junta ${a} e ${b}: um traço único do seu pensamento.`,
   personalityCategories: {
     politico: 'Política',
     religioso: 'Religião',
@@ -895,6 +913,7 @@ export const pt: Strings = {
   shareElectionsTitle: 'O candidato mais próximo do meu perfil | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% de compatibilidade comigo. Faça o teste e descubra o seu: 12axes.vercel.app`,
   sharePartiesCta: 'Compartilhar partidos',
+  shareCompassCta: 'Compartilhar valores e bússola',
   shareMapCta: 'Compartilhar mapa',
   shareMapFilePrefix: '12axes-mapa',
   shareMapTitle: 'Meu mapa de compatibilidade | 12axes.vercel.app',
@@ -931,6 +950,7 @@ export const pt: Strings = {
     `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
   shareNearbyPersonalities: 'PERSONALIDADES PRÓXIMAS',
   shareNearbyParties: 'PARTIDOS PRÓXIMOS',
+  shareValuesCompass: 'VALORES E BÚSSOLA',
   sharePersonalitiesFilePrefix: '12axes-personalidades',
   sharePersonalitiesTitle: 'As personalidades mais próximas do meu perfil | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -944,6 +964,12 @@ export const pt: Strings = {
     `Veja os partidos mais próximos do meu perfil político no Quiz Político 12 Axes!\n\n` +
     `🏛️ Partido atual mais compatível:\n` +
     `${name} - ${percent}% de compatibilidade\n\n` +
+    `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
+  shareCompassFilePrefix: '12axes-bussola',
+  shareCompassTitle: 'Meus valores e minha bússola política | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Veja meus valores e minha bússola política no Quiz Político 12 Axes!\n\n` +
+    `💡 Minha ideologia:\n${ideology}\n\n` +
     `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Descobri meu perfil ideológico no Quiz Político 12 Axes!\n\n` +

@@ -1,3 +1,4 @@
+import { activeReligion } from '../utils/religionFilter';
 import { LANG, t } from '../i18n';
 import type {
   ArchetypeQuestion,
@@ -75,7 +76,7 @@ function formatApiError(message: string, status: number): string {
 
 // O endpoint é cacheado pelo navegador por um dia; `rv` acompanha o formato do payload (2: traz as árvores de
 // arquétipo e o quiz curto com 2 perguntas por eixo) para quem já abriu o quiz não ficar com o antigo.
-const QUIZ_VERSION = 17;
+const QUIZ_VERSION = 18;
 
 // Uma requisição por variante (e configuração de perfis de brincadeira): a página inicial já busca o quiz em segundo plano
 // (prefetchQuiz), e o clique em "Começar" reaproveita a mesma resposta em vez de esperar o servidor. Cada chamada recebe uma
@@ -108,7 +109,7 @@ export function submitResults(
   archetype: Record<string, string> = {},
   religion: string | null = null
 ): Promise<QuizResult> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<QuizResult>(`/api/results?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     body: JSON.stringify({ variant, answers, archetype })
@@ -119,14 +120,14 @@ export function submitResults(
 // o mesmo link não ficar com uma versão antiga (sem os valores políticos, por exemplo). 3: saiu a lista de áreas de atuação,
 // que agora é do Relatório completo.
 // 4: os valores políticos viraram oito categorias, com nomes novos.
-const SHARED_RESULT_VERSION = 31;
+const SHARED_RESULT_VERSION = 32;
 
 export function fetchSharedResult(
   leftPercents: ResultVector,
   religion: string | null = null,
   hatredEgg = false
 ): Promise<QuizResult> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   const eggParam = hatredEgg ? '&egg=hatred' : '';
   return request<QuizResult>(
     `/api/results/by-axes?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}${regionParam()}${eggParam}&rv=${SHARED_RESULT_VERSION}`
@@ -148,10 +149,10 @@ export interface CountryScore {
 }
 
 // Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`. 4: subregiões (`region` e `parentId`).
-const COUNTRIES_MAP_VERSION = 17;
+const COUNTRIES_MAP_VERSION = 18;
 
 export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}${regionParam()}&rv=${COUNTRIES_MAP_VERSION}`);
 }
 
@@ -163,13 +164,13 @@ export interface SpectrumScore {
 }
 
 export function fetchSpectra(leftPercents: ResultVector, religion: string | null = null): Promise<SpectrumScore[]> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<SpectrumScore[]>(`/api/results/spectra?v=${serializeVector(leftPercents)}&lang=${LANG}${religionParam}${regionParam()}`);
 }
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo. `rv` troca a URL em cache de uma hora.
-const COMPARE_CATALOG_VERSION = 17;
+const COMPARE_CATALOG_VERSION = 18;
 
 export function fetchCompareCatalog(_religion: string | null = null): Promise<CompareItem[]> {
   return request<CompareItem[]>(`/api/compare/catalog?lang=${LANG}&rv=${COMPARE_CATALOG_VERSION}`);
@@ -177,7 +178,7 @@ export function fetchCompareCatalog(_religion: string | null = null): Promise<Co
 
 // `rv` acompanha o formato da resposta: o endpoint é cacheado por uma hora e, sem isso, quem já abriu uma
 // comparação ficaria com a resposta antiga (sem `religions`).
-const COMPARE_DETAIL_VERSION = 18;
+const COMPARE_DETAIL_VERSION = 19;
 
 export function fetchCompare(type: CompareType, id: string, leftPercents: ResultVector): Promise<CompareDetail> {
   const values = serializeVector(leftPercents.map((value) => (value === null ? null : Math.round(value * 10) / 10)));
@@ -188,7 +189,7 @@ export function fetchCompare(type: CompareType, id: string, leftPercents: Result
 
 // `v` acompanha o formato da resposta: o endpoint é cacheado por uma hora e, sem isso, quem já abriu uma
 // comparação ficaria com a resposta antiga (sem as ideologias, países e partidos mais próximos).
-const COMPARE_PROFILES_VERSION = 17;
+const COMPARE_PROFILES_VERSION = 18;
 
 export function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
   return request<CompareProfiles>(

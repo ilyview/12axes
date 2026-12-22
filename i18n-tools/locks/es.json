@@ -2,8 +2,8 @@
   "axes": {
     "estrutura": {
       "label": "ca800d4ccd52",
-      "leftPole": "f93a073a20a2",
-      "rightPole": "923e62879237"
+      "leftPole": "1f6202ccbc69",
+      "rightPole": "77311f573726"
     },
     "representacao": {
       "label": "a64e98f55da1",
@@ -12,7 +12,7 @@
     },
     "poder": {
       "label": "9d1f98befbd0",
-      "leftPole": "4992a53f162b",
+      "leftPole": "b79db59935ba",
       "rightPole": "29c1f331159b"
     },
     "imigracao": {
@@ -22,13 +22,13 @@
     },
     "diplomacia": {
       "label": "03f60d87e608",
-      "leftPole": "ad1fa38eb901",
-      "rightPole": "6de4f34b458e"
+      "leftPole": "474c54ff24b2",
+      "rightPole": "3250c7983a25"
     },
     "intervencao": {
       "label": "1b6cc2b9b43e",
-      "leftPole": "8442688326de",
-      "rightPole": "e3e4dbb51209"
+      "leftPole": "19f8b5c47bf6",
+      "rightPole": "1b6cc2b9b43e"
     },
     "economia": {
       "label": "0a4b2a9d347a",
@@ -37,28 +37,28 @@
     },
     "controle": {
       "label": "141c0dd9a6c8",
-      "leftPole": "3f906846b6e2",
+      "leftPole": "e44f40722480",
       "rightPole": "6155a1df9d0a"
     },
     "comercio": {
       "label": "c3f3c4e123e5",
       "leftPole": "09992b1ef37c",
-      "rightPole": "ecca653b8a11"
+      "rightPole": "6c1435028a7f"
     },
     "religiao": {
       "label": "5360efd9f084",
-      "leftPole": "f0feb11b3170",
+      "leftPole": "1da0bb060a46",
       "rightPole": "d00ded5c2ac3"
     },
     "moral": {
       "label": "dbee5d5c58c3",
-      "leftPole": "84c5ac6c7060",
-      "rightPole": "84847b39785f"
+      "leftPole": "c6c3fb514ee6",
+      "rightPole": "0a62f8244e40"
     },
     "tecnologia": {
       "label": "901121d0d733",
       "leftPole": "901121d0d733",
-      "rightPole": "6a2c449b3d34"
+      "rightPole": "f567316a50de"
     },
     "metodo": {
       "label": "9b900e8b13c5",
@@ -2722,7 +2722,7 @@
       "disagree": "b43072a237b6",
       "agreeExample": "a8b7358591d4",
       "disagreeExample": "219957410971",
-      "note": "b63978a452f8"
+      "note": "6716d0111db1"
     },
     "tecnologia_02": {
       "agree": "6c948fb236ec",
@@ -4129,19 +4129,19 @@
   },
   "ideologies": {
     "marxismo-leninismo": {
-      "name": "eda5b1b089dc",
+      "name": "24b009500248",
       "description": "8c6c0870867f",
       "phrase": "658b33956b76",
       "eli5": "be354463d1af"
     },
     "socialismo-stalinista": {
-      "name": "f49b7eaadd27",
+      "name": "16e9fa16bb59",
       "description": "5d5d876f0bb9",
       "phrase": "67b594858cdd",
       "eli5": "cd7af2faa30f"
     },
     "comunismo-maoista": {
-      "name": "ee5d3553ba9e",
+      "name": "f7aa85729e7c",
       "description": "94b004ff9218",
       "phrase": "9bb01ae56718",
       "eli5": "700263a95dd8"
@@ -4153,7 +4153,7 @@
       "eli5": "67694589ce58"
     },
     "socialismo-luxemburguista": {
-      "name": "9d7f5bce8c65",
+      "name": "930885b851c6",
       "description": "0ff8fb6fc2e0",
       "phrase": "94db02415cce",
       "eli5": "10b78d3c5caf"
@@ -4165,19 +4165,19 @@
       "eli5": "0c3bc6db7bbe"
     },
     "socialismo-juche": {
-      "name": "678ab9907dd4",
+      "name": "c78f0990cf20",
       "description": "6f03e7d286a6",
       "phrase": "720a585d18d0",
       "eli5": "f4ab74f5555e"
     },
     "socialismo-pol-potista": {
-      "name": "bb93f59a872b",
+      "name": "b07daf0db6b8",
       "description": "c6aeddbc56c2",
       "phrase": "3ff0376236c5",
       "eli5": "a6b1528a2b5c"
     },
     "socialismo-denguista": {
-      "name": "5692239a78ca",
+      "name": "a9dd2487ffa8",
       "description": "88258498cf4c",
       "phrase": "92c78aeb8a57",
       "eli5": "f96ed41ced73"
@@ -4213,7 +4213,7 @@
       "eli5": "580bf9414595"
     },
     "socialismo-strasserista": {
-      "name": "1d11ed2b66cd",
+      "name": "cab540b48908",
       "description": "d00d0fc5cc43",
       "phrase": "6644e35538c7",
       "eli5": "51f51a13e02c"
@@ -4243,7 +4243,7 @@
       "eli5": "5628ae22975c"
     },
     "integralismo-brasileiro": {
-      "name": "dadaa4a2c10d",
+      "name": "c36f02b397ed",
       "description": "5c6b0261ef8b",
       "phrase": "623bf961eb22",
       "eli5": "828b794cad74"
@@ -4285,7 +4285,7 @@
       "eli5": "3be7693f2c89"
     },
     "monarquismo-absoluto": {
-      "name": "bfd8873d0c7c",
+      "name": "616e39bff3fd",
       "description": "879b9bfdd643",
       "phrase": "65899a3a4a62",
       "eli5": "b58159e3aa3d"
@@ -4687,7 +4687,7 @@
       "eli5": "9e85180dbb80"
     },
     "libertarianismo-hoppeano": {
-      "name": "df927d7a80dc",
+      "name": "378710d3f8ac",
       "description": "055428eaac8d",
       "phrase": "094a58aae732",
       "eli5": "f14a21fdbbde"
@@ -4873,7 +4873,7 @@
       "eli5": "bf3e7703986d"
     },
     "socialismo-bolivariano": {
-      "name": "9ad23279340c",
+      "name": "740f44520dfb",
       "description": "0bdccc8a5612",
       "phrase": "9329d063793e",
       "eli5": "3c16e2baa862"
@@ -4897,7 +4897,7 @@
       "eli5": "298ccccf5960"
     },
     "socialismo-titoista": {
-      "name": "b6ec1137d89e",
+      "name": "e4bde9e3ddee",
       "description": "d8af74783970",
       "phrase": "dd2afcf669f6",
       "eli5": "593f9e0d638c"
@@ -5095,7 +5095,7 @@
       "eli5": "821334d0ae27"
     },
     "liberalismo-jacobino": {
-      "name": "7def1ebdd224",
+      "name": "e254fc388f0e",
       "description": "fec0c7a4b82c",
       "phrase": "043ebbe1259f",
       "eli5": "243933b5f561"
@@ -5125,7 +5125,7 @@
       "eli5": "48757002a13a"
     },
     "socialismo-lassalliano": {
-      "name": "be6955aea6fa",
+      "name": "27cc111f48da",
       "description": "d7d595e07b9f",
       "phrase": "e40943e9992c",
       "eli5": "390fb17c5913"
@@ -5143,7 +5143,7 @@
       "eli5": "9c45be40172a"
     },
     "aristocratismo-nietzschiano": {
-      "name": "d9b1d5fe774e",
+      "name": "0a2c992a569e",
       "description": "786fbea0dd6e",
       "phrase": "71df69427131",
       "eli5": "36a80699bcd5"
@@ -5167,7 +5167,7 @@
       "eli5": "2b3164f48d9e"
     },
     "republicanismo-kantiano": {
-      "name": "420b51b5a9bd",
+      "name": "ba07e9ab41dd",
       "description": "e2a8489e911a",
       "phrase": "3f884891a54b",
       "eli5": "71e2d185a69c"
@@ -5179,7 +5179,7 @@
       "eli5": "526f833247a9"
     },
     "socialismo-marxista": {
-      "name": "2ec30ba854ee",
+      "name": "763f714496a9",
       "description": "d07ed5105fb7",
       "phrase": "0baada61030c",
       "eli5": "33ff14828749"
@@ -5215,7 +5215,7 @@
       "eli5": "fd5024d43d0b"
     },
     "trabalhismo-de-direita": {
-      "name": "e2356a2dbc7c",
+      "name": "d11c6e30306a",
       "description": "be4c2768a20d",
       "phrase": "3fd73a72209e",
       "eli5": "f4641e58482e"
@@ -5305,7 +5305,7 @@
       "eli5": "0f234df7b7cd"
     },
     "conservadorismo-reaganista": {
-      "name": "32fe89a18939",
+      "name": "068695625bc8",
       "description": "d6481ab8d266",
       "phrase": "acd54857703a",
       "eli5": "16910323e09e"
@@ -5341,7 +5341,7 @@
       "eli5": "6f64f526d22d"
     },
     "liberalismo-keynesiano": {
-      "name": "f3d881b94a9f",
+      "name": "88141efd1d3b",
       "description": "82cbb67be5fd",
       "phrase": "6c5e6c159628",
       "eli5": "8360dab57ecc"
@@ -5353,7 +5353,7 @@
       "eli5": "b8b3551c2330"
     },
     "nacionalismo-varguista": {
-      "name": "d61ce7f76b27",
+      "name": "9a3060e46be8",
       "description": "dc377edd4845",
       "phrase": "2bdf0eb3402c",
       "eli5": "8d077d29f6ea"
@@ -5371,7 +5371,7 @@
       "eli5": "b8bab44455a3"
     },
     "anarquismo-kropotkiniano": {
-      "name": "ee5dd8dfda77",
+      "name": "49572df6c944",
       "description": "d9fd15ecab39",
       "phrase": "74f13c85db68",
       "eli5": "80552a59f4c7"
@@ -5449,7 +5449,7 @@
       "eli5": "1639363dc918"
     },
     "socialismo-baathista": {
-      "name": "a3ba7436bb1d",
+      "name": "7f3f127f7cfd",
       "description": "a95d0a3a0b73",
       "phrase": "108f33bb8a2b",
       "eli5": "7b97642c5516"
@@ -5479,7 +5479,7 @@
       "eli5": "4abf8b462739"
     },
     "nacionalismo-kemalista": {
-      "name": "a671b2959c25",
+      "name": "de5550b295fe",
       "description": "8c88e0c11d40",
       "phrase": "302dfa9ddc63",
       "eli5": "bb1bd9e9d844"
@@ -5515,7 +5515,7 @@
       "eli5": "fef91891558b"
     },
     "tradicionalismo-carlista": {
-      "name": "c14fbd09b936",
+      "name": "61356bfba023",
       "description": "58d2bed875b4",
       "phrase": "778d95ed40c5",
       "eli5": "5867e368e4ff"
@@ -5533,7 +5533,7 @@
       "eli5": "b512cc96ec36"
     },
     "socialismo-blanquista": {
-      "name": "5bc1bcbff7b1",
+      "name": "d0cc904cfe48",
       "description": "31f86182b817",
       "phrase": "a22350eafe20",
       "eli5": "7ec899b5e2af"
@@ -5641,7 +5641,7 @@
       "eli5": "400462949ad8"
     },
     "republicanismo-maquiavelico": {
-      "name": "2e436dd466f6",
+      "name": "eb812af31f52",
       "description": "bd04fa416c81",
       "phrase": "f6e2eb5e65a6",
       "eli5": "836ce339187d"
@@ -5839,7 +5839,7 @@
       "eli5": "cacf00ca66a7"
     },
     "nacionalismo-gaullista": {
-      "name": "099512f067f5",
+      "name": "51e4d49bcd49",
       "description": "5896dfa6cfb6",
       "phrase": "65230684896e",
       "eli5": "777d24cf0f25"
@@ -5935,7 +5935,7 @@
       "eli5": "c2d4f7ba05a2"
     },
     "comunismo-tan-malakista": {
-      "name": "646f8364c9d3",
+      "name": "e32fcf39fb7c",
       "description": "33fb183a6741",
       "phrase": "9d95bdfda7df",
       "eli5": "01f01ec9b7ce"
@@ -5953,7 +5953,7 @@
       "eli5": "be3b73fb5705"
     },
     "nacionalismo-putinista": {
-      "name": "015a366a244d",
+      "name": "b9c820b3e32a",
       "description": "a85552a7f82d",
       "phrase": "be8116e2990e",
       "eli5": "b2db8c36807c"
@@ -5965,7 +5965,7 @@
       "eli5": "562c527fb3c9"
     },
     "socialismo-fabiano": {
-      "name": "702e9c9a7247",
+      "name": "f628d88c54c8",
       "description": "13ebd887afeb",
       "phrase": "1b511b0669c2",
       "eli5": "f1fa79c51b43"
@@ -5983,7 +5983,7 @@
       "eli5": "748733efd706"
     },
     "nacionalismo-metaxista": {
-      "name": "4bb7406e63bb",
+      "name": "25bdd88d210d",
       "description": "d34ba718dc6c",
       "phrase": "2d21500debfc",
       "eli5": "2a816c1cec3d"
@@ -6013,13 +6013,13 @@
       "eli5": "061badab70bb"
     },
     "nacionalismo-franquista": {
-      "name": "5101753c8556",
+      "name": "e6b9c72ad87c",
       "description": "29fb638c7e95",
       "phrase": "a2deb3b71331",
       "eli5": "60f3a6dfd8ef"
     },
     "nacionalismo-salazarista": {
-      "name": "23c5e0446c3e",
+      "name": "e928e6315660",
       "description": "23671c61bf01",
       "phrase": "9e82501eb71e",
       "eli5": "bfa804fe2e27"
@@ -6067,7 +6067,7 @@
       "eli5": "f52cc1f574d3"
     },
     "nacionalismo-hindu": {
-      "name": "68dcca5e3bed",
+      "name": "196694d880de",
       "description": "c246493c8dd8",
       "phrase": "48114122c799",
       "eli5": "c93752f9eab6"
@@ -6137,6 +6137,48 @@
       "description": "88f0c13e8d87",
       "phrase": "1c24c9b59416",
       "eli5": "98ceb7e74cb6"
+    },
+    "bolsonarismo": {
+      "name": "338e06aa8f38",
+      "description": "c1f3475d5e76",
+      "phrase": "3475e77df98b",
+      "eli5": "54f792bdef7f"
+    },
+    "missionarismo": {
+      "name": "1381f5c29bfb",
+      "description": "2077491fc1c0",
+      "phrase": "0778f3dd0822",
+      "eli5": "bcb4710b4d45"
+    },
+    "trumpismo": {
+      "name": "36455e39a623",
+      "description": "ece9a518148e",
+      "phrase": "27ecf078195e",
+      "eli5": "5714081e1198"
+    },
+    "macronismo": {
+      "name": "70792120f6cf",
+      "description": "94ce32024894",
+      "phrase": "881b434b8db2",
+      "eli5": "7bc22018c9f6"
+    },
+    "jeffersonismo": {
+      "name": "58a4d3903822",
+      "description": "29df0069ae2c",
+      "phrase": "9cb13c7e9b23",
+      "eli5": "411ab79ac6d0"
+    },
+    "socialismo-bukharinista": {
+      "name": "6457feadc3d6",
+      "description": "b9726d9362e7",
+      "phrase": "9c2953945c7c",
+      "eli5": "7828183db43b"
+    },
+    "kogosianismo": {
+      "name": "0e9db7ac8ee8",
+      "description": "ea3ccfe4de8a",
+      "phrase": "f14860437c23",
+      "eli5": "e2cb30d19476"
     }
   },
   "countries": {
@@ -7715,6 +7757,46 @@
     "argentina-republica-liberal": {
       "name": "053fc1f278b7",
       "description": "ef35c42bc3d3"
+    },
+    "mexico-de-porfirio-diaz": {
+      "name": "290781fba3ee",
+      "description": "0dcaffe36540"
+    },
+    "confederacao-germanica": {
+      "name": "e37ce8b3f74a",
+      "description": "71dca07278b4"
+    },
+    "reino-de-goryeo": {
+      "name": "1e81f9efc5bf",
+      "description": "2a5ad501aa55"
+    },
+    "china-tang": {
+      "name": "76c93d9df48c",
+      "description": "e92d8325c1a1"
+    },
+    "china-song": {
+      "name": "8611fd120895",
+      "description": "e3482b37683f"
+    },
+    "silla-unificada": {
+      "name": "bf020a07008c",
+      "description": "d3ee760b856e"
+    },
+    "goguryeo": {
+      "name": "fe1fbb4f7f98",
+      "description": "8a6e4cfd289e"
+    },
+    "imperio-inca": {
+      "name": "9b0b0af40d85",
+      "description": "8d2bc5a98e63"
+    },
+    "imperio-asteca": {
+      "name": "f68478f47134",
+      "description": "c40ebb51a489"
+    },
+    "cartago": {
+      "name": "ee7bda4aac38",
+      "description": "ebf85260e240"
     }
   },
   "parties": {
@@ -8905,6 +8987,106 @@
     "fatah": {
       "name": "8435464db7c8",
       "description": "b612ec8c4956"
+    },
+    "tisza": {
+      "name": "49df6b3094e1",
+      "description": "b99d3d466f14"
+    },
+    "mi-hazank": {
+      "name": "ccc22418a176",
+      "description": "2f7ada75a68f"
+    },
+    "mszp": {
+      "name": "091483ff9d9c",
+      "description": "0351b62c8dc9"
+    },
+    "jobbik-era-radical": {
+      "name": "85e3335a79f6",
+      "description": "71a93fdb0a6c"
+    },
+    "partido-socialista-chile": {
+      "name": "163f1fb6917e",
+      "description": "8a3b9bdbc7fe"
+    },
+    "pdc-chile": {
+      "name": "5a08bee35810",
+      "description": "40e11a84459d"
+    },
+    "renovacion-nacional": {
+      "name": "e7e4c1db0b91",
+      "description": "b73ce84b8bb1"
+    },
+    "partido-liberal-colombia": {
+      "name": "48cc2ffa5df1",
+      "description": "514e53398b85"
+    },
+    "partido-conservador-colombia": {
+      "name": "235eb640d952",
+      "description": "09dc836f21ee"
+    },
+    "cambio-radical": {
+      "name": "403ac3e3e7c4",
+      "description": "c3385c60310f"
+    },
+    "acao-imperial-patrianovista-brasileira": {
+      "name": "c21f63292b5e",
+      "description": "2c2186e94e85"
+    },
+    "n-va": {
+      "name": "5d54946e1a65",
+      "description": "56dc28ff6e1a"
+    },
+    "vlaams-belang": {
+      "name": "06839a05c455",
+      "description": "891fa6dc9d58"
+    },
+    "ps-belgica": {
+      "name": "e1add3d0d465",
+      "description": "b352aa5a4d75"
+    },
+    "kdnp": {
+      "name": "4ef72abb0056",
+      "description": "22180a0fc738"
+    },
+    "psc-chile": {
+      "name": "62e63fff6293",
+      "description": "5be54889438c"
+    },
+    "forcas-libanesas": {
+      "name": "26107e6b7fdc",
+      "description": "b6d8a8c9531d"
+    },
+    "movimento-amal": {
+      "name": "f5f1a889c9cb",
+      "description": "305d04da11f5"
+    },
+    "psp-libano": {
+      "name": "10c7fa15d634",
+      "description": "f3556ed0698c"
+    },
+    "movimento-patriotico-livre": {
+      "name": "4b7f6b640393",
+      "description": "576fb9b82749"
+    },
+    "movimento-marada": {
+      "name": "27d3535de225",
+      "description": "384fdcdafcbd"
+    },
+    "movimento-futuro": {
+      "name": "0850bb6daa0c",
+      "description": "713753546677"
+    },
+    "sonho-georgiano": {
+      "name": "19bfc6cd88b7",
+      "description": "90e0f827aca7"
+    },
+    "novo-azerbaijao": {
+      "name": "7520e62c7292",
+      "description": "e779487d2d67"
+    },
+    "arf-dashnak": {
+      "name": "ede47601a292",
+      "description": "49aa934d5751"
     }
   },
   "personalities": {
@@ -9735,7 +9917,7 @@
     },
     "benjamin-netanyahu": {
       "name": "e894ae488d8b",
-      "role": "7f5a09ceb354",
+      "role": "7d9f82042a6f",
       "description": "d153db848b81"
     },
     "augusto-pinochet": {
@@ -10383,7 +10565,7 @@
     "warren-buffett": {
       "name": "be04f28fb530",
       "role": "30b6255c617c",
-      "description": "02ae0477efb7"
+      "description": "2deb34c55821"
     },
     "jeff-bezos": {
       "name": "6ab307f62b45",
@@ -10752,9 +10934,9 @@
     },
     "santiago-pena": {
       "name": "84f59dbffc07",
-      "role": "27311db544c3",
+      "role": "c31e834336fd",
       "lifespan": "0ebc793293eb",
-      "description": "41afad838022"
+      "description": "8f32ff52884e"
     },
     "gavin-newsom": {
       "name": "3c0bb8d27e09",
@@ -12764,9 +12946,9 @@
     },
     "pedro-alliana": {
       "name": "903061121a3a",
-      "role": "78865c21b635",
+      "role": "27311db544c3",
       "lifespan": "62d85419937b",
-      "description": "b9856864411d"
+      "description": "64b0af761bed"
     },
     "ernst-thalmann": {
       "name": "407bd2e3facd",
@@ -12849,8 +13031,8 @@
     "jurgen-habermas": {
       "name": "e4274ad46f75",
       "role": "c5640e08a1df",
-      "lifespan": "e862787a42a6",
-      "description": "fb16369c5b48"
+      "lifespan": "08113805b05b",
+      "description": "20db17b7bac6"
     },
     "joseph-ratzinger": {
       "name": "111514b4645e",
@@ -13033,7 +13215,7 @@
     "georgios-papadopoulos": {
       "name": "9d6764448bce",
       "role": "4a5f2ee24841",
-      "description": "fcfeba3da1f9"
+      "description": "1c5c4dbd8c89"
     },
     "viktor-yanukovych": {
       "name": "5468a24bad0c",
@@ -13200,7 +13382,7 @@
     },
     "peter-dutton": {
       "name": "907282b418ca",
-      "role": "7576bb6d40de",
+      "role": "2035349090a1",
       "lifespan": "b369a1ba8081",
       "description": "7de356971faf"
     },
@@ -13960,6 +14142,65 @@
       "name": "cae6b9df862c",
       "role": "4723e1848784",
       "description": "a6e2cf643d0c"
+    },
+    "gilles-deleuze": {
+      "name": "31cd6ccee6b9",
+      "role": "fcc0577bbd1e",
+      "description": "d3a42729a9de"
+    },
+    "eduardo-bolsonaro": {
+      "name": "5e6d53fd4588",
+      "role": "0936b961d70b",
+      "description": "bc9924d769a0"
+    },
+    "ricardo-almeida": {
+      "name": "1eb602dfc2c6",
+      "role": "f4c2bc901f26",
+      "description": "8b3e24f0221f"
+    },
+    "yan-xishan": {
+      "name": "0df79dbfe33a",
+      "role": "48d840c39f47",
+      "description": "dbabfb264b70"
+    },
+    "aleksandr-bogdanov": {
+      "name": "b71221ac21d2",
+      "role": "ab9101232fd1",
+      "description": "0506468e0611"
+    },
+    "anatoli-lunacharsky": {
+      "name": "af313ffbaed1",
+      "role": "84c1d4919f93",
+      "description": "6f4a9a82a7e4"
+    },
+    "nikolai-bukharin": {
+      "name": "1f2fbdd4ab9f",
+      "role": "0f2fad5435e1",
+      "description": "30af674b911e"
+    },
+    "imperador-jimmu": {
+      "name": "f64d0d18d219",
+      "role": "089cb85dd3b7",
+      "lifespan": "3b2961c14674",
+      "description": "628d9f8ce18b"
+    },
+    "pavel-pestel": {
+      "name": "b0871ce4d2f0",
+      "role": "ab5749fe7d78",
+      "lifespan": "32709e843a80",
+      "description": "fa62180a04a6"
+    },
+    "alexander-kerensky": {
+      "name": "e1bbb7dd82cf",
+      "role": "c28eddef422d",
+      "lifespan": "bd202f63dad5",
+      "description": "1eedb3f41c9b"
+    },
+    "anibal-barca": {
+      "name": "78dadf16eb9a",
+      "role": "6a03874cab4c",
+      "lifespan": "cc2fbfc8fd98",
+      "description": "8279f0ce31d0"
     }
   }
 }

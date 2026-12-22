@@ -175,6 +175,16 @@ export interface CountryMatch {
 }
 
 /** Valor político do usuário em uma categoria (econômicos, ...), derivado dos eixos. */
+export interface PoliticalValue {
+  categoryId: string;
+  categoryLabel: string;
+  valueId: string;
+  name: string;
+  description: string;
+  /** Verdadeiro quando o valor é o neutro da categoria (usuário perto do centro nos eixos dela). */
+  neutral: boolean;
+}
+
 export type PersonalityCategory =
   | 'politico'
   | 'religioso'
@@ -239,6 +249,17 @@ export interface AxisTension {
 
 export type ProfileDimension = 'political' | 'social' | 'economic';
 
+export interface ConflictSide {
+  id: string;
+  compatibility: number;
+}
+
+export interface ConflictResult {
+  id: string;
+  left: ConflictSide;
+  right: ConflictSide;
+}
+
 export interface DimensionMatch {
   dimension: ProfileDimension;
   match: PersonalityMatch;
@@ -296,6 +317,9 @@ export interface QuizResult {
   /** Os 3 mais distantes, do menos ao mais distante. */
   bottomPartyMatches?: PartyMatch[];
   /** Um valor político nomeado por categoria, derivado só dos eixos. */
+  politicalValues?: PoliticalValue[];
+  /** Compatibilidade com os dois lados de cada conflito geopolítico. */
+  conflicts?: ConflictResult[];
   /** Eleições ativas para o idioma, com os candidatos do mais ao menos compatível; vazio quando não há nenhuma. */
   elections?: ElectionResult[];
 }
@@ -475,6 +499,8 @@ export interface TimelineEra {
   compatibility: number;
   /** Os 4 perfis mais compatíveis (até 3 personalidades, 3 países e 1 partido): cartão da época mais compatível. */
   entries: TimelineEntry[];
+  /** Os 3 seguintes mais compatíveis da era, para trocar um destaque. */
+  alternatives?: TimelineEntry[];
   /** Os 2 perfis da lista da linha do tempo (até 2 personalidades, 1 país e 1 partido). */
   highlights: TimelineEntry[];
 }
@@ -496,4 +522,15 @@ export interface PremiumReport {
   ranking: PremiumRanking;
   /** O país atual mais próximo em cada área; ausente em relatórios antigos. */
   countriesByArea?: AreaCountryMatch[];
+  /** Os 10 partidos mais compatíveis; ausente em relatórios antigos. */
+  topParties?: PartyMatch[];
+  /** Alternativas para trocar os perfis "por dimensão". */
+  options?: ProfileOptions;
+}
+
+export interface ProfileOptions {
+  personalities: Record<string, PersonalityMatch[]>;
+  /** A primeira chave é a aba da seção de países (current, historical, region). */
+  countries: Record<string, Record<string, CountryMatch[]>>;
+  parties: Record<string, PartyMatch[]>;
 }

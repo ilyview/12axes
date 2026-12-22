@@ -1738,5 +1738,155 @@
     "name": "Fatah",
     "description": "Mouvement nationaliste palestinien fondé par Yasser Arafat à la fin des années 1950. Force principale de l'OLP, il est passé de la lutte armée aux négociations avec Israël et à la solution à deux États, et dirige l'Autorité palestinienne.",
     "category": "Parti"
+  },
+  {
+    "id": "tisza",
+    "name": "Respect et Liberté (Tisza)",
+    "description": "Parti de Péter Magyar, au gouvernement depuis les élections de 2026, où il a obtenu les deux tiers du Parlement. De centre droit et pro-européen, il promet de lutter contre la corruption du système Orbán, de garantir l’indépendance de la justice et d’adopter l’euro.",
+    "category": "Parti"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Mouvement Notre Patrie (Mi Hazánk)",
+    "description": "Parti d’extrême droite fondé en 2018 par László Toroczkai, dissident du Jobbik. Il défend le nationalisme hongrois, le conservatisme chrétien, des restrictions radicales à l’immigration, et s’oppose à l’Union européenne et à l’aide militaire à l’Ukraine.",
+    "category": "Parti"
+  },
+  {
+    "id": "mszp",
+    "name": "Parti socialiste hongrois (MSZP)",
+    "description": "Héritier social-démocrate du parti communiste, l’un des deux plus grands partis de Hongrie jusqu’en 2010. Il a gouverné en 1994–1998 et 2002–2010, fait entrer le pays dans l’Union européenne en 2004 et adopté l’austérité budgétaire et des réformes de marché.",
+    "category": "Parti"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (époque radicale)",
+    "description": "Mouvement nationaliste radical devenu en 2010 la troisième force de Hongrie. Il défendait le nationalisme ethnique, la révision du traité de Trianon, l’euroscepticisme et une rhétorique hostile envers les Roms et les Juifs, avec des liens avec la Garde hongroise.",
+    "category": "Parti"
+  },
+  {
+    "id": "partido-socialista-chile",
+    "name": "Parti socialiste du Chili (PS)",
+    "description": "Parti de Salvador Allende, fondé en 1933, marxiste puis social-démocrate. Membre de l’Unité populaire (1970–73) et pilier de la Concertación, il a porté Ricardo Lagos et Michelle Bachelet au pouvoir, en défendant les droits sociaux et un État fort.",
+    "category": "Parti"
+  },
+  {
+    "id": "pdc-chile",
+    "name": "Parti démocrate-chrétien (PDC)",
+    "description": "Parti centriste fondé en 1957, d’inspiration chrétienne et sociale. Au pouvoir sous Eduardo Frei Montalva (1964–70), il a dirigé la Concertación avec Aylwin et Frei Ruiz-Tagle. Défend des réformes graduelles, la justice sociale, l’économie sociale de marché et la démocratie.",
+    "category": "Parti"
+  },
+  {
+    "id": "renovacion-nacional",
+    "name": "Rénovation nationale (RN)",
+    "description": "Parti de centre droit créé en 1987, héritier de la droite qui soutenait le régime de Pinochet, puis rallié à la démocratie. Il a fait élire Sebastián Piñera (2010–14, 2018–22) et défend le libre marché, l’ordre public, les valeurs traditionnelles et la démocratie libérale.",
+    "category": "Parti"
+  },
+  {
+    "id": "partido-liberal-colombia",
+    "name": "Parti libéral colombien",
+    "description": "Parti historique fondé en 1848, centriste et social-libéral, l’un des deux partis traditionnels colombiens. Il a gouverné sous Alfonso López Pumarejo, César Gaviria et Ernesto Samper, défendant économie de marché, politique sociale, laïcité et droits civils.",
+    "category": "Parti"
+  },
+  {
+    "id": "partido-conservador-colombia",
+    "name": "Parti conservateur colombien",
+    "description": "Parti historique fondé en 1849, de centre droit et de tradition catholique, grand rival du Parti libéral. Il a gouverné sous Laureano Gómez et Andrés Pastrana, défendant l’ordre, la propriété, les valeurs traditionnelles, le marché et l’unité nationale.",
+    "category": "Parti"
+  },
+  {
+    "id": "cambio-radical",
+    "name": "Changement radical (CR)",
+    "description": "Créé en 1998 par des dissidents libéraux, parti de centre droit libéral-conservateur. Dirigé par Germán Vargas Lleras, vice-président de Santos, il a soutenu les gouvernements Santos et Duque, défendant marché, sécurité, infrastructures et lutte anticorruption.",
+    "category": "Parti"
+  },
+  {
+    "id": "acao-imperial-patrianovista-brasileira",
+    "name": "Action impériale patrianoviste brésilienne (AIPB)",
+    "description": "Mouvement monarchiste catholique fondé à São Paulo en 1928 par Arlindo Veiga dos Santos. Il prônait un Empire organique corporatiste et municipaliste, un État confessionnel, une milice anticommuniste désarmée, contre la république et les partis, jusqu’à son interdiction en 1937.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "n-va",
+    "name": "Alliance néo-flamande (N-VA)",
+    "description": "Parti nationaliste flamand conservateur-libéral fondé en 2001, premier de Belgique. Il défend le confédéralisme et, à terme, l’indépendance flamande, avec économie de marché, maîtrise des dépenses, immigration restrictive et intégration culturelle.",
+    "category": "Parti"
+  },
+  {
+    "id": "vlaams-belang",
+    "name": "Vlaams Belang",
+    "description": "Parti d’extrême droite flamand, héritier du Vlaams Blok (condamné pour racisme en 2004). Il prône l’indépendance flamande, l’arrêt de l’immigration et de l’islam politique, l’ordre, les valeurs traditionnelles et l’euroscepticisme, écarté du pouvoir par un cordon sanitaire.",
+    "category": "Parti"
+  },
+  {
+    "id": "ps-belgica",
+    "name": "Parti socialiste (PS)",
+    "description": "Parti social-démocrate francophone, longtemps dominant en Wallonie et à Bruxelles et lié aux syndicats. Il défend l’État-providence, les services publics, les retraites, la laïcité, la solidarité fédérale entre régions et l’Union européenne, face au nationalisme flamand.",
+    "category": "Parti"
+  },
+  {
+    "id": "kdnp",
+    "name": "Parti populaire démocrate-chrétien (KDNP)",
+    "description": "Parti démocrate-chrétien hongrois, refondé en 1989, partenaire du Fidesz dans les coalitions au pouvoir depuis 2010. Il défend l’identité chrétienne, la famille traditionnelle, la protection de la vie, l’école confessionnelle et une ligne souverainiste face à Bruxelles.",
+    "category": "Parti"
+  },
+  {
+    "id": "psc-chile",
+    "name": "Parti social-chrétien (PSC)",
+    "description": "Parti chrétien conservateur chilien formé en 2022 par d’anciens du Parti conservateur chrétien, à base évangélique et catholique. Allié des Républicains de Kast, il défendait la vie, la famille, la liberté religieuse, l’économie de marché et la fermeté face au crime.",
+    "category": "Parti"
+  },
+  {
+    "id": "forcas-libanesas",
+    "name": "Forces libanaises (FL)",
+    "description": "Parti chrétien maronite libanais, milice de la guerre civile devenue parti, dirigé par Samir Geagea. Droite souverainiste : il place l’État libanais au-dessus des armes du Hezbollah et défend l’économie de marché et l’alignement sur l’Occident et le Golfe.",
+    "category": "Parti"
+  },
+  {
+    "id": "movimento-amal",
+    "name": "Mouvement Amal",
+    "description": "Mouvement chiite libanais fondé en 1974 par Moussa Sadr et dirigé par Nabih Berri, président du Parlement depuis 1992. Partenaire du Hezbollah dans le duo chiite, il défend la communauté chiite dans le système confessionnel, avec clientélisme et nationalisme libanais.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "psp-libano",
+    "name": "Parti socialiste progressiste (PSP)",
+    "description": "Parti libanais fondé en 1949 par Kamal Joumblatt, ancré chez les Druzes du Mont-Liban et dirigé par Taymour Joumblatt. Socialiste et arabiste à l’origine, il défend les Druzes, la coexistence confessionnelle et une économie mixte, et soutient la cause palestinienne.",
+    "category": "Parti"
+  },
+  {
+    "id": "movimento-patriotico-livre",
+    "name": "Courant patriotique libre (CPL)",
+    "description": "Mouvement nationaliste chrétien libanais fondé par Michel Aoun, dirigé par Gebran Bassil. Il défend la souveraineté, les droits chrétiens dans le système confessionnel et la lutte anticorruption ; allié du Hezbollah depuis 2006, il a tenu la présidence sous Aoun (2016–2022).",
+    "category": "Mouvement"
+  },
+  {
+    "id": "movimento-marada",
+    "name": "Mouvement Marada",
+    "description": "Mouvement chrétien maronite de Zgharta, dans le nord du Liban, dirigé par Sleiman Frangié fils, héritier d’une dynastie politique locale. Allié du Hezbollah et du régime de Bachar el-Assad, il défend des liens étroits avec la Syrie et une présence chrétienne dans l’État.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "movimento-futuro",
+    "name": "Courant du futur",
+    "description": "Mouvement sunnite libanais créé par Rafic Hariri et dirigé par Saad Hariri, pilier de l’Alliance du 14 Mars. Il défend l’économie de marché, la reconstruction, l’État libanais et l’alignement sur l’Arabie saoudite et l’Occident, contre le Hezbollah. Suspendu depuis 2022.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "sonho-georgiano",
+    "name": "Rêve géorgien",
+    "description": "Parti au pouvoir en Géorgie depuis 2012, fondé par le milliardaire Bidzina Ivanichvili. Socialement conservateur et proche de l’Église orthodoxe, il a fait adopter la loi sur les agents étrangers et gelé l’adhésion à l’UE, sur fond d’accusations de recul démocratique.",
+    "category": "Parti"
+  },
+  {
+    "id": "novo-azerbaijao",
+    "name": "Parti du nouvel Azerbaïdjan (YAP)",
+    "description": "Parti au pouvoir en Azerbaïdjan depuis 1993, fondé par Heydar Aliyev et dirigé par son fils Ilham Aliyev. Il soutient un régime autoritaire à parti dominant, fondé sur un nationalisme azéri laïque, un État pétrolier et la reconquête du Haut-Karabakh.",
+    "category": "Parti"
+  },
+  {
+    "id": "arf-dashnak",
+    "name": "Fédération révolutionnaire arménienne (FRA)",
+    "description": "Parti arménien fondé en 1890, dit Dachnaktsoutioun, mêlant nationalisme et socialisme. Influent dans la diaspora et présent au Parlement libanais, il défend la reconnaissance du génocide, la cause nationale et la défense ; membre de l’Internationale socialiste.",
+    "category": "Parti"
   }
 ]

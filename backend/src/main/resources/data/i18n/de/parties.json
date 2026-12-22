@@ -1780,5 +1780,155 @@
     "name": "Fatah",
     "description": "Palästinensisch-nationalistische Bewegung, Ende der 1950er Jahre von Jassir Arafat gegründet. Als führende Kraft der PLO wechselte sie vom bewaffneten Kampf zu Verhandlungen mit Israel und Zweistaatenlösung und führt die Autonomiebehörde.",
     "category": "Partei"
+  },
+  {
+    "id": "tisza",
+    "name": "Respekt und Freiheit (Tisza)",
+    "description": "Partei von Péter Magyar, seit der Wahl 2026 an der Regierung, bei der sie zwei Drittel des Parlaments gewann. Mitte-rechts und proeuropäisch, verspricht sie, die Korruption des Orbán-Systems zu bekämpfen, die Unabhängigkeit der Justiz zu garantieren und den Euro einzuführen.",
+    "category": "Partei"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Bewegung Unsere Heimat (Mi Hazánk)",
+    "description": "Rechtsextreme Partei, 2018 von László Toroczkai gegründet, einem Abweichler von Jobbik. Sie vertritt ungarischen Nationalismus, christlichen Konservatismus und radikale Einwanderungsbeschränkungen und lehnt die Europäische Union sowie Militärhilfe für die Ukraine ab.",
+    "category": "Partei"
+  },
+  {
+    "id": "mszp",
+    "name": "Ungarische Sozialistische Partei (MSZP)",
+    "description": "Sozialdemokratische Erbin der kommunistischen Partei, bis 2010 eine der beiden größten Parteien Ungarns. Sie regierte 1994–1998 und 2002–2010, führte das Land 2004 in die Europäische Union und setzte fiskalische Sparpolitik und Marktreformen um.",
+    "category": "Partei"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (radikale Ära)",
+    "description": "Radikale nationalistische Bewegung, die 2010 drittstärkste Kraft Ungarns wurde. Sie vertrat ethnischen Nationalismus, die Revision des Vertrags von Trianon, Euroskeptizismus und feindselige Rhetorik gegenüber Roma und Juden und hatte Verbindungen zur Ungarischen Garde.",
+    "category": "Partei"
+  },
+  {
+    "id": "partido-socialista-chile",
+    "name": "Sozialistische Partei Chiles (PS)",
+    "description": "Partei Salvador Allendes, 1933 gegründet, marxistisch, später sozialdemokratisch. Teil der Unidad Popular (1970–73) und der Concertación, stellte mit Ricardo Lagos und Michelle Bachelet zwei Präsidenten. Verteidigt soziale Rechte und einen starken Staat.",
+    "category": "Partei"
+  },
+  {
+    "id": "pdc-chile",
+    "name": "Christdemokratische Partei (PDC)",
+    "description": "Zentristische Partei, 1957 gegründet, christlich und sozial geprägt. Regierte unter Eduardo Frei Montalva (1964–70) und führte mit Aylwin und Frei Ruiz-Tagle die Concertación. Verteidigt schrittweise Reformen, soziale Gerechtigkeit, soziale Marktwirtschaft und Demokratie.",
+    "category": "Partei"
+  },
+  {
+    "id": "renovacion-nacional",
+    "name": "Nationale Erneuerung (RN)",
+    "description": "Mitte-rechts-Partei, 1987 gegründet, Erbin der Rechten, die Pinochet stützte und später die Demokratie akzeptierte. Stellte mit Sebastián Piñera (2010–14, 2018–22) den Präsidenten. Verteidigt freie Märkte, öffentliche Ordnung, traditionelle Werte und liberale Demokratie.",
+    "category": "Partei"
+  },
+  {
+    "id": "partido-liberal-colombia",
+    "name": "Kolumbianische Liberale Partei",
+    "description": "Historische Partei von 1848, zentristisch und sozialliberal, eine der zwei Traditionsparteien Kolumbiens. Regierte unter Alfonso López Pumarejo, César Gaviria und Ernesto Samper; setzt auf Marktwirtschaft mit Sozialpolitik, Säkularismus und Bürgerrechte.",
+    "category": "Partei"
+  },
+  {
+    "id": "partido-conservador-colombia",
+    "name": "Kolumbianische Konservative Partei",
+    "description": "Historische Partei von 1849, rechts der Mitte und katholisch geprägt, traditioneller Rivale der Liberalen Partei. Regierte unter Laureano Gómez und Andrés Pastrana; setzt auf Ordnung, Eigentum, traditionelle Werte, Marktwirtschaft und nationale Einheit.",
+    "category": "Partei"
+  },
+  {
+    "id": "cambio-radical",
+    "name": "Cambio Radical (CR)",
+    "description": "Partei, 1998 von liberalen Dissidenten gegründet, rechts der Mitte und liberalkonservativ. Unter Germán Vargas Lleras, Santos' Vizepräsident, stützte sie die Regierungen Santos und Duque; setzt auf Märkte, Sicherheit, Infrastruktur und Korruptionsbekämpfung.",
+    "category": "Partei"
+  },
+  {
+    "id": "acao-imperial-patrianovista-brasileira",
+    "name": "Brasilianische Patrianovistische Kaiserliche Aktion (AIPB)",
+    "description": "Katholische monarchistische Bewegung, 1928 in São Paulo von Arlindo Veiga dos Santos gegründet. Sie trat für ein korporatistisches, munizipalistisches Organisches Kaiserreich, einen konfessionellen Staat und eine unbewaffnete antikommunistische Miliz ein, gegen Republik und Parteien, bis zum Verbot 1937.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "n-va",
+    "name": "Neue Flämische Allianz (N-VA)",
+    "description": "Konservativ-liberale flämisch-nationalistische Partei, 2001 gegründet und die größte Belgiens. Sie tritt für Konföderalismus und langfristig für die flämische Unabhängigkeit ein, mit Marktwirtschaft, Ausgabendisziplin, restriktiver Einwanderung und kultureller Integration.",
+    "category": "Partei"
+  },
+  {
+    "id": "vlaams-belang",
+    "name": "Vlaams Belang",
+    "description": "Flämische radikal rechte Partei, Nachfolgerin des Vlaams Blok (2004 wegen Rassismus verurteilt). Sie steht für flämische Unabhängigkeit, ein Ende der Einwanderung und des politischen Islams, Recht und Ordnung, traditionelle Werte und Euroskepsis und wird durch einen Cordon sanitaire von der Macht ferngehalten.",
+    "category": "Partei"
+  },
+  {
+    "id": "ps-belgica",
+    "name": "Sozialistische Partei (PS)",
+    "description": "Frankophone sozialdemokratische Partei, lange in Wallonien und Brüssel dominant und den Gewerkschaften verbunden. Sie verteidigt den Sozialstaat, öffentliche Dienste, Renten, Laizismus, föderale Solidarität zwischen den Regionen und die Europäische Union, gegen den flämischen Nationalismus.",
+    "category": "Partei"
+  },
+  {
+    "id": "kdnp",
+    "name": "Christlich-Demokratische Volkspartei (KDNP)",
+    "description": "Ungarische christdemokratische Partei, 1989 neu gegründet und seit 2010 Partner der Fidesz in Regierungskoalitionen. Sie verteidigt die christliche Identität, die traditionelle Familie, den Schutz des Lebens, konfessionelle Bildung und eine souveränistische Linie gegenüber Brüssel.",
+    "category": "Partei"
+  },
+  {
+    "id": "psc-chile",
+    "name": "Sozialchristliche Partei (PSC)",
+    "description": "Chilenische konservative christliche Partei, 2022 von ehemaligen Mitgliedern der Christlich-Konservativen Partei gegründet, mit evangelikaler und katholischer Basis. Als Verbündete von Kasts Republikanern verteidigte sie das Leben, die Familie, Religionsfreiheit, Marktwirtschaft und einen harten Kurs gegen Kriminalität.",
+    "category": "Partei"
+  },
+  {
+    "id": "forcas-libanesas",
+    "name": "Libanesische Streitkräfte (LF)",
+    "description": "Libanesische maronitisch-christliche Partei, aus einer Bürgerkriegsmiliz hervorgegangen und von Samir Geagea geführt. Souveränistische Rechte: Sie stellt den libanesischen Staat über die Waffen der Hisbollah und unterstützt Marktwirtschaft sowie eine Ausrichtung auf den Westen und die Golfstaaten.",
+    "category": "Partei"
+  },
+  {
+    "id": "movimento-amal",
+    "name": "Amal-Bewegung",
+    "description": "Libanesische schiitische Bewegung, 1974 von Musa al-Sadr gegründet und von Nabih Berri geführt, seit 1992 Parlamentspräsident. Als Partner der Hisbollah im schiitischen Duo verteidigt sie die schiitische Gemeinschaft im konfessionellen System, mit Klientelpolitik und libanesischem Nationalismus.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "psp-libano",
+    "name": "Progressive Sozialistische Partei (PSP)",
+    "description": "Libanesische Partei, 1949 von Kamal Dschumblatt gegründet, in der drusischen Gemeinschaft des Libanongebirges verwurzelt und heute von Taymour Dschumblatt geführt. Sozialistisch und arabistisch entstanden, verteidigt sie die Drusen, das konfessionelle Zusammenleben und eine Mischwirtschaft und unterstützt die palästinensische Sache.",
+    "category": "Partei"
+  },
+  {
+    "id": "movimento-patriotico-livre",
+    "name": "Freie Patriotische Bewegung (FPM)",
+    "description": "Libanesische christlich-nationalistische Bewegung, von Michel Aoun gegründet und von Gebran Bassil geführt. Sie verteidigt Souveränität, christliche Rechte im konfessionellen System und den Kampf gegen Korruption; seit 2006 mit der Hisbollah verbündet, stellte sie 2016–2022 mit Aoun den Präsidenten.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "movimento-marada",
+    "name": "Marada-Bewegung",
+    "description": "Maronitisch-christliche Bewegung aus Zgharta im Nordlibanon, geführt von Sleiman Frangieh Jr., Erbe einer lokalen politischen Dynastie. Als Verbündete der Hisbollah und des Regimes von Baschar al-Assad verteidigt sie enge Beziehungen zu Syrien und eine christliche Präsenz im Staat.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "movimento-futuro",
+    "name": "Zukunftsbewegung",
+    "description": "Libanesische sunnitische Bewegung, von Rafik Hariri gegründet und von Saad Hariri geführt, eine Säule des Bündnisses des 14. März. Sie steht für Marktwirtschaft und Wiederaufbau, den libanesischen Staat und eine Ausrichtung auf Saudi-Arabien und den Westen, gegen die Hisbollah. Seit 2022 ausgesetzt.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "sonho-georgiano",
+    "name": "Georgischer Traum",
+    "description": "Seit 2012 Regierungspartei Georgiens, gegründet vom Milliardär Bidzina Iwanischwili. Gesellschaftlich konservativ und der orthodoxen Kirche nahe, verabschiedete sie das Gesetz über ausländische Agenten und fror den EU-Beitritt ein, begleitet von Vorwürfen eines demokratischen Rückschritts.",
+    "category": "Partei"
+  },
+  {
+    "id": "novo-azerbaijao",
+    "name": "Partei Neues Aserbaidschan (YAP)",
+    "description": "Seit 1993 Regierungspartei Aserbaidschans, gegründet von Heydər Əliyev und geführt von seinem Sohn Ilham Əliyev. Sie stützt ein autoritäres Regime mit dominanter Partei, getragen von säkularem aserbaidschanischem Nationalismus, einem erdölbasierten Staat und der Rückeroberung Bergkarabachs.",
+    "category": "Partei"
+  },
+  {
+    "id": "arf-dashnak",
+    "name": "Armenische Revolutionäre Föderation (ARF)",
+    "description": "Armenische Partei, 1890 gegründet und auch als Daschnakzutjun bekannt, die Nationalismus und Sozialismus verbindet. In der Diaspora stark und mit Sitzen im libanesischen Parlament, tritt sie für die Anerkennung des Völkermords, die armenische nationale Sache und Verteidigung ein; Mitglied der Sozialistischen Internationale.",
+    "category": "Partei"
   }
 ]

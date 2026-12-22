@@ -16,6 +16,7 @@ export const en: Strings = {
   resumeTitle: 'Pick up where you left off',
   resumeBody: (answered, total) => `You have answered ${answered} of ${total} questions. Your answers are saved in this browser.`,
   resumeContinue: 'Continue',
+  continueTo: (total) => `Continue to ${total} questions`,
   resumeDiscard: 'Start over',
   resumeUnavailable: 'The previous quiz could not be resumed. Please start a new one.',
   heroYourResult: 'Your result',
@@ -31,6 +32,7 @@ export const en: Strings = {
   editAnswersButton: 'Edit answers',
   simulateButton: 'Simulate freely',
   simulateApply: 'Apply',
+  simulateRevert: 'Revert changes',
   simulateCancel: 'Cancel',
   editAnswersTitle: 'Edit answers',
   editAnswersGroupsAria: 'Axes',
@@ -52,6 +54,14 @@ export const en: Strings = {
   navFaq: 'FAQ',
   navBooks: 'Books',
   navArchetypes: 'Archetypes',
+  navIdealCountry: 'Ideal country',
+  headerSearchPlaceholder: 'Search profiles…',
+  headerSearchParty: 'Movement',
+  navValues: 'Values',
+  peopleValuesTitle: 'Values',
+  peopleSharedValuesTitle: 'Shared values',
+  peopleNavValues: 'Values',
+  peopleNavSharedValues: 'In common',
   navIdeologies: 'Ideologies',
   navPersonalities: 'Personalities',
   navCountries: 'Countries',
@@ -69,6 +79,7 @@ export const en: Strings = {
   regionHelp: "Pick the region so the result only shows personalities, parties and countries from it, like politicians from your country. Europe includes Russia and North America; Asia includes the Middle East and Oceania. Ideologies tied to other places (such as Peronism or Chinese socialism) are left out too. With The whole world, you see the whole catalog, including Africa.",
   regionNames: { latam: "Latin America only", europe: "North America and Europe only", asia: "Asia and Oceania only", global: "The whole world" },
   religionLabel: 'Religion',
+  religionFilterToggle: 'Religion filter',
   religionQuestion: 'Do you follow a religion? We only use this to tailor your recommendations.',
   religionNone: 'No religion, agnostic or atheist',
   religionNames: {
@@ -161,7 +172,7 @@ export const en: Strings = {
       comercio: { left: 'support for protecting national industry', right: 'support for opening up to international trade' },
       religiao: { left: 'a preference for separating religion from politics', right: 'support for more religion in public life' },
       moral: { left: 'progressive social values', right: 'traditional social values' },
-      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural, biological solutions' },
+      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural solutions' },
       metodo: { left: 'a preference for gradual change through institutions', right: 'a readiness for rupture and direct action' },
       distribuicao: { left: 'support for more equality and redistribution', right: 'support for merit and the inequality that comes from it' }
     }
@@ -200,6 +211,7 @@ export const en: Strings = {
   compareOptionAria: (name, type) => `${name}, ${type}`,
   comparePageDocTitle: 'Compare profiles | 12 Axes',
   comparePageTitle: 'Side by side, on the 14 axes',
+  comparePageLead: 'Pick 2 or 3 profiles from ideologies, personalities, countries and parties, and see their 14 axes, political compass and mutual compatibility side by side.',
   comparePageProfilesTitle: 'Profiles',
   comparePageNeedMore: 'Pick one more profile to compare.',
   comparePageFull: 'Up to 3 profiles. Remove one to pick another.',
@@ -321,23 +333,23 @@ export const en: Strings = {
     moral:
       'Evaluates cultural progressivism, civil rights, and social change in contrast with tradition, family, customs, and moral conservatism.',
     tecnologia:
-      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against biological, environmental, and preservationist caution.',
+      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against environmental, and preservationist caution.',
     metodo: 'Measures whether political change should come gradually, through voting, law and agreement, or through rupture, direct action, disobedience and, at the limit, revolution. It measures the means, not the direction of change.',
     distribuicao: 'Measures how much inequality is acceptable: progressive taxes, taxes on fortunes and inheritances and equal outcomes versus merit, a single tax rate for all and income differences seen as fair.'
   },
   homeAxes: {
-    estrutura: { label: 'Structure', leftPole: 'Federal', rightPole: 'Unitary' },
+    estrutura: { label: 'Structure', leftPole: 'Decentralization', rightPole: 'Centralization' },
     representacao: { label: 'Representation', leftPole: 'Democracy', rightPole: 'Autocracy' },
-    poder: { label: 'Power', leftPole: 'Security', rightPole: 'Liberty' },
+    poder: { label: 'Power', leftPole: 'Order', rightPole: 'Liberty' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalism' },
-    diplomacia: { label: 'Diplomacy', leftPole: 'Militarist', rightPole: 'Pacifist' },
-    intervencao: { label: 'Intervention', leftPole: 'Non-interventionist', rightPole: 'Nationalist' },
+    diplomacia: { label: 'Diplomacy', leftPole: 'Militarism', rightPole: 'Pacifism' },
+    intervencao: { label: 'Intervention', leftPole: 'Non-intervention', rightPole: 'Intervention' },
     economia: { label: 'Economy', leftPole: 'Public', rightPole: 'Private' },
-    controle: { label: 'Control', leftPole: 'Planning', rightPole: 'Free market' },
-    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Globalism' },
-    religiao: { label: 'Religion', leftPole: 'Irreligious', rightPole: 'Religious' },
-    moral: { label: 'Morality', leftPole: 'Progressive', rightPole: 'Traditionalist' },
-    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Biology' },
+    controle: { label: 'Control', leftPole: 'Regulation', rightPole: 'Free market' },
+    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Free trade' },
+    religiao: { label: 'Religion', leftPole: 'Secular', rightPole: 'Religious' },
+    moral: { label: 'Morality', leftPole: 'Progressivism', rightPole: 'Traditionalism' },
+    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Nature' },
     metodo: { label: 'Method', leftPole: 'Gradualism', rightPole: 'Rupture' },
     distribuicao: { label: 'Distribution', leftPole: 'Egalitarian', rightPole: 'Meritocratic' }
   },
@@ -456,7 +468,7 @@ export const en: Strings = {
     },
     {
       question: 'Does 12 Axes have a political compass?',
-      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressive × traditionalist bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
+      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressivism × traditionalism bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'
     },
     {
       question: 'How do I find my compatible political ideology?',
@@ -616,6 +628,7 @@ export const en: Strings = {
   resultsNavAxes: '14 axes',
   resultsNavSignature: 'Distinction',
   resultsNavCountries: 'Countries',
+  resultsNavConflicts: 'Conflicts',
   resultsNavMap: 'Map',
   mapTitle: 'Compatibility map',
   mapRegions: { world: 'World', 'south-america': 'South America', 'north-america': 'North America', europe: 'Europe', asia: 'Asia', 'middle-east': 'Middle East', africa: 'Africa', oceania: 'Oceania' },
@@ -631,17 +644,20 @@ export const en: Strings = {
   resultsNavParties: 'Parties',
   resultsNavIdeologies: 'Ideologies',
   resultsNavCompass: 'Compass',
+  resultsNavValues: 'Values',
   resultsNavSpectra: 'Spectra',
   spectraTitle: 'Political spectra',
   spectraClosest: (ideology) => `Closest ideology: ${ideology}`,
+  valuesSectionTitle: 'Your values',
+  valuesNeutralTag: 'Balanced position',
   valueInfoAria: (name) => `Details about ${name}`,
   compassTitle: 'Political compass',
   compassAuthoritarian: 'Authority',
   compassLibertarian: 'Liberty',
   compassLeft: 'Left',
   compassRight: 'Right',
-  compassProgressive: 'Progressive',
-  compassTraditionalist: 'Traditionalist',
+  compassProgressive: 'Progressivism',
+  compassTraditionalist: 'Traditionalism',
   compassQuadrants: {
     authLeft: 'Authoritarian left',
     authRight: 'Authoritarian right',
@@ -845,6 +861,8 @@ export const en: Strings = {
   signatureAtMedian: 'At the median',
   signatureAtCentre: 'At the centre',
   tensionRareShort: (count, total) => `Only ${count} of ${total} ideologies hold both of these positions.`,
+  tensionSentence: (c, a, b) => `Only ${c} ${c === 1 ? 'ideology holds' : 'ideologies hold'} both ${a} and ${b}: an unusual trait of your thinking.`,
+  tensionSentenceUnique: (a, b) => `No ideology in the catalog holds both ${a} and ${b}: a unique trait of your thinking.`,
   personalityCategories: {
     politico: 'Politics',
     religioso: 'Religion',
@@ -908,6 +926,7 @@ export const en: Strings = {
   shareElectionsTitle: 'The candidate closest to my profile | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% match with me. Take the quiz and find yours: 12axes.vercel.app`,
   sharePartiesCta: 'Share parties',
+  shareCompassCta: 'Share values and compass',
   shareMapCta: 'Share map',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: 'My compatibility map | 12axes.vercel.app',
@@ -944,6 +963,7 @@ export const en: Strings = {
     `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
   shareNearbyPersonalities: 'NEARBY PERSONALITIES',
   shareNearbyParties: 'NEARBY PARTIES',
+  shareValuesCompass: 'VALUES AND COMPASS',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'The personalities closest to my profile | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -957,6 +977,12 @@ export const en: Strings = {
     `See the parties closest to my political profile on the 12 Axes Political Quiz!\n\n` +
     `🏛️ Most compatible present-day party:\n` +
     `${name} - ${percent}% compatibility\n\n` +
+    `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'My values and my political compass | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `See my values and my political compass on the 12 Axes Political Quiz!\n\n` +
+    `💡 My ideology:\n${ideology}\n\n` +
     `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `I discovered my ideological profile on the 12 Axes Political Quiz!\n\n` +

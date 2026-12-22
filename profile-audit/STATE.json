@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 946,
+    "totalProfiles": 956,
     "pending": [],
     "done": [
       "lenin",
@@ -925,14 +925,25 @@
       "abraham-guillen",
       "salvador-borrego",
       "jagdish-bhagwati",
-      "wu-jinglian"
+      "wu-jinglian",
+      "gilles-deleuze",
+      "eduardo-bolsonaro",
+      "ricardo-almeida",
+      "yan-xishan",
+      "aleksandr-bogdanov",
+      "anatoli-lunacharsky",
+      "nikolai-bukharin",
+      "imperador-jimmu",
+      "pavel-pestel",
+      "alexander-kerensky",
+      "anibal-barca"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
-    "audited": 509,
+    "audited": 512,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 335,
+    "totalProfiles": 342,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1225,12 +1236,14 @@
       "social-democracia-securitaria",
       "socialismo-marcial",
       "social-democracia-federalista",
-      "nacionalismo-federalista"
+      "nacionalismo-federalista",
+      "socialismo-bukharinista",
+      "kogosianismo"
     ],
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 394,
+    "totalProfiles": 404,
     "pending": [],
     "done": [
       "brasil",
@@ -1620,12 +1633,22 @@
       "reino-unido-de-tony-blair",
       "china-de-deng-xiaoping",
       "suica-republica-liberal",
-      "argentina-republica-liberal"
+      "argentina-republica-liberal",
+      "mexico-de-porfirio-diaz",
+      "confederacao-germanica",
+      "reino-de-goryeo",
+      "china-tang",
+      "china-song",
+      "silla-unificada",
+      "goguryeo",
+      "imperio-inca",
+      "imperio-asteca",
+      "cartago"
     ]
   },
-  "totalProfiles": 1207,
+  "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 297,
+    "totalProfiles": 322,
     "pending": [],
     "done": [
       "nsdap",
@@ -1918,7 +1941,32 @@
       "etnocacerismo",
       "movimento-larouche",
       "panteras-negras",
-      "fatah"
+      "fatah",
+      "tisza",
+      "mi-hazank",
+      "mszp",
+      "jobbik-era-radical",
+      "partido-socialista-chile",
+      "pdc-chile",
+      "renovacion-nacional",
+      "partido-liberal-colombia",
+      "partido-conservador-colombia",
+      "cambio-radical",
+      "acao-imperial-patrianovista-brasileira",
+      "n-va",
+      "vlaams-belang",
+      "ps-belgica",
+      "psc-chile",
+      "kdnp",
+      "forcas-libanesas",
+      "movimento-amal",
+      "psp-libano",
+      "movimento-patriotico-livre",
+      "movimento-marada",
+      "movimento-futuro",
+      "sonho-georgiano",
+      "novo-azerbaijao",
+      "arf-dashnak"
     ]
   }
 }

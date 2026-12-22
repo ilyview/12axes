@@ -27,6 +27,7 @@ export const ru: Strings = {
   resumeTitle: 'Продолжите с того места, где остановились',
   resumeBody: (answered, total) => `Вы ответили на ${answered} из ${total} вопросов. Ваши ответы сохранены в этом браузере.`,
   resumeContinue: 'Продолжить',
+  continueTo: (total) => `Продолжить до ${total} вопросов`,
   resumeDiscard: 'Начать заново',
   resumeUnavailable: 'Не удалось продолжить предыдущий тест. Пожалуйста, начните новый.',
   heroYourResult: 'Ваш результат',
@@ -42,6 +43,7 @@ export const ru: Strings = {
   editAnswersButton: 'Изменить ответы',
   simulateButton: 'Свободная симуляция',
   simulateApply: 'Применить',
+  simulateRevert: 'Отменить изменения',
   simulateCancel: 'Отмена',
   editAnswersTitle: 'Изменить ответы',
   editAnswersGroupsAria: 'Оси',
@@ -63,6 +65,14 @@ export const ru: Strings = {
   navFaq: 'Вопросы',
   navBooks: 'Книги',
   navArchetypes: 'Архетипы',
+  navIdealCountry: 'Идеальная страна',
+  headerSearchPlaceholder: 'Поиск профилей…',
+  headerSearchParty: 'Движение',
+  navValues: 'Ценности',
+  peopleValuesTitle: 'Ценности',
+  peopleSharedValuesTitle: 'Общие ценности',
+  peopleNavValues: 'Ценности',
+  peopleNavSharedValues: 'Общее',
   navIdeologies: 'Идеологии',
   navPersonalities: 'Личности',
   navCountries: 'Страны',
@@ -80,6 +90,7 @@ export const ru: Strings = {
   regionHelp: "Выберите регион, чтобы в результате были только личности, партии и страны оттуда, например политики вашей страны. В Европу входит Россия и Северная Америка; в Азию — Ближний Восток и Океания. Идеологии других мест (например, перонизм или китайский социализм) тоже не попадут. В режиме «Весь мир» виден весь каталог, включая Африку.",
   regionNames: { latam: "Только Латинская Америка", europe: "Только Северная Америка и Европа", asia: "Только Азия и Океания", global: "Весь мир" },
   religionLabel: 'Религия',
+  religionFilterToggle: 'Фильтр по религии',
   religionQuestion: 'Вы исповедуете какую-либо религию? Мы используем это только для подбора рекомендаций.',
   religionNone: 'Без религии, агностик или атеист',
   religionNames: {
@@ -172,7 +183,7 @@ export const ru: Strings = {
       comercio: { left: 'поддержку защиты национальной промышленности', right: 'поддержку открытости международной торговле' },
       religiao: { left: 'предпочтение отделения религии от политики', right: 'поддержку большей роли религии в общественной жизни' },
       moral: { left: 'прогрессивные общественные ценности', right: 'традиционные общественные ценности' },
-      tecnologia: { left: 'доверие к технологиям и промышленности', right: 'предпочтение более естественных, биологических решений' }
+      tecnologia: { left: 'доверие к технологиям и промышленности', right: 'предпочтение более естественных решений' }
     }
   },
   compareEyebrow: 'Сравнительный анализ',
@@ -207,6 +218,7 @@ export const ru: Strings = {
   compareOptionAria: (name, type) => `${name}, ${type}`,
   comparePageDocTitle: 'Сравнение профилей | 12 Axes',
   comparePageTitle: 'Бок о бок, по 14 осям',
+  comparePageLead: 'Выберите 2–3 профиля среди идеологий, личностей, стран и партий и сравните бок о бок их 14 осей, политический компас и совместимость.',
   comparePageProfilesTitle: 'Профили',
   comparePageNeedMore: 'Выберите еще один профиль для сравнения.',
   comparePageFull: 'До 3 профилей. Удалите один, чтобы выбрать другой.',
@@ -328,21 +340,21 @@ export const ru: Strings = {
     moral:
       'Оценивает культурный прогрессизм, гражданские права и общественные перемены в противовес традиции, семье, обычаям и нравственному консерватизму.',
     tecnologia:
-      'Измеряет энтузиазм в отношении технологий, ИИ и генной инженерии в противовес биологической, экологической и охранительной осторожности.'
+      'Измеряет энтузиазм в отношении технологий, ИИ и генной инженерии в противовес экологической и охранительной осторожности.'
   },
   homeAxes: {
-    estrutura: { label: 'Структура', leftPole: 'Федерализм', rightPole: 'Унитаризм' },
+    estrutura: { label: 'Структура', leftPole: 'Децентрализация', rightPole: 'Централизация' },
     representacao: { label: 'Представительство', leftPole: 'Демократия', rightPole: 'Автократия' },
-    poder: { label: 'Власть', leftPole: 'Безопасность', rightPole: 'Свобода' },
+    poder: { label: 'Власть', leftPole: 'Порядок', rightPole: 'Свобода' },
     imigracao: { label: 'Иммиграция', leftPole: 'Ассимиляция', rightPole: 'Мультикультура' },
     diplomacia: { label: 'Дипломатия', leftPole: 'Милитаризм', rightPole: 'Пацифизм' },
-    intervencao: { label: 'Вмешательство', leftPole: 'Нейтралитет', rightPole: 'Национализм' },
+    intervencao: { label: 'Вмешательство', leftPole: 'Невмешательство', rightPole: 'Вмешательство' },
     economia: { label: 'Экономика', leftPole: 'Государство', rightPole: 'Частное' },
-    controle: { label: 'Контроль', leftPole: 'Планирование', rightPole: 'Рынок' },
-    comercio: { label: 'Торговля', leftPole: 'Протекционизм', rightPole: 'Глобализм' },
+    controle: { label: 'Контроль', leftPole: 'Регулирование', rightPole: 'Рынок' },
+    comercio: { label: 'Торговля', leftPole: 'Протекционизм', rightPole: 'Свободная торговля' },
     religiao: { label: 'Религия', leftPole: 'Светскость', rightPole: 'Религиозность' },
     moral: { label: 'Мораль', leftPole: 'Прогрессизм', rightPole: 'Традиционализм' },
-    tecnologia: { label: 'Технологии', leftPole: 'Технологии', rightPole: 'Биология' }
+    tecnologia: { label: 'Технологии', leftPole: 'Технологии', rightPole: 'Природа' }
   },
   spectrumItems: [
     {
@@ -459,7 +471,7 @@ export const ru: Strings = {
     },
     {
       question: 'Есть ли в 12 Axes политический компас?',
-      answer: 'Да. В конце результата есть двухосевой политический компас — «левые × правые» и «власть × свобода» — с полосой «прогрессисты × традиционалисты». Он наглядно обобщает ваши 14 осей, но не заменяет полный анализ.'
+      answer: 'Да. В конце результата есть двухосевой политический компас — «левые × правые» и «власть × свобода» — с полосой «прогрессизм × традиционализм». Он наглядно обобщает ваши 14 осей, но не заменяет полный анализ.'
     },
     {
       question: 'Как найти свою совместимую политическую идеологию?',
@@ -605,6 +617,7 @@ export const ru: Strings = {
   resultsNavAxes: '14 осей',
   resultsNavSignature: 'Различия',
   resultsNavCountries: 'Страны',
+  resultsNavConflicts: 'Конфликты',
   resultsNavMap: 'Карта',
   mapTitle: 'Карта совместимости',
   mapRegions: { world: 'Мир', 'south-america': 'Южная Америка', 'north-america': 'Северная Америка', europe: 'Европа', asia: 'Азия', 'middle-east': 'Ближний Восток', africa: 'Африка', oceania: 'Океания' },
@@ -620,17 +633,20 @@ export const ru: Strings = {
   resultsNavParties: 'Партии',
   resultsNavIdeologies: 'Идеологии',
   resultsNavCompass: 'Компас',
+  resultsNavValues: 'Ценности',
   resultsNavSpectra: 'Спектры',
   spectraTitle: 'Политические спектры',
   spectraClosest: (ideology) => `Ближайшая идеология: ${ideology}`,
+  valuesSectionTitle: 'Ваши ценности',
+  valuesNeutralTag: 'Сбалансированная позиция',
   valueInfoAria: (name) => `Подробнее о ценности «${name}»`,
   compassTitle: 'Политический компас',
   compassAuthoritarian: 'Власть',
   compassLibertarian: 'Свобода',
   compassLeft: 'Левые',
   compassRight: 'Правые',
-  compassProgressive: 'Прогрессисты',
-  compassTraditionalist: 'Традиционалисты',
+  compassProgressive: 'Прогрессизм',
+  compassTraditionalist: 'Традиционализм',
   compassQuadrants: {
     authLeft: 'Авторитарные левые',
     authRight: 'Авторитарные правые',
@@ -848,6 +864,8 @@ export const ru: Strings = {
   signatureAtMedian: 'На медиане',
   signatureAtCentre: 'В центре',
   tensionRareShort: (count, total) => `Обе эти позиции разделяют лишь ${count} из ${total} идеологий.`,
+  tensionSentence: (c, a, b) => `Сочетание «${a}» и «${b}» есть лишь у ${c} ${c === 1 ? 'идеологии' : 'идеологий'}: необычная черта вашего мышления.`,
+  tensionSentenceUnique: (a, b) => `Ни у одной идеологии каталога нет сочетания «${a}» и «${b}»: уникальная черта вашего мышления.`,
   personalityCategories: {
     politico: 'Политика',
     religioso: 'Религия',
@@ -911,6 +929,7 @@ export const ru: Strings = {
   shareElectionsTitle: 'Кандидат, ближайший к моему профилю | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% совпадения со мной. Пройдите тест и узнайте своего: 12axes.vercel.app`,
   sharePartiesCta: 'Поделиться партиями',
+  shareCompassCta: 'Поделиться ценностями и компасом',
   shareMapCta: 'Поделиться картой',
   shareMapFilePrefix: '12axes-karta',
   shareMapTitle: 'Моя карта совместимости | 12axes.vercel.app',
@@ -947,6 +966,7 @@ export const ru: Strings = {
     `👉 Пройдите тест и узнайте свои:\nhttps://12axes.vercel.app/ru`,
   shareNearbyPersonalities: 'БЛИЖАЙШИЕ ЛИЧНОСТИ',
   shareNearbyParties: 'БЛИЖАЙШИЕ ПАРТИИ',
+  shareValuesCompass: 'ЦЕННОСТИ И КОМПАС',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'Личности, ближайшие к моему профилю | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -960,6 +980,12 @@ export const ru: Strings = {
     `Посмотрите партии, ближайшие к моему политическому профилю, в политическом тесте 12 Axes!\n\n` +
     `🏛️ Наиболее совместимая современная партия:\n` +
     `${name} — совместимость ${percent}%\n\n` +
+    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.vercel.app/ru`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'Мои ценности и мой политический компас | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Посмотрите мои ценности и мой политический компас в политическом тесте 12 Axes!\n\n` +
+    `💡 Моя идеология:\n${ideology}\n\n` +
     `👉 Пройдите тест и узнайте свою:\nhttps://12axes.vercel.app/ru`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Я узнал(а) свой идеологический профиль в политическом тесте 12 Axes!\n\n` +

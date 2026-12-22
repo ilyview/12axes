@@ -1780,5 +1780,155 @@
     "name": "Fatah",
     "description": "Movimiento nacionalista palestino fundado por Yasser Arafat a fines de los años cincuenta. Fuerza principal de la OLP, pasó de la lucha armada a negociar con Israel y aceptar dos Estados, y gobierna la Autoridad Palestina en Cisjordania.",
     "category": "Partido"
+  },
+  {
+    "id": "tisza",
+    "name": "Respeto y Libertad (Tisza)",
+    "description": "Partido de Péter Magyar, en el gobierno desde las elecciones de 2026, en las que obtuvo dos tercios del Parlamento. De centroderecha y proeuropeo, promete combatir la corrupción del sistema de Orbán, garantizar la independencia judicial y adoptar el euro.",
+    "category": "Partido"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Movimiento Nuestra Patria (Mi Hazánk)",
+    "description": "Partido de extrema derecha fundado en 2018 por László Toroczkai, disidente de Jobbik. Defiende el nacionalismo húngaro, el conservadurismo cristiano y restricciones radicales a la inmigración, y se opone a la Unión Europea y a la ayuda militar a Ucrania.",
+    "category": "Partido"
+  },
+  {
+    "id": "mszp",
+    "name": "Partido Socialista Húngaro (MSZP)",
+    "description": "Heredero socialdemócrata del partido comunista, uno de los dos mayores partidos de Hungría hasta 2010. Gobernó en 1994–1998 y 2002–2010, llevó al país a la Unión Europea en 2004 y adoptó austeridad fiscal y reformas de mercado.",
+    "category": "Partido"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (era radical)",
+    "description": "Movimiento nacionalista radical que se convirtió en la tercera fuerza de Hungría en 2010. Defendía el nacionalismo étnico, la revisión del Tratado de Trianón, el euroescepticismo y una retórica hostil hacia gitanos y judíos, con vínculos con la Guardia Húngara.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-socialista-chile",
+    "name": "Partido Socialista (PS)",
+    "description": "Partido de Salvador Allende, fundado en 1933, marxista y luego socialdemócrata. Fue parte de la Unidad Popular (1970–73), central en la Concertación, y eligió a Ricardo Lagos y Michelle Bachelet, defendiendo los derechos sociales y un Estado fuerte.",
+    "category": "Partido"
+  },
+  {
+    "id": "pdc-chile",
+    "name": "Partido Demócrata Cristiano (PDC)",
+    "description": "Partido de centro fundado en 1957, de inspiración cristiana y social. Gobernó con Eduardo Frei Montalva (1964–70) y lideró la Concertación con Aylwin y Frei Ruiz-Tagle, defendiendo reformas graduales, justicia social, economía social de mercado y democracia.",
+    "category": "Partido"
+  },
+  {
+    "id": "renovacion-nacional",
+    "name": "Renovación Nacional (RN)",
+    "description": "Partido de centroderecha creado en 1987, heredero de la derecha que apoyó al régimen de Pinochet y luego aceptó la democracia. Eligió a Sebastián Piñera (2010–14, 2018–22) y defiende el libre mercado, el orden público, los valores tradicionales y la democracia liberal.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-liberal-colombia",
+    "name": "Partido Liberal Colombiano",
+    "description": "Partido histórico fundado en 1848, de centro y socioliberal, uno de los dos partidos tradicionales de Colombia. Gobernó con Alfonso López Pumarejo, César Gaviria y Ernesto Samper, defendiendo economía de mercado con política social, laicismo y derechos civiles.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-conservador-colombia",
+    "name": "Partido Conservador Colombiano",
+    "description": "Partido histórico fundado en 1849, de centroderecha y tradición católica, rival histórico del Partido Liberal. Gobernó con Laureano Gómez y Andrés Pastrana, defendiendo orden, propiedad, valores tradicionales, economía de mercado y unidad nacional.",
+    "category": "Partido"
+  },
+  {
+    "id": "cambio-radical",
+    "name": "Cambio Radical (CR)",
+    "description": "Partido creado en 1998 por disidentes liberales, de centroderecha y liberal-conservador. Liderado por Germán Vargas Lleras, vicepresidente de Santos, apoyó a los gobiernos de Santos y Duque, defendiendo mercados, seguridad, infraestructura y lucha anticorrupción.",
+    "category": "Partido"
+  },
+  {
+    "id": "acao-imperial-patrianovista-brasileira",
+    "name": "Acción Imperial Patrianovista Brasileña (AIPB)",
+    "description": "Movimiento monárquico católico fundado en São Paulo en 1928 por Arlindo Veiga dos Santos. Defendía un Imperio Orgánico corporativista y municipalista, un Estado confesional y una milicia anticomunista desarmada, contra la república y los partidos, hasta ser prohibido en 1937.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "n-va",
+    "name": "Nueva Alianza Flamenca (N-VA)",
+    "description": "Partido nacionalista flamenco conservador-liberal fundado en 2001 y el mayor de Bélgica. Defiende el confederalismo y, a largo plazo, la independencia de Flandes, con economía de mercado, contención del gasto, inmigración restrictiva e integración cultural.",
+    "category": "Partido"
+  },
+  {
+    "id": "vlaams-belang",
+    "name": "Vlaams Belang",
+    "description": "Partido de extrema derecha flamenco, sucesor del Vlaams Blok (condenado por racismo en 2004). Defiende la independencia flamenca, el fin de la inmigración y del islam político, ley y orden, valores tradicionales y euroescepticismo; un cordón sanitario lo aparta del poder.",
+    "category": "Partido"
+  },
+  {
+    "id": "ps-belgica",
+    "name": "Partido Socialista (PS)",
+    "description": "Partido socialdemócrata francófono, dominante durante años en Valonia y Bruselas y ligado a los sindicatos. Defiende el Estado de bienestar, los servicios públicos, las pensiones, la laicidad, la solidaridad federal entre regiones y la UE, frente al nacionalismo flamenco.",
+    "category": "Partido"
+  },
+  {
+    "id": "kdnp",
+    "name": "Partido Popular Demócrata Cristiano (KDNP)",
+    "description": "Partido democristiano húngaro, refundado en 1989 y socio de Fidesz en las coaliciones de gobierno desde 2010. Defiende la identidad cristiana, la familia tradicional, la protección de la vida, la educación confesional y una línea soberanista frente a Bruselas.",
+    "category": "Partido"
+  },
+  {
+    "id": "psc-chile",
+    "name": "Partido Social Cristiano (PSC)",
+    "description": "Partido conservador cristiano chileno formado en 2022 por exmiembros del Partido Conservador Cristiano, con base evangélica y católica. Aliado de los Republicanos de Kast, defendió la vida, la familia, la libertad religiosa, el mercado y mano dura contra el crimen.",
+    "category": "Partido"
+  },
+  {
+    "id": "forcas-libanesas",
+    "name": "Fuerzas Libanesas (FL)",
+    "description": "Partido cristiano maronita libanés, milicia de la guerra civil convertida en partido, liderado por Samir Geagea. Derecha soberanista: coloca al Estado libanés por encima de las armas de Hezbolá y defiende la economía de mercado y el alineamiento con Occidente y el Golfo.",
+    "category": "Partido"
+  },
+  {
+    "id": "movimento-amal",
+    "name": "Movimiento Amal",
+    "description": "Movimiento chiita libanés fundado en 1974 por Musa al-Sadr y liderado por Nabih Berri, presidente del Parlamento desde 1992. Socio de Hezbolá en el dúo chiita, defiende a la comunidad chiita dentro del sistema confesional, con política clientelista y nacionalismo libanés.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "psp-libano",
+    "name": "Partido Socialista Progresista (PSP)",
+    "description": "Partido libanés fundado en 1949 por Kamal Jumblatt, arraigado en la comunidad drusa del Monte Líbano y hoy liderado por Taymour Jumblatt. Nacido socialista y arabista, defiende a los drusos, la convivencia entre confesiones y una economía mixta, y apoya la causa palestina.",
+    "category": "Partido"
+  },
+  {
+    "id": "movimento-patriotico-livre",
+    "name": "Movimiento Patriótico Libre (MPL)",
+    "description": "Movimiento nacionalista cristiano libanés fundado por Michel Aoun y liderado por Gebran Bassil. Defiende la soberanía, los derechos cristianos dentro del sistema confesional y la lucha contra la corrupción; aliado de Hezbolá desde 2006, ocupó la presidencia con Aoun en 2016–2022.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "movimento-marada",
+    "name": "Movimiento Marada",
+    "description": "Movimiento cristiano maronita de Zgharta, en el norte del Líbano, liderado por Sleiman Frangieh Jr., heredero de una dinastía política local. Aliado de Hezbolá y del régimen de Bashar al-Assad, defiende lazos estrechos con Siria y una presencia cristiana en el Estado.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "movimento-futuro",
+    "name": "Movimiento del Futuro",
+    "description": "Movimiento sunita libanés creado por Rafic Hariri y liderado por Saad Hariri, pilar de la Alianza 14 de Marzo. Defiende la economía de mercado y la reconstrucción, el Estado libanés y el alineamiento con Arabia Saudita y Occidente, contra Hezbolá. Suspendido desde 2022.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "sonho-georgiano",
+    "name": "Sueño Georgiano",
+    "description": "Partido gobernante de Georgia desde 2012, fundado por el multimillonario Bidzina Ivanishvili. Socialmente conservador y cercano a la Iglesia ortodoxa, aprobó la ley de agentes extranjeros y congeló la adhesión a la UE, entre acusaciones de retroceso democrático.",
+    "category": "Partido"
+  },
+  {
+    "id": "novo-azerbaijao",
+    "name": "Partido Nuevo Azerbaiyán (YAP)",
+    "description": "Partido gobernante de Azerbaiyán desde 1993, fundado por Heydar Aliyev y liderado por su hijo Ilham Aliyev. Sostiene un régimen autoritario de partido dominante basado en el nacionalismo azerí laico, un Estado petrolero y la reconquista de Nagorno-Karabaj.",
+    "category": "Partido"
+  },
+  {
+    "id": "arf-dashnak",
+    "name": "Federación Revolucionaria Armenia (FRA)",
+    "description": "Partido armenio fundado en 1890, también conocido como Dashnaktsutyun, que combina nacionalismo y socialismo. Fuerte en la diáspora y con escaños en el Parlamento libanés, defiende el reconocimiento del genocidio, la causa nacional armenia y la defensa; es miembro de la Internacional Socialista.",
+    "category": "Partido"
   }
 ]

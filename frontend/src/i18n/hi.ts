@@ -15,6 +15,7 @@ export const hi: Strings = {
   resumeTitle: 'जहाँ छोड़ा था वहीं से शुरू करें',
   resumeBody: (answered, total) => `आपने ${total} में से ${answered} सवालों के जवाब दिए हैं। आपके जवाब इस ब्राउज़र में सहेजे हुए हैं।`,
   resumeContinue: 'जारी रखें',
+  continueTo: (total) => `${total} प्रश्नों तक जारी रखें`,
   resumeDiscard: 'नए सिरे से शुरू करें',
   resumeUnavailable: 'पिछली प्रश्नोत्तरी दोबारा नहीं खुल सकी। कृपया नई शुरू करें।',
   heroYourResult: 'आपका नतीजा',
@@ -30,6 +31,7 @@ export const hi: Strings = {
   editAnswersButton: 'जवाब बदलें',
   simulateButton: 'खुलकर सिमुलेट करें',
   simulateApply: 'लागू करें',
+  simulateRevert: 'बदलाव वापस लें',
   simulateCancel: 'रद्द करें',
   editAnswersTitle: 'जवाब बदलें',
   editAnswersGroupsAria: 'अक्ष',
@@ -51,6 +53,14 @@ export const hi: Strings = {
   navFaq: 'सामान्य सवाल',
   navBooks: 'किताबें',
   navArchetypes: 'आर्केटाइप',
+  navIdealCountry: 'आदर्श देश',
+  headerSearchPlaceholder: 'प्रोफ़ाइल खोजें…',
+  headerSearchParty: 'आंदोलन',
+  navValues: 'मूल्य',
+  peopleValuesTitle: 'मूल्य',
+  peopleSharedValuesTitle: 'साझा मूल्य',
+  peopleNavValues: 'मूल्य',
+  peopleNavSharedValues: 'साझा',
   navIdeologies: 'विचारधाराएँ',
   navPersonalities: 'व्यक्तित्व',
   navCountries: 'देश',
@@ -68,6 +78,7 @@ export const hi: Strings = {
   regionHelp: "क्षेत्र चुनें, ताकि नतीजे में सिर्फ़ वहीं के व्यक्तित्व, दल और देश दिखें, जैसे आपके देश के नेता। यूरोप में रूस और उत्तरी अमेरिका शामिल हैं; एशिया में मध्य पूर्व और ओशिनिया। दूसरी जगहों की विचारधाराएँ (जैसे पेरोनवाद या चीनी समाजवाद) भी हट जाती हैं। पूरी दुनिया चुनने पर अफ़्रीका समेत पूरा कैटलॉग दिखता है।",
   regionNames: { latam: "सिर्फ़ लैटिन अमेरिका", europe: "सिर्फ़ उत्तरी अमेरिका और यूरोप", asia: "सिर्फ़ एशिया और ओशिनिया", global: "पूरी दुनिया" },
   religionLabel: 'धर्म',
+  religionFilterToggle: 'धर्म फ़िल्टर',
   religionQuestion: 'क्या आप किसी धर्म को मानते हैं? इसका उपयोग सिर्फ़ आपके सुझाव बेहतर करने के लिए होता है।',
   religionNone: 'कोई धर्म नहीं, अज्ञेयवादी या नास्तिक',
   religionNames: {
@@ -159,7 +170,7 @@ export const hi: Strings = {
       comercio: { left: 'देसी उद्योग के संरक्षण का समर्थन', right: 'अंतरराष्ट्रीय व्यापार के लिए खुलेपन का समर्थन' },
       religiao: { left: 'धर्म को राजनीति से अलग रखने की पसंद', right: 'सार्वजनिक जीवन में धर्म की अधिक भूमिका का समर्थन' },
       moral: { left: 'प्रगतिशील सामाजिक मूल्य', right: 'पारंपरिक सामाजिक मूल्य' },
-      tecnologia: { left: 'तकनीक और उद्योग पर भरोसा', right: 'अधिक प्राकृतिक, जैविक समाधानों की पसंद' }
+      tecnologia: { left: 'तकनीक और उद्योग पर भरोसा', right: 'अधिक प्राकृतिक समाधानों की पसंद' }
     }
   },
   compareEyebrow: 'तुलनात्मक विश्लेषण',
@@ -194,6 +205,7 @@ export const hi: Strings = {
   compareOptionAria: (name, type) => `${name}, ${type}`,
   comparePageDocTitle: 'प्रोफ़ाइलों की तुलना | 12 Axes',
   comparePageTitle: '14 अक्षों पर, आमने-सामने',
+  comparePageLead: 'विचारधाराओं, व्यक्तित्वों, देशों और दलों में से 2 से 3 प्रोफ़ाइल चुनें और उनके 14 अक्षों, राजनीतिक कंपास और आपसी अनुकूलता को साथ-साथ देखें।',
   comparePageProfilesTitle: 'प्रोफ़ाइलें',
   comparePageNeedMore: 'तुलना के लिए एक और प्रोफ़ाइल चुनें।',
   comparePageFull: 'अधिकतम 3 प्रोफ़ाइलें। नई चुनने के लिए एक हटाएँ।',
@@ -315,21 +327,21 @@ export const hi: Strings = {
     moral:
       'सांस्कृतिक प्रगतिवाद, नागरिक अधिकार और सामाजिक बदलाव को परंपरा, परिवार, रीति-रिवाज और नैतिक रूढ़िवाद के मुक़ाबले आँकता है।',
     tecnologia:
-      'तकनीक, AI, आनुवंशिक अभियांत्रिकी और तकनीकी विकास के प्रति उत्साह को जैविक, पर्यावरणीय और संरक्षणवादी सावधानी के मुक़ाबले नापता है।'
+      'तकनीक, AI, आनुवंशिक अभियांत्रिकी और तकनीकी विकास के प्रति उत्साह को पर्यावरणीय और संरक्षणवादी सावधानी के मुक़ाबले नापता है।'
   },
   homeAxes: {
-    estrutura: { label: 'संरचना', leftPole: 'संघीय', rightPole: 'एकात्मक' },
+    estrutura: { label: 'संरचना', leftPole: 'विकेंद्रीकरण', rightPole: 'केंद्रीकरण' },
     representacao: { label: 'प्रतिनिधित्व', leftPole: 'लोकतंत्र', rightPole: 'निरंकुशता' },
-    poder: { label: 'सत्ता', leftPole: 'सुरक्षा', rightPole: 'स्वतंत्रता' },
+    poder: { label: 'सत्ता', leftPole: 'व्यवस्था', rightPole: 'स्वतंत्रता' },
     imigracao: { label: 'आप्रवासन', leftPole: 'आत्मसातीकरण', rightPole: 'बहुसंस्कृति' },
-    diplomacia: { label: 'कूटनीति', leftPole: 'सैन्यवादी', rightPole: 'शांतिवादी' },
-    intervencao: { label: 'हस्तक्षेप', leftPole: 'अहस्तक्षेपवादी', rightPole: 'राष्ट्रवादी' },
+    diplomacia: { label: 'कूटनीति', leftPole: 'सैन्यवाद', rightPole: 'शांतिवाद' },
+    intervencao: { label: 'हस्तक्षेप', leftPole: 'अहस्तक्षेप', rightPole: 'हस्तक्षेप' },
     economia: { label: 'अर्थव्यवस्था', leftPole: 'सार्वजनिक', rightPole: 'निजी' },
-    controle: { label: 'नियंत्रण', leftPole: 'नियोजन', rightPole: 'मुक्त बाज़ार' },
-    comercio: { label: 'व्यापार', leftPole: 'संरक्षणवाद', rightPole: 'वैश्वीकरण' },
-    religiao: { label: 'धर्म', leftPole: 'ग़ैर-धार्मिक', rightPole: 'धार्मिक' },
-    moral: { label: 'नैतिकता', leftPole: 'प्रगतिशील', rightPole: 'परंपरावादी' },
-    tecnologia: { label: 'प्रौद्योगिकी', leftPole: 'तकनीक', rightPole: 'जैविकी' }
+    controle: { label: 'नियंत्रण', leftPole: 'विनियमन', rightPole: 'मुक्त बाज़ार' },
+    comercio: { label: 'व्यापार', leftPole: 'संरक्षणवाद', rightPole: 'मुक्त व्यापार' },
+    religiao: { label: 'धर्म', leftPole: 'धर्मनिरपेक्ष', rightPole: 'धार्मिक' },
+    moral: { label: 'नैतिकता', leftPole: 'प्रगतिवाद', rightPole: 'परंपरावाद' },
+    tecnologia: { label: 'प्रौद्योगिकी', leftPole: 'तकनीक', rightPole: 'प्रकृति' }
   },
   spectrumItems: [
     {
@@ -437,7 +449,7 @@ export const hi: Strings = {
     },
     {
       question: 'क्या 12 Axes में राजनीतिक कंपास है?',
-      answer: 'हाँ। नतीजे के अंत में दो अक्षों वाला राजनीतिक कंपास (वाम × दक्षिण और सत्ता × स्वतंत्रता) और प्रगतिशील × परंपरावादी पट्टी है। यह आपके 14 अक्षों का दृश्य सार है, पर पूरे विश्लेषण की जगह नहीं लेता।'
+      answer: 'हाँ। नतीजे के अंत में दो अक्षों वाला राजनीतिक कंपास (वाम × दक्षिण और सत्ता × स्वतंत्रता) और प्रगतिवाद × परंपरावाद पट्टी है। यह आपके 14 अक्षों का दृश्य सार है, पर पूरे विश्लेषण की जगह नहीं लेता।'
     },
     {
       question: 'अपनी मेल खाती राजनीतिक विचारधारा कैसे जानूँ?',
@@ -581,6 +593,7 @@ export const hi: Strings = {
   resultsNavAxes: '14 अक्ष',
   resultsNavSignature: 'पहचान',
   resultsNavCountries: 'देश',
+  resultsNavConflicts: 'संघर्ष',
   resultsNavMap: 'नक़्शा',
   mapTitle: 'अनुकूलता का नक़्शा',
   mapRegions: { world: 'दुनिया', 'south-america': 'दक्षिण अमेरिका', 'north-america': 'उत्तर अमेरिका', europe: 'यूरोप', asia: 'एशिया', 'middle-east': 'पश्चिम एशिया', africa: 'अफ़्रीका', oceania: 'ओशिनिया' },
@@ -596,17 +609,20 @@ export const hi: Strings = {
   resultsNavParties: 'दल',
   resultsNavIdeologies: 'विचारधाराएँ',
   resultsNavCompass: 'कंपास',
+  resultsNavValues: 'मूल्य',
   resultsNavSpectra: 'स्पेक्ट्रम',
   spectraTitle: 'राजनीतिक स्पेक्ट्रम',
   spectraClosest: (ideology) => `सबसे क़रीबी विचारधारा: ${ideology}`,
+  valuesSectionTitle: 'आपके मूल्य',
+  valuesNeutralTag: 'संतुलित रुख़',
   valueInfoAria: (name) => `${name} का ब्योरा`,
   compassTitle: 'राजनीतिक कंपास',
   compassAuthoritarian: 'सत्ता',
   compassLibertarian: 'स्वतंत्रता',
   compassLeft: 'वाम',
   compassRight: 'दक्षिण',
-  compassProgressive: 'प्रगतिशील',
-  compassTraditionalist: 'परंपरावादी',
+  compassProgressive: 'प्रगतिवाद',
+  compassTraditionalist: 'परंपरावाद',
   compassQuadrants: {
     authLeft: 'अधिनायकवादी वाम',
     authRight: 'अधिनायकवादी दक्षिण',
@@ -824,6 +840,8 @@ export const hi: Strings = {
   signatureAtMedian: 'माध्यिका पर',
   signatureAtCentre: 'केंद्र पर',
   tensionRareShort: (count, total) => `${total} में से सिर्फ़ ${count} विचारधाराएँ ये दोनों रुख़ ${count === 1 ? 'रखती है' : 'रखती हैं'}।`,
+  tensionSentence: (c, a, b) => `सिर्फ़ ${c} विचारधाराएँ ${a} और ${b} दोनों रखती हैं: आपकी सोच की एक असामान्य विशेषता।`,
+  tensionSentenceUnique: (a, b) => `सूची की कोई भी विचारधारा ${a} और ${b} दोनों नहीं रखती: आपकी सोच की एक अनोखी विशेषता।`,
   personalityCategories: {
     politico: 'राजनीति',
     religioso: 'धर्म',
@@ -887,6 +905,7 @@ export const hi: Strings = {
   shareElectionsTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी उम्मीदवार | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: मुझसे ${percent}% मेल। टेस्ट दें और अपना जानें: 12axes.vercel.app`,
   sharePartiesCta: 'पार्टियाँ साझा करें',
+  shareCompassCta: 'मूल्य और कंपास साझा करें',
   shareMapCta: 'नक़्शा साझा करें',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: 'मेरा अनुकूलता नक़्शा | 12axes.vercel.app',
@@ -923,6 +942,7 @@ export const hi: Strings = {
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareNearbyPersonalities: 'क़रीबी व्यक्तित्व',
   shareNearbyParties: 'क़रीबी दल',
+  shareValuesCompass: 'मूल्य और कंपास',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी व्यक्तित्व | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -936,6 +956,12 @@ export const hi: Strings = {
     `12 Axes राजनीतिक टेस्ट पर मेरी प्रोफ़ाइल के सबसे क़रीबी दल देखें!\n\n` +
     `🏛️ सबसे अनुकूल मौजूदा दल:\n` +
     `${name} - ${percent}% अनुकूलता\n\n` +
+    `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'मेरे मूल्य और राजनीतिक कंपास | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `12 Axes राजनीतिक टेस्ट पर मेरे मूल्य और राजनीतिक कंपास देखें!\n\n` +
+    `💡 मेरी विचारधारा:\n${ideology}\n\n` +
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `12 Axes राजनीतिक टेस्ट पर मेरी वैचारिक प्रोफ़ाइल!\n\n` +

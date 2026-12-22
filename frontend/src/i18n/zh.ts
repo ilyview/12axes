@@ -15,6 +15,7 @@ export const zh: Strings = {
   resumeTitle: '从上次中断处继续',
   resumeBody: (answered, total) => `你已回答${total}道题中的${answered}道。回答保存在本浏览器中。`,
   resumeContinue: '继续',
+  continueTo: (total) => `继续做到${total}题`,
   resumeDiscard: '重新开始',
   resumeUnavailable: '无法恢复上次的测试，请重新开始。',
   heroYourResult: '你的结果',
@@ -30,6 +31,7 @@ export const zh: Strings = {
   editAnswersButton: '修改回答',
   simulateButton: '自由模拟',
   simulateApply: '应用',
+  simulateRevert: '还原更改',
   simulateCancel: '取消',
   editAnswersTitle: '修改回答',
   editAnswersGroupsAria: '坐标轴',
@@ -51,6 +53,14 @@ export const zh: Strings = {
   navFaq: '常见问题',
   navBooks: '书籍',
   navArchetypes: '原型',
+  navIdealCountry: '理想国家',
+  headerSearchPlaceholder: '搜索档案…',
+  headerSearchParty: '运动',
+  navValues: '价值观',
+  peopleValuesTitle: '价值观',
+  peopleSharedValuesTitle: '共同价值观',
+  peopleNavValues: '价值观',
+  peopleNavSharedValues: '共同点',
   navIdeologies: '意识形态',
   navPersonalities: '人物',
   navCountries: '国家',
@@ -68,6 +78,7 @@ export const zh: Strings = {
   regionHelp: "选择地区，结果只会显示该地区的人物、政党和国家，例如你所在国家的政治人物。欧洲包括俄罗斯和北美；亚洲包括中东和大洋洲。其他地方特有的意识形态（如庇隆主义或中国特色社会主义）也不会出现。选择“全世界”可查看完整目录，包括非洲。",
   regionNames: { latam: "仅拉丁美洲", europe: "仅北美和欧洲", asia: "仅亚洲和大洋洲", global: "全世界" },
   religionLabel: '宗教',
+  religionFilterToggle: '宗教筛选',
   religionQuestion: '你信仰某种宗教吗？此信息只用于调整给你的推荐。',
   religionNone: '无宗教信仰、不可知论或无神论',
   religionNames: {
@@ -158,7 +169,7 @@ export const zh: Strings = {
       comercio: { left: '对保护本国工业的支持', right: '对向国际贸易开放的支持' },
       religiao: { left: '倾向于政教分离', right: '对宗教更多参与公共生活的支持' },
       moral: { left: '进步的社会价值观', right: '传统的社会价值观' },
-      tecnologia: { left: '对科技与工业的信赖', right: '倾向于更自然、生物性的解决办法' }
+      tecnologia: { left: '对科技与工业的信赖', right: '倾向于更自然的解决办法' }
     }
   },
   compareEyebrow: '对比分析',
@@ -193,6 +204,7 @@ export const zh: Strings = {
   compareOptionAria: (name, type) => `${name}，${type}`,
   comparePageDocTitle: '对比画像 | 12 Axes',
   comparePageTitle: '在14条轴上并排比较',
+  comparePageLead: '从意识形态、人物、国家和政党中选择2到3个档案，并排查看它们的14个轴、政治坐标和彼此的相容度。',
   comparePageProfilesTitle: '画像',
   comparePageNeedMore: '再选一个画像即可对比。',
   comparePageFull: '最多3个画像。移除一个后才能另选。',
@@ -301,21 +313,21 @@ export const zh: Strings = {
     comercio: '衡量保护主义、生产主权和扶持本国工业，与全球主义、自由贸易和国际经济一体化之间的取舍。',
     religiao: '比较世俗主义、政教分离和对宗教特权的批评，与信仰及宗教价值在公共领域的影响。',
     moral: '评估文化进步主义、公民权利和社会变革，与传统、家庭、习俗和道德保守主义之间的取舍。',
-    tecnologia: '衡量对科技、人工智能、基因工程和技术发展的热情，与出于生物、环境和保护考虑的谨慎。'
+    tecnologia: '衡量对科技、人工智能、基因工程和技术发展的热情，与出于环境和保护考虑的谨慎。'
   },
   homeAxes: {
-    estrutura: { label: '国家结构', leftPole: '联邦制', rightPole: '单一制' },
+    estrutura: { label: '国家结构', leftPole: '分权', rightPole: '集权' },
     representacao: { label: '代议方式', leftPole: '民主', rightPole: '专制' },
-    poder: { label: '权力', leftPole: '安全', rightPole: '自由' },
+    poder: { label: '权力', leftPole: '秩序', rightPole: '自由' },
     imigracao: { label: '移民', leftPole: '同化', rightPole: '多元文化' },
-    diplomacia: { label: '外交', leftPole: '军事主义', rightPole: '和平主义' },
-    intervencao: { label: '干预', leftPole: '不干预', rightPole: '民族主义' },
+    diplomacia: { label: '外交', leftPole: '军国主义', rightPole: '和平主义' },
+    intervencao: { label: '干预', leftPole: '不干预', rightPole: '干预' },
     economia: { label: '经济', leftPole: '公有', rightPole: '私有' },
-    controle: { label: '管制', leftPole: '计划经济', rightPole: '自由市场' },
-    comercio: { label: '贸易', leftPole: '保护主义', rightPole: '全球主义' },
+    controle: { label: '管制', leftPole: '监管', rightPole: '自由市场' },
+    comercio: { label: '贸易', leftPole: '保护主义', rightPole: '自由贸易' },
     religiao: { label: '宗教', leftPole: '世俗', rightPole: '宗教' },
     moral: { label: '道德', leftPole: '进步主义', rightPole: '传统主义' },
-    tecnologia: { label: '科技', leftPole: '科技', rightPole: '生物' }
+    tecnologia: { label: '科技', leftPole: '技术', rightPole: '自然' }
   },
   spectrumItems: [
     { id: 'left-radical', label: '激进左翼', tone: 'darkred', description: '革命的或极权的一党制共产主义，实行计划经济、高度中央集权和国家权力集中。' },
@@ -339,7 +351,7 @@ export const zh: Strings = {
     { question: '测试会收集数据吗？', answer: '测试是匿名的，无需注册。回答只用于在测试时计算结果，不会询问你的姓名、邮箱或身份信息。' },
     { question: '可以用手机做吗？', answer: '可以。界面同时为手机和电脑设计，用手机浏览器即可完成政治测试。' },
     { question: '什么是12 Axes？', answer: '12 Axes是一个免费政治测试，从14条轴（国家结构、代议方式、自由、移民、外交、干预、经济、经济管制、贸易、宗教、道德和科技）衡量你的立场，并给出与你匹配的意识形态、国家和政治人物。' },
-    { question: '12 Axes有政治坐标图吗？', answer: '有。结果末尾有一张双轴政治坐标图（左右 × 威权自由），外加一条进步 × 传统的指标条。它直观概括你的14条轴，但不能替代完整分析。' },
+    { question: '12 Axes有政治坐标图吗？', answer: '有。结果末尾有一张双轴政治坐标图（左右 × 威权自由），外加一条进步主义 × 传统主义的指标条。它直观概括你的14条轴，但不能替代完整分析。' },
     { question: '怎样找到与我匹配的意识形态？', answer: '做一次政治测试（42、70或275题）。结果会列出与你回答最匹配的意识形态、匹配百分比，以及它们各自在14条轴上的位置。' },
     { question: '能知道哪个国家或政治人物和我相配吗？', answer: '能。除了意识形态，结果还会把你的画像与现今国家、历史政权和政治人物比较，列出最匹配和离你最远的。' },
     { question: '政治测试有多少道题？', answer: '共三个版本：42题的快速版、70题的完整版和275题的极限版。三者覆盖同样的14条轴，题目越多，结果通常越精确。' }
@@ -458,6 +470,7 @@ export const zh: Strings = {
   resultsNavAxes: '14条轴',
   resultsNavSignature: '独特之处',
   resultsNavCountries: '国家',
+  resultsNavConflicts: '冲突',
   resultsNavMap: '地图',
   mapTitle: '匹配度地图',
   mapRegions: { world: '世界', 'south-america': '南美洲', 'north-america': '北美洲', europe: '欧洲', asia: '亚洲', 'middle-east': '中东', africa: '非洲', oceania: '大洋洲' },
@@ -473,17 +486,20 @@ export const zh: Strings = {
   resultsNavParties: '政党',
   resultsNavIdeologies: '意识形态',
   resultsNavCompass: '政治坐标',
+  resultsNavValues: '价值观',
   resultsNavSpectra: '光谱',
   spectraTitle: '政治光谱',
   spectraClosest: (ideology) => `最接近的意识形态：${ideology}`,
+  valuesSectionTitle: '你的价值观',
+  valuesNeutralTag: '均衡立场',
   valueInfoAria: (name) => `${name}详情`,
   compassTitle: '政治坐标',
   compassAuthoritarian: '威权',
   compassLibertarian: '自由',
   compassLeft: '左',
   compassRight: '右',
-  compassProgressive: '进步',
-  compassTraditionalist: '传统',
+  compassProgressive: '进步主义',
+  compassTraditionalist: '传统主义',
   compassQuadrants: { authLeft: '威权左翼', authRight: '威权右翼', libLeft: '自由意志左翼', libRight: '自由意志右翼' },
   compassInfo: { aria: '查看你在坐标上的位置有何含义' },
   compassSpectrumLabels: {
@@ -679,6 +695,8 @@ export const zh: Strings = {
   signatureAtMedian: '位于中位数',
   signatureAtCentre: '位于中点',
   tensionRareShort: (count, total) => `${total}种意识形态中只有${count}种同时持有这两种立场。`,
+  tensionSentence: (c, a, b) => `只有${c}种意识形态同时具备“${a}”和“${b}”：这是你思维中不常见的特点。`,
+  tensionSentenceUnique: (a, b) => `资料库中没有任何意识形态同时具备“${a}”和“${b}”：这是你思维中独有的特点。`,
   personalityCategories: {
     politico: '政治',
     religioso: '宗教',
@@ -742,6 +760,7 @@ export const zh: Strings = {
   shareElectionsTitle: '最接近我画像的候选人 | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `（${party}）` : ''}：与我匹配度${percent}%。做测试找出你的：12axes.vercel.app`,
   sharePartiesCta: '分享政党',
+  shareCompassCta: '分享价值观和政治坐标',
   shareMapCta: '分享地图',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: '我的匹配度地图 | 12axes.vercel.app',
@@ -778,6 +797,7 @@ export const zh: Strings = {
     `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
   shareNearbyPersonalities: '相近人物',
   shareNearbyParties: '相近政党',
+  shareValuesCompass: '价值观与政治坐标',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: '最接近我画像的人物 | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -791,6 +811,12 @@ export const zh: Strings = {
     `来看看12 Axes政治测试上最接近我政治画像的政党！\n\n` +
     `🏛️ 最匹配的现今政党：\n` +
     `${name} - 匹配度${percent}%\n\n` +
+    `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: '我的价值观和政治坐标 | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `来看看我在12 Axes政治测试上的价值观和政治坐标！\n\n` +
+    `💡 我的意识形态：\n${ideology}\n\n` +
     `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `我在12 Axes政治测试上测出了自己的意识形态画像！\n\n` +

@@ -2362,5 +2362,65 @@
     "name": "Liberales Argentinien",
     "description": "Republik von der Verfassung 1853 bis zum Putsch 1930: liberale Eliten, Föderalismus mit Eingriffen der Zentrale, Agrarexportwirtschaft mit Auslandskapital, europäische Masseneinwanderung, weltliche Schulen und ab 1912 erweitertes Wahlrecht.",
     "category": "Liberal-oligarchische Agrarexportrepublik"
+  },
+  {
+    "id": "mexico-de-porfirio-diaz",
+    "name": "Mexiko unter Porfirio Díaz",
+    "description": "Das Porfiriat hielt Díaz durch gelenkte Wahlen, Repression und treue Lokalfürsten an der Macht, unter dem Motto „Ordnung und Fortschritt“: Positivismus, Eisenbahnen, Auslandskapital und Landkonzentration.",
+    "category": "Modernisierende liberale Autokratie"
+  },
+  {
+    "id": "confederacao-germanica",
+    "name": "Deutscher Bund",
+    "description": "In Wien gegründeter Bund souveräner Staaten unter österreichischem Vorsitz, von Preußen angefochten. Seine Frankfurter Bundesversammlung unterdrückte Liberale und Nationalisten im Sinne der monarchischen Ordnung Metternichs.",
+    "category": "Restaurative monarchische Konföderation"
+  },
+  {
+    "id": "reino-de-goryeo",
+    "name": "Königreich Goryeo",
+    "description": "Goryeo einte die koreanische Halbinsel und gab Korea seinen Namen. Die Monarchie in Kaesong mit Beamtenprüfungen und Adelsclans machte den Buddhismus zum Staatsglauben, stand unter der Militärherrschaft der Choe und widerstand Kitan und Mongolen.",
+    "category": "Zentralisierte buddhistische Monarchie"
+  },
+  {
+    "id": "china-tang",
+    "name": "Tang-China",
+    "description": "Kaiserreich von Chang'an, das China wieder einte: Aristokratie und Prüfungsbürokratie, Äquivalenzsystem der Landverteilung, blühender Buddhismus, Seidenstraßenhandel, expandierende Heere und der An-Lushan-Aufstand von 755, der die Dynastie schwächte.",
+    "category": "Kosmopolitisches dynastisches Kaiserreich"
+  },
+  {
+    "id": "china-song",
+    "name": "Song-China",
+    "description": "Dynastie der Städte und Prüfungen: zivile Regierung durch neokonfuzianische Gelehrte, Papiergeld, Seehandel, Schießpulver und Buchdruck sowie ein schwaches Heer gegenüber Liao, Jin und Mongolen. Wang Anshis Reformen und der Fall an Kublai.",
+    "category": "Dynastisches Kaiserreich aus Kaufleuten und Gelehrtenbeamten"
+  },
+  {
+    "id": "silla-unificada",
+    "name": "Vereinigtes Silla",
+    "description": "Silla einte 668 mit Unterstützung der Tang den Großteil der Halbinsel: eine Monarchie in Gyeongju mit Rangsystem nach Abstammung (Golpum), Buddhismus als Staatsreligion, Tempel wie Bulguksa und Niedergang durch Aufstände lokaler Herren.",
+    "category": "Aristokratische buddhistische Monarchie"
+  },
+  {
+    "id": "goguryeo",
+    "name": "Goguryeo",
+    "description": "Kriegerisches Königreich im Norden der Halbinsel und in der Mandschurei mit Hauptstadt Pjöngjang, Militäraristokratie und Festungen. Es schlug die Invasionen der Sui zurück, unterwarf Nachbarn und fiel 668 an Silla und Tang-China.",
+    "category": "Nördliches militaristisches Königreich"
+  },
+  {
+    "id": "imperio-inca",
+    "name": "Inkareich",
+    "description": "Tawantinsuyu: ein von Cusco aus regiertes Reich unter dem Sapa Inca, Kind der Sonne, mit umverteilender Wirtschaft ohne Märkte und Geld, Pflichtarbeit (Mit'a), Straßen und Quipus, bis zur Eroberung durch Pizarro.",
+    "category": "Theokratisches Andenreich"
+  },
+  {
+    "id": "imperio-asteca",
+    "name": "Aztekenreich",
+    "description": "Dreibund von Tenochtitlan, Texcoco und Tlacopan: ein Tributreich unterworfener Städte, eine Gesellschaft aus Adel, Kriegern und Bauern, eine Religion mit Menschenopfern, der Markt von Tlatelolco und der Fall an Cortés 1521.",
+    "category": "Theokratisches mesoamerikanisches Reich"
+  },
+  {
+    "id": "cartago",
+    "name": "Karthago",
+    "description": "Phönizische Stadt in Nordafrika: eine oligarchische Republik mit Sufeten und einem Senat der Kaufleute, ein mediterranes Handels- und Seereich, ein Söldnerheer, die Punischen Kriege gegen Rom und die Zerstörung 146 v. Chr.",
+    "category": "Maritime Handelsrepublik"
   }
 ]

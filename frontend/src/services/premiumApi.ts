@@ -1,3 +1,4 @@
+import { activeReligion } from '../utils/religionFilter';
 import { LANG } from '../i18n';
 import type { PremiumReport, ReportPreview } from '../types/quiz';
 import type { SavedAnswers } from '../utils/quizProgress';
@@ -25,7 +26,7 @@ export function fetchPremiumReport(
   token: string | null,
   religion: string | null
 ): Promise<PremiumReport> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<PremiumReport>(`/api/premium/report?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     headers: token ? { 'X-Entitlement': token } : undefined,
@@ -39,7 +40,7 @@ export function fetchPremiumReport(
 
 /** O comecinho do relatório (o eixo mais forte, o líder e o vice do governo e a primeira era) para o convite da compra: não pede acesso. */
 export function fetchReportPreview(vector: ResultVector, religion: string | null): Promise<ReportPreview> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<ReportPreview>(`/api/premium/preview?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     body: JSON.stringify({ v: serializeVector(vector) })

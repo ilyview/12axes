@@ -104,6 +104,8 @@ html[data-ui="metro"][data-ui] {
   .e-map .e-tabs button, .e-map .e-tabs button:hover { border: 0; border-bottom: 5px solid transparent; margin-bottom: 0; padding: 10px 14px; font-size: 15px; color: var(--texto-suave); }
   .e-map .e-tabs button[aria-selected=true] { background: none; color: var(--tinta); border-bottom-color: var(--cat); }
   .e-cmp-input, .e-cmpa .e-cmp-input { border-radius: 6px; }
+  .e-cmpp-hero { --hero: #0b4db8 !important; }
+  .ed.e-nav .e-nav-close { border: 1px solid var(--borda); }
   .tree-sh .sh-lang { border: 0; }
 
   /* ── Header, as a bar (narrow screens, quiz, results, tree) ── */
@@ -376,32 +378,56 @@ html[data-ui="metro"][data-ui] {
     }
   }
 
-  /* The site menu becomes a line down the left edge, with a stop per page. */
+  /* Header: profile search */
+  .e-hs-input, .sh .sh-search-input, .ed.e-nav.is-tinted .e-hs-input, .sh.is-tinted .sh-search-input { border-radius: 6px; border-color: var(--borda); background: var(--papel); color: var(--tinta); }
+  .e-hs-input:hover, .e-hs-input:focus, .sh .sh-search-input:hover, .sh .sh-search-input:focus, .ed.e-nav.is-tinted .e-hs-input:focus, .sh.is-tinted .sh-search-input:focus { background: var(--papel); border-color: var(--m-line); }
+  .e-hs-input::placeholder, .sh .sh-search-input::placeholder, .ed.e-nav.is-tinted .e-hs-input::placeholder, .sh.is-tinted .sh-search-input::placeholder { color: var(--texto-suave); }
+  .e-hs-icon, .sh .sh-search-icon, .ed.e-nav.is-tinted .e-hs-icon, .sh.is-tinted .sh-search-icon { stroke: var(--texto-suave); }
+  .e-hs-results, .sh .sh-search-results { border-radius: 8px; border-color: var(--borda); background: var(--superficie); }
+  .e-hs-results a, .sh .sh-search-results a { border-radius: 4px; color: var(--tinta); }
+  :is(.e-hs-results, .sh .sh-search-results) li:is(:hover, .is-active) > a { background: var(--neutro); }
+  .e-hs-kind.e-hs-kind, .sh .sh-search-kind.sh-search-kind { font-size: 13px; letter-spacing: 0; text-transform: none; color: var(--texto-suave); }
+  .e-hs-sub, .e-hs-none, .sh :is(.sh-search-sub, .sh-search-none) { color: var(--texto-suave); }
+
+  /* Site menu: a line with a stop per page, in the drawer and, on wide screens, down the left edge */
+  .ed.e-nav .e-menu-btn, .ed.e-nav.is-tinted .e-menu-btn, .sh .sh-menu > summary, .sh.is-tinted .sh-menu > summary { border-radius: 6px; border-color: transparent; background: transparent; color: var(--tinta); }
+  .ed.e-nav .e-menu-btn:hover, .sh .sh-menu > summary:hover { background: var(--neutro); }
+  .ed.e-nav .e-nav-links, .sh .sh-menu-list { gap: 0; border-radius: 0; background: var(--papel); border-color: var(--borda); }
+  .sh .sh-menu[open] > summary { background: var(--papel); color: var(--tinta); }
+  .e-nav-close { border-radius: 6px; margin-bottom: 8px; }
+  .ed.e-nav .e-nav-links > a, .sh :is(.sh-links, .sh-menu-list) > a:not(.sh-btn) {
+    position: relative; width: auto; border-radius: 0; background: none; padding: 11px 0 10px 40px; font-size: 16px; font-weight: 600; line-height: 1.3; white-space: normal; color: var(--texto-suave);
+    &::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 8px; background: var(--m-line); }
+    &::after { content: ""; position: absolute; left: 3px; top: 50%; width: 16px; height: 16px; box-sizing: border-box; border: 4px solid var(--m-ink); border-radius: 50%; background: var(--m-station); transform: translateY(-50%); transition: background .15s; }
+    &:first-of-type::before { top: 50%; }
+    &:last-of-type::before { bottom: 50%; }
+    &:hover { background: none; color: var(--tinta); }
+    &:hover::after { background: var(--m-ink); }
+    &[aria-current] { background: none; color: var(--tinta); }
+    &[aria-current]::after { left: 0; width: 22px; height: 22px; border-width: 5px; background: #ffd23f; }
+  }
+
+  /* Results keep the bar: their own line of sections already runs down the left */
   @media (min-width: 1261px) {
-    .app-shell:has(> .e-nav .e-nav-links), body:has(> .sh:not(.tree-sh)) { padding-left: var(--m-rail); }
-    .e-nav:has(.e-nav-links), .sh:not(.tree-sh) {
-      position: fixed; inset: 0 auto 0 0; width: var(--m-rail); border-bottom: 0; border-right: 1px solid var(--borda);
-      .e-wrap, .sh-wrap { flex-direction: column; align-items: stretch; justify-content: flex-start; height: 100%; max-width: none; gap: 0; padding: 26px 20px 20px; }
-      .e-logo, .sh-logo { font-size: 30px; margin-bottom: 26px; }
-      .e-nav-links, .sh-links { position: static; display: flex; flex: 1; flex-direction: column; align-items: stretch; gap: 0; padding: 0; background: none; border: 0; font-size: 16px; }
-      .e-nav-links > a, .sh-links > a { position: relative; width: auto; padding: 9px 0 8px 36px; line-height: 1.3; white-space: normal; }
-      :is(.e-nav-links, .sh-links) > a::before { content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 8px; background: var(--m-line); }
-      :is(.e-nav-links, .sh-links) > a:first-child::before { top: 50%; }
-      :is(.e-nav-links, .sh-links) > a:last-of-type::before { bottom: 50%; }
-      :is(.e-nav-links, .sh-links) > a::after { content: ""; position: absolute; left: 3px; top: 50%; width: 16px; height: 16px; box-sizing: border-box; border: 4px solid var(--m-ink); border-radius: 50%; background: var(--m-station); transform: translateY(-50%); transition: background .15s; }
-      :is(.e-nav-links, .sh-links) > a:hover::after { background: var(--m-ink); }
-      :is(.e-nav-links, .sh-links) > a[aria-current]::after { left: 0; width: 22px; height: 22px; border-width: 5px; background: #ffd23f; }
-      .e-nav-prefs, .sh-prefs, .e-nav-links > .e-lang, .sh-links > .sh-lang { margin-top: auto; }
-      .e-nav-prefs, .sh-prefs { display: flex; align-items: center; justify-content: space-between; }
+    .app-shell:not([data-screen="results"]):has(> .e-nav .e-nav-links), body:has(> .sh:not(.tree-sh)) { padding-left: var(--m-rail); }
+    .app-shell:not([data-screen="results"]) > .e-nav:has(.e-nav-links), .sh:not(.tree-sh) {
+      position: fixed; inset: 0 auto 0 0; width: var(--m-rail); height: auto; border-bottom: 0; border-right: 1px solid var(--borda);
+      .e-wrap, .sh-wrap { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; height: 100%; max-width: none; gap: 0; padding: 22px 20px 18px; }
+      .e-nav-right { display: contents; }
+      .e-logo, .sh-logo { flex: none; font-size: 30px; margin-bottom: 16px; }
+      .e-hs, .sh-search { order: 1; flex: none; width: 100%; max-width: none; margin: 0 0 14px; }
+      .e-hs-results, .sh-search-results { right: auto; width: 360px; }
+      .e-nav-links, .sh-links {
+        order: 2; position: static; display: flex; visibility: visible; transform: none; transition: none; flex: 1 1 0; flex-direction: column; align-items: stretch; width: auto; height: auto; min-height: 0; overflow-y: auto; scrollbar-width: thin; gap: 0; padding: 0; background: none; border: 0; box-shadow: none;
+        > a:not(.sh-btn) { flex: none; padding: 8px 0 7px 36px; }
+      }
+      .e-nav-close, .e-menu-btn, .sh-menu { display: none; }
+      .e-nav-actions, .sh-actions { order: 3; flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0; padding-top: 10px; }
+      .e-pref-group, .sh-prefs { display: flex; flex: 1 0 100%; align-items: center; justify-content: space-between; }
       :is(.e-lang-menu, .sh-lang-menu) { top: auto; bottom: calc(100% + 6px); left: 0; right: auto; }
       :is(.e-lang-code, .sh-lang-code) { display: none; }
       :is(.e-lang-name, .sh-lang-name) { display: inline; }
-      .e-nav-actions, .sh-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 10px; }
-      .sh-prefs { flex: 1 0 100%; }
-      .e-btn, .sh-btn { display: inline-flex; flex: 1 0 100%; box-sizing: border-box; }
-      .e-wrap > .e-btn { flex: none; margin-top: 12px; }
-      .e-wrap > .ui-toggle { align-self: flex-start; margin-top: 10px; }
-      .e-menu-btn { display: none; }
+      .e-btn, .sh-btn { display: inline-flex; flex: 1 0 100%; box-sizing: border-box; justify-content: center; }
     }
     .app-shell:has(> .e-nav .e-nav-links) .e-hero { min-height: 100svh; }
   }

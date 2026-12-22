@@ -5049,5 +5049,430 @@
       "moral": 19.0,
       "tecnologia": 47.2
     }
+  },
+  {
+    "partyId": "tisza",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 87.8,
+      "poder": 45.2,
+      "imigracao": 76.9,
+      "diplomacia": 41.9,
+      "intervencao": 53.9,
+      "economia": 49.0,
+      "controle": 42.7,
+      "comercio": 42.0,
+      "religiao": 46.1,
+      "moral": 38.2,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "partyId": "mi-hazank",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 84.8,
+      "poder": 51.1,
+      "imigracao": 93.0,
+      "diplomacia": 51.9,
+      "intervencao": 56.0,
+      "economia": 61.5,
+      "controle": 59.7,
+      "comercio": 82.1,
+      "religiao": 19.1,
+      "moral": 9.2,
+      "tecnologia": 30.6
+    }
+  },
+  {
+    "partyId": "mszp",
+    "vector": {
+      "estrutura": 30.1,
+      "representacao": 86.7,
+      "poder": 36.3,
+      "imigracao": 42.3,
+      "diplomacia": 32.8,
+      "intervencao": 51.6,
+      "economia": 56.2,
+      "controle": 48.5,
+      "comercio": 33.0,
+      "religiao": 73.4,
+      "moral": 68.4,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "partyId": "jobbik-era-radical",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 65.8,
+      "poder": 79.8,
+      "imigracao": 92.2,
+      "diplomacia": 61.1,
+      "intervencao": 44.5,
+      "economia": 67.3,
+      "controle": 68.5,
+      "comercio": 85.2,
+      "religiao": 20.2,
+      "moral": 6.6,
+      "tecnologia": 31.5
+    }
+  },
+  {
+    "partyId": "partido-socialista-chile",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 86.7,
+      "poder": 39.0,
+      "imigracao": 33.2,
+      "diplomacia": 28.2,
+      "intervencao": 58.4,
+      "economia": 76.5,
+      "controle": 63.1,
+      "comercio": 48.9,
+      "religiao": 69.5,
+      "moral": 75.3,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "partyId": "pdc-chile",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 82.5,
+      "poder": 42.5,
+      "imigracao": 41.1,
+      "diplomacia": 35.0,
+      "intervencao": 52.7,
+      "economia": 66.4,
+      "controle": 58.9,
+      "comercio": 51.1,
+      "religiao": 38.4,
+      "moral": 30.4,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "partyId": "renovacion-nacional",
+    "vector": {
+      "estrutura": 24.5,
+      "representacao": 82.5,
+      "poder": 56.6,
+      "imigracao": 61.6,
+      "diplomacia": 46.4,
+      "intervencao": 53.9,
+      "economia": 27.4,
+      "controle": 26.4,
+      "comercio": 20.5,
+      "religiao": 36.1,
+      "moral": 35.6,
+      "tecnologia": 72.0
+    }
+  },
+  {
+    "partyId": "partido-liberal-colombia",
+    "vector": {
+      "estrutura": 33.5,
+      "representacao": 86.7,
+      "poder": 39.2,
+      "imigracao": 36.6,
+      "diplomacia": 38.5,
+      "intervencao": 49.3,
+      "economia": 56.2,
+      "controle": 53.7,
+      "comercio": 37.5,
+      "religiao": 66.6,
+      "moral": 62.0,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "partyId": "partido-conservador-colombia",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 78.0,
+      "poder": 58.5,
+      "imigracao": 58.2,
+      "diplomacia": 46.4,
+      "intervencao": 49.3,
+      "economia": 45.3,
+      "controle": 37.7,
+      "comercio": 42.0,
+      "religiao": 16.8,
+      "moral": 21.6,
+      "tecnologia": 55.0
+    }
+  },
+  {
+    "partyId": "cambio-radical",
+    "vector": {
+      "estrutura": 35.8,
+      "representacao": 79.4,
+      "poder": 50.4,
+      "imigracao": 44.5,
+      "diplomacia": 46.8,
+      "intervencao": 56.4,
+      "economia": 43.9,
+      "controle": 41.1,
+      "comercio": 37.5,
+      "religiao": 52.7,
+      "moral": 46.4,
+      "tecnologia": 68.6
+    }
+  },
+  {
+    "partyId": "acao-imperial-patrianovista-brasileira",
+    "vector": {
+      "estrutura": 35.7,
+      "representacao": 17.8,
+      "poder": 80.0,
+      "imigracao": 81.1,
+      "diplomacia": 60.9,
+      "intervencao": 40.9,
+      "economia": 59.7,
+      "controle": 70.7,
+      "comercio": 71.8,
+      "religiao": 4.7,
+      "moral": 7.7,
+      "tecnologia": 27.8
+    }
+  },
+  {
+    "partyId": "n-va",
+    "vector": {
+      "estrutura": 75.2,
+      "representacao": 80.7,
+      "poder": 53.0,
+      "imigracao": 81.1,
+      "diplomacia": 46.4,
+      "intervencao": 42.5,
+      "economia": 32.4,
+      "controle": 27.1,
+      "comercio": 25.0,
+      "religiao": 64.3,
+      "moral": 54.8,
+      "tecnologia": 67.7
+    }
+  },
+  {
+    "partyId": "vlaams-belang",
+    "vector": {
+      "estrutura": 79.2,
+      "representacao": 84.5,
+      "poder": 57.1,
+      "imigracao": 95.1,
+      "diplomacia": 54.1,
+      "intervencao": 59.4,
+      "economia": 38.4,
+      "controle": 32.7,
+      "comercio": 66.9,
+      "religiao": 54.3,
+      "moral": 25.8,
+      "tecnologia": 64.0
+    }
+  },
+  {
+    "partyId": "ps-belgica",
+    "vector": {
+      "estrutura": 31.2,
+      "representacao": 85.7,
+      "poder": 39.2,
+      "imigracao": 36.6,
+      "diplomacia": 29.8,
+      "intervencao": 54.1,
+      "economia": 80.1,
+      "controle": 80.4,
+      "comercio": 59.1,
+      "religiao": 80.2,
+      "moral": 78.6,
+      "tecnologia": 52.8
+    }
+  },
+  {
+    "partyId": "psc-chile",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 82.5,
+      "poder": 62.3,
+      "imigracao": 79.8,
+      "diplomacia": 61.0,
+      "intervencao": 54.9,
+      "economia": 24.9,
+      "controle": 24.1,
+      "comercio": 34.1,
+      "religiao": 16.8,
+      "moral": 8.9,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "partyId": "kdnp",
+    "vector": {
+      "estrutura": 23.3,
+      "representacao": 51.0,
+      "poder": 71.4,
+      "imigracao": 86.9,
+      "diplomacia": 51.4,
+      "intervencao": 47.3,
+      "economia": 53.8,
+      "controle": 60.2,
+      "comercio": 70.0,
+      "religiao": 10.4,
+      "moral": 6.6,
+      "tecnologia": 47.1
+    }
+  },
+  {
+    "partyId": "forcas-libanesas",
+    "vector": {
+      "estrutura": 55.0,
+      "representacao": 74.2,
+      "poder": 50.2,
+      "imigracao": 73.0,
+      "diplomacia": 49.1,
+      "intervencao": 59.8,
+      "economia": 31.1,
+      "controle": 33.3,
+      "comercio": 33.0,
+      "religiao": 24.7,
+      "moral": 19.1,
+      "tecnologia": 54.0
+    }
+  },
+  {
+    "partyId": "movimento-amal",
+    "vector": {
+      "estrutura": 40.4,
+      "representacao": 51.0,
+      "poder": 69.2,
+      "imigracao": 76.4,
+      "diplomacia": 55.5,
+      "intervencao": 52.7,
+      "economia": 70.2,
+      "controle": 66.0,
+      "comercio": 58.2,
+      "religiao": 25.9,
+      "moral": 10.2,
+      "tecnologia": 48.2
+    }
+  },
+  {
+    "partyId": "psp-libano",
+    "vector": {
+      "estrutura": 61.9,
+      "representacao": 70.0,
+      "poder": 40.0,
+      "imigracao": 36.6,
+      "diplomacia": 33.9,
+      "intervencao": 63.0,
+      "economia": 71.3,
+      "controle": 64.5,
+      "comercio": 57.0,
+      "religiao": 61.8,
+      "moral": 35.1,
+      "tecnologia": 36.9
+    }
+  },
+  {
+    "partyId": "movimento-patriotico-livre",
+    "vector": {
+      "estrutura": 39.5,
+      "representacao": 68.0,
+      "poder": 60.8,
+      "imigracao": 78.7,
+      "diplomacia": 53.6,
+      "intervencao": 58.6,
+      "economia": 61.3,
+      "controle": 64.1,
+      "comercio": 65.0,
+      "religiao": 32.7,
+      "moral": 25.5,
+      "tecnologia": 52.9
+    }
+  },
+  {
+    "partyId": "movimento-marada",
+    "vector": {
+      "estrutura": 38.1,
+      "representacao": 62.1,
+      "poder": 65.6,
+      "imigracao": 68.9,
+      "diplomacia": 59.3,
+      "intervencao": 45.0,
+      "economia": 67.8,
+      "controle": 67.0,
+      "comercio": 65.0,
+      "religiao": 22.5,
+      "moral": 16.0,
+      "tecnologia": 43.7
+    }
+  },
+  {
+    "partyId": "movimento-futuro",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 70.0,
+      "poder": 57.9,
+      "imigracao": 58.2,
+      "diplomacia": 30.5,
+      "intervencao": 56.1,
+      "economia": 29.2,
+      "controle": 35.2,
+      "comercio": 21.6,
+      "religiao": 41.8,
+      "moral": 24.2,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "partyId": "sonho-georgiano",
+    "vector": {
+      "estrutura": 22.2,
+      "representacao": 39.6,
+      "poder": 76.0,
+      "imigracao": 80.7,
+      "diplomacia": 37.7,
+      "intervencao": 64.3,
+      "economia": 34.9,
+      "controle": 34.3,
+      "comercio": 33.3,
+      "religiao": 17.7,
+      "moral": 9.2,
+      "tecnologia": 47.1
+    }
+  },
+  {
+    "partyId": "novo-azerbaijao",
+    "vector": {
+      "estrutura": 9.1,
+      "representacao": 22.6,
+      "poder": 86.2,
+      "imigracao": 78.4,
+      "diplomacia": 90.7,
+      "intervencao": 34.3,
+      "economia": 45.7,
+      "controle": 61.5,
+      "comercio": 62.7,
+      "religiao": 63.4,
+      "moral": 14.2,
+      "tecnologia": 64.0
+    }
+  },
+  {
+    "partyId": "arf-dashnak",
+    "vector": {
+      "estrutura": 32.4,
+      "representacao": 76.3,
+      "poder": 52.5,
+      "imigracao": 48.2,
+      "diplomacia": 70.2,
+      "intervencao": 23.0,
+      "economia": 73.8,
+      "controle": 68.0,
+      "comercio": 65.8,
+      "religiao": 46.4,
+      "moral": 24.2,
+      "tecnologia": 49.4
+    }
   }
 ]

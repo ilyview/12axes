@@ -29,9 +29,9 @@ MOVED = {'economia_01': 'metodo', 'moral_04': 'metodo', 'economia_08': 'distribu
 DATA = 'backend/src/main/resources/data/'
 CATALOG_FILES = (
     [DATA + f for f in ('ideologies.json', 'parties.json', 'personalities.json', 'countries.json')]
-    + [DATA + f'i18n/{l}/{f}' for l in ('en', 'es', 'de', 'it', 'fr', 'ru') for f in ('ideologies.json', 'parties.json', 'personalities.json', 'countries.json')]
+    + [DATA + f'i18n/{l}/{f}' for l in ('en', 'es', 'de', 'it', 'fr', 'ru', 'zh', 'hi') for f in ('ideologies.json', 'parties.json', 'personalities.json', 'countries.json')]
     + [DATA + f for f in ('ideology-profiles.json', 'personality-profiles.json', 'parties-profiles.json', 'countries-profiles.json')]
-    + [f'i18n-tools/locks/{l}.json' for l in ('es', 'de', 'it', 'fr', 'ru')]
+    + [f'i18n-tools/locks/{l}.json' for l in ('es', 'de', 'it', 'fr', 'ru', 'zh', 'hi')]
     + ['profile-audit/STATE.json']
 )
 

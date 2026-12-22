@@ -2909,7 +2909,7 @@
   {
     "id": "benjamin-netanyahu",
     "name": "Benjamin Netanyahu",
-    "role": "Primeiro-ministro de Israel",
+    "role": "Ex-primeiro-ministro de Israel",
     "category": "politico",
     "lifespan": "1949–",
     "description": "Político israelense, Netanyahu tornou-se figura central da direita nacionalista e securitária de Israel, unindo liberalismo econômico, sionismo conservador e linha dura contra adversários regionais.",
@@ -4984,8 +4984,8 @@
     "name": "Warren Buffett",
     "role": "Investidor da Berkshire",
     "category": "empresario",
-    "lifespan": "1930–",
-    "description": "Investidor à frente da Berkshire Hathaway, Buffett popularizou o value investing, defende impostos mais altos sobre os muito ricos e prometeu doar quase toda a fortuna, criticando a desigualdade que o próprio sistema produz.",
+    "lifespan": "1930–2026",
+    "description": "Investidor que comandou a Berkshire Hathaway, Buffett popularizou o value investing, defendia impostos mais altos sobre os muito ricos e prometeu doar quase toda a fortuna, criticando a desigualdade que o próprio sistema produz.",
     "imagePath": "/personalities/portraits/warren-buffett.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Warren_Buffett",
@@ -6132,10 +6132,10 @@
   {
     "id": "santiago-pena",
     "name": "Santiago Peña",
-    "role": "Presidente do Paraguai",
+    "role": "Ex-presidente do Paraguai",
     "category": "politico",
     "lifespan": "1978–",
-    "description": "Economista ex-FMI e presidente do Paraguai pelo Partido Colorado desde 2023, apadrinhado por Cartes. Mantém impostos baixos, laços com Taiwan e alinhamento com Trump e Israel. Em novembro de 2026 anunciou renúncia, em meio ao escândalo do Ueno Bank e a um juízo político.",
+    "description": "Economista ex-FMI que presidiu o Paraguai pelo Partido Colorado de 2023 a 2026, apadrinhado por Cartes. Manteve impostos baixos, laços com Taiwan e alinhamento com Trump e Israel. Em novembro de 2026 deixou o cargo em meio ao escândalo do Ueno Bank e a um juízo político.",
     "imagePath": "/personalities/portraits/santiago-pena.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reuni%C3%A3o_com_Senhor_Santiago_Pe%C3%B1a,_Presidente_Eleito_do_Paraguai_(cropped).jpg",
@@ -12483,10 +12483,10 @@
   {
     "id": "pedro-alliana",
     "name": "Pedro Alliana",
-    "role": "Vice-presidente do Paraguai",
+    "role": "Presidente do Paraguai",
     "category": "politico",
     "lifespan": "1974–",
-    "description": "Político do Partido Colorado e vice-presidente do Paraguai desde 2023. Foi governador de Ñeembucú, deputado, presidente da Câmara e do partido (até 2023). Aliado de Horacio Cartes, é pré-candidato a presidente em 2028 e apontado como sucessor de Peña.",
+    "description": "Político do Partido Colorado e presidente do Paraguai desde novembro de 2026, após a saída de Peña, de quem era vice. Foi governador de Ñeembucú, deputado, presidente da Câmara e do partido (até 2023). Aliado de Horacio Cartes, é pré-candidato a presidente em 2028.",
     "imagePath": "/personalities/portraits/pedro-alliana.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:08.16_副總統特使團出席巴拉共和國新任總統貝尼亞就職典禮及相關慶祝活動_(cropped).jpg",
@@ -12717,8 +12717,8 @@
     "name": "Jürgen Habermas",
     "role": "Teórico da ação comunicativa",
     "category": "filosofo",
-    "lifespan": "1929–",
-    "description": "Filósofo e sociólogo alemão da Escola de Frankfurt, autor de Teoria do Agir Comunicativo. Defende a esfera pública, a democracia deliberativa e o patriotismo constitucional; apoia a integração europeia e critica o neoliberalismo.",
+    "lifespan": "1929–2026",
+    "description": "Filósofo e sociólogo alemão da Escola de Frankfurt, autor de Teoria do Agir Comunicativo. Defendia a esfera pública, a democracia deliberativa e o patriotismo constitucional; apoiava a integração europeia e criticava o neoliberalismo.",
     "imagePath": "/personalities/portraits/jurgen-habermas.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Jürgen_Habermas",
@@ -13133,7 +13133,7 @@
     "name": "Franco Freda",
     "role": "Teórico do nazimaoismo",
     "category": "teorico",
-    "lifespan": "1941–",
+    "lifespan": "1941–2026",
     "description": "Editor neonazista italiano, propôs em 1969 unir as extremas contra o Estado burguês. Condenado por associação subversiva e incitação racial; absolvido em Piazza Fontana, mas a Cassação o apontou depois como responsável.",
     "imagePath": "/personalities/portraits/franco-freda.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
@@ -13302,7 +13302,7 @@
     "role": "Líder da Junta Grega",
     "category": "politico",
     "lifespan": "1919–1999",
-    "description": "Coronel do Exército grego, liderou o golpe de 1967 e governou como chefe da junta militar até 1973, com lei marcial, censura e perseguição de opositores. Anticomunista, pregava uma civilização helenocristã e aboliu a monarquia em 1973.",
+    "description": "Coronel do Exército grego, liderou o golpe de 1967 e chefiou a junta militar até 1973, com lei marcial, censura e perseguição de opositores. Anticomunista, defendia uma ditadura transitória e, em 1973, aboliu a monarquia e ensaiou uma abertura controlada.",
     "imagePath": "/personalities/portraits/georgios-papadopoulos.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Georgios_Papadopoulos",
@@ -13835,7 +13835,7 @@
   {
     "id": "peter-dutton",
     "name": "Peter Dutton",
-    "role": "Líder liberal australiano",
+    "role": "Ex-líder liberal australiano",
     "category": "politico",
     "lifespan": "1970–",
     "description": "Ex-policial e líder do Partido Liberal da Austrália de 2022 a 2025, conservador duro em fronteiras, segurança e China; defendeu usinas nucleares e se opôs à Voz Indígena, perdendo o próprio assento em 2025.",
@@ -16115,6 +16115,175 @@
     "religions": [],
     "regions": [
       "asia"
+    ]
+  },
+  {
+    "id": "gilles-deleuze",
+    "name": "Gilles Deleuze",
+    "role": "Coautor de O Anti-Édipo",
+    "category": "filosofo",
+    "lifespan": "1925–1995",
+    "description": "Filósofo francês do pós-estruturalismo, Deleuze fez da diferença e do desejo forças criadoras. Com Guattari, criticou em O Anti-Édipo e Mil Platôs o capitalismo, o Estado e a psicanálise, propondo micropolítica, nomadismo e rizoma.",
+    "imagePath": "/personalities/portraits/gilles-deleuze.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:AVT_Gilles-Deleuze_6342.webp",
+    "imageNote": "Retrato de Gilles Deleuze via Wikimedia Commons (CC BY-SA 4.0).",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "eduardo-bolsonaro",
+    "name": "Eduardo Bolsonaro",
+    "role": "Ex-deputado filho de Bolsonaro",
+    "category": "ativista",
+    "lifespan": "1984–",
+    "description": "Ex-deputado federal por SP e filho de Jair Bolsonaro, vive nos EUA desde 2025 e defendeu sanções americanas a Moraes e ao Brasil; perdeu o mandato por faltas. Liberal na economia, crítico do “globalismo”, defende armas, valores cristãos, Israel e Trump.",
+    "imagePath": "/personalities/portraits/eduardo-bolsonaro.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Eduardo_Bolsonaro",
+    "imageNote": "Retrato de Eduardo Bolsonaro (Gage Skidmore) via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "ricardo-almeida",
+    "name": "Ricardo Almeida",
+    "role": "Coordenador nacional do MBL",
+    "category": "intelectual",
+    "lifespan": "s.d.–",
+    "description": "Filósofo e doutorando na USP, ex-aluno de Olavo de Carvalho, coordenador nacional do MBL, diretor do Livro Amarelo e ligado ao Partido Missão. Reacionário e muçulmano declarado, apoiou Erdogan e a causa palestina e defende um liberalismo pragmático com Estado indutor.",
+    "imagePath": "/personalities/portraits/ricardo-almeida.jpg",
+    "imageSourceName": "Foto fornecida pelo projeto",
+    "imageSourceUrl": "https://mbl.org.br/porta-vozes/ricardo-almeida",
+    "imageNote": "Foto de Ricardo Almeida fornecida pelo projeto; não há retrato livre dele na Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "sunni",
+      "shia"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "yan-xishan",
+    "name": "Yan Xishan",
+    "role": "Senhor da guerra de Shanxi",
+    "category": "politico",
+    "lifespan": "1883–1960",
+    "description": "Governador de Shanxi por quase quatro décadas, o \"Governador Modelo\" manteve a província como feudo, em neutralidade oportunista entre os senhores da guerra. Combateu o ópio, ampliou a educação de meninos e meninas e criou indústria estatal, até fugir para Taiwan em 1949.",
+    "imagePath": "/personalities/portraits/yan-xishan.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Yan_Xishan",
+    "imageNote": "Retrato de Yan Xishan via Wikipédia/Wikimedia Commons (domínio público).",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "aleksandr-bogdanov",
+    "name": "Aleksandr Bogdanov",
+    "role": "Fundador do Proletkult",
+    "category": "teorico",
+    "lifespan": "1873–1928",
+    "description": "Médico, filósofo e dirigente bolchevique, rival de Lênin pelo comando da facção. Criou a tectologia, precursora da teoria de sistemas, e o Proletkult, que defendia uma cultura proletária própria, e foi afastado do partido em 1909.",
+    "imagePath": "/personalities/portraits/aleksandr-bogdanov.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Bogdanov_1904-2.1A_Trim.jpg",
+    "imageNote": "Retrato de Aleksandr Bogdanov via Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "anatoli-lunacharsky",
+    "name": "Anatoli Lunacharsky",
+    "role": "Comissário da Educação",
+    "category": "politico",
+    "lifespan": "1875–1933",
+    "description": "Dirigente bolchevique e crítico, foi comissário do Povo para a Educação de 1917 a 1929. Promoveu a alfabetização em massa, as artes de vanguarda e a preservação do patrimônio, e defendeu o \"construtor de Deus\" socialista.",
+    "imagePath": "/personalities/portraits/anatoli-lunacharsky.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Anatoliy_Lunacharskiy_1925_Crop.png",
+    "imageNote": "Retrato de Anatoli Lunacharsky via Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "nikolai-bukharin",
+    "name": "Nikolai Bukharin",
+    "role": "Teórico bolchevique da NEP",
+    "category": "teorico",
+    "lifespan": "1888–1938",
+    "description": "Dirigente bolchevique, editor do Pravda e presidente do Comintern. Defendeu a NEP e a aliança com os camponeses contra a industrialização forçada de Stálin, e foi condenado nos Processos de Moscou e executado em 1938.",
+    "imagePath": "/personalities/portraits/nikolai-bukharin.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:N.I._Bukharin_(1888-1938)_Crop.jpg",
+    "imageNote": "Retrato de Nikolai Bukharin via Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "pavel-pestel",
+    "name": "Pavel Pestel",
+    "role": "Líder dezembrista",
+    "category": "teorico",
+    "lifespan": "1793–1826",
+    "description": "Coronel do Exército russo e chefe da Sociedade do Sul dezembrista, autor da Russkaya Pravda: república unitária, fim da servidão e igualdade civil, por meio de uma ditadura provisória e da russificação das minorias. Enforcado em 1826.",
+    "imagePath": "/personalities/portraits/pavel-pestel.jpg",
+    "imageSourceName": "Gravura do século XIX (imagem fornecida pelo mantenedor)",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Pavel_Pestel",
+    "imageNote": "Gravura de Pavel Pestel fornecida pelo mantenedor do projeto; origem exata não verificada.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "alexander-kerensky",
+    "name": "Alexander Kerensky",
+    "role": "Chefe do Governo Provisório",
+    "category": "politico",
+    "lifespan": "1881–1970",
+    "description": "Advogado socialista-revolucionário, ministro da Justiça e da Guerra e chefe do Governo Provisório russo em 1917. Manteve a guerra e as liberdades civis, adiou a reforma agrária e foi deposto pelos bolcheviques.",
+    "imagePath": "/personalities/portraits/alexander-kerensky.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Alexander_Kerensky",
+    "imageNote": "Retrato de Alexander Kerensky via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "anibal-barca",
+    "name": "Aníbal Barca",
+    "role": "General que cruzou os Alpes",
+    "category": "politico",
+    "lifespan": "247–183 a.C.",
+    "description": "General cartaginês da Segunda Guerra Púnica: cruzou os Alpes e venceu Roma em Canas, mas não tomou a cidade. Como sufeta, reformou as finanças e o governo de Cartago e morreu no exílio, inimigo jurado de Roma.",
+    "imagePath": "/personalities/portraits/anibal-barca.jpg",
+    "imageSourceName": "Cromolitografia do século XIX (imagem fornecida pelo mantenedor)",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Hannibal",
+    "imageNote": "Cromolitografia de Aníbal Barca fornecida pelo mantenedor do projeto; origem exata não verificada.",
+    "religions": [
+      "other"
+    ],
+    "regions": [
+      "global",
+      "europe"
     ]
   }
 ]

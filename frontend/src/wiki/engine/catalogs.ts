@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { yearText } from '../../../scripts/year-text.mjs';
 import type { Lang, WikiCatalogs } from './result.ts';
 import type { Vector } from './score.ts';
+import type { ValueCategory, ValueText } from './values.ts';
 
 type Item = { id: string } & Record<string, unknown>;
 
@@ -45,6 +46,11 @@ function vectors(dataDir: string, file: string, key: string): { map: Map<string,
 const EASTER_EGG = 'hatred';
 const visible = <T extends Item>(items: T[]): T[] => items.filter((item) => item.id !== EASTER_EGG);
 
+function valueText(items: Map<string, Item> | null): ValueText | null {
+  if (!items) return null;
+  return new Map([...items].map(([id, item]) => [id, { label: item.label as string, name: item.name as string, description: item.description as string }]));
+}
+
 export function loadCatalogs(dataDir: string, lang: Lang): WikiCatalogs {
   const countries = localized<Item>(dataDir, lang, 'countries.json');
   const countryById = new Map(countries.map((country) => [country.id, country]));
@@ -67,5 +73,8 @@ export function loadCatalogs(dataDir: string, lang: Lang): WikiCatalogs {
       party: vectors(dataDir, 'parties-profiles.json', 'partyId').map
     },
     ideologyProfileOrder: ideologyVectors.order.filter((id) => id !== EASTER_EGG),
+    valueCategories: readJson<ValueCategory[]>(dataDir, 'political-values.json'),
+    valueText: lang === 'pt' ? null : lang === 'en' ? valueText(overlayItems(dataDir, 'en', 'political-values.json')) : valueText(overlayItems(dataDir, lang, 'political-values.json')) ?? new Map(),
+    valueEnglish: valueText(overlayItems(dataDir, 'en', 'political-values.json')) ?? new Map()
   };
 }

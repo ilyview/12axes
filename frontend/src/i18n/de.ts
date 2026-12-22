@@ -16,6 +16,7 @@ export const de: DeepPartial<Strings> = {
   resumeTitle: 'Mach dort weiter, wo du aufgehört hast',
   resumeBody: (answered, total) => `Du hast ${answered} von ${total} Fragen beantwortet. Deine Antworten sind in diesem Browser gespeichert.`,
   resumeContinue: 'Weiter',
+  continueTo: (total) => `Weiter zu ${total} Fragen`,
   resumeDiscard: 'Neu starten',
   resumeUnavailable: 'Der vorherige Test konnte nicht fortgesetzt werden. Starte bitte einen neuen.',
   heroYourResult: 'Dein Ergebnis',
@@ -31,6 +32,7 @@ export const de: DeepPartial<Strings> = {
   editAnswersButton: 'Antworten bearbeiten',
   simulateButton: 'Frei simulieren',
   simulateApply: 'Anwenden',
+  simulateRevert: 'Änderungen zurücksetzen',
   simulateCancel: 'Abbrechen',
   editAnswersTitle: 'Antworten bearbeiten',
   editAnswersGroupsAria: 'Achsen',
@@ -52,6 +54,14 @@ export const de: DeepPartial<Strings> = {
   navFaq: 'FAQ',
   navBooks: 'Bücher',
   navArchetypes: 'Archetypen',
+  navIdealCountry: 'Idealland',
+  headerSearchPlaceholder: 'Profile suchen…',
+  headerSearchParty: 'Bewegung',
+  navValues: 'Werte',
+  peopleValuesTitle: 'Werte',
+  peopleSharedValuesTitle: 'Gemeinsame Werte',
+  peopleNavValues: 'Werte',
+  peopleNavSharedValues: 'Gemeinsam',
   navIdeologies: 'Ideologien',
   navPersonalities: 'Persönlichkeiten',
   navCountries: 'Länder',
@@ -69,6 +79,7 @@ export const de: DeepPartial<Strings> = {
   regionHelp: "Wähle die Region, damit das Ergebnis nur Persönlichkeiten, Parteien und Länder von dort zeigt, etwa Politiker aus deinem Land. Europa umfasst Russland und Nordamerika; Asien umfasst den Nahen Osten und Ozeanien. Ideologien anderer Orte (wie der Peronismus oder der chinesische Sozialismus) fallen ebenfalls weg. Mit Die ganze Welt siehst du den ganzen Katalog, auch Afrika.",
   regionNames: { latam: "Nur Lateinamerika", europe: "Nur Nordamerika und Europa", asia: "Nur Asien und Ozeanien", global: "Die ganze Welt" },
   religionLabel: 'Religion',
+  religionFilterToggle: 'Religionsfilter',
   religionQuestion: 'Gehörst du einer Religion an? Wir nutzen das nur, um deine Empfehlungen anzupassen.',
   religionNone: 'Keine Religion, agnostisch oder atheistisch',
   religionNames: {
@@ -161,7 +172,7 @@ export const de: DeepPartial<Strings> = {
       comercio: { left: 'Unterstützung für den Schutz der nationalen Industrie', right: 'Unterstützung für die Öffnung für den internationalen Handel' },
       religiao: { left: 'eine Präferenz für die Trennung von Religion und Politik', right: 'Unterstützung für mehr Religion im öffentlichen Leben' },
       moral: { left: 'progressive gesellschaftliche Werte', right: 'traditionelle gesellschaftliche Werte' },
-      tecnologia: { left: 'Vertrauen in Technologie und Industrie', right: 'eine Präferenz für natürlichere, biologische Lösungen' },
+      tecnologia: { left: 'Vertrauen in Technologie und Industrie', right: 'eine Präferenz für natürlichere Lösungen' },
       metodo: { left: 'eine Präferenz für schrittweisen Wandel über die Institutionen', right: 'Bereitschaft zu Umbruch und direkter Aktion' },
       distribuicao: { left: 'Einsatz für mehr Gleichheit und Umverteilung', right: 'Einsatz für Leistung und die Ungleichheit, die daraus entsteht' }
     }
@@ -200,6 +211,7 @@ export const de: DeepPartial<Strings> = {
   compareOptionAria: (name, type) => `${name}, ${type}`,
   comparePageDocTitle: 'Profile vergleichen | 12 Axes',
   comparePageTitle: 'Nebeneinander, auf den 14 Achsen',
+  comparePageLead: 'Wähle 2 bis 3 Profile aus Ideologien, Persönlichkeiten, Ländern und Parteien und sieh nebeneinander ihre 14 Achsen, den politischen Kompass und ihre Kompatibilität.',
   comparePageProfilesTitle: 'Profile',
   comparePageNeedMore: 'Wähle noch ein Profil zum Vergleichen.',
   comparePageFull: 'Bis zu 3 Profile. Entferne eines, um ein anderes zu wählen.',
@@ -321,23 +333,23 @@ export const de: DeepPartial<Strings> = {
     moral:
       'Bewertet kulturellen Progressivismus, Bürgerrechte und gesellschaftlichen Wandel im Gegensatz zu Tradition, Familie, Sitten und moralischem Konservatismus.',
     tecnologia:
-      'Misst die Begeisterung für Technologie, KI, Gentechnik und technische Entwicklung im Verhältnis zu biologischer, ökologischer und bewahrender Vorsicht.',
+      'Misst die Begeisterung für Technologie, KI, Gentechnik und technische Entwicklung im Verhältnis zu ökologischer und bewahrender Vorsicht.',
     metodo: 'Misst, ob politischer Wandel schrittweise kommen soll, über Wahlen, Gesetze und Einigung, oder durch Umbruch, direkte Aktion, Ungehorsam und im Extremfall Revolution. Gemessen wird das Mittel, nicht die Richtung des Wandels.',
     distribuicao: 'Misst, wie viel Ungleichheit akzeptabel ist: progressive Steuern, Steuern auf Vermögen und Erbschaften und Ergebnisgleichheit gegenüber Leistung, einem einheitlichen Steuersatz und Einkommensunterschieden, die als gerecht gelten.'
   },
   homeAxes: {
-    estrutura: { label: 'Struktur', leftPole: 'Föderal', rightPole: 'Zentralistisch' },
+    estrutura: { label: 'Struktur', leftPole: 'Dezentralismus', rightPole: 'Zentralismus' },
     representacao: { label: 'Repräsentation', leftPole: 'Demokratisch', rightPole: 'Autokratisch' },
-    poder: { label: 'Macht', leftPole: 'Sicherheitsorientiert', rightPole: 'Freiheitlich' },
+    poder: { label: 'Macht', leftPole: 'Ordnung', rightPole: 'Freiheit' },
     imigracao: { label: 'Einwanderung', leftPole: 'Assimilierend', rightPole: 'Multikulturell' },
-    diplomacia: { label: 'Diplomatie', leftPole: 'Militaristisch', rightPole: 'Pazifistisch' },
-    intervencao: { label: 'Intervention', leftPole: 'Nichteinmischend', rightPole: 'Nationalistisch' },
+    diplomacia: { label: 'Diplomatie', leftPole: 'Militarismus', rightPole: 'Pazifismus' },
+    intervencao: { label: 'Intervention', leftPole: 'Nichteinmischung', rightPole: 'Intervention' },
     economia: { label: 'Wirtschaft', leftPole: 'Staatlich', rightPole: 'Privat' },
-    controle: { label: 'Kontrolle', leftPole: 'Planwirtschaftlich', rightPole: 'Marktwirtschaftlich' },
-    comercio: { label: 'Handel', leftPole: 'Protektionistisch', rightPole: 'Globalistisch' },
-    religiao: { label: 'Religion', leftPole: 'Areligiös', rightPole: 'Religiös' },
-    moral: { label: 'Moral', leftPole: 'Progressiv', rightPole: 'Traditionalistisch' },
-    tecnologia: { label: 'Technologie', leftPole: 'Technologisch', rightPole: 'Biologisch' },
+    controle: { label: 'Kontrolle', leftPole: 'Regulierung', rightPole: 'Freier Markt' },
+    comercio: { label: 'Handel', leftPole: 'Protektionismus', rightPole: 'Freihandel' },
+    religiao: { label: 'Religion', leftPole: 'Säkular', rightPole: 'Religiös' },
+    moral: { label: 'Moral', leftPole: 'Progressivismus', rightPole: 'Traditionalismus' },
+    tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Natur' },
     metodo: { label: 'Methode', leftPole: 'Gradualismus', rightPole: 'Umbruch' },
     distribuicao: { label: 'Verteilung', leftPole: 'Egalitär', rightPole: 'Meritokratisch' }
   },
@@ -456,7 +468,7 @@ export const de: DeepPartial<Strings> = {
     },
     {
       question: 'Hat 12 Axes einen politischen Kompass?',
-      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und Autorität × Freiheit, mit einer Leiste progressiv × traditionalistisch. Er fasst deine 14 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
+      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und Autorität × Freiheit, mit einer Leiste Progressivismus × Traditionalismus. Er fasst deine 14 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
     },
     {
       question: 'Wie finde ich meine passende politische Ideologie?',
@@ -616,6 +628,7 @@ export const de: DeepPartial<Strings> = {
   resultsNavAxes: '14 Achsen',
   resultsNavSignature: 'Unterschied',
   resultsNavCountries: 'Länder',
+  resultsNavConflicts: 'Konflikte',
   resultsNavMap: 'Karte',
   mapTitle: 'Übereinstimmungskarte',
   mapRegions: { world: 'Welt', 'south-america': 'Südamerika', 'north-america': 'Nordamerika', europe: 'Europa', asia: 'Asien', 'middle-east': 'Naher Osten', africa: 'Afrika', oceania: 'Ozeanien' },
@@ -631,17 +644,20 @@ export const de: DeepPartial<Strings> = {
   resultsNavParties: 'Parteien',
   resultsNavIdeologies: 'Ideologien',
   resultsNavCompass: 'Kompass',
+  resultsNavValues: 'Werte',
   resultsNavSpectra: 'Spektren',
   spectraTitle: 'Politische Spektren',
   spectraClosest: (ideology) => `Nächste Ideologie: ${ideology}`,
+  valuesSectionTitle: 'Deine Werte',
+  valuesNeutralTag: 'Ausgewogene Position',
   valueInfoAria: (name) => `Details zu ${name}`,
   compassTitle: 'Politischer Kompass',
   compassAuthoritarian: 'Autorität',
   compassLibertarian: 'Freiheit',
   compassLeft: 'Links',
   compassRight: 'Rechts',
-  compassProgressive: 'Progressiv',
-  compassTraditionalist: 'Traditionalistisch',
+  compassProgressive: 'Progressivismus',
+  compassTraditionalist: 'Traditionalismus',
   compassQuadrants: {
     authLeft: 'Autoritäre Linke',
     authRight: 'Autoritäre Rechte',
@@ -844,6 +860,8 @@ export const de: DeepPartial<Strings> = {
   signatureAtMedian: 'Am Median',
   signatureAtCentre: 'In der Mitte',
   tensionRareShort: (count, total) => `Nur ${count} von ${total} Ideologien vertreten beide dieser Positionen.`,
+  tensionSentence: (c, a, b) => `Nur ${c} ${c === 1 ? 'Ideologie vereint' : 'Ideologien vereinen'} ${a} und ${b}: ein ungewöhnlicher Zug deines Denkens.`,
+  tensionSentenceUnique: (a, b) => `Keine Ideologie im Katalog vereint ${a} und ${b}: ein einzigartiger Zug deines Denkens.`,
   personalityCategories: {
     politico: 'Politik',
     religioso: 'Religion',
@@ -907,6 +925,7 @@ export const de: DeepPartial<Strings> = {
   shareElectionsTitle: 'Der Kandidat, der meinem Profil am nächsten steht | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? ` (${party})` : ''}: ${percent}% Übereinstimmung mit mir. Mach den Test und finde deinen: 12axes.vercel.app`,
   sharePartiesCta: 'Parteien teilen',
+  shareCompassCta: 'Werte und Kompass teilen',
   shareMapCta: 'Karte teilen',
   shareMapFilePrefix: '12axes-karte',
   shareMapTitle: 'Meine Übereinstimmungskarte | 12axes.vercel.app',
@@ -943,6 +962,7 @@ export const de: DeepPartial<Strings> = {
     `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
   shareNearbyPersonalities: 'NAHE PERSÖNLICHKEITEN',
   shareNearbyParties: 'NAHE PARTEIEN',
+  shareValuesCompass: 'WERTE UND KOMPASS',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'Die Persönlichkeiten, die meinem Profil am nächsten sind | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -956,6 +976,12 @@ export const de: DeepPartial<Strings> = {
     `Sieh dir die Parteien an, die meinem politischen Profil am nächsten sind, im 12 Axes Politiktest!\n\n` +
     `🏛️ Am besten passende heutige Partei:\n` +
     `${name} - ${percent}% Übereinstimmung\n\n` +
+    `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'Meine Werte und mein politischer Kompass | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Sieh dir meine Werte und meinen politischen Kompass im 12 Axes Politiktest an!\n\n` +
+    `💡 Meine Ideologie:\n${ideology}\n\n` +
     `👉 Mach den Test und finde deine heraus:\nhttps://12axes.vercel.app/de`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Ich habe mein ideologisches Profil im 12 Axes Politiktest entdeckt!\n\n` +

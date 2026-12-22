@@ -87,7 +87,9 @@ export function setLang(lang: Lang) {
   // (na comparação, mantendo os perfis escolhidos na query).
   const switched = langSwitchPath(url.pathname, lang);
   if (switched) url.pathname = switched;
-  window.location.href = url.toString();
+  // Atribuir a mesma URL com #âncora só navega até a âncora, sem recarregar: o idioma não mudaria até um F5.
+  if (url.toString() === window.location.href) window.location.reload();
+  else window.location.href = url.toString();
 }
 
 export interface QuizFormatStrings {
@@ -112,6 +114,7 @@ export interface Strings {
   resumeTitle: string;
   resumeBody: (answered: number, total: number) => string;
   resumeContinue: string;
+  continueTo: (total: number) => string;
   resumeDiscard: string;
   resumeUnavailable: string;
   /** Cabeçalho dos resultados. */
@@ -129,6 +132,7 @@ export interface Strings {
   editAnswersButton: string;
   simulateButton: string;
   simulateApply: string;
+  simulateRevert: string;
   simulateCancel: string;
   editAnswersTitle: string;
   editAnswersGroupsAria: string;
@@ -150,6 +154,14 @@ export interface Strings {
   navFaq: string;
   navBooks: string;
   navArchetypes: string;
+  navIdealCountry: string;
+  headerSearchPlaceholder: string;
+  headerSearchParty: string;
+  navValues: string;
+  peopleValuesTitle: string;
+  peopleSharedValuesTitle: string;
+  peopleNavValues: string;
+  peopleNavSharedValues: string;
   navIdeologies: string;
   navPersonalities: string;
   navCountries: string;
@@ -167,6 +179,7 @@ export interface Strings {
   regionHelp: string;
   regionNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
   religionLabel: string;
+  religionFilterToggle: string;
   religionQuestion: string;
   religionNone: string;
   religionNames: Record<'christianity' | 'judaism' | 'islam' | 'buddhism' | 'hinduism' | 'other', string>;
@@ -246,6 +259,7 @@ export interface Strings {
   compareOptionAria: (name: string, type: string) => string;
   comparePageDocTitle: string;
   comparePageTitle: string;
+  comparePageLead: string;
   comparePageProfilesTitle: string;
   comparePageNeedMore: string;
   comparePageFull: string;
@@ -459,6 +473,7 @@ export interface Strings {
   resultsNavAxes: string;
   resultsNavSignature: string;
   resultsNavCountries: string;
+  resultsNavConflicts: string;
   resultsNavMap: string;
   mapTitle: string;
   mapRegions: Record<'world' | 'south-america' | 'north-america' | 'europe' | 'asia' | 'middle-east' | 'africa' | 'oceania', string>;
@@ -474,9 +489,12 @@ export interface Strings {
   resultsNavBooks: string;
   resultsNavIdeologies: string;
   resultsNavCompass: string;
+  resultsNavValues: string;
   resultsNavSpectra: string;
   spectraTitle: string;
   spectraClosest: (ideology: string) => string;
+  valuesSectionTitle: string;
+  valuesNeutralTag: string;
   valueInfoAria: (name: string) => string;
   compassTitle: string;
   compassAuthoritarian: string;
@@ -603,6 +621,8 @@ export interface Strings {
   signatureAtMedian: string;
   signatureAtCentre: string;
   tensionRareShort: (count: number, total: number) => string;
+  tensionSentence: (count: number, firstPole: string, secondPole: string) => string;
+  tensionSentenceUnique: (firstPole: string, secondPole: string) => string;
   personalityCategories: Record<PersonalityCategory, string>;
   redoAnalysis: string;
   share: string;
@@ -653,6 +673,7 @@ export interface Strings {
   shareElectionsTitle: string;
   shareElectionsMessage: (candidate: string, party: string, percent: number) => string;
   sharePartiesCta: string;
+  shareCompassCta: string;
   shareMapCta: string;
   shareMapFilePrefix: string;
   shareMapTitle: string;
@@ -680,12 +701,16 @@ export interface Strings {
   shareLivingMessage: (country: string, percent: number) => string;
   shareNearbyPersonalities: string;
   shareNearbyParties: string;
+  shareValuesCompass: string;
   sharePersonalitiesFilePrefix: string;
   sharePersonalitiesTitle: string;
   sharePersonalitiesMessage: (name: string, percent: number) => string;
   sharePartiesFilePrefix: string;
   sharePartiesTitle: string;
   sharePartiesMessage: (name: string, percent: number) => string;
+  shareCompassFilePrefix: string;
+  shareCompassTitle: string;
+  shareCompassMessage: (ideology: string) => string;
   shareMessage: (
     ideology: string,
     ideologyPct: number,

@@ -11,9 +11,10 @@ import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { yearText } from './year-text.mjs';
 import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
+import { writeSearchIndex } from './site-search.mjs';
 import { personalitiesIndexPage, PERSONALITIES_CSS } from './personalities-index.mjs';
 import { PROFILE_CSS } from './personality-page.mjs';
-import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
+import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, wikiIdealCountriesPage, wikiValuesIndexPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
 import { COUNTRY_PAGE_CSS } from './country-page.mjs';
 import { COUNTRIES_CSS } from './countries-index.mjs';
 import { booksIndexPage, BOOKS_CSS } from './books-index.mjs';
@@ -93,6 +94,8 @@ const STR = {
     home: 'Início',
     navBooks: 'Livros',
     navArchetypes: 'Arquétipos',
+    navIdealCountry: 'País ideal',
+    navValues: 'Valores',
     navIdeologies: 'Ideologias',
     navCountries: 'Países',
     navCompare: 'Comparar',
@@ -144,6 +147,8 @@ const STR = {
     home: 'Home',
     navBooks: 'Books',
     navArchetypes: 'Archetypes',
+    navIdealCountry: 'Ideal country',
+    navValues: 'Values',
     navIdeologies: 'Ideologies',
     navCountries: 'Countries',
     navCompare: 'Compare',
@@ -361,7 +366,7 @@ const HOME_EN = {
       ['Does the test collect data?', 'The test is anonymous and requires no sign-up. Answers are used to calculate the result at quiz time, without asking for your name, email, or personal identification.'],
       ['Can I take it on my phone?', 'Yes. The interface was designed for mobile and desktop, so you can take the political test in your smartphone browser.'],
       ['What is 12 Axes?', '12 Axes is a free political test that measures your position across 14 axes (state structure, representation, liberties, immigration, diplomacy, intervention, economy, economic control, trade, religion, morals, technology, method of change and distribution) and shows your compatible political ideology, country and political figure.'],
-      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authority × liberty, with a progressive × traditionalist bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'],
+      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authority × liberty, with a progressivism × traditionalism bar. It summarizes your 14 axes visually, but it does not replace the full analysis.'],
       ['How do I find my compatible political ideology?', 'Take the political quiz, with 42, 70 or 275 questions. The result shows the ideologies most compatible with your answers, with the compatibility percentage and the position of each one across the 14 axes.'],
       ['Can I find out which country or political figure matches me?', 'Yes. Besides ideology, the result compares your profile with current countries, historical regimes and political figures, showing the most compatible and the furthest from you.'],
       ['How many questions does the political quiz have?', 'There are three versions: quick, with 42 questions, full, with 70, and extreme, with 275. All cover the same 14 axes; the more questions, the more precise the result tends to be.']
@@ -411,9 +416,9 @@ function homeVariant(index, locale, c) {
       property="og:description"
       content="${attr(c.ogDescription)}"
     />
-    <meta property="og:image" content="https://12axes.vercel.app/logo.png" />
-    <meta property="og:image:width" content="512" />
-    <meta property="og:image:height" content="512" />
+    <meta property="og:image" content="https://12axes.vercel.app/og/${locale}.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
     <meta property="og:image:alt" content="${attr(c.ogImageAlt)}" />
 
     `;
@@ -425,7 +430,7 @@ function homeVariant(index, locale, c) {
       name="twitter:description"
       content="${attr(c.twitterDescription)}"
     />
-    <meta name="twitter:image" content="https://12axes.vercel.app/logo.png" />
+    <meta name="twitter:image" content="https://12axes.vercel.app/og/${locale}.png" />
 
     `;
 
@@ -443,7 +448,7 @@ function homeVariant(index, locale, c) {
     copyrightYear: 2026,
     copyrightHolder: { '@type': 'Organization', name: '12 Axes', url: 'https://12axes.vercel.app/' },
     license: 'https://github.com/RomanCypherpunk/12axes/blob/main/LICENSE',
-    image: 'https://12axes.vercel.app/logo.png',
+    image: `https://12axes.vercel.app/og/${locale}.png`,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     keywords: c.keywords,
     featureList: c.featureList,
@@ -507,7 +512,9 @@ function seoHomeContent(locale) {
   const prefix = L.prefix;
   const nav = [
     ['books', L.navBooks],
+    ['values', L.navValues],
     ['archetype', L.navArchetypes],
+    ['ideal-country', L.navIdealCountry],
     ['ideologies', L.navIdeologies],
     ['personalities', L.navPersonalities],
     ['countries', L.navCountries],
@@ -589,10 +596,14 @@ async function renderLocale(locale, WIKI_ASSETS) {
   // Cada página é gravada assim que fica pronta: juntar as de um idioma inteiro antes estourava a memória da thread.
   const written = [];
   const write = (page) => written.push(writePage(L.s.prefix, page));
+  // Índice da busca do cabeçalho dos perfis (todos os catálogos, nomes no idioma da página).
+  writeSearchIndex(DIST, locale, wikiCatalogs);
   buildIndexes(L).forEach(write);
   policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }).forEach(write);
   // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
+  write(wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx));
   write(wikiArchetypesPage(wikiServer, L, wikiCtx));
+  write(wikiIdealCountriesPage(wikiServer, L, wikiCtx));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'personality', { ...wikiCtx, title: L.s.personalitiesIndexTitle(L.personalities.length), description: L.s.personalitiesIndexDesc(L.personalities.length) }));
@@ -673,7 +684,7 @@ async function main() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`
   );
 
-  writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\n# As artes de arquétipo e de país ideal ilustram várias páginas: fora da busca de imagens, para a foto do perfil ser a escolhida.\nUser-agent: Googlebot-Image\nAllow: /\nDisallow: /archetypes/\nDisallow: /ideal-countries/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
   console.log(`Geradas ${allPaths.length} páginas (${LOCALES.join(', ')}) + sitemap.xml + robots.txt + ideologies.css + personalities.css + profile.css + countries.css + parties.css + books.css + ${treeFiles} arquivos de tree-data em dist/`);
 }

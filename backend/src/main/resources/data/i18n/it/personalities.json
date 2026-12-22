@@ -1004,7 +1004,7 @@
   {
     "id": "benjamin-netanyahu",
     "name": "Benjamin Netanyahu",
-    "role": "Primo ministro di Israele",
+    "role": "Ex primo ministro di Israele",
     "description": "Politico israeliano, Netanyahu è diventato una figura centrale della destra nazionalista e sicuritaria di Israele, unendo liberalismo economico, sionismo conservatore e una linea dura contro gli avversari regionali."
   },
   {
@@ -1783,7 +1783,7 @@
     "id": "warren-buffett",
     "name": "Warren Buffett",
     "role": "Investitore di Berkshire",
-    "description": "L'investitore dietro Berkshire Hathaway, Buffett ha reso popolare il value investing, sostiene tasse più alte sui super ricchi e si è impegnato a donare quasi tutto il suo patrimonio, criticando la disuguaglianza prodotta dal sistema."
+    "description": "L'investitore che ha guidato Berkshire Hathaway: Buffett rese popolare il value investing, sosteneva tasse più alte per i molto ricchi e promise di donare quasi tutto il suo patrimonio, criticando la disuguaglianza che il sistema stesso produce."
   },
   {
     "id": "jeff-bezos",
@@ -2238,9 +2238,9 @@
   {
     "id": "santiago-pena",
     "name": "Santiago Peña",
-    "role": "Presidente del Paraguay",
+    "role": "Ex presidente del Paraguay",
     "lifespan": "1978–",
-    "description": "Ex economista dell'FMI e presidente del Paraguay per il Partito Colorado dal 2023, sostenuto da Cartes. Mantiene tasse basse, legami con Taiwan e allineamento con Trump e Israele. A novembre 2026 ha annunciato le dimissioni, tra lo scandalo Ueno Bank e un processo di impeachment."
+    "description": "Economista ex FMI, presidente del Paraguay per il Partito Colorado dal 2023 al 2026, sostenuto da Cartes. Mantenne basse le imposte, i legami con Taiwan e l'allineamento con Trump e Israele. Nel novembre 2026 lasciò la carica in mezzo allo scandalo Ueno Bank e a un processo di impeachment."
   },
   {
     "id": "gavin-newsom",
@@ -4684,9 +4684,9 @@
   {
     "id": "pedro-alliana",
     "name": "Pedro Alliana",
-    "role": "Vicepresidente del Paraguay",
+    "role": "Presidente del Paraguay",
     "lifespan": "1974–",
-    "description": "Politico del Partito Colorado e vicepresidente del Paraguay dal 2023. È stato governatore di Ñeembucú, deputato, presidente della Camera e presidente del partito (fino al 2023). Alleato di Horacio Cartes, è il candidato in pectore per il 2028 e dato come successore di Peña."
+    "description": "Politico del Partito Colorado e presidente del Paraguay dal novembre 2026, dopo l'uscita di Peña, di cui era vice. È stato governatore di Ñeembucú, deputato, presidente della Camera e del partito (fino al 2023). Alleato di Horacio Cartes, è precandidato alla presidenza per il 2028."
   },
   {
     "id": "ernst-thalmann",
@@ -4783,8 +4783,8 @@
     "id": "jurgen-habermas",
     "name": "Jürgen Habermas",
     "role": "Teorico della sfera pubblica",
-    "lifespan": "1929–",
-    "description": "Filosofo e sociologo tedesco della Scuola di Francoforte, autore di Teoria dell'agire comunicativo. Sostiene la sfera pubblica, la democrazia deliberativa e il patriottismo costituzionale; appoggia l'integrazione europea e critica il neoliberismo."
+    "lifespan": "1929–2026",
+    "description": "Filosofo e sociologo tedesco della Scuola di Francoforte, autore di Teoria dell'agire comunicativo. Difese la sfera pubblica, la democrazia deliberativa e il patriottismo costituzionale; sostenne l'integrazione europea e criticò il neoliberismo."
   },
   {
     "id": "joseph-ratzinger",
@@ -5002,7 +5002,7 @@
     "id": "georgios-papadopoulos",
     "name": "Georgios Papadopoulos",
     "role": "Capo della giunta greca",
-    "description": "Colonnello dell'esercito greco, guidò il colpo di Stato del 1967 e governò come capo della giunta militare fino al 1973, con legge marziale, censura e persecuzione degli oppositori. Anticomunista, predicava una civiltà elleno-cristiana e abolì la monarchia nel 1973."
+    "description": "Colonnello dell'esercito greco che guidò il colpo di stato del 1967 e la giunta militare fino al 1973, con legge marziale, censura e persecuzione degli oppositori. Anticomunista, difese una dittatura transitoria e nel 1973 abolì la monarchia e tentò un'apertura controllata."
   },
   {
     "id": "viktor-yanukovych",
@@ -5200,7 +5200,7 @@
   {
     "id": "peter-dutton",
     "name": "Peter Dutton",
-    "role": "Leader liberale australiano",
+    "role": "Ex leader liberale australiano",
     "lifespan": "1970–",
     "description": "Ex poliziotto e leader del Partito Liberale australiano dal 2022 al 2025, conservatore duro su confini, sicurezza e Cina; sostenne il nucleare, si oppose alla Voce indigena e nel 2025 perse il proprio seggio."
   },
@@ -6093,5 +6093,68 @@
     "name": "Wu Jinglian",
     "role": "Economista delle riforme",
     "description": "Economista cinese soprannominato “Wu Mercato”. Consigliere delle riforme, sostiene economia di mercato, concorrenza, apertura e Stato di diritto, contro la pianificazione centrale e il capitalismo clientelare."
+  },
+  {
+    "id": "gilles-deleuze",
+    "name": "Gilles Deleuze",
+    "role": "Coautore dell'Anti-Edipo",
+    "description": "Filosofo poststrutturalista francese, Deleuze fece di differenza e desiderio forze creative. Con Guattari criticò capitalismo, Stato e psicoanalisi nell'Anti-Edipo e in Mille piani, proponendo micropolitica, nomadismo e rizoma."
+  },
+  {
+    "id": "eduardo-bolsonaro",
+    "name": "Eduardo Bolsonaro",
+    "role": "Ex deputato, figlio di Jair",
+    "description": "Ex deputato di San Paolo e figlio di Jair Bolsonaro, negli USA dal 2025, ha sollecitato sanzioni americane contro il Brasile; ha perso il seggio per assenze. Liberista e «antiglobalista», sostiene le armi, i valori cristiani, Israele e Trump."
+  },
+  {
+    "id": "ricardo-almeida",
+    "name": "Ricardo Almeida",
+    "role": "Coordinatore nazionale MBL",
+    "description": "Filosofo e dottorando all'USP, ex allievo di Olavo de Carvalho, coordinatore nazionale MBL e direttore del Livro Amarelo, vicino al partito Missão. Reazionario e musulmano dichiarato, ha sostenuto Erdogan e Palestina e difende un liberalismo pragmatico guidato dallo Stato."
+  },
+  {
+    "id": "yan-xishan",
+    "name": "Yan Xishan",
+    "role": "Warlord dello Shanxi",
+    "description": "Governatore dello Shanxi per quasi quarant'anni, il «Governatore modello» gestì la provincia come un feudo, restando opportunisticamente neutrale tra i warlord. Combatté l'oppio, estese l'istruzione a ragazzi e ragazze e creò industria statale, fino alla fuga a Taiwan nel 1949."
+  },
+  {
+    "id": "aleksandr-bogdanov",
+    "name": "Aleksandr Bogdanov",
+    "role": "Fondatore del Proletkult",
+    "description": "Medico, filosofo e dirigente bolscevico, rivale di Lenin per il controllo della frazione. Creò la tectologia, precursore della teoria dei sistemi, e il Proletkult, che promuoveva una cultura proletaria distinta; fu espulso dal partito nel 1909."
+  },
+  {
+    "id": "anatoli-lunacharsky",
+    "name": "Anatoli Lunacharsky",
+    "role": "Commissario all'Istruzione",
+    "description": "Dirigente e critico bolscevico, commissario del popolo all'Istruzione dal 1917 al 1929. Promosse l'alfabetizzazione di massa, l'arte d'avanguardia e la tutela del patrimonio culturale, e difese una «costruzione di Dio» socialista che vedeva la religione come ideale umano."
+  },
+  {
+    "id": "nikolai-bukharin",
+    "name": "Nikolai Bukharin",
+    "role": "Teorico bolscevico della NEP",
+    "description": "Dirigente bolscevico, direttore della Pravda e presidente del Comintern. Difese la NEP e l'alleanza con i contadini contro l'industrializzazione forzata di Stalin; condannato nei Processi di Mosca, fu giustiziato nel 1938."
+  },
+  {
+    "id": "pavel-pestel",
+    "name": "Pavel Pestel",
+    "role": "Capo dei decabristi",
+    "lifespan": "1793–1826",
+    "description": "Colonnello dell'esercito russo e capo della Società del Sud dei decabristi, autore della Russkaya Pravda: repubblica unitaria, fine della servitù della gleba e uguaglianza civile, tramite una dittatura provvisoria e la russificazione delle minoranze. Impiccato nel 1826."
+  },
+  {
+    "id": "alexander-kerensky",
+    "name": "Alexander Kerensky",
+    "role": "Capo del governo provvisorio",
+    "lifespan": "1881–1970",
+    "description": "Avvocato socialista rivoluzionario, ministro della Giustizia e della Guerra e capo del governo provvisorio russo nel 1917. Proseguì la guerra e le libertà civili, rinviò la riforma agraria e fu rovesciato dai bolscevichi."
+  },
+  {
+    "id": "anibal-barca",
+    "name": "Annibale Barca",
+    "role": "Generale che valicò le Alpi",
+    "lifespan": "247–183 a.C.",
+    "description": "Generale cartaginese della seconda guerra punica: valicò le Alpi e sconfisse Roma a Canne, ma non conquistò mai la città. Da suffeta riformò finanze e governo di Cartagine e morì in esilio, nemico giurato di Roma."
   }
 ]

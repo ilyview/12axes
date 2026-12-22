@@ -12,6 +12,16 @@ export type FlowEntry = { kind: 'question'; index: number } | { kind: 'step'; in
 /** Quantas perguntas cada versão anuncia na tela de escolha da versão: é o total que o contador mostra. */
 export const ADVERTISED_QUESTIONS: Record<string, number> = { short: 42, extended: 70, extreme: 275 };
 
+/**
+ * Continuação de um resultado: quanto "já está feito" na versão maior, no número anunciado. A versão anterior conta
+ * inteira (42 de 70, 70 de 275) e as perguntas que faltavam preenchem o resto, até fechar no total.
+ */
+export function continuedCount(variant: 'extended' | 'extreme', unanswered: number): number {
+  const [from, to, pending] = variant === 'extended' ? [ADVERTISED_QUESTIONS.short, ADVERTISED_QUESTIONS.extended, 28] : [ADVERTISED_QUESTIONS.extended, ADVERTISED_QUESTIONS.extreme, 219];
+  const answered = Math.max(0, pending - unanswered);
+  return from + Math.floor((answered * (to - from)) / pending);
+}
+
 /** Em que nó (0 a 11) cada tema começa. O primeiro nó fica só com perguntas comuns e os temas se espalham pelos outros. */
 export function themeSegments(themeCount: number): number[] {
   return Array.from({ length: themeCount }, (_, theme) => Math.min(SEGMENTS - 1, Math.floor((theme * SEGMENTS) / themeCount) + 1));

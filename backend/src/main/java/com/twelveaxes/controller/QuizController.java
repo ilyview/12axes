@@ -23,10 +23,12 @@ import com.twelveaxes.service.BoundedCache;
 import com.twelveaxes.service.BookRecommendationService;
 import com.twelveaxes.service.DimensionMatcherService;
 import com.twelveaxes.service.ElectionService;
+import com.twelveaxes.service.ConflictService;
 import com.twelveaxes.service.CountryMatcherService;
 import com.twelveaxes.service.CountryDimensionMatcherService;
 import com.twelveaxes.service.IdeologyMatcherService;
 import com.twelveaxes.service.PartyMatcherService;
+import com.twelveaxes.service.PoliticalValuesService;
 import com.twelveaxes.service.PartyDimensionMatcherService;
 import com.twelveaxes.service.PersonalityMatcherService;
 import com.twelveaxes.service.QuizDataService;
@@ -65,7 +67,9 @@ public class QuizController {
     private final AxisTensionService axisTensionService;
     private final BookRecommendationService bookRecommendationService;
     private final DimensionMatcherService dimensionMatcherService;
+    private final PoliticalValuesService politicalValuesService;
     private final ElectionService electionService;
+    private final ConflictService conflictService;
 
     public QuizController(
             QuizDataService dataService,
@@ -80,7 +84,9 @@ public class QuizController {
             AxisTensionService axisTensionService,
             DimensionMatcherService dimensionMatcherService,
             BookRecommendationService bookRecommendationService,
-            ElectionService electionService
+            PoliticalValuesService politicalValuesService,
+            ElectionService electionService,
+            ConflictService conflictService
     ) {
         this.dataService = dataService;
         this.scoringService = scoringService;
@@ -94,7 +100,9 @@ public class QuizController {
         this.axisTensionService = axisTensionService;
         this.dimensionMatcherService = dimensionMatcherService;
         this.bookRecommendationService = bookRecommendationService;
+        this.politicalValuesService = politicalValuesService;
         this.electionService = electionService;
+        this.conflictService = conflictService;
     }
 
 
@@ -291,7 +299,9 @@ public class QuizController {
                 topHistoricalParty,
                 partyDimensionMatches,
                 partyMatcherService.findBottomMatches(axes, lang, religion),
-                electionService.findActive(axes, lang)
+                politicalValuesService.resolve(axes, lang, religion),
+                electionService.findActive(axes, lang),
+                conflictService.resolve(axes)
         );
     }
 
