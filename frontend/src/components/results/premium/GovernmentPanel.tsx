@@ -11,21 +11,11 @@ import { GovernmentSwapSheet } from './GovernmentSwapSheet';
 import { SeatIcon } from './SeatIcon';
 import { P } from './premiumText';
 import { resultVector } from '../../../utils/peopleCompare';
+import { SwapIcon } from '../parts';
 
 export type SeatKey = GovernmentSeat['seatKey'];
 
 // O mesmo desenho do botão "Trocar" do quiz: duas setas opostas.
-function SwapIcon() {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path
-        fill="currentColor"
-        d="M14.293 2.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414L16.586 8H5a1 1 0 0 1 0-2h11.586l-2.293-2.293a1 1 0 0 1 0-1.414m-4.586 10a1 1 0 0 1 0 1.414L7.414 16H19a1 1 0 1 1 0 2H7.414l2.293 2.293a1 1 0 0 1-1.414 1.414l-4-4a1 1 0 0 1 0-1.414l4-4a1 1 0 0 1 1.414 0"
-      />
-    </svg>
-  );
-}
-
 // O texto de cada cargo em cada espectro (72 por idioma) vem de um arquivo à parte, baixado só por quem abre o governo ideal.
 const ROLE_FILES: Record<string, () => Promise<{ default: RoleTexts }>> = {
   pt: () => import('./governmentRoles.pt.json'),
@@ -224,6 +214,9 @@ export function GovernmentPanel({
         })}
       </ul>
 
+      {/* O botão de baixar fica logo abaixo da mesa (no celular, da grade). */}
+      {footer}
+
       {roles && user && (
         <div className="e-gov-roles">
           <h3>{P.governmentRolesTitle}</h3>
@@ -240,17 +233,20 @@ export function GovernmentPanel({
                     <p className="e-gov-rhead">
                       <strong>{P.seats[key]}</strong> · {seat.holder.name}
                     </p>
-                    <p>{role.intro}</p>
-                    {role.lines.map((line) => (
-                      <p key={line.axisId} className="e-gov-rline">
-                        {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
+                    <details className="e-axis-drawer">
+                      <summary>{P.axisDetails}</summary>
+                      <p>{role.intro}</p>
+                      {role.lines.map((line) => (
+                        <p key={line.axisId} className="e-gov-rline">
+                          {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
+                        </p>
+                      ))}
+                      <p className="e-gov-rwhy">
+                        {swaps[key]
+                          ? P.governmentWhySwapped(Math.round(seat.holder.compatibility))
+                          : P.governmentWhy(t.personalityCategories[seat.category as keyof typeof t.personalityCategories] ?? seat.category, Math.round(seat.holder.compatibility))}
                       </p>
-                    ))}
-                    <p className="e-gov-rwhy">
-                      {swaps[key]
-                        ? P.governmentWhySwapped(Math.round(seat.holder.compatibility))
-                        : P.governmentWhy(t.personalityCategories[seat.category as keyof typeof t.personalityCategories] ?? seat.category, Math.round(seat.holder.compatibility))}
-                    </p>
+                    </details>
                   </div>
                 </li>
               );
@@ -258,9 +254,6 @@ export function GovernmentPanel({
           </ol>
         </div>
       )}
-
-      {footer}
-
       {swapping && byKey.get(swapping) && onSwap && (
         <GovernmentSwapSheet
           seat={byKey.get(swapping) as GovernmentSeat}
