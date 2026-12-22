@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-21T09:41:14Z",
+  "lastUpdated": "2026-12-21T23:58:18Z",
   "personality": {
-    "totalProfiles": 922,
+    "totalProfiles": 925,
     "pending": [],
     "done": [
       "imperador-jimmu",
@@ -926,14 +926,17 @@
       "yan-xishan",
       "aleksandr-bogdanov",
       "anatoli-lunacharsky",
-      "nikolai-bukharin"
+      "nikolai-bukharin",
+      "pavel-pestel",
+      "alexander-kerensky",
+      "anibal-barca"
     ],
     "lastUpdated": "2026-12-17T15:44:20Z",
     "audited": 512,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 326,
+    "totalProfiles": 327,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1225,11 +1228,12 @@
       "socialismo-marcial",
       "social-democracia-federalista",
       "nacionalismo-federalista",
-      "socialismo-bukharinista"
+      "socialismo-bukharinista",
+      "kogosianismo"
     ]
   },
   "country": {
-    "totalProfiles": 391,
+    "totalProfiles": 398,
     "pending": [],
     "done": [
       "brasil",
@@ -1622,12 +1626,19 @@
       "argentina-republica-liberal",
       "mexico-de-porfirio-diaz",
       "confederacao-germanica",
-      "reino-de-goryeo"
+      "reino-de-goryeo",
+      "china-tang",
+      "china-song",
+      "silla-unificada",
+      "goguryeo",
+      "imperio-inca",
+      "imperio-asteca",
+      "cartago"
     ]
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 300,
+    "totalProfiles": 305,
     "pending": [],
     "done": [
       "nsdap",
@@ -1929,7 +1940,12 @@
       "partido-liberal-colombia",
       "partido-conservador-colombia",
       "cambio-radical",
-      "acao-imperial-patrianovista-brasileira"
+      "acao-imperial-patrianovista-brasileira",
+      "n-va",
+      "vlaams-belang",
+      "ps-belgica",
+      "psc-chile",
+      "kdnp"
     ]
   }
 }

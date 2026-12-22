@@ -4799,7 +4799,7 @@
     "id": "georgios-papadopoulos",
     "name": "Georgios Papadopoulos",
     "role": "Führer der Obristenjunta",
-    "description": "Oberst der griechischen Armee, führte 1967 den Putsch an und herrschte bis 1973 als Chef der Militärjunta, mit Kriegsrecht, Zensur und Verfolgung Andersdenkender. Antikommunist, predigte eine hellenisch-christliche Zivilisation und schaffte 1973 die Monarchie ab."
+    "description": "Griechischer Armeeoberst, der den Putsch von 1967 anführte und bis 1973 die Militärjunta leitete, mit Kriegsrecht, Zensur und Verfolgung von Gegnern. Als Antikommunist verteidigte er eine Übergangsdiktatur, schaffte 1973 die Monarchie ab und versuchte eine kontrollierte Öffnung."
   },
   {
     "id": "viktor-yanukovych",
@@ -5933,5 +5933,26 @@
     "role": "Legendärer Kaiser Japans",
     "lifespan": "711–585 v. Chr.",
     "description": "Laut Kojiki und Nihon Shoki Japans erster legendärer Kaiser: Jimmu, ein Nachfahre der Sonnengöttin Amaterasu, soll Yamato mit Waffengewalt erobert und die Kaiserlinie begründet haben, ein zentraler Mythos des Staatsshintō und des japanischen Nationalismus."
+  },
+  {
+    "id": "pavel-pestel",
+    "name": "Pavel Pestel",
+    "role": "Dekabristen-Anführer",
+    "lifespan": "1793–1826",
+    "description": "Oberst der russischen Armee und Chef der Südlichen Gesellschaft der Dekabristen, Autor der Russkaya Pravda: einheitliche Republik, Ende der Leibeigenschaft und bürgerliche Gleichheit, durch eine provisorische Diktatur und die Russifizierung der Minderheiten. 1826 gehängt."
+  },
+  {
+    "id": "alexander-kerensky",
+    "name": "Alexander Kerensky",
+    "role": "Provisorischer Regierungschef",
+    "lifespan": "1881–1970",
+    "description": "Sozialrevolutionärer Anwalt, Justiz- und Kriegsminister und 1917 Chef der Russischen Provisorischen Regierung. Er führte den Krieg fort, wahrte die bürgerlichen Freiheiten, verschob die Landreform und wurde von den Bolschewiki gestürzt."
+  },
+  {
+    "id": "anibal-barca",
+    "name": "Hannibal Barca",
+    "role": "General, der die Alpen querte",
+    "lifespan": "247–183 v. Chr.",
+    "description": "Karthagischer Feldherr des Zweiten Punischen Krieges: Er überquerte die Alpen und besiegte Rom bei Cannae, nahm die Stadt aber nie ein. Als Sufet reformierte er Finanzen und Regierung Karthagos und starb im Exil als geschworener Feind Roms."
   }
 ]

@@ -151,6 +151,9 @@ export interface Strings {
   navFaq: string;
   navBooks: string;
   navArchetypes: string;
+  navIdealCountry: string;
+  headerSearchPlaceholder: string;
+  headerSearchParty: string;
   navValues: string;
   peopleValuesTitle: string;
   peopleSharedValuesTitle: string;
@@ -253,6 +256,7 @@ export interface Strings {
   compareOptionAria: (name: string, type: string) => string;
   comparePageDocTitle: string;
   comparePageTitle: string;
+  comparePageLead: string;
   comparePageProfilesTitle: string;
   comparePageNeedMore: string;
   comparePageFull: string;
