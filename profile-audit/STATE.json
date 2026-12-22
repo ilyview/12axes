@@ -1648,7 +1648,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 313,
+    "totalProfiles": 322,
     "pending": [],
     "done": [
       "nsdap",
@@ -1957,7 +1957,16 @@
       "vlaams-belang",
       "ps-belgica",
       "psc-chile",
-      "kdnp"
+      "kdnp",
+      "forcas-libanesas",
+      "movimento-amal",
+      "psp-libano",
+      "movimento-patriotico-livre",
+      "movimento-marada",
+      "movimento-futuro",
+      "sonho-georgiano",
+      "novo-azerbaijao",
+      "arf-dashnak"
     ]
   }
 }
