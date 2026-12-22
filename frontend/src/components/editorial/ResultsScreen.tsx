@@ -80,6 +80,8 @@ interface ResultsScreenProps {
   onEditAnswers?: () => void;
   /** Simulação livre dos eixos: carrega os resultados da combinação escolhida. */
   onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
+  /** Só existe enquanto o resultado na tela é uma simulação dos eixos. */
+  onRevertSimulation?: () => void;
   /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
   /** Só no resultado da própria pessoa em versão menor que a de 240: continuar o quiz de onde ele está. */
@@ -105,7 +107,7 @@ const SHARE_EVENTS: Record<ShareKind, string> = {
   conflicts: 'button_click_share_conflicts'
 };
 
-export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers, continueQuiz }: ResultsScreenProps) {
+export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, onRevertSimulation, premiumAnswers, continueQuiz }: ResultsScreenProps) {
   const top = result.topMatch;
   const PAYWALL_ENABLED = useMemo(
     () =>
@@ -155,6 +157,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
   // Região aberta no mapa: é a que o cartão do mapa mostra.
   const mapRegion = useRef<MapRegion>('world');
+  // Posições simuladas na seção de conflitos: o cartão sai como a tela está.
+  const simulatedConflicts = useRef<Record<string, number>>({});
   const [shareError, setShareError] = useState<{ kind: ShareKind; message: string } | null>(null);
   const shareSection = async (kind: ShareKind) => {
     if (sharingKind) return;
@@ -171,7 +175,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(swappedResult, axes, sharedReligion);
       else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
       else if (kind === 'full') await (await import('../../utils/fullShareCard')).exportFullShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
-      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(swappedResult, sharedReligion);
+      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(swappedResult, sharedReligion, simulatedConflicts.current);
       else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(swappedResult, sharedReligion);
       else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(swappedResult, sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(swappedResult, mapRegion.current, sharedReligion);
@@ -411,7 +415,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} />
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} onRevert={onRevertSimulation} />
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
@@ -460,7 +464,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             footer={shareButton('countries')}
           />
 
-          <ConflictsSection conflicts={result.conflicts ?? []} footer={shareButton('conflicts')} />
+          <ConflictsSection conflicts={result.conflicts ?? []} footer={shareButton('conflicts')} onPositions={(positions) => { simulatedConflicts.current = positions; }} />
 
           <CountryMapSection
             results={result.axes}
@@ -598,6 +602,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               axisResults={axisResults}
               answeredCount={quiz ? quiz.questions.length : null}
               religion={religion}
+              values={politicalValues}
+              idealCountry={idealCountry}
               premium={hasPremium ? shownReport : null}
               mapRegions={pdfMap}
               spectra={pdfSpectra}
