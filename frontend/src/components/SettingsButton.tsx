@@ -7,6 +7,8 @@ import { saveSettings, useSettings, type UserSettings } from '../utils/settings'
 import { useCustomIdeologies, type CustomIdeology } from '../utils/customIdeologies';
 import { ideologyColorByKey } from '../utils/ideologyColors';
 import { CustomIdeologyEditor } from './CustomIdeologyEditor';
+import { UiDesignToggle } from './UiDesignToggle';
+import { setUiDesign, useUiDesign } from '../utils/uiDesign';
 
 function Switch({ checked, onChange, label, hint }: { checked: boolean; onChange: (next: boolean) => void; label: string; hint?: string }) {
   return (
@@ -25,6 +27,7 @@ export function SettingsButton({ onAxesChanged }: { onAxesChanged?: () => void }
   const [open, setOpen] = useState(false);
   const [editing, setEditing] = useState<CustomIdeology | 'new' | null>(null);
   const settings = useSettings();
+  const design = useUiDesign();
   const customs = useCustomIdeologies();
   const c = t.customIdeology;
   // O editor abre no lugar das configurações (duas abas abertas fechariam juntas no Esc).
@@ -46,6 +49,7 @@ export function SettingsButton({ onAxesChanged }: { onAxesChanged?: () => void }
 
   return (
     <>
+      <UiDesignToggle />
       <button className="e-set-btn" type="button" aria-label={s.open} title={s.open} aria-haspopup="dialog" onClick={() => setOpen(true)}>
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="3" />
@@ -57,6 +61,7 @@ export function SettingsButton({ onAxesChanged }: { onAxesChanged?: () => void }
           <h3 id="e-settings-title">{s.title}</h3>
 
           <p className="e-set-section">{s.displaySection}</p>
+          <Switch checked={design === 'metro'} onChange={(on) => setUiDesign(on ? 'metro' : 'classic')} label={s.metroDesign} hint={s.metroDesignHint} />
           <Switch checked={settings.cuteButton} onChange={(on) => update({ cuteButton: on })} label={s.cuteButton} hint={s.cuteButtonHint} />
           <Switch checked={settings.jokes} onChange={(on) => update({ jokes: on })} label={s.jokes} hint={s.jokesHint} />
 

@@ -3,6 +3,7 @@ import { AxisRow } from '../components/results/AxesSection';
 import type { Axis, AxisResult } from '../types/quiz';
 import { ideologyColorByKey, SPECTRUM_ORDER, type IdeologyColorKey } from '../utils/ideologyColors';
 import { loadTreeData, peekTreeData, prefetchTreeData, TREE_KINDS, type TreeData, type TreeKind, type TreeLocale, type TreeNode } from './data';
+import { UiDesignToggle } from '../components/UiDesignToggle';
 import '../../scripts/site-header.css';
 import './tree.css';
 
@@ -471,6 +472,7 @@ function TreeHeader({ kind, locale, onNavigate, search }: HeaderProps) {
           })()}
         </nav>
         <div className="sh-actions">
+          <UiDesignToggle />
           {search && (
             <div className="tree-search">
               <input

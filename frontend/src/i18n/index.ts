@@ -405,6 +405,8 @@ export interface Strings {
     open: string;
     title: string;
     displaySection: string;
+    metroDesign: string;
+    metroDesignHint: string;
     cuteButton: string;
     cuteButtonHint: string;
     jokes: string;

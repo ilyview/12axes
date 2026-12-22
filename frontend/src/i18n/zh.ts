@@ -642,6 +642,8 @@ export const zh: Strings = {
     open: '设置',
     title: '设置',
     displaySection: '显示',
+    metroDesign: "地铁图设计",
+    metroDesignHint: "另一种外观：坐标轴变成彩色线路，你的位置变成车站。",
     cuteButton: '粉色按钮（nya模式）',
     cuteButtonHint: '在角落显示粉色猫爪。关闭后nya模式也会关闭。',
     jokes: '玩笑画像',

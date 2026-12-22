@@ -550,6 +550,8 @@ export const es: DeepPartial<Strings> = {
     open: "Ajustes",
     title: "Ajustes",
     displaySection: "Visualización",
+    metroDesign: "Diseño de mapa de metro",
+    metroDesignHint: "Un aspecto alternativo: los ejes son líneas de colores y tus posiciones, estaciones.",
     cuteButton: "Botón rosa (modo nya)",
     cuteButtonHint: "Muestra la patita rosa en la esquina. Si lo apagas, el modo nya también se apaga.",
     jokes: "Perfiles de broma",

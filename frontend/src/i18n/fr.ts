@@ -798,6 +798,8 @@ export const fr: DeepPartial<Strings> = {
     open: 'Paramètres',
     title: 'Paramètres',
     displaySection: 'Affichage',
+    metroDesign: "Design plan de métro",
+    metroDesignHint: "Une autre apparence : les axes deviennent des lignes colorées et vos positions des stations.",
     cuteButton: 'Bouton rose (mode nya)',
     cuteButtonHint: 'Affiche la patte rose dans le coin. Désactivé, le mode nya s’éteint aussi.',
     jokes: 'Profils humoristiques',

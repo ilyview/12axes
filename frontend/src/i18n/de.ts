@@ -562,6 +562,8 @@ export const de: DeepPartial<Strings> = {
     open: "Einstellungen",
     title: "Einstellungen",
     displaySection: "Anzeige",
+    metroDesign: "U-Bahn-Plan-Design",
+    metroDesignHint: "Ein alternatives Aussehen: Die Achsen werden zu farbigen Linien, deine Positionen zu Stationen.",
     cuteButton: "Pinker Button (Nya-Modus)",
     cuteButtonHint: "Zeigt die pinke Pfote in der Ecke. Ausgeschaltet geht auch der Nya-Modus aus.",
     jokes: "Joke-Profile",

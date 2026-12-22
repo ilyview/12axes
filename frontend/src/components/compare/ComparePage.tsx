@@ -15,6 +15,7 @@ import {
 } from '../../utils/compareUrl';
 import { compassPoints } from '../../utils/politicalCompass';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
+import { UiDesignToggle } from '../UiDesignToggle';
 import { CatalogLinks, LangToggle, MenuButton, NavLinks } from '../editorial/SiteNav';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { CompassChart, SocialStrip, compassOutlines, socialStripCells } from '../results/PoliticalCompassSection';
@@ -184,6 +185,7 @@ export function ComparePage() {
             <CatalogLinks current="compare" />
             <LangToggle />
           </NavLinks>
+          <UiDesignToggle />
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
             {t.navTakeTest} <ArrowIcon />
           </a>

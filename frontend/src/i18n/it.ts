@@ -562,6 +562,8 @@ export const it: DeepPartial<Strings> = {
     open: "Impostazioni",
     title: "Impostazioni",
     displaySection: "Visualizzazione",
+    metroDesign: "Design a mappa della metro",
+    metroDesignHint: "Un aspetto alternativo: gli assi diventano linee colorate e le tue posizioni stazioni.",
     cuteButton: "Pulsante rosa (modalità nya)",
     cuteButtonHint: "Mostra la zampetta rosa nell'angolo. Se lo spegni, si spegne anche la modalità nya.",
     jokes: "Profili per scherzo",

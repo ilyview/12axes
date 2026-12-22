@@ -549,6 +549,8 @@ export const pt: Strings = {
     open: "Configurações",
     title: "Configurações",
     displaySection: "Exibição",
+    metroDesign: "Design de mapa do metrô",
+    metroDesignHint: "Um visual alternativo: os eixos viram linhas coloridas e as suas posições, estações.",
     cuteButton: "Botão rosa (modo nya)",
     cuteButtonHint: "Mostra a patinha rosa no canto da tela. Desligado, o modo nya também desliga.",
     jokes: "Perfis de brincadeira",

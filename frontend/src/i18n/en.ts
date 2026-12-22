@@ -562,6 +562,8 @@ export const en: Strings = {
     open: "Settings",
     title: "Settings",
     displaySection: "Display",
+    metroDesign: "Metro map design",
+    metroDesignHint: "An alternative look: the axes become coloured lines and your positions become stations.",
     cuteButton: "Pink button (nya mode)",
     cuteButtonHint: "Shows the pink paw in the corner. When off, nya mode is turned off too.",
     jokes: "Joke profiles",

@@ -786,6 +786,8 @@ export const hi: Strings = {
     open: 'सेटिंग्स',
     title: 'सेटिंग्स',
     displaySection: 'प्रदर्शन',
+    metroDesign: "मेट्रो मैप डिज़ाइन",
+    metroDesignHint: "एक वैकल्पिक रूप: अक्ष रंगीन लाइनें बन जाते हैं और आपकी स्थितियाँ स्टेशन।",
     cuteButton: 'गुलाबी बटन (nya मोड)',
     cuteButtonHint: 'कोने में गुलाबी पंजा दिखाता है। बंद करने पर nya मोड भी बंद हो जाता है।',
     jokes: 'मज़ाकिया प्रोफ़ाइल',

@@ -16,6 +16,7 @@ import {
   type ResultVector
 } from '../../utils/peopleCompare';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
+import { UiDesignToggle } from '../UiDesignToggle';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { SharePhoneStage } from '../results/SharePhoneStage';
 import { profileColor } from './CompareAxes';
@@ -319,6 +320,7 @@ export function ComparePeoplePage() {
       <header className="ed e-nav e-cmpp-nav">
         <div className="e-wrap">
           <Logo href={home} />
+          <UiDesignToggle />
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
             {t.navTakeTest} <ArrowIcon />
           </a>

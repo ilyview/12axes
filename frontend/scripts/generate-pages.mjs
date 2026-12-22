@@ -51,6 +51,8 @@ const GOOGLE_ANALYTICS_SNIPPET = `<!-- Google tag (gtag.js) -->
       gtag('js', new Date());
       gtag('config', 'G-JF63DF6BNM');
     </script>
+    <!-- Metro design: the alternative look (public/metro/) -->
+    <script src="/metro/metro.js"></script>
     <!-- Nya mode: the pink paw button (public/cute/) -->
     <script src="/cute/cute-mode.js"></script>`;
 
