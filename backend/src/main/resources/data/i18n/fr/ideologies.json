@@ -2699,5 +2699,13 @@
     "phrase": "Je veux construire le socialisme progressivement, avec des marchés, des coopératives et une alliance avec la paysannerie, sans collectivisation forcée ni terreur.",
     "category": "Gauche",
     "eli5": "Boukharine pensait que le socialisme devait arriver lentement, étape par étape. Les paysans pouvaient vendre ce qu'ils cultivaient et gagner de l'argent, tandis que l'État dirigeait les grandes usines. Il était contre le fait de prendre les fermes aux gens par la force."
+  },
+  {
+    "id": "kogosianismo",
+    "name": "Kogosianisme",
+    "description": "Aussi appelé Ontoarchie, courant issu des idées du philosophe et youtubeur brésilien Paulo Kogos. Il allie anarcho-capitalisme et morale catholique traditionnelle : libre marché, propriété privée et abolition de l’État, dans un ordre néo-féodal moralement guidé par l’Église.",
+    "phrase": "Je veux un ordre néo-féodal sous la morale catholique, sans État, avec propriété privée, libre-échange et l’Église aux commandes.",
+    "category": "Libertarien",
+    "eli5": "Ce sont les idées de Paulo Kogos, un philosophe et youtubeur brésilien. Il veut un monde sans gouvernement, où les gens possèdent leurs affaires et achètent et vendent librement. L'Église catholique dirait ce qui est bien ou mal, et les propriétaires des terres s'occuperaient de chaque endroit, un peu comme au Moyen Âge."
   }
 ]

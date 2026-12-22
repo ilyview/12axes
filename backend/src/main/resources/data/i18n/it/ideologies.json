@@ -2726,5 +2726,13 @@
     "phrase": "Voglio costruire il socialismo gradualmente, con mercati, cooperative e un'alleanza con i contadini, senza collettivizzazione forzata né terrore.",
     "category": "Sinistra",
     "eli5": "Bucharin pensava che il socialismo dovesse arrivare piano, passo dopo passo. I contadini potevano vendere ciò che coltivavano e guadagnare, mentre lo Stato gestiva le grandi fabbriche. Era contrario a togliere le fattorie alla gente con la forza."
+  },
+  {
+    "id": "kogosianismo",
+    "name": "Kogosianesimo",
+    "description": "Detta anche Ontoarchia, corrente basata sulle idee del filosofo e youtuber brasiliano Paulo Kogos. Unisce anarco-capitalismo e morale cattolica tradizionale: libero mercato, proprietà privata e abolizione dello Stato, in un ordine neofeudale guidato moralmente dalla Chiesa.",
+    "phrase": "Voglio un ordine neofeudale sotto la morale cattolica, senza Stato, con proprietà privata, libero scambio e la Chiesa alla guida.",
+    "category": "Libertario",
+    "eli5": "Sono le idee di Paulo Kogos, un filosofo e youtuber brasiliano. Vuole un mondo senza governo, dove le persone sono padrone delle proprie cose e comprano e vendono liberamente. La Chiesa cattolica direbbe che cosa è giusto e che cosa è sbagliato, e i proprietari delle terre si occuperebbero di ogni luogo, un po’ come nel Medioevo."
   }
 ]

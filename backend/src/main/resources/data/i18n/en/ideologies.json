@@ -2732,5 +2732,13 @@
     "description": "Bolshevik current that defends the NEP: gradual socialism with markets and an alliance with the peasantry, industry funded by agriculture, and rejection of forced collectivization and the rigid planning of Stalinism.",
     "phrase": "I want to build socialism gradually, with markets, cooperatives and an alliance with the peasantry, without forced collectivization or terror.",
     "eli5": "Bukharin thought socialism should come slowly, step by step. Farmers could sell what they grew and earn money, while the government ran the big factories. He was against taking farms away from people by force."
+  },
+  {
+    "id": "kogosianismo",
+    "name": "Kogosianism",
+    "category": "Libertarian",
+    "description": "Also called Ontoarchy, a current based on the ideas of Brazilian philosopher and YouTuber Paulo Kogos. It combines anarcho-capitalism and traditional Catholic morality: it supports free markets, private property and the abolition of the State, under a neo-feudal order morally led by the Church.",
+    "phrase": "I want a neo-feudal order under Catholic morality, with no State, private property, free trade and the Church leading.",
+    "eli5": "These are the ideas of Paulo Kogos, a Brazilian philosopher and YouTuber. He wants a world without a government, where people own their things and buy and sell freely. The Catholic Church would say what is right and wrong, and landowners would look after each place, a bit like in the Middle Ages."
   }
 ]

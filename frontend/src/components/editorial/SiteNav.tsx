@@ -10,6 +10,7 @@ export function CatalogLinks({ current, showCompare = true }: { current?: 'compa
       <a href={`${prefix}/books`}>{t.navBooks}</a>
       <a href={`${prefix}/values`}>{t.navValues}</a>
       <a href={`${prefix}/archetype`}>{t.navArchetypes}</a>
+      <a href={`${prefix}/ideal-country`}>{t.navIdealCountry}</a>
       <a href={`${prefix}/ideologies`}>{t.navIdeologies}</a>
       <a href={`${prefix}/personalities`}>{t.navPersonalities}</a>
       <a href={`${prefix}/countries`}>{t.navCountries}</a>
@@ -119,7 +120,7 @@ export function MenuButton({ open, onToggle }: { open: boolean; onToggle: () => 
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" />
       </svg>
-      Menu
+      <span className="e-menu-label">Menu</span>
     </button>
   );
 }

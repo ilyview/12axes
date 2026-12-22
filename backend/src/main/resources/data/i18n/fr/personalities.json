@@ -4933,7 +4933,7 @@
     "id": "georgios-papadopoulos",
     "name": "Georgios Papadopoulos",
     "role": "Chef de la junte grecque",
-    "description": "Colonel de l'armée grecque, il mena le coup d'État de 1967 et gouverna comme chef de la junte militaire jusqu'en 1973, avec loi martiale, censure et persécution des opposants. Anticommuniste, il prônait une civilisation helléno-chrétienne et abolit la monarchie en 1973."
+    "description": "Colonel grec qui mena le coup d’État de 1967 et dirigea la junte militaire jusqu’en 1973, avec loi martiale, censure et persécution des opposants. Anticommuniste, il défendit une dictature de transition et abolit en 1973 la monarchie, tentant une ouverture contrôlée."
   },
   {
     "id": "viktor-yanukovych",
@@ -6066,5 +6066,26 @@
     "name": "Nikolai Bukharin",
     "role": "Théoricien de la NEP",
     "description": "Dirigeant bolchevique, rédacteur en chef de la Pravda et président du Komintern. Il défendit la NEP et l’alliance avec la paysannerie contre l’industrialisation forcée de Staline, fut condamné lors des procès de Moscou et exécuté en 1938."
+  },
+  {
+    "id": "pavel-pestel",
+    "name": "Pavel Pestel",
+    "role": "Chef des décembristes",
+    "lifespan": "1793–1826",
+    "description": "Colonel de l’armée russe et chef de la Société du Sud des décembristes, auteur de la Rousskaïa Pravda : une république unitaire, la fin du servage et l’égalité civile, par une dictature provisoire et la russification des minorités. Pendu en 1826."
+  },
+  {
+    "id": "alexander-kerensky",
+    "name": "Alexander Kerensky",
+    "role": "Chef du gouv. provisoire",
+    "lifespan": "1881–1970",
+    "description": "Avocat socialiste-révolutionnaire, ministre de la Justice et de la Guerre, puis chef du gouvernement provisoire russe en 1917. Il poursuivit la guerre et maintint les libertés civiles, reporta la réforme agraire et fut renversé par les bolcheviks."
+  },
+  {
+    "id": "anibal-barca",
+    "name": "Hannibal Barca",
+    "role": "Général qui franchit les Alpes",
+    "lifespan": "247–183 av. J.-C.",
+    "description": "Général carthaginois de la deuxième guerre punique : il franchit les Alpes et battit Rome à Cannes, sans jamais prendre la ville. Suffète, il réforma les finances et le gouvernement de Carthage, et mourut en exil, ennemi juré de Rome."
   }
 ]

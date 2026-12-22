@@ -13302,7 +13302,7 @@
     "role": "Líder da Junta Grega",
     "category": "politico",
     "lifespan": "1919–1999",
-    "description": "Coronel do Exército grego, liderou o golpe de 1967 e governou como chefe da junta militar até 1973, com lei marcial, censura e perseguição de opositores. Anticomunista, pregava uma civilização helenocristã e aboliu a monarquia em 1973.",
+    "description": "Coronel do Exército grego, liderou o golpe de 1967 e chefiou a junta militar até 1973, com lei marcial, censura e perseguição de opositores. Anticomunista, defendia uma ditadura transitória e, em 1973, aboliu a monarquia e ensaiou uma abertura controlada.",
     "imagePath": "/personalities/portraits/georgios-papadopoulos.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Georgios_Papadopoulos",
@@ -16232,6 +16232,57 @@
     "imageNote": "Retrato de Nikolai Bukharin via Wikimedia Commons.",
     "religions": [],
     "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "pavel-pestel",
+    "name": "Pavel Pestel",
+    "role": "Líder dezembrista",
+    "category": "teorico",
+    "lifespan": "1793–1826",
+    "description": "Coronel do Exército russo e chefe da Sociedade do Sul dezembrista, autor da Russkaya Pravda: república unitária, fim da servidão e igualdade civil, por meio de uma ditadura provisória e da russificação das minorias. Enforcado em 1826.",
+    "imagePath": "/personalities/portraits/pavel-pestel.jpg",
+    "imageSourceName": "Gravura do século XIX (imagem fornecida pelo mantenedor)",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Pavel_Pestel",
+    "imageNote": "Gravura de Pavel Pestel fornecida pelo mantenedor do projeto; origem exata não verificada.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "alexander-kerensky",
+    "name": "Alexander Kerensky",
+    "role": "Chefe do Governo Provisório",
+    "category": "politico",
+    "lifespan": "1881–1970",
+    "description": "Advogado socialista-revolucionário, ministro da Justiça e da Guerra e chefe do Governo Provisório russo em 1917. Manteve a guerra e as liberdades civis, adiou a reforma agrária e foi deposto pelos bolcheviques.",
+    "imagePath": "/personalities/portraits/alexander-kerensky.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Alexander_Kerensky",
+    "imageNote": "Retrato de Alexander Kerensky via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "anibal-barca",
+    "name": "Aníbal Barca",
+    "role": "General que cruzou os Alpes",
+    "category": "politico",
+    "lifespan": "247–183 a.C.",
+    "description": "General cartaginês da Segunda Guerra Púnica: cruzou os Alpes e venceu Roma em Canas, mas não tomou a cidade. Como sufeta, reformou as finanças e o governo de Cartago e morreu no exílio, inimigo jurado de Roma.",
+    "imagePath": "/personalities/portraits/anibal-barca.jpg",
+    "imageSourceName": "Cromolitografia do século XIX (imagem fornecida pelo mantenedor)",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Hannibal",
+    "imageNote": "Cromolitografia de Aníbal Barca fornecida pelo mantenedor do projeto; origem exata não verificada.",
+    "religions": [
+      "other"
+    ],
+    "regions": [
+      "global",
       "europe"
     ]
   }

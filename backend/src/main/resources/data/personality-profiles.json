@@ -13287,18 +13287,18 @@
   {
     "personalityId": "georgios-papadopoulos",
     "vector": {
-      "estrutura": 8.3,
-      "representacao": 8.3,
-      "poder": 94.1,
-      "imigracao": 87.0,
-      "diplomacia": 83.5,
-      "intervencao": 16.0,
-      "economia": 47.2,
-      "controle": 71.0,
-      "comercio": 59.8,
-      "religiao": 8.6,
-      "moral": 3.3,
-      "tecnologia": 64.2
+      "estrutura": 12.2,
+      "representacao": 12.7,
+      "poder": 90.8,
+      "imigracao": 78.6,
+      "diplomacia": 69.0,
+      "intervencao": 33.6,
+      "economia": 48.9,
+      "controle": 68.8,
+      "comercio": 65.8,
+      "religiao": 10.4,
+      "moral": 5.4,
+      "tecnologia": 63.5
     }
   },
   {
@@ -16208,6 +16208,57 @@
       "religiao": 93.9,
       "moral": 61.5,
       "tecnologia": 77.7
+    }
+  },
+  {
+    "personalityId": "pavel-pestel",
+    "vector": {
+      "estrutura": 4.2,
+      "representacao": 41.6,
+      "poder": 79.4,
+      "imigracao": 92.0,
+      "diplomacia": 74.5,
+      "intervencao": 21.6,
+      "economia": 72.4,
+      "controle": 77.0,
+      "comercio": 76.2,
+      "religiao": 46.4,
+      "moral": 25.6,
+      "tecnologia": 66.3
+    }
+  },
+  {
+    "personalityId": "alexander-kerensky",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 86.7,
+      "poder": 36.3,
+      "imigracao": 37.7,
+      "diplomacia": 47.5,
+      "intervencao": 52.7,
+      "economia": 66.1,
+      "controle": 65.2,
+      "comercio": 51.1,
+      "religiao": 67.7,
+      "moral": 69.8,
+      "tecnologia": 65.4
+    }
+  },
+  {
+    "personalityId": "anibal-barca",
+    "vector": {
+      "estrutura": 29.2,
+      "representacao": 66.9,
+      "poder": 63.5,
+      "imigracao": 44.2,
+      "diplomacia": 76.5,
+      "intervencao": 14.5,
+      "economia": 45.6,
+      "controle": 49.0,
+      "comercio": 29.5,
+      "religiao": 28.0,
+      "moral": 29.3,
+      "tecnologia": 66.3
     }
   }
 ]
