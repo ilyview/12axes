@@ -5474,5 +5474,56 @@
       "moral": 24.2,
       "tecnologia": 49.4
     }
+  },
+  {
+    "partyId": "orebropartiet",
+    "vector": {
+      "estrutura": 34.7,
+      "representacao": 79.1,
+      "poder": 43.9,
+      "imigracao": 87.8,
+      "diplomacia": 62.5,
+      "intervencao": 59.5,
+      "economia": 68.5,
+      "controle": 61.1,
+      "comercio": 63.8,
+      "religiao": 83.9,
+      "moral": 48.6,
+      "tecnologia": 60.6
+    }
+  },
+  {
+    "partyId": "frente-popular-bielorrussa",
+    "vector": {
+      "estrutura": 32.4,
+      "representacao": 89.8,
+      "poder": 41.5,
+      "imigracao": 68.5,
+      "diplomacia": 39.6,
+      "intervencao": 50.5,
+      "economia": 46.5,
+      "controle": 37.7,
+      "comercio": 46.6,
+      "religiao": 41.8,
+      "moral": 29.3,
+      "tecnologia": 42.5
+    }
+  },
+  {
+    "partyId": "belaya-rus",
+    "vector": {
+      "estrutura": 12.5,
+      "representacao": 31.7,
+      "poder": 80.5,
+      "imigracao": 65.8,
+      "diplomacia": 54.8,
+      "intervencao": 49.5,
+      "economia": 70.8,
+      "controle": 78.4,
+      "comercio": 67.3,
+      "religiao": 54.1,
+      "moral": 15.3,
+      "tecnologia": 58.4
+    }
   }
 ]

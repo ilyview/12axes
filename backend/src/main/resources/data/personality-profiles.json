@@ -16260,5 +16260,107 @@
       "moral": 29.3,
       "tecnologia": 66.3
     }
+  },
+  {
+    "personalityId": "markus-allard",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 83.3,
+      "poder": 39.3,
+      "imigracao": 92.3,
+      "diplomacia": 64.4,
+      "intervencao": 53.7,
+      "economia": 75.4,
+      "controle": 70.5,
+      "comercio": 63.9,
+      "religiao": 87.4,
+      "moral": 56.5,
+      "tecnologia": 66.3
+    }
+  },
+  {
+    "personalityId": "zianon-pazniak",
+    "vector": {
+      "estrutura": 25.8,
+      "representacao": 86.7,
+      "poder": 45.2,
+      "imigracao": 80.5,
+      "diplomacia": 49.1,
+      "intervencao": 54.1,
+      "economia": 56.6,
+      "controle": 53.6,
+      "comercio": 67.9,
+      "religiao": 28.2,
+      "moral": 18.0,
+      "tecnologia": 38.0
+    }
+  },
+  {
+    "personalityId": "jaime-guzman",
+    "vector": {
+      "estrutura": 30.1,
+      "representacao": 48.7,
+      "poder": 76.9,
+      "imigracao": 63.0,
+      "diplomacia": 54.1,
+      "intervencao": 53.7,
+      "economia": 24.9,
+      "controle": 24.1,
+      "comercio": 24.3,
+      "religiao": 19.3,
+      "moral": 9.3,
+      "tecnologia": 52.1
+    }
+  },
+  {
+    "personalityId": "edward-gierek",
+    "vector": {
+      "estrutura": 13.5,
+      "representacao": 32.9,
+      "poder": 75.2,
+      "imigracao": 63.9,
+      "diplomacia": 41.9,
+      "intervencao": 51.6,
+      "economia": 87.2,
+      "controle": 90.6,
+      "comercio": 61.6,
+      "religiao": 76.9,
+      "moral": 30.8,
+      "tecnologia": 69.7
+    }
+  },
+  {
+    "personalityId": "antonio-carlos-magalhaes",
+    "vector": {
+      "estrutura": 41.4,
+      "representacao": 62.0,
+      "poder": 54.6,
+      "imigracao": 46.9,
+      "diplomacia": 40.7,
+      "intervencao": 49.3,
+      "economia": 47.6,
+      "controle": 66.5,
+      "comercio": 55.9,
+      "religiao": 44.0,
+      "moral": 34.4,
+      "tecnologia": 65.6
+    }
+  },
+  {
+    "personalityId": "acm-neto",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 81.5,
+      "poder": 48.3,
+      "imigracao": 38.9,
+      "diplomacia": 33.9,
+      "intervencao": 56.1,
+      "economia": 41.9,
+      "controle": 38.4,
+      "comercio": 36.4,
+      "religiao": 50.5,
+      "moral": 45.3,
+      "tecnologia": 55.2
+    }
   }
 ]

@@ -7312,6 +7312,10 @@
     "cartago": {
       "name": "ee7bda4aac38",
       "description": "ebf85260e240"
+    },
+    "afeganistao-socialista": {
+      "name": "5cfd73b02024",
+      "description": "2ddcc7cef8ef"
     }
   },
   "parties": {
@@ -8574,6 +8578,18 @@
     "arf-dashnak": {
       "name": "ede47601a292",
       "description": "49aa934d5751"
+    },
+    "orebropartiet": {
+      "name": "ca6c87ab25eb",
+      "description": "61332bba6e8b"
+    },
+    "frente-popular-bielorrussa": {
+      "name": "0a3dd363ac9f",
+      "description": "635f325bc5fd"
+    },
+    "belaya-rus": {
+      "name": "492c40747c91",
+      "description": "931837a22392"
     }
   },
   "personalities": {
@@ -13630,6 +13646,36 @@
       "role": "6a03874cab4c",
       "lifespan": "cc2fbfc8fd98",
       "description": "8279f0ce31d0"
+    },
+    "markus-allard": {
+      "name": "c78966cf8f91",
+      "role": "9c9212aa36ff",
+      "description": "9b0738c463d4"
+    },
+    "zianon-pazniak": {
+      "name": "5568f39a1e6b",
+      "role": "b3adb7376f9a",
+      "description": "ac5e6bdee770"
+    },
+    "jaime-guzman": {
+      "name": "e70287554fae",
+      "role": "81ead468f564",
+      "description": "68881d8d2457"
+    },
+    "edward-gierek": {
+      "name": "3cf19a2811a8",
+      "role": "f042bcae8606",
+      "description": "48dfbbba7ead"
+    },
+    "antonio-carlos-magalhaes": {
+      "name": "895a919e23e0",
+      "role": "96e75118a928",
+      "description": "6f54e1b68982"
+    },
+    "acm-neto": {
+      "name": "cd71b5121cee",
+      "role": "16898e839a1c",
+      "description": "075721cafd06"
     }
   }
 }
