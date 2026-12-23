@@ -5954,5 +5954,41 @@
     "role": "Generale che valicò le Alpi",
     "lifespan": "247–183 a.C.",
     "description": "Generale cartaginese della seconda guerra punica: valicò le Alpi e sconfisse Roma a Canne, ma non conquistò mai la città. Da suffeta riformò finanze e governo di Cartagine e morì in esilio, nemico giurato di Roma."
+  },
+  {
+    "id": "markus-allard",
+    "name": "Markus Allard",
+    "role": "Leader del Partito di Örebro",
+    "description": "Politico svedese espulso dal Partito della Sinistra, ha fondato il Partito di Örebro nel 2014. Unisce nazionalismo e base marxista: remigrazione di massa, uscita da UE e NATO, dentista gratuito e tagli alla burocrazia."
+  },
+  {
+    "id": "zianon-pazniak",
+    "name": "Zianon Pazniak",
+    "role": "Leader nazionalista bielorusso",
+    "description": "Archeologo e politico bielorusso, rivelò le fosse di Kurapaty e guidò il Fronte Popolare. Nazionalista anticomunista, si oppone a Lukashenko, all'influenza russa e a un'Unione Europea centralizzata."
+  },
+  {
+    "id": "jaime-guzman",
+    "name": "Jaime Guzmán",
+    "role": "Ideologo del pinochetismo",
+    "description": "Costituzionalista cileno, creò il gremialismo e fondò l'UDI. Principale autore della Costituzione del 1980, unì cattolicesimo conservatore, Stato sussidiario ed economia di mercato sotto il regime militare."
+  },
+  {
+    "id": "edward-gierek",
+    "name": "Edward Gierek",
+    "role": "Leader della Polonia comunista",
+    "description": "Dirigente comunista che guidò la Polonia dal 1970 al 1980. Puntò su industrializzazione, case e consumi finanziati con debito estero, con un'apertura all'Occidente, fino alla crisi che portò a Solidarność."
+  },
+  {
+    "id": "antonio-carlos-magalhaes",
+    "name": "Antônio Carlos Magalhães",
+    "role": "Uomo forte della Bahia",
+    "description": "Medico e politico che dominò la Bahia per decenni: tre volte governatore, ministro delle Comunicazioni e presidente del Senato. Alleato del regime militare e poi del centrodestra, unì modernizzazione e potere personale."
+  },
+  {
+    "id": "acm-neto",
+    "name": "ACM Neto",
+    "role": "Ex sindaco di Salvador",
+    "description": "Avvocato e politico di Bahia, nipote di ACM. È stato deputato federale, sindaco di Salvador dal 2013 al 2020 e presidente dei Democratici. Di centrodestra, sostiene rigore fiscale, partenariati privati e programmi sociali."
   }
 ]

@@ -15765,5 +15765,105 @@
       "global",
       "europe"
     ]
+  },
+  {
+    "id": "markus-allard",
+    "name": "Markus Allard",
+    "role": "Líder do Örebropartiet",
+    "category": "politico",
+    "lifespan": "1990–",
+    "description": "Político sueco, expulso do Partido da Esquerda, fundou o Örebropartiet em 2014. Une nacionalismo e base marxista: defende remigração em massa, saída da UE e da OTAN, dentista gratuito e cortes na burocracia.",
+    "imagePath": "/personalities/portraits/markus-allard.jpg",
+    "imageSourceName": "Länsposten",
+    "imageSourceUrl": "https://lansposten.se/wp-content/uploads/sites/3/2025/10/roxenimage_pv_web.jpg_1761662776_6986_40.jpg",
+    "imageNote": "Retrato de Markus Allard publicado pelo jornal Länsposten.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "zianon-pazniak",
+    "name": "Zianon Pazniak",
+    "role": "Líder nacionalista bielorrusso",
+    "category": "politico",
+    "lifespan": "1944–",
+    "description": "Arqueólogo e político bielorrusso, revelou as valas de Kurapaty e liderou a Frente Popular. Nacionalista anticomunista, opõe-se a Lukashenko, à influência russa e a uma União Europeia centralizada.",
+    "imagePath": "/personalities/portraits/zianon-pazniak.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:2008.06.16._Zianon_Pazniak_Fot_Mariusz_Kubik_01.JPG",
+    "imageNote": "Retrato de Zianon Pazniak por Mariusz Kubik, via Wikimedia Commons (licença CC BY 3.0).",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "jaime-guzman",
+    "name": "Jaime Guzmán",
+    "role": "Ideólogo do regime de Pinochet",
+    "category": "politico",
+    "lifespan": "1946–1991",
+    "description": "Constitucionalista chileno, criou o gremialismo e fundou a UDI. Principal autor da Constituição de 1980, uniu catolicismo conservador, Estado subsidiário e economia de mercado sob o regime militar.",
+    "imagePath": "/personalities/portraits/jaime-guzman.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Jaime_Guzman.jpg",
+    "imageNote": "Retrato de Jaime Guzmán por Mikerossharvard, via Wikimedia Commons (licença CC BY-SA 3.0).",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "edward-gierek",
+    "name": "Edward Gierek",
+    "role": "Líder da Polônia comunista",
+    "category": "politico",
+    "lifespan": "1913–2001",
+    "description": "Dirigente comunista que chefiou a Polônia de 1970 a 1980. Apostou em industrialização, moradia e consumo financiados por dívida externa, com abertura ao Ocidente, até a crise que levou ao Solidariedade.",
+    "imagePath": "/personalities/portraits/edward-gierek.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_Gierek_1980.jpg",
+    "imageNote": "Retrato de Edward Gierek (1980), autor desconhecido, via Wikimedia Commons (licença CC BY-SA 3.0 NL).",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "antonio-carlos-magalhaes",
+    "name": "Antônio Carlos Magalhães",
+    "role": "Líder do carlismo na Bahia",
+    "category": "politico",
+    "lifespan": "1927–2007",
+    "description": "Médico e político que dominou a Bahia por décadas: três vezes governador, ministro das Comunicações e presidente do Senado. Aliado do regime militar e depois da centro-direita, uniu modernização e mando pessoal.",
+    "imagePath": "/personalities/portraits/antonio-carlos-magalhaes.jpg",
+    "imageSourceName": "Blog do Velame",
+    "imageSourceUrl": "https://www.blogdovelame.com/wp-content/uploads/2025/03/c8a53127-e9c3-44b6-9e48-51431bc4e172.jpeg",
+    "imageNote": "Retrato de Antônio Carlos Magalhães publicado por Blog do Velame; licença não informada.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "acm-neto",
+    "name": "ACM Neto",
+    "role": "Ex-prefeito de Salvador",
+    "category": "politico",
+    "lifespan": "1979–",
+    "description": "Advogado e político baiano, neto de ACM. Foi deputado federal, prefeito de Salvador de 2013 a 2020 e presidiu o Democratas. Na centro-direita, defende gestão fiscal, parcerias privadas e programas sociais.",
+    "imagePath": "/personalities/portraits/acm-neto.jpg",
+    "imageSourceName": "União Brasil",
+    "imageSourceUrl": "https://uniaobrasil.org.br/wp-content/uploads/2024/08/ACM-NETO-UNIAO-BRASIL.jpeg",
+    "imageNote": "Retrato de ACM Neto publicado por União Brasil; licença não informada.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]

@@ -5954,5 +5954,41 @@
     "role": "Général qui franchit les Alpes",
     "lifespan": "247–183 av. J.-C.",
     "description": "Général carthaginois de la deuxième guerre punique : il franchit les Alpes et battit Rome à Cannes, sans jamais prendre la ville. Suffète, il réforma les finances et le gouvernement de Carthage, et mourut en exil, ennemi juré de Rome."
+  },
+  {
+    "id": "markus-allard",
+    "name": "Markus Allard",
+    "role": "Chef du Parti d’Örebro",
+    "description": "Homme politique suédois exclu du Parti de gauche, fondateur du Parti d’Örebro en 2014. Il allie nationalisme et base marxiste : remigration massive, sortie de l’UE et de l’OTAN, dentiste gratuit et coupes dans la bureaucratie."
+  },
+  {
+    "id": "zianon-pazniak",
+    "name": "Zianon Pazniak",
+    "role": "Leader nationaliste biélorusse",
+    "description": "Archéologue et homme politique biélorusse, il a révélé les fosses de Kourapaty et dirigé le Front populaire. Nationaliste anticommuniste, il s'oppose à Loukachenko, à l'influence russe et à une UE centralisée."
+  },
+  {
+    "id": "jaime-guzman",
+    "name": "Jaime Guzmán",
+    "role": "Idéologue du régime Pinochet",
+    "description": "Constitutionnaliste chilien, créateur du grémialisme et fondateur de l'UDI. Principal auteur de la Constitution de 1980, il unit catholicisme conservateur, État subsidiaire et économie de marché sous le régime militaire."
+  },
+  {
+    "id": "edward-gierek",
+    "name": "Edward Gierek",
+    "role": "Chef de la Pologne communiste",
+    "description": "Dirigeant communiste à la tête de la Pologne de 1970 à 1980. Il misa sur l'industrie, le logement et la consommation financés par la dette extérieure, avec une ouverture à l'Ouest, jusqu'à la crise qui fit naître Solidarność."
+  },
+  {
+    "id": "antonio-carlos-magalhaes",
+    "name": "Antônio Carlos Magalhães",
+    "role": "Homme fort de Bahia",
+    "description": "Médecin et homme politique qui domina Bahia pendant des décennies : trois fois gouverneur, ministre des Communications et président du Sénat. Allié du régime militaire puis du centre droit, il mêla modernisation et pouvoir personnel."
+  },
+  {
+    "id": "acm-neto",
+    "name": "ACM Neto",
+    "role": "Ancien maire de Salvador",
+    "description": "Avocat et homme politique de Bahia, petit-fils d'ACM. Député fédéral, maire de Salvador de 2013 à 2020 et président des Démocrates. De centre droit, il prône la rigueur budgétaire, les partenariats privés et les programmes sociaux."
   }
 ]
