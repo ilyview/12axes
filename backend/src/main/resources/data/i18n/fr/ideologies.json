@@ -1345,7 +1345,7 @@
   },
   {
     "id": "aristocratismo",
-    "name": "Aristocratisme",
+    "name": "Aristocratie",
     "description": "Doctrine du gouvernement des meilleurs, qui confie le pouvoir à une minorité qualifiée par la vertu, l’éducation ou la naissance, rejetant l’égalité politique et la règle de la majorité, qu’elle voit comme un risque pour la compétence.",
     "phrase": "Je veux un gouvernement confié à une minorité qualifiée par la vertu et la naissance, avec des limites au pouvoir de la majorité et la priorité à la compétence.",
     "category": "Droite",
@@ -1865,7 +1865,7 @@
   },
   {
     "id": "teocratismo-islamico",
-    "name": "Théocratisme islamique",
+    "name": "Théocratie islamique",
     "description": "Doctrine qui remet l’État au clergé islamique et fait de la charia la loi suprême, au-dessus de la souveraineté populaire, comme dans la tutelle du juriste (velayat-e faqih) de Khomeiny en Iran et l’émirat taliban en Afghanistan.",
     "phrase": "Je veux la souveraineté de Dieu au-dessus du vote, avec le juriste religieux au commandement, la charia comme seule loi et une économie libre d’usure.",
     "category": "Extrême droite",
@@ -2707,5 +2707,13 @@
     "phrase": "Je veux un ordre néo-féodal sous la morale catholique, sans État, avec propriété privée, libre-échange et l’Église aux commandes.",
     "category": "Libertarien",
     "eli5": "Ce sont les idées de Paulo Kogos, un philosophe et youtubeur brésilien. Il veut un monde sans gouvernement, où les gens possèdent leurs affaires et achètent et vendent librement. L'Église catholique dirait ce qui est bien ou mal, et les propriétaires des terres s'occuperaient de chaque endroit, un peu comme au Moyen Âge."
+  },
+  {
+    "id": "nazimaoismo",
+    "name": "Nazi-maoïsme",
+    "description": "Courant italien de la fin des années 1960, lié à Franco Freda, qui unit le traditionalisme d’Evola à la tactique maoïste contre l’État bourgeois : il propose un État populaire organique sans propriété privée et combat les États-Unis et le sionisme.",
+    "phrase": "Je veux un État populaire organique sans propriété privée, bâti par la lutte armée contre la bourgeoisie, les États-Unis et le sionisme.",
+    "category": "Troisième position",
+    "eli5": "À la fin des années 1960, un petit groupe en Italie a mélangé deux idées qui semblaient ennemies. L’une était l’extrême droite, qui veut un peuple uni et obéissant avec des chefs forts. L’autre était la façon de lutter de Mao, le dirigeant communiste de la Chine. Le nazi-maoïsme veut renverser le gouvernement par la force et supprimer les propriétaires privés : les choses seraient à tous ensemble, et l’État commanderait."
   }
 ]

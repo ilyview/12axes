@@ -206,18 +206,18 @@
   {
     "ideologyId": "nacional-bolchevismo",
     "vector": {
-      "estrutura": 16.0,
-      "representacao": 21.6,
-      "poder": 76.3,
-      "imigracao": 80.8,
-      "diplomacia": 84.3,
-      "intervencao": 26.2,
-      "economia": 80.7,
-      "controle": 84.4,
-      "comercio": 87.3,
-      "religiao": 51.8,
-      "moral": 25.1,
-      "tecnologia": 43.9
+      "estrutura": 6.9,
+      "representacao": 12.5,
+      "poder": 82.8,
+      "imigracao": 84.8,
+      "diplomacia": 90.7,
+      "intervencao": 12.7,
+      "economia": 94.6,
+      "controle": 91.8,
+      "comercio": 96.4,
+      "religiao": 63.6,
+      "moral": 22.7,
+      "tecnologia": 59.5
     }
   },
   {
@@ -427,18 +427,18 @@
   {
     "ideologyId": "monarquismo-absoluto",
     "vector": {
-      "estrutura": 1.2,
-      "representacao": 6.2,
-      "poder": 81.5,
-      "imigracao": 82.5,
-      "diplomacia": 81.2,
-      "intervencao": 18.8,
-      "economia": 58.3,
-      "controle": 83.8,
-      "comercio": 83.8,
-      "religiao": 6.2,
-      "moral": 5.9,
-      "tecnologia": 57.5
+      "estrutura": 11.0,
+      "representacao": 2.5,
+      "poder": 88.3,
+      "imigracao": 70.9,
+      "diplomacia": 80.0,
+      "intervencao": 17.0,
+      "economia": 45.7,
+      "controle": 72.9,
+      "comercio": 89.5,
+      "religiao": 9.9,
+      "moral": 9.5,
+      "tecnologia": 58.4
     }
   },
   {
@@ -5815,6 +5815,23 @@
       "religiao": 5.7,
       "moral": 8.3,
       "tecnologia": 63.5
+    }
+  },
+  {
+    "ideologyId": "nazimaoismo",
+    "vector": {
+      "estrutura": 13.3,
+      "representacao": 13.6,
+      "poder": 83.0,
+      "imigracao": 82.0,
+      "diplomacia": 86.1,
+      "intervencao": 34.8,
+      "economia": 79.9,
+      "controle": 87.4,
+      "comercio": 92.7,
+      "religiao": 63.0,
+      "moral": 23.5,
+      "tecnologia": 30.0
     }
   }
 ]

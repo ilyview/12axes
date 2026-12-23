@@ -1345,7 +1345,7 @@
   },
   {
     "id": "aristocratismo",
-    "name": "Aristocratismo",
+    "name": "Aristocrazia",
     "description": "Dottrina del governo dei migliori, che affida il potere a una minoranza qualificata da virtù, istruzione o nascita, rifiutando l'uguaglianza politica e il governo della maggioranza, visto come un rischio per la competenza.",
     "phrase": "Voglio un governo affidato a una minoranza qualificata da virtù e nascita, con limiti al potere della maggioranza e priorità alla competenza.",
     "category": "Destra",
@@ -1865,7 +1865,7 @@
   },
   {
     "id": "teocratismo-islamico",
-    "name": "Teocratismo islamico",
+    "name": "Teocrazia islamica",
     "description": "Dottrina che affida lo Stato al clero islamico e fa della sharia la legge suprema, al di sopra della sovranità popolare, come nella tutela del giurista (velayat-e faqih) di Khomeini in Iran e nell'emirato dei talebani in Afghanistan.",
     "phrase": "Voglio la sovranità di Dio al di sopra del voto, con il giurista religioso al comando, la sharia come unica legge e un'economia libera dall'usura.",
     "category": "Estrema destra",
@@ -2734,5 +2734,13 @@
     "phrase": "Voglio un ordine neofeudale sotto la morale cattolica, senza Stato, con proprietà privata, libero scambio e la Chiesa alla guida.",
     "category": "Libertario",
     "eli5": "Sono le idee di Paulo Kogos, un filosofo e youtuber brasiliano. Vuole un mondo senza governo, dove le persone sono padrone delle proprie cose e comprano e vendono liberamente. La Chiesa cattolica direbbe che cosa è giusto e che cosa è sbagliato, e i proprietari delle terre si occuperebbero di ogni luogo, un po’ come nel Medioevo."
+  },
+  {
+    "id": "nazimaoismo",
+    "name": "Nazimaoismo",
+    "description": "Corrente italiana della fine degli anni Sessanta, legata a Franco Freda, che unisce il tradizionalismo di Evola alla tattica maoista contro lo Stato borghese: propone uno Stato popolare organico senza proprietà privata e combatte gli USA e il sionismo.",
+    "phrase": "Voglio uno Stato popolare organico senza proprietà privata, costruito con la lotta armata contro la borghesia, gli USA e il sionismo.",
+    "category": "Terza posizione",
+    "eli5": "Alla fine degli anni Sessanta, un piccolo gruppo in Italia mescolò due idee che sembravano nemiche. Una era l'estrema destra, che vuole un popolo unito e obbediente con capi forti. L'altra era il modo di lottare di Mao, il leader comunista della Cina. Il nazimaoismo vuole abbattere il governo con la forza ed eliminare i proprietari privati: le cose sarebbero di tutti insieme e comanderebbe lo Stato."
   }
 ]

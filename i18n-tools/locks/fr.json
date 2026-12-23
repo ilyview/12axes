@@ -3827,13 +3827,13 @@
       "eli5": "0c3bc6db7bbe"
     },
     "socialismo-juche": {
-      "name": "c78f0990cf20",
+      "name": "5e6ee5be50d9",
       "description": "6f03e7d286a6",
       "phrase": "720a585d18d0",
       "eli5": "f4ab74f5555e"
     },
     "socialismo-pol-potista": {
-      "name": "b07daf0db6b8",
+      "name": "123010776739",
       "description": "c6aeddbc56c2",
       "phrase": "3ff0376236c5",
       "eli5": "a6b1528a2b5c"
@@ -3971,7 +3971,7 @@
       "eli5": "47bb50ba4aff"
     },
     "reacionarismo": {
-      "name": "6aedeaa53e02",
+      "name": "ebe2d12d3f55",
       "description": "8c3df58d763d",
       "phrase": "381122308ac9",
       "eli5": "9bac9ec72fde"
@@ -4505,7 +4505,7 @@
       "eli5": "f4be8fd9a37f"
     },
     "aceleracionismo-de-esquerda": {
-      "name": "cd69aac6a125",
+      "name": "a2835fe6c21a",
       "description": "29c56a0bc313",
       "phrase": "047db8d58d61",
       "eli5": "c4c526149533"
@@ -4619,13 +4619,13 @@
       "eli5": "390fb17c5913"
     },
     "liberal-desenvolvimentismo": {
-      "name": "b977738698e3",
+      "name": "304fed341cbe",
       "description": "98ade649d75a",
       "phrase": "98ccef00340a",
       "eli5": "7b0367c7f0d8"
     },
     "aristocratismo": {
-      "name": "0f6c32cf8595",
+      "name": "898accb44416",
       "description": "d79586dcea05",
       "phrase": "b7135b95555b",
       "eli5": "9c45be40172a"
@@ -4907,7 +4907,7 @@
       "eli5": "90b0ea53b313"
     },
     "anarcoprimitivismo": {
-      "name": "b257cb76c4c4",
+      "name": "4fc2ad155437",
       "description": "4d868d5a17d8",
       "phrase": "17aac5a454a8",
       "eli5": "f6e19599b689"
@@ -5009,7 +5009,7 @@
       "eli5": "99e330bde358"
     },
     "teocratismo-islamico": {
-      "name": "99b342e9d0c5",
+      "name": "c021d58f3266",
       "description": "8aa9c47eb934",
       "phrase": "89769d083185",
       "eli5": "b512cc96ec36"
@@ -5459,7 +5459,7 @@
       "eli5": "312e2dec5528"
     },
     "tecnolibertarianismo": {
-      "name": "048001ebc81f",
+      "name": "681b2542ec5d",
       "description": "9f9731d7a56f",
       "phrase": "4e4e8bb3cfb5",
       "eli5": "f52cc1f574d3"
@@ -5712,6 +5712,12 @@
       "description": "ea3ccfe4de8a",
       "phrase": "f14860437c23",
       "eli5": "e2cb30d19476"
+    },
+    "nazimaoismo": {
+      "name": "664162a55557",
+      "description": "f65228fe733f",
+      "phrase": "f08f362ebd5e",
+      "eli5": "05f8a92ce8b9"
     }
   },
   "countries": {

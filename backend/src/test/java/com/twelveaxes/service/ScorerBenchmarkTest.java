@@ -32,6 +32,7 @@ class ScorerBenchmarkTest {
     // 40.0 (era 41.5): os blocos por pais (Turquia e anteriores) adicionam muitos perfis proximos; a metrica chegou a 41.3.
     // 39.5 (era 40.0, so no fork): com os perfis do upstream de 2026-12-17 (Bolsonarismo, Trumpismo...) o upstream fica
     // em 41.2, mas os dados do fork (14 eixos, perfis mantidos e de brincadeira) levam a metrica a 39.7.
+    // 39.5 (era 40.0): a reauditoria do nacional-bolchevismo o aproximou de vizinhos autoritarios; a metrica chegou a 39.96.
     private static final double MIN_RECOVERY_SIGMA_15_PERCENT = 39.5;
     private static final double MIN_OPPOSITE_REJECTION_PERCENT = 85.0;
     private static final double MIN_CENTER_REJECTION_PERCENT = 60.0;
