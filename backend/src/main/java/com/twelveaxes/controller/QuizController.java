@@ -233,7 +233,7 @@ public class QuizController {
                 combined.add(hatred);
                 matches.stream()
                         .filter(match -> !match.ideologyId().equals(hatred.ideologyId()))
-                        .limit(3)
+                        .limit(4)
                         .forEach(combined::add);
                 matches = combined;
             }
