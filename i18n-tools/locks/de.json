@@ -13206,6 +13206,31 @@
       "name": "cd71b5121cee",
       "role": "16898e839a1c",
       "description": "075721cafd06"
+    },
+    "john-mcentee": {
+      "name": "fe0d5b43903b",
+      "role": "a7a0da6cb677",
+      "description": "81a20aec4ac0"
+    },
+    "richard-stallman": {
+      "name": "39ce86771d43",
+      "role": "2512021b5e53",
+      "description": "1dadb9e9b37b"
+    },
+    "karlis-ulmanis": {
+      "name": "269a73895c31",
+      "role": "eccc998a9c3c",
+      "description": "81cc92a1dd4c"
+    },
+    "antoun-saadeh": {
+      "name": "95c9fb4447c2",
+      "role": "91512abaf09d",
+      "description": "c26eddf15e22"
+    },
+    "radovan-karadzic": {
+      "name": "6ada87604d58",
+      "role": "d29fdaf9639c",
+      "description": "795a001217f8"
     }
   }
 }
