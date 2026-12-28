@@ -6192,5 +6192,35 @@
     "name": "ACM Neto",
     "role": "Exalcalde de Salvador",
     "description": "Abogado y político bahiano, nieto de ACM. Fue diputado federal, alcalde de Salvador de 2013 a 2020 y presidió los Demócratas. De centroderecha, defiende la disciplina fiscal, las alianzas con privados y los programas sociales."
+  },
+  {
+    "id": "john-mcentee",
+    "name": "John McEntee",
+    "role": "Exjefe de personal de Trump",
+    "description": "Asesor de Trump que dirigió el personal de la Casa Blanca y colaboró en el Project 2025. Influencer conservador y católico, defiende la lealtad al presidente y una reforma de la burocracia, y en 2026 criticó la guerra de Irán."
+  },
+  {
+    "id": "richard-stallman",
+    "name": "Richard Stallman",
+    "role": "Padre del software libre",
+    "description": "Programador estadounidense que creó el proyecto GNU y la Free Software Foundation. Defiende el software libre como cuestión de libertad, combate la vigilancia, las patentes y el DRM y apoya causas sociales y ambientales de izquierda."
+  },
+  {
+    "id": "karlis-ulmanis",
+    "name": "Kārlis Ulmanis",
+    "role": "Dictador agrarista de Letonia",
+    "description": "Político agrarista que encabezó el primer gobierno de la Letonia independiente y dio un golpe en 1934. Gobernó como dictador paternalista, sin partidos ni parlamento, con nacionalismo letón, corporativismo y empresas estatales."
+  },
+  {
+    "id": "antoun-saadeh",
+    "name": "Antoun Saadeh",
+    "role": "Padre del nacionalismo sirio",
+    "description": "Pensador libanés que fundó el Partido Social Nacionalista Sirio. Predicó una nación siria unida por territorio y sociedad, laica y contraria al sectarismo y al panarabismo, bajo un partido centralizado. Fue ejecutado en 1949."
+  },
+  {
+    "id": "radovan-karadzic",
+    "name": "Radovan Karadžić",
+    "role": "Presidente serbobosnio",
+    "description": "Psiquiatra y nacionalista serbio que cofundó el Partido Democrático Serbio y presidió la República Srpska en la guerra de Bosnia. Condenado en La Haya por genocidio y crímenes contra la humanidad, cumple cadena perpetua."
   }
 ]

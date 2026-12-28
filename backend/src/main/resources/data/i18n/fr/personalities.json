@@ -6123,5 +6123,35 @@
     "name": "ACM Neto",
     "role": "Ancien maire de Salvador",
     "description": "Avocat et homme politique de Bahia, petit-fils d'ACM. Député fédéral, maire de Salvador de 2013 à 2020 et président des Démocrates. De centre droit, il prône la rigueur budgétaire, les partenariats privés et les programmes sociaux."
+  },
+  {
+    "id": "john-mcentee",
+    "name": "John McEntee",
+    "role": "Ex-chef du personnel de Trump",
+    "description": "Conseiller de Trump, il a dirigé le personnel de la Maison-Blanche et participé au Project 2025. Influenceur conservateur et catholique, il prône la loyauté au président et la refonte de la bureaucratie, et a critiqué en 2026 la guerre en Iran."
+  },
+  {
+    "id": "richard-stallman",
+    "name": "Richard Stallman",
+    "role": "Père du logiciel libre",
+    "description": "Programmeur américain, créateur du projet GNU et de la Free Software Foundation. Il défend le logiciel libre comme une question de liberté, combat la surveillance, les brevets et les DRM et soutient des causes sociales et écologiques de gauche."
+  },
+  {
+    "id": "karlis-ulmanis",
+    "name": "Kārlis Ulmanis",
+    "role": "Dictateur agrarien de Lettonie",
+    "description": "Homme politique agrarien, chef du premier gouvernement de la Lettonie indépendante et auteur d'un coup d'État en 1934. Dictateur paternaliste, sans partis ni parlement, il misa sur le nationalisme letton, le corporatisme et l'État dans l'économie."
+  },
+  {
+    "id": "antoun-saadeh",
+    "name": "Antoun Saadé",
+    "role": "Père du nationalisme syrien",
+    "description": "Penseur libanais, fondateur du Parti social nationaliste syrien. Il prôna une nation syrienne unie par le territoire et la société, laïque, hostile au confessionnalisme et au panarabisme, sous un parti centralisé. Il fut exécuté en 1949."
+  },
+  {
+    "id": "radovan-karadzic",
+    "name": "Radovan Karadžić",
+    "role": "Président serbe de Bosnie",
+    "description": "Psychiatre et nationaliste serbe, cofondateur du Parti démocratique serbe, il présida la République serbe de Bosnie pendant la guerre. Condamné à La Haye pour génocide et crimes contre l'humanité, il purge une peine à perpétuité."
   }
 ]

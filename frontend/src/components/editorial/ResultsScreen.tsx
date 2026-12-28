@@ -436,7 +436,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           </SafeSection>
 
           <SafeSection name="SignatureSection">
-          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
+          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} expandableTension />
           </SafeSection>
 
           <SafeSection name="compass">

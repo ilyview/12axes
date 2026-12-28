@@ -6192,5 +6192,35 @@
     "name": "ACM Neto",
     "role": "Ex sindaco di Salvador",
     "description": "Avvocato e politico di Bahia, nipote di ACM. È stato deputato federale, sindaco di Salvador dal 2013 al 2020 e presidente dei Democratici. Di centrodestra, sostiene rigore fiscale, partenariati privati e programmi sociali."
+  },
+  {
+    "id": "john-mcentee",
+    "name": "John McEntee",
+    "role": "Ex responsabile di Trump",
+    "description": "Consigliere di Trump, guidò il personale della Casa Bianca e collaborò al Project 2025. Influencer conservatore e cattolico, predica lealtà al presidente e una riforma della burocrazia, e nel 2026 criticò la guerra in Iran."
+  },
+  {
+    "id": "richard-stallman",
+    "name": "Richard Stallman",
+    "role": "Padre del software libero",
+    "description": "Programmatore statunitense che creò il progetto GNU e la Free Software Foundation. Difende il software libero come questione di libertà, combatte sorveglianza, brevetti e DRM e sostiene cause sociali e ambientali di sinistra."
+  },
+  {
+    "id": "karlis-ulmanis",
+    "name": "Kārlis Ulmanis",
+    "role": "Dittatore agrario lettone",
+    "description": "Politico agrario che guidò il primo governo della Lettonia indipendente e fece un colpo di Stato nel 1934. Governò come dittatore paternalista, senza partiti né parlamento, con nazionalismo lettone, corporativismo e imprese statali."
+  },
+  {
+    "id": "antoun-saadeh",
+    "name": "Antoun Saadeh",
+    "role": "Padre del nazionalismo siriano",
+    "description": "Pensatore libanese che fondò il Partito Nazionalista Sociale Siriano. Predicò una nazione siriana unita da territorio e società, laica e contraria al settarismo e al panarabismo, sotto un partito centralizzato. Fu giustiziato nel 1949."
+  },
+  {
+    "id": "radovan-karadzic",
+    "name": "Radovan Karadžić",
+    "role": "Presidente serbo-bosniaco",
+    "description": "Psichiatra e nazionalista serbo, cofondò il Partito Democratico Serbo e presiedette la Repubblica Srpska nella guerra di Bosnia. Condannato all'Aia per genocidio e crimini contro l'umanità, sconta l'ergastolo."
   }
 ]

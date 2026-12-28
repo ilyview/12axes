@@ -6192,5 +6192,35 @@
     "name": "ACM Neto",
     "role": "Ex-Bürgermeister von Salvador",
     "description": "Anwalt und Politiker aus Bahia, Enkel von ACM. Er war Bundesabgeordneter, von 2013 bis 2020 Bürgermeister von Salvador und Chef der Demokraten. Als Mitte-rechts-Politiker setzt er auf Haushaltsdisziplin, private Partner und Sozialprogramme."
+  },
+  {
+    "id": "john-mcentee",
+    "name": "John McEntee",
+    "role": "Trumps früherer Personalchef",
+    "description": "Trump-Berater, der das Personalbüro des Weißen Hauses leitete und am Project 2025 mitwirkte. Der konservativ-katholische Influencer fordert Loyalität zum Präsidenten und einen Umbau der Bürokratie und kritisierte 2026 den Irankrieg."
+  },
+  {
+    "id": "richard-stallman",
+    "name": "Richard Stallman",
+    "role": "Vater der freien Software",
+    "description": "US-Programmierer, der das GNU-Projekt und die Free Software Foundation gründete. Er verteidigt freie Software als Freiheitsfrage, bekämpft Überwachung, Patente und DRM und unterstützt linke soziale und ökologische Anliegen."
+  },
+  {
+    "id": "karlis-ulmanis",
+    "name": "Kārlis Ulmanis",
+    "role": "Agrarischer Diktator Lettlands",
+    "description": "Agrarpolitiker, der die erste Regierung des unabhängigen Lettlands führte und 1934 putschte. Er regierte als paternalistischer Diktator ohne Parteien und Parlament, mit lettischem Nationalismus, Korporatismus und Staatsbetrieben."
+  },
+  {
+    "id": "antoun-saadeh",
+    "name": "Antoun Saadeh",
+    "role": "Syrischer Nationalistenführer",
+    "description": "Libanesischer Denker, Gründer der Syrischen Sozial-Nationalistischen Partei. Er vertrat eine durch Territorium und Gesellschaft geeinte syrische Nation, säkular, gegen Konfessionalismus und Panarabismus, unter einer zentralisierten Partei. 1949 wurde er hingerichtet."
+  },
+  {
+    "id": "radovan-karadzic",
+    "name": "Radovan Karadžić",
+    "role": "Präsident der Republika Srpska",
+    "description": "Serbischer Nationalist und Psychiater, Mitgründer der Serbischen Demokratischen Partei, Präsident der Republika Srpska im Bosnienkrieg. In Den Haag wegen Völkermords und Verbrechen gegen die Menschlichkeit zu lebenslanger Haft verurteilt."
   }
 ]

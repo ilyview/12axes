@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 962,
+    "totalProfiles": 967,
     "pending": [],
     "done": [
       "lenin",
@@ -942,7 +942,12 @@
       "jaime-guzman",
       "edward-gierek",
       "antonio-carlos-magalhaes",
-      "acm-neto"
+      "acm-neto",
+      "john-mcentee",
+      "richard-stallman",
+      "karlis-ulmanis",
+      "antoun-saadeh",
+      "radovan-karadzic"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 512,
