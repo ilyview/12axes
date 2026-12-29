@@ -215,7 +215,7 @@
 .rp .cmp-top{grid-column:2;grid-row:1}.rp .cmp-bottom{grid-column:2;grid-row:3}
 .rp .cmp-left{grid-column:1;grid-row:2;writing-mode:vertical-rl;transform:rotate(180deg)}
 .rp .cmp-right{grid-column:3;grid-row:2;writing-mode:vertical-rl}
-:lang(zh) .rp .cmp-left{transform:none}
+:lang(zh) .rp .cmp-left, :lang(ja) .rp .cmp-left{transform:none}
 .rp .cmp-plot{grid-column:2;grid-row:2;position:relative;aspect-ratio:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .rp .cmp-quad{display:grid;place-items:center;padding:8%;text-align:center;white-space:pre-line;font-size:7px;font-weight:500;line-height:1.25}
 /* stroke:none porque .rp svg dá contorno aos ícones, que aqui cobriria os quadradinhos de preto. */
@@ -231,7 +231,9 @@
 .rp .cmp-mark{position:absolute;z-index:2;width:calc(100%/9 - 1px);aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:2px;color:#fff}
 .rp .cmp-mark svg{width:60%;height:60%;stroke-width:3}
 .rp .cmp-tiles{list-style:none;margin:0;padding:0;display:grid;gap:2.5mm}
-.rp .cmp-tiles li{display:flex;align-items:center;gap:3.5mm;padding:3mm 4mm;border-radius:4mm;background:var(--cat-bg)}
+.rp .cmp-tiles li{display:flex;align-items:center;gap:3.5mm;padding:3mm 4mm;border-radius:4mm;background:color-mix(in srgb,var(--cat-bg) 65%,transparent)}
+/* Tons da moeda e do texto suavizados só no PDF, onde a cor cheia pesa. */
+.rp .cmp-tiles li>*{--cat:color-mix(in srgb,var(--tile) 78%,#fff)}
 .rp .cmp-tiles li>div{min-width:0}
 .rp .cmp-tiles .dim{display:block}
 .rp .cmp-tiles b{white-space:pre-line;display:block;font-size:11px;line-height:1.25;color:var(--cat)}
