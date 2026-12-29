@@ -180,6 +180,12 @@ class BookRecommendationTest {
     }
 
     @Test
+    void everyBookHasAJapaneseTitle() {
+        assertThat(allBooks())
+                .allSatisfy(book -> assertThat(book.title().get("ja")).as(book.personalityId()).isNotBlank());
+    }
+
+    @Test
     void everyBookHasAHindiTitle() {
         assertThat(allBooks())
                 .allSatisfy(book -> assertThat(book.title().get("hi")).as(book.personalityId()).isNotBlank());

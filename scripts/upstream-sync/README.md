@@ -24,7 +24,7 @@ Depois do script, com a árvore em estado de merge:
    `BookRecommendationTest.everyBookHasAFrench/RussianTitle`, `QuizLocalizationTest.quizInFrench/Russian…`),
    `cd frontend && npx vitest run && npx tsc -b && npm run build`, `python3 scripts/check_i18n.py`.
 5. **ELI5 obrigatório**: toda ideologia (inclusive as novas do upstream) precisa de `eli5` no PT, no EN e em
-   todos os idiomas gerados (`es`, `de`, `it`, `fr`, `ru`, `zh`, `hi`). Ideologia nova sem `eli5`: escrever PT e EN
+   todos os idiomas gerados (`es`, `de`, `it`, `fr`, `ru`, `zh`, `hi`, `ja`). Ideologia nova sem `eli5`: escrever PT e EN
    no estilo das vizinhas e traduzir com `i18n-tools/sync.py` (extract/apply, que grava os hashes no lock).
    `python3 scripts/check_i18n.py` falha enquanto faltar algum.
    Depois do build, a caixa precisa estar nas páginas: `grep -L e-whero-eli5 frontend/dist/en/ideologies/*.html | grep -v -e hatred -e index`
