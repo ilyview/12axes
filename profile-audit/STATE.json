@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 967,
+    "totalProfiles": 968,
     "pending": [],
     "done": [
       "lenin",
@@ -947,7 +947,8 @@
       "richard-stallman",
       "karlis-ulmanis",
       "antoun-saadeh",
-      "radovan-karadzic"
+      "radovan-karadzic",
+      "julio-anguita"
     ],
     "lastUpdated": "2026-11-13T17:12:51Z",
     "audited": 512,
@@ -1255,7 +1256,7 @@
     "lastUpdated": "2026-11-13T17:43:35Z"
   },
   "country": {
-    "totalProfiles": 405,
+    "totalProfiles": 406,
     "pending": [],
     "done": [
       "brasil",
@@ -1656,7 +1657,8 @@
       "imperio-inca",
       "imperio-asteca",
       "cartago",
-      "afeganistao-socialista"
+      "afeganistao-socialista",
+      "reino-do-havai"
     ]
   },
   "totalProfiles": 1211,
