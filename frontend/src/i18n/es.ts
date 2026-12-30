@@ -128,7 +128,7 @@ export const es: DeepPartial<Strings> = {
     extreme: {
       label: 'Extremo',
       questionCount: '240 preguntas',
-      description: 'Conoce la síntesis exacta de tu pensamiento con una precisión del 100%.',
+      description: 'Más preguntas, un resultado más preciso.',
       duration: 'Unos 30 min',
       action: 'Empezar versión extrema'
     }
@@ -333,6 +333,7 @@ export const es: DeepPartial<Strings> = {
     moral: { label: 'Moral', leftPole: 'Progresismo', rightPole: 'Tradicionalismo' },
     tecnologia: { label: 'Tecnología', leftPole: 'Tecnología', rightPole: 'Naturaleza' }
   },
+  spectrumCatalog: (count, names) => `${count} ideologías en el catálogo, como ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -463,6 +464,12 @@ export const es: DeepPartial<Strings> = {
       answer: 'Hay tres versiones: rápida, con 36 preguntas, completa, con 60, y extrema, con 240. Todas cubren los mismos 12 ejes; cuantas más preguntas, más preciso tiende a ser el resultado.'
     }
   ],
+  howDemo: {
+    statements: ["Las compras en sitios extranjeros deberían estar libres de impuestos.", "Las iglesias y los templos deberían pagar impuestos como cualquier otra organización.", "La mayor parte de los impuestos debería quedarse en la región o el municipio donde se recaudó."],
+    hint: "Elige una respuesta y mira cómo se mueve el eje.",
+    next: "Siguiente afirmación",
+    start: "Empezar el test"
+  },
   howTitle: 'Cómo funciona el test político 12 Axes',
   howLead:
     'Un test de ideología política simple y visual: respondes a afirmaciones, 12 Axes calcula tus porcentajes y muestra dónde te sitúas en el espectro político en cada dimensión.',
@@ -483,6 +490,7 @@ export const es: DeepPartial<Strings> = {
   axesGuideTitle: '¿Qué significa cada eje?',
   axesGuideLead:
     'El test de ideología 12 Axes analiza en dimensiones separadas el federalismo, la representación política, la democracia, las elecciones, la inmigración, el comercio internacional, la religión en la política, la política económica, la moral y la tecnología.',
+  homeExampleNote: 'Ejemplo con datos reales del catálogo. Tu resultado también incluye partidos, brújula política, país ideal y libros recomendados.',
   discoveryTitle: 'Un retrato completo de tus convicciones políticas',
   discoveryLead:
     'Más que izquierda o derecha: tu resultado muestra con quién, dónde y con qué intensidad se alinean realmente tus ideas.',
@@ -494,12 +502,15 @@ export const es: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Tu perfil', text: 'Un retrato completo de tus convicciones' },
     { icon: 'compatibility', title: 'Compatibilidad', text: 'Cuánto coincides de verdad con tu propia ideología' }
   ],
-  exampleTitle: 'Así se ve tu resultado',
-  exampleCaption: 'Ejemplo ilustrativo con datos reales del catálogo de 12 Axes.',
-  exampleCta: 'Quiero ver mi resultado',
   spectrumTitle: 'Descubre tu espectro político',
   spectrumLead:
     'El resultado te ayuda a visualizar tu posición política entre izquierda, derecha y centro, e identifica también formas más radicales, autoritarias o libertarias que quedan fuera de ese eje, como la extrema derecha, la izquierda radical, la tercera posición, el libertarismo y el anarquismo.',
+  homeArchetypesTitle: (count) => `${count} arquetipos. ¿Cuál es el tuyo?`,
+  homeArchetypesPrev: 'Arquetipos anteriores',
+  homeArchetypesNext: 'Arquetipos siguientes',
+  homeArchetypesAll: 'Ver todos los arquetipos',
+  faqShowAll: (count) => `Ver las ${count} preguntas`,
+  faqShowLess: 'Ver menos preguntas',
   faqTitle: 'Preguntas frecuentes',
   faqLead: 'Todo lo que la gente suele preguntar antes de hacer el test.',
   navStart: 'Inicio',
@@ -513,8 +524,8 @@ export const es: DeepPartial<Strings> = {
   variantTitlePre: '¿Quieres rapidez o ',
   variantTitleEm: 'precisión?',
   backToStart: 'Volver al inicio',
-  depthLabel: 'Profundidad',
-  depthAria: (level) => `Profundidad ${level} de 3`,
+  depthLabel: 'Precisión',
+  depthAria: (level) => `Precisión ${level} de 3`,
   recommended: 'Recomendado',
   formatNotes: ['Todas las versiones usan los mismos 12 ejes', 'Anónimo, sin registro', 'Resultado al instante'],
   variantLead:

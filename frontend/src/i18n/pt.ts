@@ -128,7 +128,7 @@ export const pt: Strings = {
     extreme: {
       label: 'Extrema',
       questionCount: '240 perguntas',
-      description: 'Saiba exatamente a síntese do seu pensamento com 100% de precisão.',
+      description: 'Mais perguntas, resultado mais preciso.',
       duration: 'Aprox. 30 min',
       action: 'Começar versão extrema'
     }
@@ -334,6 +334,7 @@ export const pt: Strings = {
       'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela ambiental e preservacionista.'
   },
   homeAxes: {},
+  spectrumCatalog: (count, names) => `${count} ideologias no catálogo, como ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -464,6 +465,12 @@ export const pt: Strings = {
       answer: 'Há três versões: a rápida, com 36 perguntas, a completa, com 60, e a extrema, com 240. Todas cobrem os mesmos 12 eixos; quanto mais perguntas, mais preciso tende a ser o resultado.'
     }
   ],
+  howDemo: {
+    statements: ["Compras em sites estrangeiros deveriam ser livres de impostos.", "Igrejas e templos deveriam pagar impostos como qualquer outra organização.", "A maior parte dos impostos deveria ficar no estado ou município onde foi arrecadada."],
+    hint: "Escolha uma resposta e veja o eixo se mexer.",
+    next: "Próxima afirmação",
+    start: "Começar o teste"
+  },
   howTitle: 'Como funciona o quiz político 12 Axes',
   howLead:
     'Um teste de ideologia política simples e visual: você responde a afirmações, o 12 Axes calcula seus percentuais e mostra onde você está no espectro político em cada dimensão.',
@@ -484,6 +491,7 @@ export const pt: Strings = {
   axesGuideTitle: 'O que significa cada eixo?',
   axesGuideLead:
     'O teste ideológico 12 Axes analisa federalismo, representação política, democracia, eleições, imigração, comércio internacional, religião na política, política econômica, moral e tecnologia em dimensões separadas.',
+  homeExampleNote: 'Exemplo com dados reais do catálogo. O seu resultado também traz partidos, bússola política, país ideal e livros recomendados.',
   discoveryTitle: 'Um retrato completo das suas convicções políticas',
   discoveryLead:
     'Mais do que esquerda ou direita: seu resultado mostra com quem, onde e com que intensidade suas ideias realmente combinam.',
@@ -495,12 +503,15 @@ export const pt: Strings = {
     { icon: 'profile', title: 'Seu perfil', text: 'Um retrato completo das suas convicções' },
     { icon: 'compatibility', title: 'Compatibilidade', text: 'O quanto você realmente concorda com sua própria ideologia' }
   ],
-  exampleTitle: 'É assim que fica o seu resultado',
-  exampleCaption: 'Exemplo ilustrativo com dados reais do catálogo do 12 Axes.',
-  exampleCta: 'Quero ver o meu resultado',
   spectrumTitle: 'Descubra seu espectro político',
   spectrumLead:
     'O resultado ajuda a visualizar seu posicionamento político entre esquerda, direita e centro, além de identificar formas mais radicais, autoritárias ou libertárias que não cabem nesse eixo, como extrema direita, esquerda radical, terceira posição, libertarianismo e anarquismo.',
+  homeArchetypesTitle: (count) => `${count} arquétipos. Qual deles é o seu?`,
+  homeArchetypesPrev: 'Arquétipos anteriores',
+  homeArchetypesNext: 'Próximos arquétipos',
+  homeArchetypesAll: 'Ver todos os arquétipos',
+  faqShowAll: (count) => `Ver todas as ${count} perguntas`,
+  faqShowLess: 'Ver menos perguntas',
   faqTitle: 'Perguntas frequentes',
   faqLead: 'Tudo o que as pessoas costumam perguntar antes de fazer o teste.',
   navStart: 'Começar',
@@ -514,8 +525,8 @@ export const pt: Strings = {
   variantTitlePre: 'Você quer velocidade ou ',
   variantTitleEm: 'precisão?',
   backToStart: 'Voltar ao início',
-  depthLabel: 'Profundidade',
-  depthAria: (level) => `Profundidade ${level} de 3`,
+  depthLabel: 'Precisão',
+  depthAria: (level) => `Precisão ${level} de 3`,
   recommended: 'Recomendada',
   formatNotes: ['Todas as versões usam os mesmos 12 eixos', 'Anônimo, sem cadastro', 'Resultado imediato'],
   variantLead:
@@ -950,7 +961,7 @@ export const pt: Strings = {
   portraitAlt: (name) => `Retrato de ${name}`,
   portraitUnavailableAria: (name) => `Retrato indisponível de ${name}`,
   compatibilityAria: (pct) => `Compatibilidade: ${pct} por cento`,
-  matchWord: 'match',
+  matchWord: 'compatível',
   compatibilityLevels: {
     veryHigh: 'Compatibilidade muito alta',
     high: 'Compatibilidade alta',

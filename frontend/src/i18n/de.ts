@@ -128,7 +128,7 @@ export const de: DeepPartial<Strings> = {
     extreme: {
       label: 'Extrem',
       questionCount: '240 Fragen',
-      description: 'Erfahre die exakte Synthese deines Denkens mit 100 % Genauigkeit.',
+      description: 'Mehr Fragen, ein genaueres Ergebnis.',
       duration: 'Etwa 30 Min.',
       action: 'Extremversion starten'
     }
@@ -345,6 +345,7 @@ export const de: DeepPartial<Strings> = {
     moral: { label: 'Moral', leftPole: 'Progressivismus', rightPole: 'Traditionalismus' },
     tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Natur' }
   },
+  spectrumCatalog: (count, names) => `${count} Ideologien im Katalog, darunter ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -475,6 +476,12 @@ export const de: DeepPartial<Strings> = {
       answer: 'Es gibt drei Versionen: kurz mit 36 Fragen, voll mit 60 und extrem mit 240. Alle decken dieselben 12 Achsen ab; je mehr Fragen, desto genauer wird das Ergebnis in der Regel.'
     }
   ],
+  howDemo: {
+    statements: ["Einkäufe bei ausländischen Websites sollten steuerfrei sein.", "Kirchen und Tempel sollten Steuern zahlen wie jede andere Organisation.", "Der größte Teil der Steuern sollte in dem Land oder der Gemeinde bleiben, wo er erhoben wurde."],
+    hint: "Wähle eine Antwort und sieh, wie sich die Achse bewegt.",
+    next: "Nächste Aussage",
+    start: "Test starten"
+  },
   howTitle: 'So funktioniert der politische Test von 12 Axes',
   howLead:
     'Ein einfacher, visueller Test zur politischen Ideologie: Du antwortest auf Aussagen, 12 Axes berechnet deine Prozentwerte und zeigt, wo du in jeder Dimension im politischen Spektrum stehst.',
@@ -495,6 +502,7 @@ export const de: DeepPartial<Strings> = {
   axesGuideTitle: 'Was bedeutet jede Achse?',
   axesGuideLead:
     'Der Ideologietest von 12 Axes analysiert Föderalismus, politische Repräsentation, Demokratie, Wahlen, Einwanderung, internationalen Handel, Religion in der Politik, Wirtschaftspolitik, Moral und Technologie in getrennten Dimensionen.',
+  homeExampleNote: 'Beispiel mit echten Daten aus dem Katalog. Dein Ergebnis zeigt außerdem Parteien, den politischen Kompass, das ideale Land und Buchempfehlungen.',
   discoveryTitle: 'Ein vollständiges Porträt deiner politischen Überzeugungen',
   discoveryLead:
     'Mehr als links oder rechts: Dein Ergebnis zeigt, wer, wo und wie stark deine Ideen tatsächlich übereinstimmen.',
@@ -506,12 +514,15 @@ export const de: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Dein Profil', text: 'Ein vollständiges Porträt deiner Überzeugungen' },
     { icon: 'compatibility', title: 'Übereinstimmung', text: 'Wie sehr du wirklich mit deiner eigenen Ideologie übereinstimmst' }
   ],
-  exampleTitle: 'So sieht dein Ergebnis aus',
-  exampleCaption: 'Anschauliches Beispiel mit echten Daten aus dem Katalog von 12 Axes.',
-  exampleCta: 'Ich will mein Ergebnis sehen',
   spectrumTitle: 'Entdecke dein politisches Spektrum',
   spectrumLead:
     'Das Ergebnis hilft dir, deine politische Position zwischen links, rechts und Mitte zu sehen, und erkennt auch radikalere, autoritäre oder libertäre Formen außerhalb dieser Achse, etwa die extreme Rechte, die radikale Linke, die Dritte Position, Libertarismus und Anarchismus.',
+  homeArchetypesTitle: (count) => `${count} Archetypen. Welcher bist du?`,
+  homeArchetypesPrev: 'Vorherige Archetypen',
+  homeArchetypesNext: 'Nächste Archetypen',
+  homeArchetypesAll: 'Alle Archetypen ansehen',
+  faqShowAll: (count) => `Alle ${count} Fragen ansehen`,
+  faqShowLess: 'Weniger Fragen anzeigen',
   faqTitle: 'Häufig gestellte Fragen',
   faqLead: 'Alles, was man üblicherweise fragt, bevor man den Test macht.',
   navStart: 'Start',
@@ -525,8 +536,8 @@ export const de: DeepPartial<Strings> = {
   variantTitlePre: 'Willst du Tempo oder ',
   variantTitleEm: 'Genauigkeit?',
   backToStart: 'Zurück zum Start',
-  depthLabel: 'Tiefe',
-  depthAria: (level) => `Tiefe ${level} von 3`,
+  depthLabel: 'Präzision',
+  depthAria: (level) => `Präzision ${level} von 3`,
   recommended: 'Empfohlen',
   formatNotes: ['Alle Versionen nutzen dieselben 12 Achsen', 'Anonym, ohne Anmeldung', 'Sofort-Ergebnis'],
   variantLead:

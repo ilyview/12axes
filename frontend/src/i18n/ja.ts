@@ -128,7 +128,7 @@ export const ja: Strings = {
     extreme: {
       label: '究極版',
       questionCount: '240問',
-      description: '100%の精度で、あなたの考えの全体像がわかります。',
+      description: '質問が多いほど、結果はより正確になります。',
       duration: '約30分',
       action: '究極版を始める'
     }
@@ -345,6 +345,7 @@ export const ja: Strings = {
     moral: { label: '道徳', leftPole: '進歩主義', rightPole: '伝統主義' },
     tecnologia: { label: '技術', leftPole: 'テクノロジー', rightPole: '自然' }
   },
+  spectrumCatalog: (count, names) => `カタログには${names}など、${count}のイデオロギーがあります。`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -475,6 +476,12 @@ export const ja: Strings = {
       answer: '36問の短縮版、60問の完全版、240問の究極版の3種類があります。いずれも同じ12の軸を扱い、質問が多いほど結果は精密になります。'
     }
   ],
+  howDemo: {
+    statements: ["海外サイトでの買い物は非課税にすべきだ。", "教会や寺院も、ほかの団体と同じように税金を納めるべきだ。", "税金の大部分は、徴収された都道府県や市町村に残すべきだ。"],
+    hint: "回答を選ぶと、軸が動きます。",
+    next: "次の文へ",
+    start: "テストを始める"
+  },
   howTitle: '12 Axes政治診断の仕組み',
   howLead:
     'シンプルで視覚的な政治イデオロギー診断です。文に答えると12 Axesが割合を計算し、各次元で政治スペクトラムのどこにいるかを示します。',
@@ -495,6 +502,7 @@ export const ja: Strings = {
   axesGuideTitle: '各軸は何を意味しますか？',
   axesGuideLead:
     '12 Axesのイデオロギー診断は、連邦制、政治的代表、民主主義、選挙、移民、国際貿易、政治と宗教、経済政策、道徳、技術を別々の次元で分析します。',
+  homeExampleNote: 'カタログの実データを使った例です。あなたの結果には、政党、政治コンパス、理想の国、おすすめの本も表示されます。',
   discoveryTitle: 'あなたの政治的信念の全体像',
   discoveryLead:
     '左か右かだけではありません。あなたの考えが誰と、どこと、どのくらい一致するかがわかります。',
@@ -506,12 +514,15 @@ export const ja: Strings = {
     { icon: 'profile', title: 'あなたのプロフィール', text: '信念の全体像' },
     { icon: 'compatibility', title: '一致度', text: '自分のイデオロギーとどのくらい本当に一致するか' }
   ],
-  exampleTitle: '結果はこのように表示されます',
-  exampleCaption: '12 Axesのカタログの実データを使った例です。',
-  exampleCta: '自分の結果を見る',
   spectrumTitle: 'あなたの政治スペクトラムを知る',
   spectrumLead:
     '結果では、左派・右派・中道のどこにいるかを視覚的に確認でき、極右、急進左派、第三の立場、リバタリアニズム、アナキズムのように、その軸の外にある急進的・権威主義的・自由至上主義的な形も特定します。',
+  homeArchetypesTitle: (count) => `${count}のアーキタイプ。あなたはどれ？`,
+  homeArchetypesPrev: '前のアーキタイプ',
+  homeArchetypesNext: '次のアーキタイプ',
+  homeArchetypesAll: 'すべてのアーキタイプを見る',
+  faqShowAll: (count) => `${count}件の質問をすべて見る`,
+  faqShowLess: '質問を閉じる',
   faqTitle: 'よくある質問',
   faqLead: '診断の前によく聞かれることをまとめました。',
   navStart: '開始',
@@ -525,8 +536,8 @@ export const ja: Strings = {
   variantTitlePre: '速さと',
   variantTitleEm: '精度、どちらを選びますか？',
   backToStart: '最初に戻る',
-  depthLabel: '深さ',
-  depthAria: (level) => `深さ${level}（全3段階）`,
+  depthLabel: '精度',
+  depthAria: (level) => `精度${level}（全3段階）`,
   recommended: 'おすすめ',
   formatNotes: ['どの版も同じ12軸', '匿名・登録不要', 'すぐに結果'],
   variantLead:
