@@ -940,7 +940,7 @@ export const pt: Strings = {
   shareIdealGovernment: 'GOVERNO IDEAL',
   shareTimeline: 'LINHA DO TEMPO',
   shareLiving: 'PAÍSES PARA VIVER',
-  shareBestEra: 'ÉPOCA MAIS COMPATÍVEL',
+  shareBestEra: 'Época mais compatível',
   shareGovernmentFilePrefix: '12axes-governo-ideal',
   shareGovernmentTitle: 'Meu governo ideal | 12axes.vercel.app',
   shareGovernmentMessage: (leader) =>
@@ -961,7 +961,7 @@ export const pt: Strings = {
     `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
   shareNearbyPersonalities: 'PERSONALIDADES PRÓXIMAS',
   shareNearbyParties: 'PARTIDOS PRÓXIMOS',
-  shareValuesCompass: 'VALORES E BÚSSOLA',
+  shareValuesCompass: 'Valores e bússola',
   sharePersonalitiesFilePrefix: '12axes-personalidades',
   sharePersonalitiesTitle: 'As personalidades mais próximas do meu perfil | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
