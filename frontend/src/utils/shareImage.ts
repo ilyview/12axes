@@ -45,11 +45,11 @@ export async function createSharePng(result: QuizResult, quiz: QuizPayload, reli
   try {
     // Nya mode: the title is measured when the card is built, so the cute names must be here first.
     await Promise.all([loadShareFonts(), nyaNamesReady(2500)]);
-    const [{ toPng }, shareCard] = await Promise.all([import('html-to-image'), import('./shareCard')]);
+    const shareCard = await import('./shareCard');
     const { stage: builtStage, target } = shareCard.buildShareCard(result, quiz, religion);
     stage = builtStage;
     document.body.appendChild(stage);
-    return await shareCard.renderSharePng(target, toPng);
+    return await shareCard.renderSharePng(target);
   } finally {
     stage?.remove();
   }
