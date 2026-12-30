@@ -329,6 +329,7 @@ export const zh: Strings = {
     moral: { label: '道德', leftPole: '进步主义', rightPole: '传统主义' },
     tecnologia: { label: '科技', leftPole: '技术', rightPole: '自然' }
   },
+  spectrumCatalog: (count, names) => `目录中有 ${count} 种意识形态，例如${names}。`,
   spectrumItems: [
     { id: 'left-radical', label: '激进左翼', tone: 'darkred', description: '革命的或极权的一党制共产主义，实行计划经济、高度中央集权和国家权力集中。' },
     { id: 'left', label: '左翼', tone: 'green', description: '主张社会民主、进步主义，以及在自由民主框架内国家更多干预经济。' },
@@ -356,6 +357,12 @@ export const zh: Strings = {
     { question: '能知道哪个国家或政治人物和我相配吗？', answer: '能。除了意识形态，结果还会把你的画像与现今国家、历史政权和政治人物比较，列出最匹配和离你最远的。' },
     { question: '政治测试有多少道题？', answer: '共三个版本：42题的快速版、70题的完整版和275题的极限版。三者覆盖同样的14条轴，题目越多，结果通常越精确。' }
   ],
+  howDemo: {
+    statements: ["在境外网站购物应当免税。", "教会和寺庙应当像其他组织一样纳税。", "大部分税款应当留在征收它的省份或城市。"],
+    hint: "选择一个答案，看看坐标轴如何移动。",
+    next: "下一条陈述",
+    start: "开始测试"
+  },
   howTitle: '12 Axes政治测试怎么玩',
   howLead: '一个简单直观的政治意识形态测试：你对一些陈述表态，12 Axes计算百分比，展示你在政治光谱各个维度上的位置。',
   steps: [
@@ -365,6 +372,7 @@ export const zh: Strings = {
   ],
   axesGuideTitle: '每条轴代表什么？',
   axesGuideLead: '12 Axes意识形态测试从不同维度分析联邦制、政治代议、民主、选举、移民、国际贸易、宗教参政、经济政策、道德和科技。',
+  homeExampleNote: '示例使用目录中的真实数据。你的结果还包括政党、政治罗盘、理想国家和推荐书籍。',
   discoveryTitle: '一幅完整的政治信念画像',
   discoveryLead: '不只是左或右：结果告诉你，你的想法实际上与谁、与哪里、以多大程度相合。',
   discoveryItems: [
@@ -375,11 +383,14 @@ export const zh: Strings = {
     { icon: 'profile', title: '你的画像', text: '一幅完整的信念画像' },
     { icon: 'compatibility', title: '匹配度', text: '你到底有多认同自己的意识形态' }
   ],
-  exampleTitle: '你的结果长这样',
-  exampleCaption: '示例使用12 Axes资料库中的真实数据。',
-  exampleCta: '我想看我的结果',
   spectrumTitle: '发现你在政治光谱上的位置',
   spectrumLead: '结果帮助你看清自己在左翼、右翼与中间派之间的位置，也能识别落在这条轴之外的更激进、威权或自由意志主义形态，例如极右翼、激进左翼、第三立场、自由意志主义和无政府主义。',
+  homeArchetypesTitle: (count) => `${count} 种原型，你是哪一种？`,
+  homeArchetypesPrev: '上一组原型',
+  homeArchetypesNext: '下一组原型',
+  homeArchetypesAll: '查看全部原型',
+  faqShowAll: (count) => `查看全部 ${count} 个问题`,
+  faqShowLess: '收起问题',
   faqTitle: '常见问题',
   faqLead: '做测试前大家常问的问题。',
   navStart: '开始',
@@ -392,8 +403,8 @@ export const zh: Strings = {
   variantTitlePre: '你要速度还是',
   variantTitleEm: '精度？',
   backToStart: '返回开头',
-  depthLabel: '深度',
-  depthAria: (level) => `深度${level}/3`,
+  depthLabel: '精确度',
+  depthAria: (level) => `精确度${level}/3`,
   recommended: '推荐',
   formatNotes: ['所有版本使用同样的14条轴', '匿名，无需注册', '即时出结果'],
   variantLead: '简短版很快给出结果；完整版精度更高，让结果更贴近各意识形态画像。',

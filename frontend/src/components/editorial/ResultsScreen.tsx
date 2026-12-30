@@ -554,7 +554,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           </SafeSection>
 
           <SafeSection name="IdeologiesSection">
-          <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
+          <IdeologiesSection others={result.matches.slice(1, 5)} distant={result.bottomIdeologyMatch} />
           </SafeSection>
 
           <SafeSection name="CustomIdeologiesSection">

@@ -128,7 +128,7 @@ export const it: DeepPartial<Strings> = {
     extreme: {
       label: 'Estrema',
       questionCount: '275 domande',
-      description: 'Conosci la sintesi esatta del tuo pensiero con una precisione del 100%.',
+      description: 'Più domande, un risultato più preciso.',
       duration: 'Circa 30 min',
       action: 'Avvia la versione estrema'
     }
@@ -353,6 +353,7 @@ export const it: DeepPartial<Strings> = {
     metodo: { label: 'Metodo', leftPole: 'Gradualismo', rightPole: 'Rottura' },
     distribuicao: { label: 'Distribuzione', leftPole: 'Egualitario', rightPole: 'Meritocratico' }
   },
+  spectrumCatalog: (count, names) => `${count} ideologie nel catalogo, come ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -483,6 +484,12 @@ export const it: DeepPartial<Strings> = {
       answer: 'Ci sono tre versioni: rapida, con 42 domande, completa, con 70, ed estrema, con 275. Tutte coprono gli stessi 14 assi; più domande ci sono, più il risultato tende a essere preciso.'
     }
   ],
+  howDemo: {
+    statements: ["Gli acquisti su siti stranieri dovrebbero essere esenti da imposte.", "Chiese e templi dovrebbero pagare le tasse come qualsiasi altra organizzazione.", "La maggior parte delle imposte dovrebbe restare nella regione o nel comune in cui è stata raccolta."],
+    hint: "Scegli una risposta e guarda l’asse muoversi.",
+    next: "Prossima affermazione",
+    start: "Inizia il test"
+  },
   howTitle: 'Come funziona il quiz politico 12 Axes',
   howLead:
     'Un test sull\'ideologia politica semplice e visivo: rispondi ad affermazioni, 12 Axes calcola le tue percentuali e mostra dove ti collochi nello spettro politico in ogni dimensione.',
@@ -503,6 +510,7 @@ export const it: DeepPartial<Strings> = {
   axesGuideTitle: 'Che cosa significa ogni asse?',
   axesGuideLead:
     'Il test sulle ideologie 12 Axes analizza federalismo, rappresentanza politica, democrazia, elezioni, immigrazione, commercio internazionale, religione in politica, politica economica, morale e tecnologia in dimensioni separate.',
+  homeExampleNote: 'Esempio con dati reali del catalogo. Il tuo risultato include anche partiti, bussola politica, paese ideale e libri consigliati.',
   discoveryTitle: 'Un ritratto completo delle tue convinzioni politiche',
   discoveryLead:
     'Più che sinistra o destra: il tuo risultato mostra chi, dove e con quale intensità le tue idee si allineano davvero.',
@@ -514,12 +522,15 @@ export const it: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Il tuo profilo', text: 'Un ritratto completo delle tue convinzioni' },
     { icon: 'compatibility', title: 'Compatibilità', text: 'Quanto sei davvero d\'accordo con la tua stessa ideologia' }
   ],
-  exampleTitle: 'Ecco come appare il tuo risultato',
-  exampleCaption: 'Esempio illustrativo con dati reali del catalogo di 12 Axes.',
-  exampleCta: 'Voglio vedere il mio risultato',
   spectrumTitle: 'Scopri il tuo spettro politico',
   spectrumLead:
     "Il risultato ti aiuta a visualizzare la tua posizione politica tra sinistra, destra e centro, e individua anche forme più radicali, autoritarie o libertarie che escono da quell'asse, come estrema destra, sinistra radicale, terza posizione, libertarismo e anarchismo.",
+  homeArchetypesTitle: (count) => `${count} archetipi. Qual è il tuo?`,
+  homeArchetypesPrev: 'Archetipi precedenti',
+  homeArchetypesNext: 'Archetipi successivi',
+  homeArchetypesAll: 'Vedi tutti gli archetipi',
+  faqShowAll: (count) => `Vedi tutte le ${count} domande`,
+  faqShowLess: 'Vedi meno domande',
   faqTitle: 'Domande frequenti',
   faqLead: 'Tutto ciò che di solito si chiede prima di fare il test.',
   navStart: 'Inizio',
@@ -533,8 +544,8 @@ export const it: DeepPartial<Strings> = {
   variantTitlePre: 'Vuoi velocità o ',
   variantTitleEm: 'precisione?',
   backToStart: "Torna all'inizio",
-  depthLabel: 'Profondità',
-  depthAria: (level) => `Profondità ${level} di 3`,
+  depthLabel: 'Precisione',
+  depthAria: (level) => `Precisione ${level} di 3`,
   recommended: 'Consigliata',
   formatNotes: ['Tutte le versioni usano gli stessi 14 assi', 'Anonimo, senza registrazione', 'Risultato immediato'],
   variantLead:

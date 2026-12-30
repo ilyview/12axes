@@ -15,7 +15,7 @@ import {
   type PersonResult,
   type ResultVector
 } from '../../utils/peopleCompare';
-import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
+import { Logo, SiteFooter } from '../editorial/primitives';
 import { UiDesignToggle } from '../UiDesignToggle';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { SharePhoneStage } from '../results/SharePhoneStage';
@@ -322,7 +322,7 @@ export function ComparePeoplePage() {
           <Logo href={home} />
           <UiDesignToggle />
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
-            {t.navTakeTest} <ArrowIcon />
+            {t.navTakeTest}
           </a>
         </div>
       </header>

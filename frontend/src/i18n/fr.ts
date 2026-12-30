@@ -128,7 +128,7 @@ export const fr: DeepPartial<Strings> = {
     extreme: {
       label: 'Extrême',
       questionCount: '275 questions',
-      description: 'Connaissez la synthèse exacte de votre pensée avec une précision de 100 %.',
+      description: 'Plus de questions, un résultat plus précis.',
       duration: 'Environ 30 min',
       action: 'Commencer la version extrême'
     }
@@ -345,6 +345,7 @@ export const fr: DeepPartial<Strings> = {
     moral: { label: 'Morale', leftPole: 'Progressisme', rightPole: 'Traditionalisme' },
     tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Nature' }
   },
+  spectrumCatalog: (count, names) => `${count} idéologies au catalogue, comme ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -475,6 +476,12 @@ export const fr: DeepPartial<Strings> = {
       answer: 'Il existe trois versions : rapide, avec 42 questions, complète, avec 70, et extrême, avec 275. Toutes couvrent les mêmes 14 axes ; plus il y a de questions, plus le résultat tend à être précis.'
     }
   ],
+  howDemo: {
+    statements: ["Les achats sur des sites étrangers devraient être exonérés de taxes.", "Les églises et les temples devraient payer des impôts comme toute autre organisation.", "La plus grande partie des impôts devrait rester dans la région ou la commune où elle a été collectée."],
+    hint: "Choisis une réponse et regarde l’axe bouger.",
+    next: "Affirmation suivante",
+    start: "Commencer le test"
+  },
   howTitle: 'Comment fonctionne le test politique 12 Axes',
   howLead:
     'Un test d’idéologie politique simple et visuel : vous répondez à des affirmations, 12 Axes calcule vos pourcentages et montre où vous vous situez sur le spectre politique dans chaque dimension.',
@@ -495,6 +502,7 @@ export const fr: DeepPartial<Strings> = {
   axesGuideTitle: 'Que signifie chaque axe ?',
   axesGuideLead:
     'Le test d’idéologie 12 Axes analyse le fédéralisme, la représentation politique, la démocratie, les élections, l’immigration, le commerce international, la religion en politique, la politique économique, la morale et la technologie dans des dimensions séparées.',
+  homeExampleNote: 'Exemple avec des données réelles du catalogue. Ton résultat présente aussi des partis, la boussole politique, le pays idéal et des livres recommandés.',
   discoveryTitle: 'Un portrait complet de vos convictions politiques',
   discoveryLead:
     'Plus que gauche ou droite : votre résultat montre qui, où et avec quelle force vos idées s’alignent réellement.',
@@ -506,12 +514,15 @@ export const fr: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Votre profil', text: 'Un portrait complet de vos convictions' },
     { icon: 'compatibility', title: 'Compatibilité', text: 'À quel point vous adhérez réellement à votre propre idéologie' }
   ],
-  exampleTitle: 'Voici à quoi ressemble votre résultat',
-  exampleCaption: 'Exemple illustratif utilisant des données réelles du catalogue 12 Axes.',
-  exampleCta: 'Je veux voir mon résultat',
   spectrumTitle: 'Découvrez votre spectre politique',
   spectrumLead:
     'Le résultat vous aide à visualiser votre position politique entre gauche, droite et centre, et identifie aussi des formes plus radicales, autoritaires ou libertaires qui sortent de cet axe, comme l’extrême droite, la gauche radicale, la troisième position, le libertarianisme et l’anarchisme.',
+  homeArchetypesTitle: (count) => `${count} archétypes. Lequel est le tien ?`,
+  homeArchetypesPrev: 'Archétypes précédents',
+  homeArchetypesNext: 'Archétypes suivants',
+  homeArchetypesAll: 'Voir tous les archétypes',
+  faqShowAll: (count) => `Voir les ${count} questions`,
+  faqShowLess: 'Voir moins de questions',
   faqTitle: 'Questions fréquentes',
   faqLead: 'Tout ce que l’on demande habituellement avant de passer le test.',
   navStart: 'Accueil',
@@ -525,8 +536,8 @@ export const fr: DeepPartial<Strings> = {
   variantTitlePre: 'Voulez-vous de la vitesse ou de la ',
   variantTitleEm: 'précision ?',
   backToStart: 'Retour au début',
-  depthLabel: 'Profondeur',
-  depthAria: (level) => `Profondeur ${level} sur 3`,
+  depthLabel: 'Précision',
+  depthAria: (level) => `Précision ${level} sur 3`,
   recommended: 'Recommandé',
   formatNotes: ['Toutes les versions utilisent les mêmes 14 axes', 'Anonyme, sans inscription', 'Résultat immédiat'],
   variantLead:

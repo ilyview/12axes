@@ -472,6 +472,13 @@ html[data-nya-hyper] h3 {
   animation: nya-shine 5s linear infinite;
   filter: drop-shadow(0 2px 0 #fff) drop-shadow(0 0 8px rgba(255, 140, 200, 0.6));
 }
+/* spectrum strips on the home page: the clipped gradient does not reach the rotated button text */
+html[data-nya-hyper] .e-picker li h3 {
+  background: none;
+  color: inherit !important;
+  animation: none;
+  filter: none;
+}
 html[data-nya-hyper] h1::after,
 html[data-nya-hyper] h2::after {
   content: " ✧";

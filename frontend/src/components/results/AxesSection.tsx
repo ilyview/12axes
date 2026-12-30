@@ -84,7 +84,7 @@ export function AxesSection({ axes, results, religion, onEditAnswers, onSimulate
   }
 
   return (
-    <section className={draft ? 'e-panel e-simulating' : 'e-panel'} id="eixos-resultado" data-reveal onKeyDown={onKeyDown}>
+    <section className={draft ? 'e-panel e-simulating' : 'e-panel'} id="eixos-resultado" onKeyDown={onKeyDown}>
       <h2 className="e-sec-title">
         {/* Resultado antigo tem só 12 eixos: o número do título acompanha o que está na tela. */}
         {t.axesSectionTitle.replace(/\b14\b/, String(axes.length))}
@@ -193,7 +193,13 @@ export function AxisRow({
     <li className="e-axis-row" style={style}>
       <div className="e-axis-row-head">
         <h3>{result.label}</h3>
-        <span className="e-axis-value">{balanced ? result.intensity : `${winnerPct}% ${result.dominantPole}`}</span>
+        <span className="e-axis-value">{balanced ? (
+          result.intensity
+        ) : (
+          <>
+            <strong>{winnerPct}%</strong> <span>{result.dominantPole}</span>
+          </>
+        )}</span>
       </div>
       <div
         className="e-atrack"

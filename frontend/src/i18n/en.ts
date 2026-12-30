@@ -128,7 +128,7 @@ export const en: Strings = {
     extreme: {
       label: 'Extreme',
       questionCount: '275 questions',
-      description: 'Know the exact synthesis of your thinking with 100% precision.',
+      description: 'More questions, a more precise result.',
       duration: 'About 30 min',
       action: 'Start extreme version'
     }
@@ -353,6 +353,7 @@ export const en: Strings = {
     metodo: { label: 'Method', leftPole: 'Gradualism', rightPole: 'Rupture' },
     distribuicao: { label: 'Distribution', leftPole: 'Egalitarian', rightPole: 'Meritocratic' }
   },
+  spectrumCatalog: (count, names) => `${count} ideologies in the catalog, such as ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',
@@ -483,6 +484,12 @@ export const en: Strings = {
       answer: 'There are three versions: quick, with 42 questions, full, with 70, and extreme, with 275. All cover the same 14 axes; the more questions, the more precise the result tends to be.'
     }
   ],
+  howDemo: {
+    statements: ["Purchases from foreign websites should be tax-free.", "Churches and temples should pay taxes like any other organization.", "Most taxes should stay in the state or city where they were collected."],
+    hint: "Pick an answer and watch the axis move.",
+    next: "Next statement",
+    start: "Start the test"
+  },
   howTitle: 'How the 12 Axes political quiz works',
   howLead:
     'A simple, visual political ideology test: you respond to statements, 12 Axes calculates your percentages, and shows where you stand on the political spectrum in each dimension.',
@@ -503,6 +510,7 @@ export const en: Strings = {
   axesGuideTitle: 'What does each axis mean?',
   axesGuideLead:
     'The 12 Axes ideology test analyzes federalism, political representation, democracy, elections, immigration, international trade, religion in politics, economic policy, morality, and technology in separate dimensions.',
+  homeExampleNote: 'An example with real data from the catalog. Your result also includes parties, a political compass, an ideal country and recommended books.',
   discoveryTitle: 'A complete portrait of your political convictions',
   discoveryLead:
     'More than left or right: your result shows who, where, and how strongly your ideas actually align.',
@@ -514,12 +522,15 @@ export const en: Strings = {
     { icon: 'profile', title: 'Your profile', text: 'A complete portrait of your convictions' },
     { icon: 'compatibility', title: 'Compatibility', text: 'How much you truly agree with your own ideology' }
   ],
-  exampleTitle: "Here's what your result looks like",
-  exampleCaption: 'Illustrative example using real data from the 12 Axes catalog.',
-  exampleCta: 'I want to see my result',
   spectrumTitle: 'Discover your political spectrum',
   spectrumLead:
     'The result helps you visualize your political position between left, right, and center, and also identifies more radical, authoritarian, or libertarian forms that fall outside that axis, such as far-right, radical left, third position, libertarianism, and anarchism.',
+  homeArchetypesTitle: (count) => `${count} archetypes. Which one is yours?`,
+  homeArchetypesPrev: 'Previous archetypes',
+  homeArchetypesNext: 'Next archetypes',
+  homeArchetypesAll: 'See all archetypes',
+  faqShowAll: (count) => `See all ${count} questions`,
+  faqShowLess: 'See fewer questions',
   faqTitle: 'Frequently asked questions',
   faqLead: 'Everything people usually ask before taking the test.',
   navStart: 'Start',
@@ -533,8 +544,8 @@ export const en: Strings = {
   variantTitlePre: 'Do you want speed or ',
   variantTitleEm: 'precision?',
   backToStart: 'Back to start',
-  depthLabel: 'Depth',
-  depthAria: (level) => `Depth ${level} of 3`,
+  depthLabel: 'Precision',
+  depthAria: (level) => `Precision ${level} of 3`,
   recommended: 'Recommended',
   formatNotes: ['All versions use the same 14 axes', 'Anonymous, no sign-up', 'Instant result'],
   variantLead:

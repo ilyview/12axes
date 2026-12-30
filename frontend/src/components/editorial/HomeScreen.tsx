@@ -1,16 +1,20 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LANG, t } from '../../i18n';
 import type { ExampleResult } from '../../data/exampleResult';
 import type { Axis, AxisResult, QuizVariant } from '../../types/quiz';
-import { AxisIcon, PoleIcon } from '../AxisIcon';
+import { PoleIcon } from '../AxisIcon';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
-import { catStyle, localCatStyle, SPECTRUM_ORDER } from '../../utils/ideologyColors';
+import { catStyle } from '../../utils/ideologyColors';
 import { assetUrl, retryLocalAsset } from '../../utils/assetUrl';
 import { HomeLastResult } from './HomeLastResult';
+import { ArchetypeStrip } from './ArchetypeStrip';
+import { FaqList } from './FaqList';
+import { HowDemo } from './HowDemo';
+import { SpectrumPicker } from './SpectrumPicker';
 import type { LastResult } from '../../utils/lastResult';
 import { QUIZ_FORMATS } from './formats';
-import { ArrowIcon, ClockIcon, pct, Ring, SafeImg } from './primitives';
+import { pct, Ring, SafeImg } from './primitives';
 
 interface HomeScreenProps {
   example: ExampleResult | null;
@@ -24,59 +28,28 @@ interface HomeScreenProps {
   onStart: (variant: QuizVariant) => void;
 }
 
-const DISCOVERY_ICONS: Record<string, ReactNode> = {
-  ideology: (
-    <>
-      <path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z" />
-      <path d="M4 19a2 2 0 0 1 2-2h13" />
-      <path d="M9 7h6" />
-    </>
-  ),
-  country: (
-    <>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18" />
-      <path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18Z" />
-    </>
-  ),
-  personality: (
-    <>
-      <circle cx="12" cy="8" r="4" />
-      <path d="M4 21a8 8 0 0 1 16 0" />
-    </>
-  ),
-  books: (
-    <>
-      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-      <path d="M22 3h-6a4 4 0 0 1-4 4v14a3 3 0 0 1 3-3h7z" />
-    </>
-  ),
-  profile: (
-    <>
-      <rect x="3" y="4" width="18" height="16" rx="2" />
-      <circle cx="9" cy="11" r="2.5" />
-      <path d="M5.5 17a3.5 3.5 0 0 1 7 0" />
-      <path d="M15 10h3" />
-      <path d="M15 14h3" />
-    </>
-  ),
-  compatibility: (
-    <>
-      <path d="M19 5 5 19" />
-      <circle cx="7" cy="7" r="2.5" />
-      <circle cx="17" cy="17" r="2.5" />
-    </>
-  )
-};
-
 export function HomeScreen({ example, examples, axes, lastResult, showBelowFold, onOpenChooser, onStart }: HomeScreenProps) {
   const style = (example ? catStyle(example.ideology.category) : undefined) as CSSProperties | undefined;
   const exampleCard = example && (
     <>
-      <p className="e-hero-example-label">{t.heroTeaserTag}</p>
       {examples.length > 1 ? <HeroDeck examples={examples} /> : <HeroExample example={example} />}
+      <p className="e-hero-caption">{t.heroTeaserTag}</p>
     </>
   );
+
+  // Na seção das versões o botão cheio é o dela: o "Começar" do cabeçalho vira contorno (só um cheio por tela).
+  useEffect(() => {
+    const section = showBelowFold ? document.getElementById('versoes') : null;
+    if (!section) {
+      return undefined;
+    }
+    const observer = new IntersectionObserver(([entry]) => document.body.classList.toggle('is-on-versions', entry.isIntersecting));
+    observer.observe(section);
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove('is-on-versions');
+    };
+  }, [showBelowFold]);
 
   return (
     <div className="ed" style={style}>
@@ -95,40 +68,25 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             <ul className="e-hero-fmts" aria-label={t.variantTitlePre + t.variantTitleEm}>
               {QUIZ_FORMATS.map((format) => (
                 <li key={format.variant}>
-                  <button className="e-hero-fmt" type="button" onClick={() => onStart(format.variant)} aria-label={format.action}>
-                    <span className="e-hero-fmt-main">
-                      <span className="e-hero-fmt-top">
-                        <span className="e-fmt-tag">{format.label}</span>
-                        {format.featured && <span className="e-hero-fmt-rec">{t.recommended}</span>}
-                      </span>
-                      <span className="e-hero-fmt-num">
-                        <strong>{format.count}</strong> {format.countWord}
-                      </span>
+                  <button className={format.featured ? 'e-hero-fmt is-rec' : 'e-hero-fmt'} type="button" onClick={() => onStart(format.variant)} aria-label={format.action}>
+                    <span className="e-hero-fmt-box">
+                      {format.featured && <em>{t.recommended}</em>}
+                      <strong>{format.count}</strong>
+                      <span>{format.countWord}</span>
                     </span>
                     <span className="e-hero-fmt-meta">
-                      <span>
-                        <ClockIcon />
-                        {format.duration}
-                      </span>
+                      <span>{format.duration}</span>
                       <span className="e-hero-fmt-depth" role="img" aria-label={t.depthAria(format.depth)}>
                         {t.depthLabel}
-                        <span className="e-depth" aria-hidden="true">
+                        <span className="e-hero-fmt-bars" aria-hidden="true">
                           {[1, 2, 3].map((level) => (
-                            <i key={level} className={level <= format.depth ? 'e-on' : undefined} />
+                            <i key={level} className={level <= format.depth ? 'is-on' : undefined} />
                           ))}
                         </span>
                       </span>
                     </span>
-                    <span className="e-hero-fmt-go" aria-hidden="true">
-                      <ArrowIcon />
-                    </span>
                   </button>
                 </li>
-              ))}
-            </ul>
-            <ul className="e-hero-labels">
-              {t.heroLabels.map((label) => (
-                <li key={label}>{label}</li>
               ))}
             </ul>
           </div>
@@ -144,162 +102,112 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
 
       {showBelowFold && (
         <>
-          <section className="e-sec" id="descubra" style={{ paddingTop: 24 }}>
-            <div className="e-wrap" data-reveal>
+          <section className="e-sec e-portrait" id="descubra">
+            <div className="e-wrap">
               <div className="e-split-head">
                 <div>
                   <h2>{t.discoveryTitle}</h2>
                 </div>
                 <p className="e-lead">{t.discoveryLead}</p>
               </div>
-              <ul className="e-disc-list">
-                {t.discoveryItems.map((item) => (
-                  <li className="e-disc-item" key={item.title}>
-                    <svg className="e-ico" viewBox="0 0 24 24" aria-hidden="true">
-                      {DISCOVERY_ICONS[item.icon]}
-                    </svg>
-                    <div>
-                      <h3>{item.title}</h3>
-                      <p>{item.text}</p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
+              {example && <ExampleMosaic example={example} />}
+              <p className="e-portrait-note">{t.homeExampleNote}</p>
             </div>
           </section>
 
-          <section className="e-sec e-example" id="exemplo">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.exampleTitle}</h2>
-              </div>
-              {example && <ExampleGrid example={example} />}
-              <div className="e-ex-foot">
-                <p>{t.exampleCaption}</p>
-                <button className="e-btn e-btn-primary" type="button" onClick={onOpenChooser}>
-                  {t.exampleCta} <ArrowIcon />
-                </button>
-              </div>
-            </div>
-          </section>
-
-          <section className="e-sec e-dark" id="como-funciona">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
+          <section className="e-sec e-dark e-how" id="como-funciona">
+            <div className="e-wrap">
+              <div>
                 <h2>{t.howTitle}</h2>
                 <p className="e-lead">{t.howLead}</p>
               </div>
-              <ol className="e-steps">
-                {t.steps.map((step, index) => (
-                  <li className="e-step" key={step.title}>
-                    <span className="e-n">{String(index + 1).padStart(2, '0')}</span>
-                    <h3>{step.title}</h3>
-                    <p>{step.text}</p>
-                  </li>
-                ))}
-              </ol>
+              <HowDemo axes={axes} onStart={onOpenChooser} />
             </div>
           </section>
 
-          <section className="e-sec" id="guia-eixos">
-            <div className="e-wrap" data-reveal>
+          <section className="e-sec e-guide" id="guia-eixos">
+            <div className="e-wrap">
               <div className="e-split-head">
                 <div>
                   <h2>{t.axesGuideTitle}</h2>
                 </div>
                 <p className="e-lead">{t.axesGuideLead}</p>
               </div>
-              <ul className="e-axes-grid">
-                {axes.map((axis, index) => (
-                  <li className="e-axis-card" key={axis.id}>
-                    <div className="e-axis-top">
-                      <span className="e-num">{String(index + 1).padStart(2, '0')}</span>
-                      <h3>{axis.label}</h3>
-                    </div>
-                    <p className="e-poles">
-                      <PoleIcon axisId={axis.id} side="left" className="e-ico" />
-                      <span>{axis.leftPole}</span>
-                      <em>↔</em>
-                      <span>{axis.rightPole}</span>
-                      <PoleIcon axisId={axis.id} side="right" className="e-ico" />
-                    </p>
-                    <p>{t.axisExplanations[axis.id]}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-
-          <section className="e-sec e-spectrum" id="espectro-politico">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.spectrumTitle}</h2>
-                <p className="e-lead">{t.spectrumLead}</p>
-              </div>
-              <div className="e-spec-bar" role="img" aria-label={t.spectrumBarAria}>
-                {SPECTRUM_ORDER.map((color) => (
-                  <span key={color.key} style={{ background: color.base }} />
-                ))}
-              </div>
-              <ul className="e-spec-grid">
-                {t.spectrumItems.map((item) => (
-                  <li className="e-spec-card" key={item.id} style={localCatStyle(item.id) as CSSProperties}>
-                    <span className="e-spec-dot" />
-                    <h3>{item.label}</h3>
-                    <p>{item.description}</p>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-
-          <section className="e-sec e-faq" id="faq">
-            <div className="e-wrap" data-reveal>
-              <div>
-                <h2>{t.faqTitle}</h2>
-                <p className="e-lead">{t.faqLead}</p>
-              </div>
-              <div className="e-faq-list">
-                {t.faqItems.map((item) => (
-                  <details key={item.question}>
+              {/* A explicação fica no HTML mesmo fechada: o buscador e o leitor de tela a alcançam. */}
+              <div className="e-guide-list">
+                {axes.map((axis) => (
+                  <details key={axis.id} style={{ '--l': axis.leftColor, '--r': axis.rightColor } as CSSProperties}>
                     <summary>
-                      {item.question}
-                      <span className="e-plus" aria-hidden="true" />
+                      <span className="e-guide-top">
+                        <h3>{axis.label}</h3>
+                        <span className="e-plus" aria-hidden="true" />
+                      </span>
+                      <span className="e-guide-poles">
+                        <span>
+                          <PoleIcon axisId={axis.id} side="left" className="e-guide-ico" />
+                          {axis.leftPole}
+                        </span>
+                        <i aria-hidden="true" />
+                        <span>
+                          {axis.rightPole}
+                          <PoleIcon axisId={axis.id} side="right" className="e-guide-ico" />
+                        </span>
+                      </span>
                     </summary>
-                    <p>{item.answer}</p>
+                    <p>{t.axisExplanations[axis.id]}</p>
                   </details>
                 ))}
               </div>
             </div>
           </section>
 
-          <section className="e-sec e-dark" id="versoes">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.versionsTitle}</h2>
+          <section className="e-sec e-picker-sec" id="espectro-politico">
+            <div className="e-wrap">
+              <div className="e-split-head">
+                <div>
+                  <h2>{t.spectrumTitle}</h2>
+                </div>
+                <p className="e-lead">{t.spectrumLead}</p>
+              </div>
+              <SpectrumPicker />
+            </div>
+          </section>
+
+          <ArchetypeStrip />
+
+          <section className="e-sec e-faq" id="faq">
+            <div className="e-wrap">
+              <div>
+                <h2>{t.faqTitle}</h2>
+                <p className="e-lead">{t.faqLead}</p>
+              </div>
+              <FaqList />
+            </div>
+          </section>
+
+          <section className="e-sec e-depth" id="versoes">
+            <div className="e-wrap">
+              <div className="e-split-head">
+                <div>
+                  <h2>{t.versionsTitle}</h2>
+                </div>
                 <p className="e-lead">{t.versionsLead}</p>
               </div>
-              <ul className="e-ver-grid">
+              <ul>
                 {QUIZ_FORMATS.map((format) => (
-                  <li className={format.featured ? 'e-ver-card e-hi' : 'e-ver-card'} key={format.variant}>
-                    <div className="e-ver-top">
-                      <span className="e-ver-tag">{format.label}</span>
-                      {format.featured && <span className="e-rec">{t.recommended}</span>}
+                  <li key={format.variant}>
+                    <div className="e-depth-name">
+                      <h3>
+                        {format.count} {format.countWord}
+                      </h3>
+                      <p>
+                        {format.duration}
+                        {format.featured && <strong>{t.recommended}</strong>}
+                      </p>
                     </div>
-                    <p className="e-ver-num">
-                      <strong>{format.count}</strong> {format.countWord}
-                    </p>
-                    <p className="e-ver-desc">{format.description}</p>
-                    <p className="e-ver-time">
-                      <ClockIcon />
-                      {format.duration}
-                    </p>
-                    <button
-                      className={format.featured ? 'e-btn e-btn-light' : 'e-btn e-btn-primary'}
-                      type="button"
-                      onClick={() => onStart(format.variant)}
-                    >
-                      {format.action} <ArrowIcon />
+                    <p className="e-depth-desc">{format.description}</p>
+                    <button className={format.featured ? 'e-btn e-btn-primary' : 'e-btn e-btn-ghost'} type="button" onClick={() => onStart(format.variant)}>
+                      {format.action}
                     </button>
                   </li>
                 ))}
@@ -312,70 +220,66 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
   );
 }
 
-function ExampleGrid({ example }: { example: ExampleResult }) {
+function ExampleMosaic({ example }: { example: ExampleResult }) {
   const { ideology, country, personality } = example;
-  const flagSrc = resolveCountryFlagSrc(country.flagPath);
-  const portraitSrc = resolvePersonalityImageSrc(personality.imagePath);
 
   return (
-    <div className="e-ex-grid">
-      <article className="e-card">
-        <div className="e-ex-main-head">
+    <div className="e-mosaic">
+      <article className="e-mosaic-ideo">
+        <div className="e-mosaic-head">
           <div>
-            <span className="e-tag e-tag-solid">{ideology.category}</span>
-            <h3 className={ideology.name.length >= 18 ? 'e-long-name' : undefined}>{ideology.name}</h3>
+            <p>{ideology.category}</p>
+            <h3>{ideology.name}</h3>
           </div>
-          <Ring pct={ideology.compatibility} size={112} stroke={5} sized={false} />
+          <strong>{pct(ideology.compatibility)}%</strong>
         </div>
-        <p className="e-ex-desc">{ideology.description}</p>
-        <div className="e-ex-axes">
+        <p className="e-mosaic-desc">{ideology.description}</p>
+        <ul className="e-mosaic-axes">
           {example.axes.map((axis) => (
-            <ExampleAxis key={axis.axisId} axis={axis} />
+            <MosaicAxis key={axis.axisId} axis={axis} />
           ))}
+        </ul>
+      </article>
+      <article className="e-mosaic-photo">
+        <SafeImg
+          className="e-mosaic-portrait"
+          src={resolvePersonalityImageSrc(personality.imagePath)}
+          alt={t.portraitAlt(personality.name)}
+          fallback={personalityInitials(personality.name)}
+        />
+        <div>
+          <strong>{pct(personality.compatibility)}%</strong>
+          <h3>{personality.name}</h3>
+          <p>{t.personalityKicker}</p>
         </div>
       </article>
-      <div className="e-ex-side">
-        <article className="e-card e-mini">
-          <SafeImg className="e-flag" src={flagSrc} alt={t.flagAlt(t.flagLabel, country.name)} fallback={t.flagUnavailable} />
-          <div>
-            <div className="e-mini-top">
-              <span className="e-tag e-tag-cat">{t.countryKicker}</span>
-              <span className="e-tag e-tag-solid">
-                {pct(country.compatibility)}% {t.matchWord}
-              </span>
-            </div>
-            <h3>{country.name}</h3>
-            <p className="e-meta">
-              <span className="e-tag e-tag-neutral">{country.historical && country.period ? country.period : country.category}</span>
-            </p>
-            <p>{country.description}</p>
-          </div>
-        </article>
-        <article className="e-card e-mini">
-          <SafeImg
-            className=""
-            src={portraitSrc}
-            alt={t.portraitAlt(personality.name)}
-            fallback={personalityInitials(personality.name)}
-          />
-          <div>
-            <div className="e-mini-top">
-              <span className="e-tag e-tag-cat">{t.personalityKicker}</span>
-              <span className="e-tag e-tag-solid">
-                {pct(personality.compatibility)}% {t.matchWord}
-              </span>
-            </div>
-            <h3>{personality.name}</h3>
-            <p className="e-meta">
-              <span className="e-tag e-tag-neutral">
-                {[personality.role, personality.lifespan].filter(Boolean).join(' · ')}
-              </span>
-            </p>
-            <p>{personality.description}</p>
-          </div>
-        </article>
-      </div>
+      <article className="e-mosaic-photo">
+        <span className="e-mosaic-flag">
+          <SafeImg className="" src={resolveCountryFlagSrc(country.flagPath)} alt={t.flagAlt(t.flagLabel, country.name)} fallback={t.flagUnavailable} />
+        </span>
+        <div>
+          <strong>{pct(country.compatibility)}%</strong>
+          <h3>{country.name}</h3>
+          <p>{t.countryKicker}</p>
+        </div>
+      </article>
     </div>
+  );
+}
+
+function MosaicAxis({ axis }: { axis: AxisResult }) {
+  const leftWins = axis.leftPercent >= axis.rightPercent;
+  const winner = leftWins ? axis.leftPercent : axis.rightPercent;
+
+  return (
+    <li>
+      <span className={leftWins ? 'is-win' : undefined}>{axis.leftPole}</span>
+      <i aria-hidden="true">
+        <b style={{ [leftWins ? 'right' : 'left']: '50%', width: `${Math.max(0, winner - 50)}%` }} />
+      </i>
+      <span className={leftWins ? undefined : 'is-win'}>{axis.rightPole}</span>
+      <em>{pct(winner)}%</em>
+    </li>
   );
 }
 
@@ -538,37 +442,3 @@ function HeroExample({ example }: { example: ExampleResult }) {
   );
 }
 
-function ExampleAxis({ axis }: { axis: AxisResult }) {
-  const leftWins = axis.leftPercent >= axis.rightPercent;
-  const leftFill = leftWins ? Math.max(0, (axis.leftPercent - 50) * 2) : 0;
-  const rightFill = leftWins ? 0 : Math.max(0, (axis.rightPercent - 50) * 2);
-
-  return (
-    <div className="e-ax-row">
-      <div className="e-ax-head">
-        <AxisIcon id={axis.axisId} className="e-ico" />
-        <h4>{axis.label}</h4>
-        <span className="e-tag e-tag-cat">
-          {axis.intensity} · {axis.dominantPole}
-        </span>
-      </div>
-      <div className="e-ax-bar">
-        <span className={leftWins ? 'e-win' : undefined}>
-          {axis.leftPole} {pct(axis.leftPercent)}%
-        </span>
-        <div className="e-track" aria-hidden="true">
-          <div className="e-half e-l">
-            <i style={{ width: `${leftFill}%` }} />
-          </div>
-          <b />
-          <div className="e-half e-r">
-            <i style={{ width: `${rightFill}%` }} />
-          </div>
-        </div>
-        <span className={leftWins ? undefined : 'e-win'}>
-          {pct(axis.rightPercent)}% {axis.rightPole}
-        </span>
-      </div>
-    </div>
-  );
-}
