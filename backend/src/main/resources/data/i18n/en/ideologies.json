@@ -1741,9 +1741,7 @@
     "category": "Radical Left",
     "description": "Model of a federation of socialist republics under a vanguard party, as in Lenin's USSR, combining a planned economy and single-party rule with national autonomy, local languages and cultures, and federated republics with a formal right to secede.",
     "phrase": "I want a union of socialist republics with their own languages and cultures, guided by the vanguard party and a common economic plan.",
-    "eli5": "Several socialist countries join one big club, each with a bit of independence, but all following the same party. That's how the Soviet Union was at the start.",
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "lenin"
+    "eli5": "Several socialist countries join one big club, each with a bit of independence, but all following the same party. That's how the Soviet Union was at the start."
   },
   {
     "id": "socialismo-patriotico",
@@ -1751,9 +1749,7 @@
     "category": "Third Position",
     "description": "Current that joins a state-run socialist economy and a strong party with patriotism, the traditional family, religion as national heritage and rejection of cultural progressivism, seeing identity politics as a liberal distraction from class struggle.",
     "phrase": "I want working people's socialism with homeland, family and ancestral faith, planned by the party and free of liberal fads.",
-    "eli5": "Imagine a government that shares out wealth and looks after everyone, like socialism, but also loves its country a lot and values the traditional family and the people's religion. It's socialism mixed with national pride and old customs.",
-    "countryId": "bielorrussia",
-    "personalityId": "stalin"
+    "eli5": "Imagine a government that shares out wealth and looks after everyone, like socialism, but also loves its country a lot and values the traditional family and the people's religion. It's socialism mixed with national pride and old customs."
   },
   {
     "id": "socialismo-vietnamita",
@@ -1761,9 +1757,7 @@
     "category": "Radical Left",
     "description": "Model of the Communist Party of Vietnam uniting Ho Chi Minh Thought, anticolonial national liberation and the 1986 Đổi Mới: single-party rule, a socialist-oriented market economy, a dominant state sector and openness to global trade.",
     "phrase": "I want the nation liberated along Ho Chi Minh's path, led by the Party, with a socialist-oriented market and doors open to trade.",
-    "eli5": "Vietnam fought to free itself from countries that ruled it. Today the Communist Party is still in charge, but lets people run businesses and sell things, a bit like China.",
-    "countryId": "vietna",
-    "personalityId": "ho-chi-minh"
+    "eli5": "Vietnam fought to free itself from countries that ruled it. Today the Communist Party is still in charge, but lets people run businesses and sell things, a bit like China."
   },
   {
     "id": "socialismo-baathista",

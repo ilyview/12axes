@@ -16583,5 +16583,39 @@
       "moral": 40.8,
       "tecnologia": 47.2
     }
+  },
+  {
+    "personalityId": "calin-georgescu",
+    "vector": {
+      "estrutura": 32.4,
+      "representacao": 71.2,
+      "poder": 41.2,
+      "imigracao": 82.8,
+      "diplomacia": 31.8,
+      "intervencao": 68.2,
+      "economia": 73.6,
+      "controle": 56.6,
+      "comercio": 88.3,
+      "religiao": 9.4,
+      "moral": 9.0,
+      "tecnologia": 12.2
+    }
+  },
+  {
+    "personalityId": "ion-antonescu",
+    "vector": {
+      "estrutura": 6.5,
+      "representacao": 6.4,
+      "poder": 91.9,
+      "imigracao": 96.4,
+      "diplomacia": 88.4,
+      "intervencao": 19.5,
+      "economia": 54.9,
+      "controle": 77.3,
+      "comercio": 76.9,
+      "religiao": 20.2,
+      "moral": 6.6,
+      "tecnologia": 49.3
+    }
   }
 ]

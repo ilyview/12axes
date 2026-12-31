@@ -36,6 +36,9 @@ import type { WikiKind, WikiText } from './strings';
 export interface WikiTag {
   label: string;
   solid?: boolean;
+  /** Bandeira antes do texto e link (etiquetas de país). */
+  flag?: string;
+  href?: string;
 }
 
 export interface WikiImage {
@@ -54,6 +57,8 @@ export interface WikiSubject {
   name: string;
   tags: WikiTag[];
   description: string;
+  /** Links ligados ao perfil: os períodos históricos de um país atual. */
+  related?: { title: string; links: WikiTag[] };
   /** Frase da ideologia, no cartão "Em uma frase" abaixo do cabeçalho. */
   phrase?: string;
   /** Título do cartão da frase e a nota abaixo dela ([antes, nome, depois]). */
@@ -78,6 +83,17 @@ export interface WikiProfileProps {
   axes: Axis[];
   religion: Religion | null;
   text: WikiText;
+}
+
+/** Texto da etiqueta, com a bandeira e o link quando houver. */
+function TagContent({ tag }: { tag: WikiTag }) {
+  const content = (
+    <>
+      {tag.flag && <SafeImg className="e-wiki-tag-flag" src={resolveCountryFlagSrc(tag.flag)} alt="" fallback="" />}
+      {tag.label}
+    </>
+  );
+  return tag.href ? <a href={tag.href}>{content}</a> : content;
 }
 
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
@@ -233,7 +249,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
               <p className="e-rhero-eyebrow">
                 {subject.tags.map((tag) => (
                   <span key={tag.label} className={tag.solid ? 'e-tag e-tag-solid' : 'e-tag e-tag-neutral'}>
-                    {tag.label}
+                    <TagContent tag={tag} />
                   </span>
                 ))}
               </p>
@@ -251,6 +267,18 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
                   <p className="e-whero-eli5-title">{t.eli5Title}</p>
                   <p>{subject.eli5}</p>
                 </div>
+              </div>
+            )}
+            {subject.related && (
+              <div className="e-wiki-related">
+                <h2>{subject.related.title}</h2>
+                <ul>
+                  {subject.related.links.map((link) => (
+                    <li key={link.href}>
+                      <TagContent tag={link} />
+                    </li>
+                  ))}
+                </ul>
               </div>
             )}
             <CompareActions subject={subject} text={text} vector={vector} axes={axes} />

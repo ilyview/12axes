@@ -14,6 +14,7 @@ import { ArrowIcon, SafeImg } from '../editorial/primitives';
 import { AxisTagList } from '../compare/axisTags';
 import { searchItems } from '../../utils/compareSearch';
 import { InfoSheet } from './InfoSheet';
+import { WikiButton } from './parts';
 import { Portrait } from './PersonalitiesSection';
 import { SheetMatch } from './SheetMatch';
 import { RESULT_AXIS_IDS, resultVector } from '../../utils/peopleCompare';
@@ -331,6 +332,7 @@ function ComparisonSheet({ detail, axes, results, userCategory, religion, onClos
       </div>
       <SheetMatch compatibility={detail.compatibility} />
       <p className="e-axis-sheet-text">{detail.description}</p>
+      {item.type !== 'ideology' && <WikiButton profile={{ kind: item.type, id: item.id }} />}
 
       <div className="e-cmp-axes">
         <p className="e-close-title">{t.compareAxesTitle}</p>

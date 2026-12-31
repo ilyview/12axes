@@ -680,6 +680,7 @@ export const zh: Strings = {
     allAxesOn: '开启所有轴'
   },
   knowMoreAbout: (name) => `进一步了解${name}`,
+  viewProfile: '查看简介',
   showLess: '收起',
   matchTopKicker: '最匹配',
   dimensionsTitleShort: '分维度看也相近',

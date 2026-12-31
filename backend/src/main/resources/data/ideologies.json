@@ -60,7 +60,6 @@
     "eli5": "Rosa Luxemburgo queria que os trabalhadores fizessem uma revolução, mas sem perder a liberdade. Para ela, todo mundo deve poder falar e discordar, mesmo depois da revolução, e o povo deve decidir, não só o partido.",
     "vector": null,
     "countryId": "alemanha",
-    "personalityId": "anton-pannekoek",
     "religions": [],
     "regions": []
   },
@@ -72,8 +71,6 @@
     "phrase": "Quero uma sociedade socialista voltada à soberania e aos interesses da própria nação, sob liderança forte, e não ao internacionalismo.",
     "eli5": "É o comunismo, com o governo planejando a economia, mas com muito orgulho do próprio país. Em vez de seguir ordens de outro país comunista, cada nação faz o comunismo do seu jeito.",
     "vector": null,
-    "countryId": "coreia-do-norte",
-    "personalityId": "kim-il-sung",
     "religions": [],
     "regions": []
   },
@@ -85,7 +82,7 @@
     "phrase": "Quero uma sociedade autossuficiente e militarizada, guiada pelo Juche sob partido único e liderança suprema, sem depender do exterior.",
     "eli5": "É a ideia da Coreia do Norte. O país quer fazer tudo sozinho, sem precisar de ninguém. Uma única família manda há gerações, todo mundo tem que adorar os líderes, e quase ninguém pode sair do país ou saber o que acontece lá fora.",
     "vector": null,
-    "countryId": "coreia-do-norte",
+    "countryId": "coreia-do-norte-de-kim-il-sung",
     "personalityId": "kim-il-sung",
     "religions": [],
     "regions": [
@@ -115,7 +112,7 @@
     "phrase": "Quero um socialismo pragmático, abrindo mercado e propriedade privada para enriquecer o país, sob controle absoluto do Partido Comunista.",
     "eli5": "Deng Xiaoping, na China, disse: 'não importa se o gato é preto ou branco, desde que pegue o rato'. Ele deixou as pessoas abrirem empresas e ganharem dinheiro, mas o Partido Comunista continuou mandando em tudo.",
     "vector": null,
-    "countryId": "china",
+    "countryId": "china-de-deng-xiaoping",
     "personalityId": "deng-xiaoping",
     "religions": [],
     "regions": [
@@ -143,8 +140,6 @@
     "phrase": "Quero uma sociedade transformada de cima para baixo em costumes e igualdade, usando o Estado mesmo contra a oposição organizada.",
     "eli5": "Um governo forte que quer mudar a sociedade bem rápido para ser mais moderna e igual, e não deixa as pessoas escolherem se querem ou não. É impor o progresso de cima para baixo.",
     "vector": null,
-    "countryId": "turquia",
-    "personalityId": "ataturk",
     "religions": [],
     "regions": []
   },
@@ -156,8 +151,6 @@
     "phrase": "Quero uma sociedade em que o Estado imponha limites rígidos ao consumo e à produção para deter a crise ecológica, acima de liberdades individuais.",
     "eli5": "O planeta está em perigo, então um governo muito forte manda todo mundo parar de poluir, mesmo que as pessoas não queiram. A natureza vem antes da liberdade e do dinheiro.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "garrett-hardin",
     "religions": [],
     "regions": []
   },
@@ -169,8 +162,6 @@
     "phrase": "Quero uma sociedade organizada por comissões de especialistas, não por eleições, planejando a produção e distribuindo recursos com igualdade.",
     "eli5": "Especialistas e cientistas planejam a economia para que todo mundo tenha o que precisa, usando dados e ciência em vez de deixar tudo para o mercado.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "otto-neurath",
     "religions": [],
     "regions": []
   },
@@ -182,7 +173,6 @@
     "phrase": "Quero uma sociedade que funda soviete e nação, coletivista e autoritária, contra o liberalismo, o Ocidente e o individualismo burguês.",
     "eli5": "Imagine juntar duas turmas que vivem brigando: a que quer dividir todos os brinquedos igualmente e a que acha que o seu país é o melhor de todos. O nacional-bolchevismo quer as duas coisas ao mesmo tempo: o governo manda em tudo, divide as coisas e todo mundo tem que amar muito a pátria.",
     "vector": null,
-    "countryId": "russia",
     "personalityId": "ernst-niekisch",
     "religions": [],
     "regions": []
@@ -296,7 +286,7 @@
     "phrase": "Quero uma economia de mercado com propriedade privada, sob um Estado fechado que garante ordem e crescimento restringindo a competição política.",
     "eli5": "As pessoas podem abrir lojas, ganhar dinheiro e comprar o que quiserem, mas não podem escolher o governo nem criticá-lo. É como uma feira livre onde todo mundo vende à vontade, mas o dono do lugar manda em tudo e não aceita reclamação.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -373,7 +363,6 @@
     "phrase": "Quero acelerar, com tecnologia e mercados sem Estado, a superação das instituições liberais, para que uma nova ordem hierárquica surja.",
     "eli5": "Imagine alguém que quer que o castelo de areia desmorone mais rápido para construir um novo do jeito dele. Essas pessoas querem que o sistema atual quebre logo, usando a tecnologia, para que surja uma ordem nova, mais dura e hierárquica.",
     "vector": null,
-    "countryId": "eua-california",
     "personalityId": "nick-land",
     "religions": [],
     "regions": []
@@ -386,7 +375,7 @@
     "phrase": "Quero exportar a democracia e defender os interesses da nação pela força militar, unindo livre mercado a valores tradicionais em casa.",
     "eli5": "Mercado livre e valores tradicionais em casa, e um país forte que vai para fora espalhar a democracia, até usando o exército se for preciso.",
     "vector": null,
-    "countryId": "eua-washington-dc",
+    "countryId": "estados-unidos",
     "personalityId": "irving-kristol",
     "religions": [],
     "regions": []
@@ -399,7 +388,7 @@
     "phrase": "Quero um reino unitário governado por um soberano de direito divino, sem parlamento ou constituição que limitem a autoridade da coroa.",
     "eli5": "Um rei ou rainha manda em tudo, sozinho. Não tem eleição, nem parlamento, nem regra que o pare. Ele diz que esse poder veio de Deus ou da tradição. Quando ele morre, o filho vira o novo rei.",
     "vector": null,
-    "countryId": "arabia-saudita",
+    "countryId": "reino-da-franca",
     "personalityId": "louis-xiv",
     "religions": [
       "catholic",
@@ -538,8 +527,6 @@
     "phrase": "Quero uma nação unida pela língua, pelas tradições e pela herança comuns, aberta a quem adota nossos valores, com economia protegida e coordenada.",
     "eli5": "Amar o seu país por causa da língua, das comidas, das festas e das histórias que todos compartilham. O que importa é a cultura, não a cor da pele.",
     "vector": null,
-    "countryId": "israel",
-    "personalityId": "ahad-haam",
     "religions": [],
     "regions": []
   },
@@ -551,7 +538,6 @@
     "phrase": "Quero uma sociedade regida por um soberano hierárquico como CEO, sem democracia, unindo tradição e tecnologia num Estado enxuto e eficiente.",
     "eli5": "Essas pessoas acham que a democracia não funciona. Elas querem que o país seja administrado como uma empresa, com um chefe muito poderoso, como um dono, e que quem não gostar simplesmente vá morar em outro lugar.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
@@ -600,7 +586,6 @@
     "phrase": "Quero restaurar o trono, o altar e a hierarquia anteriores às revoluções, em contraponto ao racionalismo iluminista e à democracia liberal.",
     "eli5": "É querer voltar no tempo para antes de as coisas modernas aparecerem. Reis de novo, a igreja de novo no comando, cada um no seu lugar. É como desfazer as mudanças dos últimos séculos.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "joseph-de-maistre",
     "religions": [
       "catholic",
@@ -653,7 +638,6 @@
     "phrase": "Quero uma sociedade que trace limites éticos à manipulação genética e ao aprimoramento do corpo, protegendo a dignidade humana diante da ciência.",
     "eli5": "Essas pessoas acham que não devemos mexer demais no corpo humano com ciência, como mudar genes ou virar meio robô. Para elas, ser humano do jeito que nascemos é algo especial que deve ser protegido.",
     "vector": null,
-    "countryId": "japao",
     "personalityId": "leon-kass",
     "religions": [],
     "regions": []
@@ -666,7 +650,7 @@
     "phrase": "Quero um governo entregue a especialistas e à eficiência tecnológica, que substitua a disputa partidária por decisões técnicas e mercado.",
     "eli5": "Especialistas e tecnologia cuidam do governo e da economia para que tudo funcione bem e rápido, com mercado livre, ordem e menos discussões políticas.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -679,7 +663,7 @@
     "phrase": "Quero uma democracia pluralista guiada por valores cristãos, com economia social de mercado que sustente a família e o bem comum.",
     "eli5": "É fazer política com valores cristãos, como ajudar os outros e cuidar da família, mas com eleições e respeito a todos. As empresas são livres, mas o governo ajuda quem precisa.",
     "vector": null,
-    "countryId": "brasil",
+    "countryId": "alemanha-ocidental",
     "personalityId": "konrad-adenauer",
     "religions": [
       "catholic",
@@ -697,8 +681,6 @@
     "phrase": "Quero uma sociedade fiel à moral e à fé cristãs, que proteja a família, a vida e os costumes herdados contra a erosão dos tempos.",
     "eli5": "Fazer política seguindo os valores cristãos: proteger a família, a vida e a fé. As leis devem respeitar o que a Bíblia ensina.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -729,7 +711,6 @@
     "eli5": "O país tem um rei ou rainha, mas eles quase não mandam. Quem decide as coisas é um parlamento eleito pelo povo. O rei é como um símbolo que une todo mundo, como no Reino Unido.",
     "vector": null,
     "countryId": "reino-unido",
-    "personalityId": "montesquieu",
     "religions": [],
     "regions": []
   },
@@ -741,7 +722,6 @@
     "phrase": "Quero um mercado livre e desregulado, com Estado enxuto, privatizações e disciplina fiscal como motores da prosperidade e da concorrência.",
     "eli5": "O governo deve sair do caminho: vender suas empresas, cortar regras e gastar menos. Assim, as empresas competem livremente e a economia cresce.",
     "vector": null,
-    "countryId": "eua-nova-york",
     "personalityId": "milton-friedman",
     "religions": [],
     "regions": []
@@ -754,8 +734,8 @@
     "phrase": "Quero um mercado livre disciplinado por regras firmes do Estado, que impeçam monopólios e sustentem a economia social de mercado.",
     "eli5": "O mercado é livre, como um jogo, mas o governo é o juiz que garante que ninguém trapaceie e que nenhuma empresa fique grande demais e estrague a brincadeira. Foi uma ideia da Alemanha.",
     "vector": null,
-    "countryId": "alemanha",
-    "personalityId": "ludwig-erhard",
+    "countryId": "alemanha-ocidental",
+    "personalityId": "walter-eucken",
     "religions": [],
     "regions": []
   },
@@ -767,7 +747,7 @@
     "phrase": "Quero comunidades de pequenos proprietários autônomos, com propriedade amplamente distribuída, rejeitando o monopólio capitalista e o Estado socialista.",
     "eli5": "Em vez de poucos ricos serem donos de quase tudo, ou o governo ser dono de tudo, muitas famílias têm seu próprio pedacinho: uma loja, uma fazenda, uma oficina.",
     "vector": null,
-    "countryId": "reino-unido",
+    "countryId": "reino-unido-de-lloyd-george",
     "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
@@ -785,7 +765,6 @@
     "phrase": "Quero uma sociedade dirigida por especialistas, com decisões técnicas substituindo a barganha política e a economia planejada por critérios científicos.",
     "eli5": "Quem manda são os especialistas: cientistas, engenheiros e economistas. Eles tomam as decisões olhando números e estudos, e não pelo que é popular.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "henri-de-saint-simon",
     "religions": [],
     "regions": []
@@ -798,7 +777,6 @@
     "phrase": "Quero uma sociedade tecida por laços comunitários e tradições compartilhadas, com democracia participativa e economia voltada ao bem comum.",
     "eli5": "O mais importante não é só cada pessoa sozinha, mas a comunidade: a vizinhança, a família, os amigos. Todo mundo deve cuidar do bem comum e respeitar as tradições do grupo.",
     "vector": null,
-    "countryId": "japao",
     "personalityId": "michael-sandel",
     "religions": [],
     "regions": []
@@ -811,7 +789,6 @@
     "phrase": "Quero uma sociedade tolerante fundada nos direitos individuais, com governo limitado pelo Estado de direito e economia de mercado livre.",
     "eli5": "Cada pessoa é livre para pensar, falar e viver do seu jeito. As leis valem igual para todos, e o governo não pode mandar na sua vida sem um bom motivo.",
     "vector": null,
-    "countryId": "franca",
     "personalityId": "john-stuart-mill",
     "religions": [],
     "regions": []
@@ -837,7 +814,6 @@
     "phrase": "Quero uma sociedade de máxima autonomia pessoal, com o Estado reduzido a funções essenciais e propriedade privada acima de qualquer coerção.",
     "eli5": "Você é o chefe da sua própria vida. O governo deveria ser bem pequenininho e não ficar dizendo o que você pode comer, comprar ou fazer, desde que você não machuque ninguém.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
     "personalityId": "robert-nozick",
     "religions": [],
     "regions": []
@@ -876,8 +852,6 @@
     "phrase": "Quero uma sociedade que una livre mercado à tradição e às instituições, mudando com prudência dentro da moldura da democracia liberal.",
     "eli5": "Mercado livre e liberdade para as pessoas, mas também respeito às tradições, à ordem e às instituições antigas, que ajudam o país a ficar estável.",
     "vector": null,
-    "countryId": "eua-nova-york",
-    "personalityId": "edmund-burke",
     "religions": [
       "catholic",
       "protestant",
@@ -899,7 +873,6 @@
     "phrase": "Quero liberdades civis plenas e livre mercado, tributando apenas a posse da terra para sustentar o Estado mínimo.",
     "eli5": "Muita liberdade para todo mundo, mas com um detalhe: a terra ninguém fabricou, então ela é um pouco de todos. Quem usa terra paga uma taxa, e essa é praticamente a única taxa que existe.",
     "vector": null,
-    "countryId": "hong-kong",
     "personalityId": "henry-george",
     "religions": [],
     "regions": []
@@ -925,8 +898,6 @@
     "phrase": "Quero uma sociedade que ponha o equilíbrio ecológico acima do consumo, com políticas de Estado fortes contra poluição e mudança climática.",
     "eli5": "Cuidar do planeta: não poluir os rios, proteger as florestas e os animais, e usar as coisas da natureza sem acabar com elas.",
     "vector": null,
-    "countryId": "costa-rica",
-    "personalityId": "aldo-leopold",
     "religions": [],
     "regions": []
   },
@@ -974,8 +945,6 @@
     "phrase": "Quero uma sociedade assimilada à identidade nacional, com ordem forte e economia protegida do estrangeiro em nome da soberania do povo.",
     "eli5": "O seu país vem em primeiro lugar. Ele deve ser forte, unido, decidir as próprias coisas e cuidar do seu povo antes de cuidar dos outros.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
-    "personalityId": "getulio-vargas",
     "religions": [],
     "regions": []
   },
@@ -1013,7 +982,7 @@
     "phrase": "Quero um Estado forte que garanta proteção social e indústria pública, mas guarde família, ordem e costumes contra o progressismo cultural.",
     "eli5": "Imagine um governo que cuida de todo mundo, dá escola, médico e emprego, mas também quer que as famílias sejam bem tradicionais, que se vá à igreja e que se respeitem os costumes antigos. É ajudar todo mundo com dinheiro e, ao mesmo tempo, manter tudo como sempre foi.",
     "vector": null,
-    "countryId": "russia",
+    "countryId": "imperio-alemao",
     "personalityId": "bismarck",
     "religions": [
       "catholic",
@@ -1036,7 +1005,6 @@
     "phrase": "Quero uma sociedade sem Estado, organizada por associações voluntárias e apoio mútuo, onde liberdade e igualdade substituem toda autoridade coercitiva.",
     "eli5": "Imagine um parquinho sem nenhum adulto mandando. As crianças combinam as regras juntas e se ajudam porque querem, não porque alguém obriga. O anarquismo acha que um país inteiro pode funcionar assim, sem governo e sem chefes.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "bakunin",
     "religions": [],
     "regions": []
@@ -1075,7 +1043,6 @@
     "phrase": "Quero que sindicatos e negociação coletiva estejam no centro da política, com controle operário sobre a produção como via de emancipação da classe trabalhadora.",
     "eli5": "Os trabalhadores se juntam em grupos chamados sindicatos para conversar com os patrões juntos. Assim eles têm mais força para pedir salários e condições melhores.",
     "vector": null,
-    "countryId": "italia-fascista-mussolini",
     "personalityId": "sorel",
     "religions": [],
     "regions": []
@@ -1127,8 +1094,6 @@
     "phrase": "Quero cooperativas e crédito livre do mutualismo somados a um Estado mínimo, restrito a proteger direitos, contratos e liberdades essenciais.",
     "eli5": "Um governo bem pequeno que só cuida do básico, e o resto as pessoas fazem em grupos de ajuda mútua, trocando trabalho de forma justa e emprestando sem cobrar juros.",
     "vector": null,
-    "countryId": "franca",
-    "personalityId": "proudhon",
     "religions": [],
     "regions": []
   },
@@ -1153,8 +1118,6 @@
     "phrase": "Quero o Reino de Deus na Terra pela revolução dos pobres, com todos os bens em comum e o poder nas mãos de quem trabalha.",
     "eli5": "Essas pessoas leem a Bíblia e acham que Jesus queria que os ricos dividissem com os pobres. Algumas lutaram de verdade para criar o 'Reino de Deus na Terra', um mundo onde tudo é dividido de forma justa.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "thomas-muntzer",
     "religions": [
       "catholic",
       "protestant",
@@ -1189,8 +1152,6 @@
     "phrase": "Quero justiça social guiada pelo Evangelho, conquistada nas urnas, com sindicatos fortes, Estado de bem-estar e dignidade para quem trabalha.",
     "eli5": "Usar os ensinamentos do Evangelho para fazer leis que ajudem as pessoas: saúde, escola, direitos para os trabalhadores, sempre com democracia e eleições.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "keir-hardie",
     "religions": [
       "catholic",
       "protestant",
@@ -1220,7 +1181,6 @@
     "phrase": "Quero uma sociedade sem exploração, com meios de produção coletivos e planejamento econômico substituindo o mercado capitalista.",
     "eli5": "As coisas mais importantes, como as fábricas e as terras, deveriam ser de todos e não só de alguns ricos. A ideia é dividir de forma mais justa o que todo mundo produz.",
     "vector": null,
-    "countryId": "suecia",
     "personalityId": "karl-marx",
     "religions": [],
     "regions": []
@@ -1233,7 +1193,6 @@
     "phrase": "Quero uma sociedade que una igualdade socialista a liberdades individuais plenas, com pluralismo democrático e economia mista.",
     "eli5": "Querer igualdade e justiça, como os socialistas, mas sem abrir mão da liberdade de cada pessoa de pensar e viver do seu jeito.",
     "vector": null,
-    "countryId": "franca",
     "personalityId": "rosselli",
     "religions": [],
     "regions": []
@@ -1259,7 +1218,6 @@
     "phrase": "Quero uma sociedade que supere o capitalismo com produção coletiva e sustentável, planejada democraticamente dentro dos limites da natureza.",
     "eli5": "Essas pessoas acham que o planeta está sendo estragado porque as empresas só pensam em lucro. Querem que a economia seja de todos e cuide da natureza.",
     "vector": null,
-    "countryId": "bolivia",
     "personalityId": "andre-gorz",
     "religions": [],
     "regions": []
@@ -1285,8 +1243,6 @@
     "phrase": "Quero comunidades rurais autônomas de terra coletiva, sem Estado nem latifúndio, organizadas pela cooperação camponesa e autogestão.",
     "eli5": "É o anarquismo do campo. Os agricultores cuidam da terra juntos, sem patrão e sem governo, e dividem o que plantam. Cada vila decide suas próprias coisas.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
-    "personalityId": "zapata",
     "religions": [],
     "regions": []
   },
@@ -1311,8 +1267,6 @@
     "phrase": "Quero uma sociedade sem Estado, capital ou hierarquia, libertando corpo e identidade do patriarcado com tecnologia emancipadora.",
     "eli5": "Ninguém deve mandar em ninguém, nem o governo, nem os homens sobre as mulheres, nem regras sobre como você deve ser ou com quem deve namorar. Cada pessoa é dona do próprio corpo e da própria vida.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "emile-armand",
     "religions": [],
     "regions": []
   },
@@ -1337,7 +1291,7 @@
     "phrase": "Quero comunidades livres guiadas pelo Evangelho, sem Estado, vivendo o amor e a igualdade pela consciência e pela caridade.",
     "eli5": "Essas pessoas leem a Bíblia e acham que Jesus ensinou a amar todo mundo, dividir e nunca usar violência. Por isso, elas acham que não precisamos de governo, só de amor ao próximo.",
     "vector": null,
-    "countryId": "russia",
+    "countryId": "imperio-russo-czarista",
     "personalityId": "tolstoy",
     "religions": [
       "catholic",
@@ -1355,7 +1309,6 @@
     "phrase": "Quero viver sem Estado nem convenções opressoras, em contato simples com a natureza, valorizando autonomia individual e saúde.",
     "eli5": "Viver de forma simples, perto da natureza, comendo comida natural e sem governo mandando. Essas pessoas acham que a vida fica mais saudável e livre assim.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "thoreau",
     "religions": [],
     "regions": []
@@ -1394,8 +1347,6 @@
     "phrase": "Quero um Estado mínimo, restrito a polícia, justiça e defesa, deixando o resto ao mercado livre e à iniciativa privada.",
     "eli5": "O governo é como um guarda-noturno: só tem polícia, juízes e exército para proteger as pessoas. Todo o resto, como escolas e hospitais, fica com as pessoas e as empresas.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
-    "personalityId": "bastiat",
     "religions": [],
     "regions": []
   },
@@ -1407,8 +1358,8 @@
     "phrase": "Quero livre mercado radical unido a valores tradicionais, com propriedade e comunidades locais autônomas contra o Estado.",
     "eli5": "Pouquíssimo governo e mercado livre, mas com valores bem tradicionais: família, igreja e comunidade. Livre na economia, conservador nos costumes.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "ron-paul",
+    "countryId": "estados-unidos",
+    "personalityId": "rothbard",
     "religions": [
       "catholic",
       "protestant",
@@ -1430,7 +1381,6 @@
     "phrase": "Quero uma ordem de propriedade privada absoluta, regida por contratos e por comunidades que definem suas próprias regras, sem democracia nem Estado.",
     "eli5": "Um pensador chamado Hoppe acha que até a democracia é ruim. Para ele, tudo deveria ser propriedade privada, sem governo, e cada comunidade escolheria quem pode entrar, como num condomínio fechado.",
     "vector": null,
-    "countryId": "liechtenstein",
     "personalityId": "hoppe",
     "religions": [],
     "regions": []
@@ -1443,7 +1393,6 @@
     "phrase": "Quero uma sociedade movida pela iniciativa individual, onde concorrência e livre mercado, não o Estado, decidem preços, produção e lucro.",
     "eli5": "As pessoas podem ter suas próprias lojas e fábricas, vender coisas e ganhar dinheiro. Quem faz um produto bom e barato vende mais. Os preços são decididos por quem compra e quem vende.",
     "vector": null,
-    "countryId": "eua-texas",
     "personalityId": "adam-smith",
     "religions": [],
     "regions": []
@@ -1456,7 +1405,7 @@
     "phrase": "Quero uma sociedade de egoísmo racional e razão, onde cada um busca sua própria felicidade e o capitalismo laissez-faire é a única moral válida.",
     "eli5": "Uma escritora chamada Ayn Rand dizia que é bom pensar em si mesmo e usar a razão. Cada pessoa deve correr atrás dos próprios sonhos e ficar com o que ganhou, e o governo não deve tirar isso dela.",
     "vector": null,
-    "countryId": "eua-nova-york",
+    "countryId": "estados-unidos",
     "personalityId": "leonard-peikoff",
     "religions": [],
     "regions": []
@@ -1469,8 +1418,6 @@
     "phrase": "Quero uma economia verde de mercado, em que precificação, tecnologia e lucro tornam proteger a natureza compatível com o crescimento e a livre iniciativa.",
     "eli5": "Usar o próprio mercado para salvar o planeta: quem polui paga mais caro, e empresas que criam tecnologias limpas ganham dinheiro com isso.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "elon-musk",
     "religions": [],
     "regions": []
   },
@@ -1482,7 +1429,6 @@
     "phrase": "Quero preservar a natureza como parte da tradição e do patrimônio herdado, com prudência diante de mudanças e economia mista e equilibrada.",
     "eli5": "Essas pessoas veem o cuidado com a natureza como uma tradição, como cuidar da casa da família. Querem proteger as florestas, os campos e as paisagens do país como algo herdado dos avós.",
     "vector": null,
-    "countryId": "reino-unido",
     "personalityId": "scruton",
     "religions": [
       "catholic",
@@ -1505,8 +1451,6 @@
     "phrase": "Quero proteger os recursos naturais e a terra da minha nação, com planejamento estatal e fronteiras econômicas que garantam soberania e sustentabilidade.",
     "eli5": "Proteger a natureza do seu próprio país, as florestas, rios e animais de lá, e não deixar que outros países ou empresas de fora decidam sobre ela.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "friedrich-list",
     "religions": [],
     "regions": []
   },
@@ -1531,8 +1475,6 @@
     "phrase": "Quero liberdade econômica e individual que também tire os mais pobres da miséria, unindo mercado livre a compaixão pela justiça social.",
     "eli5": "Mercado livre e pouco governo, sim, mas com atenção aos mais pobres: essas pessoas acham que a liberdade também precisa ajudar os pobres a terem uma vida boa.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
-    "personalityId": "hayek",
     "religions": [],
     "regions": []
   },
@@ -1568,7 +1510,7 @@
     "eli5": "Ter um rei ou rainha, mas um que não manda muito. O rei funciona como um guardião que protege a liberdade e as coisas das pessoas, em vez de políticos que mudam toda hora.",
     "vector": null,
     "countryId": "liechtenstein",
-    "personalityId": "hoppe",
+    "personalityId": "hans-adam-ii",
     "religions": [],
     "regions": []
   },
@@ -1580,8 +1522,6 @@
     "phrase": "Quero um monarca que governe de verdade sobre uma federação de Estados com leis, dinastias e autogoverno próprios, unidos pela coroa e pela fé.",
     "eli5": "Um rei que manda de verdade, mas sobre um país feito de vários estados que cuidam de muitas coisas sozinhos, como os Emirados Árabes ou a antiga Alemanha.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "franz-ferdinand",
     "religions": [
       "catholic",
       "protestant",
@@ -1603,7 +1543,7 @@
     "phrase": "Quero liberdade econômica e Estado mínimo lado a lado com a tradição, a família e os costumes que sustentam a ordem social.",
     "eli5": "Governo pequeno e mercado livre, com respeito às tradições, à família e à ordem. As pessoas devem ser livres, mas sem jogar fora os costumes antigos.",
     "vector": null,
-    "countryId": "eua-texas",
+    "countryId": "estados-unidos",
     "personalityId": "goldwater",
     "religions": [
       "catholic",
@@ -1626,8 +1566,6 @@
     "phrase": "Quero que mulheres conquistem igualdade pela liberdade individual e pelo mercado, sem tutela do Estado sobre seus corpos e suas escolhas.",
     "eli5": "Homens e mulheres devem ter as mesmas oportunidades, mas isso deve vir da liberdade de cada pessoa e do mercado, e não de um governo grande criando muitas regras.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "ezra-heywood",
     "religions": [],
     "regions": []
   },
@@ -1639,8 +1577,6 @@
     "phrase": "Quero abolir o poder político central e viver sob costumes, família e autoridade natural, numa ordem espontânea que preserva tradição e fé.",
     "eli5": "Sem governo, mas com muita tradição. As pessoas se organizam pela família, pela religião e pela comunidade, como uma vila antiga onde todo mundo segue os costumes sem precisar de polícia do governo.",
     "vector": null,
-    "countryId": "islandia-medieval",
-    "personalityId": "hoppe",
     "religions": [
       "catholic",
       "protestant",
@@ -1662,7 +1598,6 @@
     "phrase": "Quero propriedade amplamente distribuída entre cooperativas e comunidades autônomas, produzindo em pequena escala sem Estado nem monopólios.",
     "eli5": "Em vez de poucas pessoas serem donas de quase tudo, cada família tem sua própria pequena loja, fazenda ou oficina. Sem governo, e com todo mundo sendo um pouco dono.",
     "vector": null,
-    "countryId": "costa-rica",
     "personalityId": "peter-maurin",
     "religions": [
       "catholic",
@@ -1680,8 +1615,6 @@
     "phrase": "Quero moderação e pragmatismo entre esquerda e direita, combinando o melhor de cada corrente em reformas graduais que evitam extremos.",
     "eli5": "Nem tanto para um lado, nem tanto para o outro. Pegar as boas ideias da esquerda e da direita e procurar um meio-termo que deixe a maioria contente.",
     "vector": null,
-    "countryId": "suica",
-    "personalityId": "macron",
     "religions": [],
     "regions": []
   },
@@ -1706,7 +1639,7 @@
     "phrase": "Quero uma sociedade regida pela ordem e o progresso, administrada por técnicos que substituem a tradição e a metafísica pela ciência.",
     "eli5": "Um homem chamado Comte achava que a ciência podia resolver tudo, até como governar um país. Para ele, pessoas muito estudadas deveriam organizar a sociedade como cientistas num laboratório. O lema 'Ordem e Progresso' da bandeira do Brasil veio dessa ideia.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
+    "countryId": "franca",
     "personalityId": "comte",
     "religions": [],
     "regions": []
@@ -1719,8 +1652,6 @@
     "phrase": "Quero uma sociedade que preserve tradição e instituições por argumentos laicos e históricos, sem apelar à religião para isso.",
     "eli5": "Valorizar a ordem, as tradições e as instituições, mas sem usar religião como motivo. É ser conservador sem precisar ir à igreja.",
     "vector": null,
-    "countryId": "tchequia",
-    "personalityId": "masaryk",
     "religions": [],
     "regions": []
   },
@@ -1732,8 +1663,6 @@
     "phrase": "Quero uma sociedade guiada pelo Evangelho como chamado à justiça social, à solidariedade e ao cuidado com os pobres.",
     "eli5": "Essas pessoas acreditam que a mensagem de Jesus é sobre ajudar os pobres e tratar todo mundo de forma justa, e por isso apoiam mudanças sociais e mais direitos para todos.",
     "vector": null,
-    "countryId": "brasil",
-    "personalityId": "leonardo-boff",
     "religions": [
       "catholic",
       "protestant",
@@ -1750,7 +1679,7 @@
     "phrase": "Quero um Estado desenvolvimentista que direcione crédito e indústria privada, impondo ordem política em nome do progresso nacional.",
     "eli5": "Um governo forte e sem muita democracia, como na Coreia do Sul de Park Chung-hee, que força o país a construir fábricas e crescer rápido para sair da pobreza.",
     "vector": null,
-    "countryId": "coreia-do-sul",
+    "countryId": "coreia-do-sul-de-park-chung-hee",
     "personalityId": "park-chung-hee",
     "religions": [],
     "regions": []
@@ -1763,7 +1692,7 @@
     "phrase": "Quero um Estado que dirija a industrialização por planos e investimento público, protegendo a indústria contra a dependência externa.",
     "eli5": "O governo comanda o crescimento do país: planeja, constrói fábricas e estradas e cria empresas próprias para fazer o país ficar rico e moderno.",
     "vector": null,
-    "countryId": "coreia-do-sul",
+    "countryId": "coreia-do-sul-de-park-chung-hee",
     "personalityId": "park-chung-hee",
     "religions": [],
     "regions": []
@@ -1776,8 +1705,6 @@
     "phrase": "Quero o Ocidente unido na OTAN e na UE, expandindo a aliança e usando a força militar para difundir democracia liberal e livre mercado.",
     "eli5": "Estados Unidos, Canadá e Europa são como um grande time de amigos que se protegem uns aos outros, por meio da OTAN, e defendem a democracia e o comércio livre.",
     "vector": null,
-    "countryId": "eua-washington-dc",
-    "personalityId": "winston-churchill",
     "religions": [],
     "regions": []
   },
@@ -1789,8 +1716,6 @@
     "phrase": "Quero um monarca absoluto com mentalidade de CEO, governando um Estado unitário com dados e tecnologia de segurança e deixando o mercado livre.",
     "eli5": "Imagine que o país tem um rei, mas ele é como o dono de uma grande empresa de tecnologia. Ele usa câmeras, dados e inteligência artificial para governar tudo, e ninguém vota.",
     "vector": null,
-    "countryId": "emirados-arabes-unidos",
-    "personalityId": "peter-thiel",
     "religions": [],
     "regions": []
   },
@@ -1802,8 +1727,6 @@
     "phrase": "Quero uma sociedade secular e progressista impulsionada pelo culto ao progresso tecnológico, guiada por uma elite técnica acima da democracia de massas.",
     "eli5": "Gostar muito de capitalismo e de tecnologia, e também ser moderno nos costumes, sem religião mandando. Mas a direção do país fica com especialistas, e não tanto com o voto do povo.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "elon-musk",
     "religions": [],
     "regions": []
   },
@@ -1815,8 +1738,6 @@
     "phrase": "Quero uma sociedade sob ditadura do proletariado, com planejamento algorítmico, automação e propriedade coletiva rumo ao comunismo.",
     "eli5": "Um partido revolucionário que manda em tudo e usa robôs, computadores e inteligência artificial para planejar a economia e acabar com a pobreza o mais rápido possível.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "lenin",
     "religions": [],
     "regions": []
   },
@@ -1828,8 +1749,6 @@
     "phrase": "Quero um Estado forte e totalitário que use vigilância digital e inteligência artificial para garantir a ordem e a unidade da nação.",
     "eli5": "É o fascismo com computadores. Um governo que manda em tudo usa câmeras, celulares e inteligência artificial para vigiar todo mundo o tempo inteiro. Ninguém pode discordar, porque as máquinas sempre descobrem.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "marinetti",
     "religions": [],
     "regions": []
   },
@@ -1841,7 +1760,7 @@
     "phrase": "Quero uma economia de mercado e tecnocrática, com baixa participação democrática, sob um Estado forte que garanta ordem e crescimento.",
     "eli5": "As pessoas podem negociar e ter empresas livremente, mas o governo é forte e não deixa o povo participar muito das decisões. A ideia é que especialistas mandem bem e rápido, sem muita votação atrapalhando.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -1854,8 +1773,6 @@
     "phrase": "Quero uma nação soberana e protegida economicamente que amplie direitos e igualdade por meio de reformas sociais progressistas.",
     "eli5": "Amar e proteger o próprio país e sua economia, mas também defender direitos iguais e incluir todo mundo, sem deixar ninguém para trás.",
     "vector": null,
-    "countryId": "brasil",
-    "personalityId": "bresser-pereira",
     "religions": [],
     "regions": []
   },
@@ -1894,7 +1811,7 @@
     "phrase": "Quero uma pátria soberana sob liderança presidencial forte, que use recursos estratégicos estatizados para redistribuição e inclusão popular.",
     "eli5": "É a ideia de Hugo Chávez na Venezuela. O governo usa o dinheiro do petróleo para ajudar os pobres e enfrenta os Estados Unidos, mas o poder foi ficando cada vez mais concentrado no líder.",
     "vector": null,
-    "countryId": "venezuela",
+    "countryId": "venezuela-de-chavez",
     "personalityId": "hugo-chavez",
     "religions": [],
     "regions": [
@@ -1910,7 +1827,6 @@
     "eli5": "O país deve construir suas próprias fábricas e indústrias, com o governo planejando, para não depender de outros países e ficar forte e moderno.",
     "vector": null,
     "countryId": "brasil-era-vargas",
-    "personalityId": "eneas-carneiro",
     "religions": [],
     "regions": []
   },
@@ -1968,7 +1884,6 @@
     "phrase": "Quero um povo liberto do imperialismo, com recursos nacionalizados e solidariedade entre as nações do Sul global.",
     "eli5": "Quando países da África, da Ásia e da América Latina se livraram de quem mandava neles, muitos quiseram usar o socialismo para dividir as riquezas e não depender mais dos países ricos.",
     "vector": null,
-    "countryId": "egito-de-nasser",
     "personalityId": "frantz-fanon",
     "religions": [],
     "regions": []
@@ -1981,8 +1896,6 @@
     "phrase": "Quero uma sociedade sem classes e de abundância, onde automação e IA superem a escassez, o trabalho necessário e a propriedade privada.",
     "eli5": "Imagine robôs fazendo quase todo o trabalho e computadores organizando tudo. Como as máquinas produzem de tudo, ninguém precisa mais de dinheiro: cada um pega o que precisa.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "karl-marx",
     "religions": [],
     "regions": []
   },
@@ -1994,8 +1907,6 @@
     "phrase": "Quero comunidades autogeridas sem Estado, libertadas pela automação e energia abundante, produzindo localmente em redes livres.",
     "eli5": "Com internet, energia barata e máquinas fazendo o trabalho, as pessoas não precisariam mais de governo. Cada comunidade se organiza sozinha usando tecnologia.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "bookchin",
     "religions": [],
     "regions": []
   },
@@ -2007,8 +1918,6 @@
     "phrase": "Quero acelerar a tecnologia e o poder nacional sob valores cristãos tradicionais, sem freios progressistas nem decadência secular.",
     "eli5": "Essas pessoas são cristãs tradicionais, mas querem acelerar a tecnologia, a inteligência artificial e a indústria ao máximo, como uma missão para deixar o país e a fé fortes.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "peter-thiel",
     "religions": [
       "catholic",
       "protestant",
@@ -2048,8 +1957,6 @@
     "phrase": "Quero o povo mobilizado contra as elites econômicas, com plebiscitos populares e o Estado redistribuindo riqueza aos de baixo.",
     "eli5": "Um líder diz: 'o povo trabalhador de um lado, os super-ricos e banqueiros do outro'. Ele promete tirar dos ricos para dar ao povo.",
     "vector": null,
-    "countryId": "bolivia",
-    "personalityId": "evo-morales",
     "religions": [],
     "regions": []
   },
@@ -2074,8 +1981,6 @@
     "phrase": "Quero uma democracia liberal fiscalmente responsável, aberta ao mundo, longe do estatismo pesado e do radicalismo libertário.",
     "eli5": "Mercado livre, contas do governo em ordem e democracia funcionando bem. É o meio do caminho, mas puxando um pouco para a liberdade econômica.",
     "vector": null,
-    "countryId": "chile",
-    "personalityId": "fernando-henrique-cardoso",
     "religions": [],
     "regions": []
   },
@@ -2100,8 +2005,6 @@
     "phrase": "Quero uma sociedade que preserve família, religião e ordem, mudando aos poucos sem aderir a populismos ou autoritarismos.",
     "eli5": "No meio do caminho na economia, mas com valores tradicionais: família, religião e ordem. Mudanças devagar e com respeito às instituições.",
     "vector": null,
-    "countryId": "austria",
-    "personalityId": "benjamin-disraeli",
     "religions": [],
     "regions": []
   },
@@ -2112,8 +2015,6 @@
     "description": "Corrente de direita que combina livre mercado, livre comércio e Estado limitado com forte identidade nacional, assimilação cultural, valores tradicionais e religiosos e defesa militar robusta.",
     "phrase": "Quero uma nação de identidade forte e mercado livre, com fronteiras assimilacionistas, tradição religiosa e defesa militar robusta.",
     "eli5": "Mercado livre e governo pequeno, mas com muito orgulho do seu país e da sua identidade.",
-    "countryId": "reino-unido-vitoriano-imperio-britanico",
-    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -2134,7 +2035,6 @@
     "description": "Doutrina cunhada por Guillaume Faye que funde valores arcaicos, hierárquicos e tradicionalistas, com a adoção irrestrita de tecnologia avançada, defendendo que um colapso civilizacional iminente forçará a humanidade a combinar ordem social tribal com ciência hipermoderna.",
     "phrase": "Quero uma ordem tribal e hierárquica renascida do colapso, fundindo tradições arcaicas com ciência hipermoderna e tecnologia irrestrita.",
     "eli5": "Imagine guerreiros antigos com espadas e tradições, mas andando em naves espaciais. Essa ideia quer misturar valores muito antigos, como hierarquia e orgulho do seu povo, com tecnologia superavançada.",
-    "countryId": "russia",
     "personalityId": "guillaume-faye",
     "religions": [
       "other"
@@ -2162,8 +2062,6 @@
     "phrase": "Quero governabilidade por ampla coalizão, com ajuste fiscal e reformas de mercado aceitas em troca de estabilidade e resultados rápidos.",
     "eli5": "Arrumar as contas do governo, deixar a economia estável e fazer acordos com vários partidos para conseguir governar. Menos discurso, mais resultado.",
     "vector": null,
-    "countryId": "eua-washington-dc",
-    "personalityId": "michel-temer",
     "religions": [],
     "regions": []
   },
@@ -2189,7 +2087,6 @@
     "eli5": "É quando um país grande quer ficar ainda maior, tomando terras e mandando em outros povos, seja com exército, seja com dinheiro. Quem defende isso acha que é um jeito de deixar sua nação forte e importante.",
     "vector": null,
     "countryId": "reino-unido-vitoriano-imperio-britanico",
-    "personalityId": "napoleao-bonaparte",
     "religions": [
       "catholic",
       "protestant",
@@ -2247,7 +2144,6 @@
     "phrase": "Quero o poder dividido por constituição entre governo central e estados autônomos, com cortes independentes freando qualquer concentração excessiva.",
     "eli5": "O país é como uma família de estados. Existe um governo central para as coisas grandes, mas cada estado decide muitas coisas por conta própria, como as regras da sua escola ou da sua polícia.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "james-madison",
     "religions": [],
     "regions": []
@@ -2260,7 +2156,6 @@
     "phrase": "Quero acelerar IA e automação, socializar a abundância, superar o capitalismo e libertar a vida do trabalho obrigatório e das hierarquias tradicionais.",
     "eli5": "Usar robôs, computadores e inteligência artificial para fazer o trabalho chato, para que as pessoas trabalhem menos e todo mundo aproveite as riquezas juntas.",
     "vector": null,
-    "countryId": "eua-california",
     "personalityId": "srnicek",
     "religions": [],
     "regions": []
@@ -2273,8 +2168,8 @@
     "phrase": "Quero fronteira segura com deportações, tarifas protegendo a indústria, corte de impostos, porte de armas e valores religiosos como bandeira nacional.",
     "eli5": "É a ideia do Partido Republicano dos Estados Unidos hoje: fronteiras fortes, menos imigração, impostos sobre produtos de fora para proteger as fábricas americanas, e valores tradicionais.",
     "vector": null,
-    "countryId": "eua-florida",
-    "personalityId": "donald-trump",
+    "countryId": "estados-unidos",
+    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -2293,8 +2188,6 @@
     "phrase": "Quero uma democracia militante que vigie extremistas, bane partidos antissistema e mantenha serviço militar para blindar a ordem constitucional.",
     "eli5": "É uma democracia que se protege. Ela deixa todo mundo votar, mas proíbe partidos que querem acabar com a democracia e vigia quem quer destruí-la. É como um clube que expulsa quem tenta quebrar o clube.",
     "vector": null,
-    "countryId": "coreia-do-sul",
-    "personalityId": "konrad-adenauer",
     "religions": [],
     "regions": []
   },
@@ -2306,8 +2199,6 @@
     "phrase": "Quero neutralidade armada, sem alianças nem intervenções externas, mas com forças armadas robustas e serviço obrigatório defendendo o território.",
     "eli5": "O país não briga com ninguém nem entra em alianças, como a Suíça. Mas tem um exército forte, só para se defender, caso alguém tente atacar.",
     "vector": null,
-    "countryId": "finlandia",
-    "personalityId": "tito",
     "religions": [],
     "regions": []
   },
@@ -2319,8 +2210,6 @@
     "phrase": "Quero uma liderança religiosa que consagre, como mandamento divino, igualdade de gênero e libertação sexual, em ruptura com o costume herdado.",
     "eli5": "Imagine líderes religiosos que mandam no país sem eleição, mas que dizem que Deus quer igualdade entre homens e mulheres, cuidado com a natureza e o fim dos costumes antigos. É uma religião que manda, mas que manda ser moderno.",
     "vector": null,
-    "countryId": "genebra-calvinista",
-    "personalityId": "joao-calvino",
     "religions": [
       "catholic",
       "protestant",
@@ -2342,8 +2231,6 @@
     "phrase": "Quero uma nação sem fé nem clero, mas fiel à hierarquia, à família e aos costumes herdados como bens civilizatórios, não como mandamento religioso.",
     "eli5": "Essas pessoas não acreditam em Deus, mas gostam muito de ordem, família, autoridade e tradições. Acham que as regras antigas são úteis mesmo sem religião.",
     "vector": null,
-    "countryId": "franca",
-    "personalityId": "nietzsche",
     "religions": [],
     "regions": []
   },
@@ -2355,8 +2242,6 @@
     "phrase": "Quero livre concorrência dentro de casa protegida por muralha tarifária externa, com banco nacional e subsídio à indústria nascente gerando superávit.",
     "eli5": "Dentro do país, as empresas competem livremente. Mas para os produtos de fora, há um muro de taxas, para que o país venda muito e compre pouco dos outros e fique rico.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "alexander-hamilton",
     "religions": [],
     "regions": []
   },
@@ -2369,7 +2254,6 @@
     "eli5": "Um império forte conquista outros povos, mas deixa cada um manter sua religião, sua língua e seus costumes, desde que pague impostos e obedeça ao imperador.",
     "vector": null,
     "countryId": "imperio-otomano",
-    "personalityId": "justiniano-i",
     "religions": [
       "catholic",
       "protestant",
@@ -2414,7 +2298,7 @@
     "phrase": "Quero uma constituição mista de monarquia, aristocracia e povo, com cidadania plena reservada a quem tem virtude e propriedade.",
     "eli5": "Aristóteles achava que o melhor governo mistura um pouco de rei, um pouco dos melhores e um pouco do povo. Assim ninguém manda demais, e todos buscam o bem comum.",
     "vector": null,
-    "countryId": "republica-de-veneza",
+    "countryId": "atenas-democratica",
     "personalityId": "aristoteles",
     "religions": [
       "other"
@@ -2429,8 +2313,6 @@
     "phrase": "Quero um principado hereditário sem exército, de tributos mínimos e sigilo bancário, vivendo de finanças e capital estrangeiro.",
     "eli5": "Um país pequenininho com um príncipe que manda de verdade, quase sem impostos, onde muita gente rica guarda seu dinheiro. É como Mônaco ou Liechtenstein.",
     "vector": null,
-    "countryId": "monaco",
-    "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
   },
@@ -2442,7 +2324,6 @@
     "phrase": "Quero liberdades civis, imprensa livre e Estado enxuto, mas com voto restrito a proprietários instruídos que zelem por elas.",
     "eli5": "Liberdade, imprensa livre e governo pequeno, mas só algumas pessoas, as mais estudadas ou com propriedades, podem votar e mandar.",
     "vector": null,
-    "countryId": "reino-unido",
     "personalityId": "benjamin-constant",
     "religions": [],
     "regions": []
@@ -2455,8 +2336,6 @@
     "phrase": "Quero um executivo forte e insulado do voto popular que, em troca, garanta liberdade civil e não interfira nos costumes privados.",
     "eli5": "O governo é forte e não é eleito, mas em troca deixa você viver sua vida como quiser, sem se meter em suas escolhas pessoais. É como Singapura ou Hong Kong antigamente.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "h-l-mencken",
     "religions": [],
     "regions": []
   },
@@ -2468,7 +2347,7 @@
     "phrase": "Quero uma república unitária de leis uniformes e laicas, que desmonte privilégios locais e clericais em nome do cidadão.",
     "eli5": "Um governo central forte garante que todos sejam iguais perante a lei, com escola pública sem religião, como na França da Revolução. A mesma regra para todo mundo, em todo lugar.",
     "vector": null,
-    "countryId": "franca",
+    "countryId": "primeira-republica-francesa",
     "personalityId": "georges-danton",
     "religions": [],
     "regions": []
@@ -2481,8 +2360,6 @@
     "phrase": "Quero um Estado mínimo em impostos e costumes, mas com forças armadas fortes e cidadão armado como base da liberdade civil.",
     "eli5": "O governo não se mete na sua vida nem cobra muitos impostos, mas o país tem um exército fortíssimo e as pessoas podem ter armas para se defender.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "goldwater",
     "religions": [],
     "regions": []
   },
@@ -2509,7 +2386,7 @@
     "phrase": "Quero que a greve geral e a ação direta dos sindicatos destruam o Estado e a burguesia, sem parlamento nem reformismo.",
     "eli5": "Os trabalhadores não querem eleições nem políticos. Eles acham que, se todos pararem de trabalhar ao mesmo tempo numa grande greve, os patrões perdem e os trabalhadores passam a mandar.",
     "vector": null,
-    "countryId": "franca",
+    "countryId": "terceira-republica-francesa",
     "personalityId": "sorel",
     "religions": [],
     "regions": []
@@ -2537,7 +2414,7 @@
     "phrase": "Quero emancipar o trabalhador pelo sufrágio universal e cooperativas financiadas pelo próprio Estado nacional, sem via revolucionária.",
     "eli5": "Lassalle achava que os trabalhadores deveriam ganhar o direito de votar e usar o próprio governo para melhorar a vida deles, em vez de destruí-lo.",
     "vector": null,
-    "countryId": "alemanha",
+    "countryId": "prussia",
     "personalityId": "ferdinand-lassalle",
     "religions": [],
     "regions": []
@@ -2550,8 +2427,6 @@
     "phrase": "Quero livre mercado e comércio exterior como motores do crescimento, guiados por um Estado tecnocrata que planeja infraestrutura e educação.",
     "eli5": "É o jeito dos 'Tigres Asiáticos', como Singapura e Coreia do Sul: mercado livre, vender muito para outros países, e um governo que ajuda o país a crescer muito rápido.",
     "vector": null,
-    "countryId": "taiwan",
-    "personalityId": "lee-teng-hui",
     "religions": [],
     "regions": []
   },
@@ -2563,8 +2438,6 @@
     "phrase": "Quero o governo confiado a uma minoria qualificada por virtude e nascimento, com limites ao poder da maioria e prioridade à competência.",
     "eli5": "Quem deve mandar são os melhores: os mais sábios, mais educados ou de famílias nobres. Nem todo mundo deve governar, só os mais preparados.",
     "vector": null,
-    "countryId": "republica-de-veneza",
-    "personalityId": "platao",
     "religions": [],
     "regions": []
   },
@@ -2576,7 +2449,6 @@
     "phrase": "Quero afirmar a vida além da moral de rebanho, criando hierarquia aristocrática de valores após a morte de Deus.",
     "eli5": "O filósofo Nietzsche achava que algumas pessoas são grandes e criativas e não deveriam ser seguradas pelas regras feitas para todo mundo ser igual. Para ele, a grandeza vale mais que a igualdade.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "nietzsche",
     "religions": [],
     "regions": []
@@ -2636,7 +2508,6 @@
     "phrase": "Quero uma república fundada na autonomia da razão e no império da lei, com Estados livres unidos numa federação pela paz perpétua.",
     "eli5": "O filósofo Kant achava que as pessoas devem ser tratadas como livres e capazes de pensar sozinhas. O governo deve seguir leis justas para todos, e os países deveriam se unir para viver em paz para sempre.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "immanuel-kant",
     "religions": [],
     "regions": []
@@ -2649,7 +2520,7 @@
     "phrase": "Quero uma cidade que examine suas crenças pelo diálogo racional e busque a virtude, desconfiando de demagogos, mas obediente às leis da polis.",
     "eli5": "Sócrates fazia perguntas, perguntas e mais perguntas, até descobrir se uma ideia fazia sentido. Ele desconfiava de quem só falava bonito para agradar o povo, mas respeitava as leis da sua cidade.",
     "vector": null,
-    "countryId": "republica-de-veneza",
+    "countryId": "atenas-democratica",
     "personalityId": "socrates",
     "religions": [],
     "regions": []
@@ -2662,7 +2533,6 @@
     "phrase": "Quero a revolução do proletariado, abolindo a propriedade privada dos meios de produção e superando a religião como ópio do povo.",
     "eli5": "Karl Marx achava que a história é uma briga entre ricos donos das fábricas e os trabalhadores. Ele dizia que um dia os trabalhadores iam ganhar e que as fábricas seriam de todos.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "karl-marx",
     "religions": [],
     "regions": []
@@ -2675,7 +2545,7 @@
     "phrase": "Quero uma cidade governada por filósofos-reis, com guardiões educados na virtude e controle rígido sobre propriedade e costumes.",
     "eli5": "Platão achava que quem deve governar são os filósofos, as pessoas mais sábias e justas, que estudaram muito para isso. Cada pessoa tem seu papel, como peças de uma máquina.",
     "vector": null,
-    "countryId": "republica-de-veneza",
+    "countryId": "atenas-democratica",
     "personalityId": "platao",
     "religions": [
       "other"
@@ -2691,7 +2561,7 @@
     "eli5": "Na antiga Atenas, os cidadãos se reuniam numa praça e votavam diretamente nas leis. Alguns cargos eram até sorteados. Mas mulheres, estrangeiros e escravos não podiam participar.",
     "vector": null,
     "countryId": "atenas-democratica",
-    "personalityId": "socrates",
+    "personalityId": "pericles",
     "religions": [
       "other"
     ],
@@ -2733,8 +2603,6 @@
     "phrase": "Quero um governo de elite técnica recrutada por mérito, insulada do voto popular, guiando livre comércio e ordem pública com resultados, não doutrina.",
     "eli5": "Governo feito por pessoas muito competentes, escolhidas pelo mérito, que não dependem de votos populares. O mercado é livre e o governo é bem eficiente, como em Singapura.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
   },
@@ -2746,8 +2614,6 @@
     "phrase": "Quero o operário organizado em sindicatos fortes, com salário digno e indústria nacional protegida, sob líder firme, fé e família.",
     "eli5": "Na Argentina, Juan Perón e sua esposa Evita diziam: 'o país tem que ser dono das suas coisas e cuidar dos trabalhadores'. Eles deram muitos direitos aos trabalhadores e fortaleceram os sindicatos. Perón também concentrou muito poder nas próprias mãos e restringiu jornais que o criticavam.",
     "vector": null,
-    "countryId": "argentina-peronista",
-    "personalityId": "peron",
     "religions": [
       "catholic",
       "other"
@@ -2792,7 +2658,6 @@
     "phrase": "Quero uma república de pequenos fazendeiros donos de sua terra, descentralizada e sem bancos nem dívida pública, longe de fábricas e cidades.",
     "eli5": "O pequeno agricultor, dono da sua própria terra, é o cidadão mais honesto e livre. O país deveria ser feito de muitas pequenas fazendas de família.",
     "vector": null,
-    "countryId": "estados-unidos",
     "personalityId": "thomas-jefferson",
     "religions": [],
     "regions": []
@@ -2818,8 +2683,6 @@
     "phrase": "Quero cidades-empresa concorrentes, governadas por acionistas e abertas à saída, onde mercados e tecnologia premiem eficiência.",
     "eli5": "Imagine que o mundo está cheio de pequenos países que funcionam como empresas. Cada um oferece suas regras, e você escolhe em qual quer morar, como escolhe um aplicativo. Ninguém vota: se não gostar, você muda.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "peter-thiel",
     "religions": [],
     "regions": []
   },
@@ -2831,7 +2694,6 @@
     "phrase": "Quero uma ordem política guiada pela lei natural e pelo bem comum, com governo misto e subsidiariedade, onde fé e razão inspirem as leis.",
     "eli5": "É a volta das ideias de São Tomás de Aquino. Existe uma lei natural, criada por Deus, que mostra o certo e o errado, e o governo deve respeitá-la e buscar o bem comum.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "tomas-de-aquino",
     "religions": [
       "catholic",
@@ -2869,7 +2731,7 @@
     "eli5": "Mudar a economia para que as grandes empresas sejam de todos, mas fazendo isso com eleições e votos, sem revolução e sem ditadura.",
     "vector": null,
     "countryId": "chile-de-allende",
-    "personalityId": "bernie-sanders",
+    "personalityId": "allende",
     "religions": [],
     "regions": []
   },
@@ -2881,8 +2743,8 @@
     "phrase": "Quero um mercado globalizado com um Estado que invista em educação, troque assistência por trabalho e seja duro com o crime e suas causas.",
     "eli5": "Nos anos 1990, alguns líderes de esquerda, como Tony Blair, disseram: 'vamos deixar o mercado funcionar, mas usar o dinheiro para ajudar as pessoas com escolas e oportunidades'. Um meio-termo entre esquerda e direita.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "bill-clinton",
+    "countryId": "reino-unido-de-tony-blair",
+    "personalityId": "tony-blair",
     "religions": [],
     "regions": []
   },
@@ -2895,7 +2757,6 @@
     "eli5": "Uma direita americana bem tradicional: valoriza a herança cristã, as comunidades locais e o poder dos estados, e não quer que o país se meta em guerras no exterior.",
     "vector": null,
     "countryId": "estados-unidos",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -2963,7 +2824,6 @@
     "phrase": "Quero preservar recursos limitados com regras firmes para os bens comuns e limites ao crescimento populacional.",
     "eli5": "Imagine um pasto onde cada pastor coloca mais vacas, até a grama acabar para todo mundo. Essas pessoas acham que o mesmo acontece com o planeta quando há gente demais, e que é preciso controlar isso.",
     "vector": null,
-    "countryId": "estados-unidos",
     "personalityId": "garrett-hardin",
     "religions": [],
     "regions": []
@@ -2976,7 +2836,7 @@
     "phrase": "Quero famílias e comunidades livres sob um governo federal menor, impostos baixos, empresas fortes e defesa firme contra adversários externos.",
     "eli5": "É a ideia do presidente americano Ronald Reagan: menos impostos, governo menor, exército forte e valores tradicionais.",
     "vector": null,
-    "countryId": "estados-unidos",
+    "countryId": "eua-de-reagan",
     "personalityId": "ronald-reagan",
     "religions": [
       "catholic",
@@ -2996,7 +2856,6 @@
     "phrase": "Quero uma sociedade sem lado, um poder que nunca pende a nenhum polo e uma economia que pese Estado e mercado exatamente por igual.",
     "eli5": "É ficar exatamente no meio em tudo, sempre. Nunca para a esquerda, nunca para a direita, nem um pouquinho. É o equilíbrio perfeito, como uma balança parada no centro.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "macron",
     "religions": [],
     "regions": []
@@ -3009,7 +2868,6 @@
     "phrase": "Quero uma sociedade guiada pelo Dharma e pela não violência, com governantes justos, consumo moderado e economia comunitária em harmonia com a natureza.",
     "eli5": "Usar os ensinamentos do Buda para governar: ser gentil, não ser ganancioso, não machucar ninguém e viver de forma simples. O governante deve ser justo e bondoso.",
     "vector": null,
-    "countryId": "butao",
     "personalityId": "dalai-lama",
     "religions": [
       "buddhism",
@@ -3025,7 +2883,6 @@
     "phrase": "Quero o Único livre de Deus, moral e Estado, unido a outros egoístas só enquanto lhe convém, dono apenas do que sua força sustenta.",
     "eli5": "Um filósofo chamado Stirner disse: 'governo, regras, moral... tudo isso é coisa inventada, como fantasmas'. Para ele, cada pessoa deve fazer o que é bom para si mesma e se juntar com os outros só quando quiser.",
     "vector": null,
-    "countryId": "eua-massachusetts",
     "personalityId": "max-stirner",
     "religions": [],
     "regions": []
@@ -3053,7 +2910,7 @@
     "phrase": "Quero uma nação patriota e de fé, com governo federal forte regulando bancos, sindicatos protegidos, seguridade social e liderança no mundo.",
     "eli5": "Quando os Estados Unidos ficaram muito pobres na Grande Depressão, o presidente Roosevelt criou empregos, aposentadoria e regras para os bancos. O governo ajuda as pessoas, mas o mercado continua existindo.",
     "vector": null,
-    "countryId": "eua-nova-york",
+    "countryId": "eua-new-deal",
     "personalityId": "franklin-roosevelt",
     "religions": [
       "catholic",
@@ -3125,7 +2982,7 @@
     "phrase": "Quero uma revolução soberana e internacionalista, com partido único, economia planificada, saúde e educação para todos e um homem novo.",
     "eli5": "Em Cuba, Fidel Castro e Che Guevara fizeram uma revolução. O governo cuida de tudo: escolas e médicos de graça para todos. Mas só existe um partido, e quem critica o governo pode ter problemas.",
     "vector": null,
-    "countryId": "cuba",
+    "countryId": "cuba-de-fidel-castro",
     "personalityId": "fidel-castro",
     "religions": [],
     "regions": [
@@ -3155,7 +3012,6 @@
     "phrase": "Quero comunas livres federadas pela ajuda mútua, unindo campo e fábrica, com tudo repartido segundo a necessidade e nenhum Estado.",
     "eli5": "Kropotkin estudou os animais e viu que eles sobrevivem ajudando uns aos outros. Ele achava que as pessoas também podem viver assim: em vilas livres, dividindo tudo e se ajudando, sem governo.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "kropotkin",
     "religions": [],
     "regions": []
@@ -3185,7 +3041,7 @@
     "phrase": "Quero o socialismo construído a partir do campo, com aldeias coletivas, comida produzida em casa, florestas protegidas e um partido que guie a nação.",
     "eli5": "É fazer o socialismo começando pelo campo. As famílias vão morar juntas em vilas onde todos plantam e dividem a comida, como na Tanzânia de Nyerere, com um só partido no comando.",
     "vector": null,
-    "countryId": "burkina-faso-de-sankara",
+    "countryId": "tanzania-de-nyerere",
     "personalityId": "julius-nyerere",
     "religions": [],
     "regions": []
@@ -3211,7 +3067,7 @@
     "phrase": "Quero um império sob um só comando, sustentado pelo exército, pela lei e pelos deuses da cidade, com pão para o povo e fronteiras defendidas.",
     "eli5": "Como em Roma antiga: um imperador forte, como Júlio César ou Augusto, junta todo o poder nas mãos dele para colocar ordem no império.",
     "vector": null,
-    "countryId": "imperio-romano",
+    "countryId": "roma-republicana",
     "personalityId": "julio-cesar",
     "religions": [
       "other"
@@ -3295,8 +3151,7 @@
     "phrase": "Quero abolir Estado, indústria e agricultura para viver em pequenas comunidades autônomas, livres da tecnologia e da dominação.",
     "eli5": "Essas pessoas acham que tudo começou a dar errado quando inventamos as fazendas e as cidades. Elas querem voltar a viver como os povos antigos, caçando e coletando na natureza, sem máquinas.",
     "vector": null,
-    "countryId": "chiapas",
-    "personalityId": "ted-kaczynski",
+    "personalityId": "john-zerzan",
     "religions": [],
     "regions": []
   },
@@ -3308,8 +3163,6 @@
     "phrase": "Quero uma união de repúblicas socialistas com línguas e culturas próprias, guiada pelo partido de vanguarda e por um plano econômico comum.",
     "eli5": "Vários países socialistas se juntam num grande clube, cada um com um pouco de autonomia, mas todos seguindo o mesmo partido. Foi assim a União Soviética no começo.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "lenin",
     "religions": [],
     "regions": []
   },
@@ -3321,8 +3174,6 @@
     "phrase": "Quero o socialismo do povo trabalhador com pátria, família e fé dos antepassados, planejado pelo partido e livre das modas liberais.",
     "eli5": "Imagine um governo que divide as riquezas e cuida de todo mundo, como no socialismo, mas que também ama muito o país, valoriza a família tradicional e a religião do povo. É o socialismo misturado com orgulho nacional e costumes antigos.",
     "vector": null,
-    "countryId": "bielorrussia",
-    "personalityId": "stalin",
     "religions": [],
     "regions": []
   },
@@ -3368,7 +3219,7 @@
     "phrase": "Quero uma sociedade islâmica guiada pela sharia, com os fiéis organizados a partir das mesquitas e uma economia de zakat, sem usura.",
     "eli5": "É um movimento político que quer que o país seja governado pelas regras do Islã, a sharia, e que a identidade muçulmana esteja no centro da política.",
     "vector": null,
-    "countryId": "siria",
+    "countryId": "egito-de-nasser",
     "personalityId": "sayyid-qutb",
     "religions": [
       "sunni",
@@ -3385,8 +3236,6 @@
     "phrase": "Quero um partido muçulmano que vença eleições, proteja a família e a fé na vida pública e faça a economia de mercado crescer.",
     "eli5": "Partidos com valores muçulmanos disputam eleições normais, como os outros partidos. Eles misturam fé religiosa com democracia e voto.",
     "vector": null,
-    "countryId": "turquia",
-    "personalityId": "muhammad-abduh",
     "religions": [
       "sunni",
       "shia",
@@ -3420,7 +3269,7 @@
     "eli5": "É o sonho de que todos os muçulmanos do mundo, não importa o país, sejam um só grande povo unido, como uma família gigante, talvez com um único líder.",
     "vector": null,
     "countryId": "imperio-otomano",
-    "personalityId": "khomeini",
+    "personalityId": "abdulhamid-ii",
     "religions": [
       "sunni",
       "shia",
@@ -3452,8 +3301,6 @@
     "phrase": "Quero viver minha fé islâmica com razão e liberdade, num Estado democrático e não confessional que garanta igualdade entre homens e mulheres.",
     "eli5": "São muçulmanos que acham que o Islã combina com democracia, direitos iguais para homens e mulheres e liberdade. Eles leem a religião de um jeito mais moderno.",
     "vector": null,
-    "countryId": "indonesia",
-    "personalityId": "zohran-mamdani",
     "religions": [
       "sunni",
       "shia",
@@ -3470,7 +3317,6 @@
     "eli5": "Em países como Sri Lanka ou Mianmar, algumas pessoas acham que o país pertence ao seu povo budista e deve proteger essa religião acima de tudo. Isso às vezes levou a conflitos com outras minorias religiosas.",
     "vector": null,
     "countryId": "sri-lanka",
-    "personalityId": "viktor-orban",
     "religions": [
       "buddhism",
       "only"
@@ -3486,7 +3332,7 @@
     "eli5": "É a ideia de que o povo judeu deveria ter seu próprio país, na terra de Israel. Ela começou no fim do século XIX e levou à criação do Estado de Israel em 1948.",
     "vector": null,
     "countryId": "israel",
-    "personalityId": "david-ben-gurion",
+    "personalityId": "theodor-herzl",
     "religions": [
       "judaism",
       "only"
@@ -3501,7 +3347,7 @@
     "phrase": "Quero erguer a nação judaica com as próprias mãos, em kibutzim e sindicatos fortes, com terra pública e Estado de bem-estar laico.",
     "eli5": "São os primeiros construtores de Israel que viviam nos kibutz, fazendas onde todo mundo trabalhava junto e dividia tudo. Eles queriam um país judeu com igualdade para os trabalhadores.",
     "vector": null,
-    "countryId": "israel",
+    "countryId": "israel-trabalhista",
     "personalityId": "david-ben-gurion",
     "religions": [
       "judaism",
@@ -3537,8 +3383,7 @@
     "phrase": "Quero a Espanha católica sob o rei legítimo, com foros regionais, cortes por estamentos e grêmios, contra o liberalismo e o centralismo.",
     "eli5": "Na Espanha, um grupo queria um rei diferente do que estava no trono e lutou várias guerras por isso. Eles defendiam Deus, a pátria, as leis antigas de cada região e o rei 'certo'.",
     "vector": null,
-    "countryId": "espanha-habsburgos",
-    "personalityId": "carlos-v",
+    "countryId": "espanha",
     "religions": [
       "catholic"
     ],
@@ -3554,7 +3399,7 @@
     "phrase": "Quero uma nação consagrada pela Igreja, com clérigos no governo, partido único e milícias da fé, e corporações cristãs dirigindo a economia.",
     "eli5": "É o fascismo de mãos dadas com a igreja. Um governo que manda em tudo e não deixa ninguém discordar, mas que diz fazer isso em nome de Deus, com padres ajudando a mandar.",
     "vector": null,
-    "countryId": "espanha-franquista",
+    "countryId": "austria-corporativista",
     "personalityId": "engelbert-dollfuss",
     "religions": [
       "catholic",
@@ -3662,8 +3507,6 @@
     "phrase": "Quero milhares de cidades-estado soberanas que competem por moradores, com secessão livre, direito de saída e cada cidade escolhendo as próprias leis.",
     "eli5": "O mundo vira um monte de cidades independentes, cada uma com suas regras. Elas competem para atrair moradores, e qualquer um pode ir embora ou criar uma nova cidade.",
     "vector": null,
-    "countryId": "suica-zug",
-    "personalityId": "hoppe",
     "religions": [],
     "regions": []
   },
@@ -3675,7 +3518,6 @@
     "phrase": "Quero conselhos operários controlando fábricas e poder por mandatos revogáveis, sem partido de vanguarda, sem Estado e sem trabalho assalariado.",
     "eli5": "É o comunismo sem um partido mandando em tudo. Os próprios trabalhadores de cada fábrica formam grupos, chamados conselhos, e decidem tudo juntos.",
     "vector": null,
-    "countryId": "comuna-de-paris",
     "personalityId": "anton-pannekoek",
     "religions": [],
     "regions": []
@@ -3701,7 +3543,6 @@
     "phrase": "Quero uma ordem sagrada e hierárquica de castas e iniciados, que ponha o espírito acima do dinheiro e da política de massas, contra a modernidade.",
     "eli5": "Essas pessoas acham que o mundo antigo era mais sagrado e que o mundo moderno está estragado. Querem voltar a uma ordem espiritual em que cada um tem seu lugar, como em castas.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "julius-evola",
     "religions": [
       "other"
@@ -3716,8 +3557,6 @@
     "phrase": "Quero acelerar IA, energia e inovação pelo mercado livre, sem regulação nem decrescimento, tratando o progresso tecnológico como dever moral.",
     "eli5": "Essas pessoas acham que devemos ir a toda velocidade com a inteligência artificial e as novas tecnologias, sem regras que freiem. Para elas, mais tecnologia, mais rápido, deixa o mundo melhor.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "ray-kurzweil",
     "religions": [],
     "regions": []
   },
@@ -3730,7 +3569,6 @@
     "eli5": "Em vez de escolher políticos para decidir por você, o próprio povo vota direto em cada lei importante, como numa grande votação da turma. A Suíça faz muito isso.",
     "vector": null,
     "countryId": "suica",
-    "personalityId": "thomas-jefferson",
     "religions": [],
     "regions": []
   },
@@ -3742,7 +3580,6 @@
     "phrase": "Quero trocar democracia e igualitarismo por soberanos fortes, hierarquia natural e microestados livres que acelerem a tecnologia, longe da Catedral acadêmico-midiática.",
     "eli5": "São pensadores da internet que acham que a democracia é uma ideia ruim e que as pessoas não são iguais. Eles querem que o país seja governado por um chefe forte, como o dono de uma empresa.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "nick-land",
     "religions": [],
     "regions": []
@@ -3755,8 +3592,7 @@
     "phrase": "Quero um Estado administrado como empresa, com acionistas e um CEO soberano, sem política nem eleições, onde o cidadão é cliente livre para sair.",
     "eli5": "Um pensador chamado Yarvin quer que o país funcione como uma empresa com donos e um diretor-chefe. Os moradores são como clientes: se não gostarem, mudam de país.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "lee-kuan-yew",
+    "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
   },
@@ -3811,8 +3647,6 @@
     "phrase": "Quero ligar a autodeterminação nacional à igualdade social, mobilizar o Estado para desenvolver a economia e garantir participação popular e direitos sociais.",
     "eli5": "O povo deve mandar no próprio país, sem obedecer a países mais fortes, e as riquezas do país devem ser divididas de forma justa entre todos.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
-    "personalityId": "bresser-pereira",
     "religions": [],
     "regions": []
   },
@@ -3824,8 +3658,6 @@
     "phrase": "Quero defender a soberania, proteger fronteiras e costumes nacionais, resguardar a produção do país e fortalecer a defesa comum.",
     "eli5": "Colocar o país em primeiro lugar, proteger as fronteiras, a cultura e a união do povo, junto com ideias de direita, como segurança forte e tradições.",
     "vector": null,
-    "countryId": "hungria",
-    "personalityId": "dominik-tarczynski",
     "religions": [
       "catholic",
       "protestant",
@@ -3875,8 +3707,6 @@
     "phrase": "Quero uma ordem global solidária e sem fronteiras fechadas, com cooperação multilateral, paz negociada e direitos humanos universais.",
     "eli5": "Todos os países deveriam ser amigos e trabalhar juntos, em vez de cada um só pensar em si. Problemas do mundo inteiro precisam de todos juntos.",
     "vector": null,
-    "countryId": "suica",
-    "personalityId": "george-soros",
     "religions": [],
     "regions": []
   },
@@ -3914,7 +3744,7 @@
     "phrase": "Quero financiar a sociedade com um imposto único sobre a terra, abolindo tributos sobre a produção e o trabalho.",
     "eli5": "Henry George dizia: ninguém fez a terra, então ela é um pouco de todos. Por isso, o único imposto deveria ser sobre o valor da terra, e todo o resto que você fizer com seu trabalho é seu.",
     "vector": null,
-    "countryId": "hong-kong",
+    "countryId": "estados-unidos",
     "personalityId": "henry-george",
     "religions": [],
     "regions": []
@@ -3940,8 +3770,6 @@
     "phrase": "Quero difundir a propriedade familiar produtiva e frear a especulação com imposto sobre a terra, sem monopólios nem coletivismo estatal.",
     "eli5": "Muitas famílias devem ter suas próprias lojas e fazendas, e quem usa a terra paga uma taxa para a comunidade, porque a terra é um pouco de todos.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -3957,7 +3785,7 @@
     "phrase": "Quero famílias responsáveis, casamento tardio e instrução moral, trocando a assistência aos pobres por incentivo ao trabalho, com propriedade e agricultura protegidas.",
     "eli5": "Um homem chamado Malthus achava que a população cresce mais rápido que a comida. Por isso, as pessoas deveriam casar mais tarde e ter menos filhos, para não faltar comida.",
     "vector": null,
-    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "countryId": "reino-unido",
     "personalityId": "thomas-malthus",
     "religions": [
       "protestant"
@@ -3988,8 +3816,6 @@
     "phrase": "Quero a abolição do Estado e uma ordem voluntária com propriedade privada e comunidades livres, sob a arbitragem moral de um rei tradicional.",
     "eli5": "Sem governo mandando, mas com um rei mesmo assim. Esse rei não pode obrigar ninguém a nada: ele é só um símbolo e um exemplo, como um avô respeitado da família.",
     "vector": null,
-    "countryId": "liechtenstein",
-    "personalityId": "hoppe",
     "religions": [],
     "regions": []
   },
@@ -4001,8 +3827,6 @@
     "phrase": "Quero democratizar o melhoramento humano e a longevidade, garantir liberdade sobre o próprio corpo e repartir os ganhos da automação com todos.",
     "eli5": "Usar a tecnologia, até para melhorar o corpo humano, mas garantindo que todo mundo tenha acesso, e não só os ricos, e que o povo controle como ela é usada.",
     "vector": null,
-    "countryId": "suecia",
-    "personalityId": "nicolas-de-condorcet",
     "religions": [],
     "regions": []
   },
@@ -4029,7 +3853,6 @@
     "phrase": "Quero a vida afirmada como valor supremo, com vigor, coragem e criação de uma elite excepcional, contra o ressentimento, a renúncia e a nivelação.",
     "eli5": "O mais importante é a própria vida: ser forte, cheio de energia, criativo e corajoso. Essas pessoas não gostam de fraqueza e preguiça e admiram os heróis.",
     "vector": null,
-    "countryId": "esparta",
     "personalityId": "nietzsche",
     "religions": [],
     "regions": []
@@ -4060,8 +3883,6 @@
     "phrase": "Quero um mosaico de feudos corporativos, onde o dono da plataforma governa vassalos e vive de renda, e a saída é a única garantia.",
     "eli5": "Imagine que as grandes empresas de tecnologia viram reinos. Cada uma tem seu castelo digital, e as pessoas vivem nele seguindo as regras do dono. Essas pessoas acham que isso é bom.",
     "vector": null,
-    "countryId": "liga-hanseatica",
-    "personalityId": "nick-land",
     "religions": [],
     "regions": []
   },
@@ -4073,8 +3894,6 @@
     "phrase": "Quero uma democracia liberal com mercado aberto e livre comércio, onde regulação e rede de proteção entram só quando a evidência mostra que funcionam.",
     "eli5": "Democracia, liberdade e mercado, sim, mas testando cada ideia para ver se funciona de verdade. Se uma regra do governo ajudar, ótimo; se não ajudar, tira.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "bill-clinton",
     "religions": [],
     "regions": []
   },
@@ -4086,8 +3905,6 @@
     "phrase": "Quero conservar família, fé cívica e instituições por reformas graduais, com parlamento, ordem e um mercado temperado pelo dever de uma só nação.",
     "eli5": "Proteger a família, a ordem e as instituições, mas sem teimosia: se uma mudança pequena ajudar, tudo bem fazer, com cuidado.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "benjamin-disraeli",
     "religions": [
       "catholic",
       "protestant",
@@ -4109,8 +3926,6 @@
     "phrase": "Quero uma metrópole que povoe e governe colônias por governadores nomeados, com pacto comercial exclusivo, trabalho compulsório e missão civilizadora.",
     "eli5": "É quando um país vai para terras distantes, toma conta delas e manda no povo que já vivia lá, pegando suas riquezas e muitas vezes forçando as pessoas a trabalhar. Foi o que países europeus fizeram em muitos lugares.",
     "vector": null,
-    "countryId": "imperio-portugues",
-    "personalityId": "cristovao-colombo",
     "religions": [
       "catholic",
       "protestant",
@@ -4137,8 +3952,6 @@
     "description": "Corrente que mantém o Estado de bem-estar, os sindicatos e a economia mista, mas defende família, nação, ordem pública e restrição à imigração, como na social-democracia dinamarquesa de Mette Frederiksen.",
     "phrase": "Quero uma nação coesa, de família, trabalho e fronteiras firmes, com democracia parlamentar, sindicatos fortes e bem-estar universal numa economia mista.",
     "eli5": "O governo ajuda as pessoas com escolas, saúde e aposentadoria, como na esquerda moderada, mas também valoriza a família, a ordem e o próprio país, como na direita.",
-    "countryId": "franca",
-    "personalityId": "jacques-chirac",
     "religions": [],
     "regions": []
   },
@@ -4165,7 +3978,7 @@
     "description": "Movimento intelectual europeu do século XVIII que defende a razão, a ciência e a tolerância contra a superstição e o absolutismo, com direitos naturais, separação de poderes, educação e progresso como base da sociedade.",
     "phrase": "Quero uma sociedade guiada pela razão, ciência e tolerância, com direitos naturais, poderes separados e a lei acima do trono e do altar.",
     "eli5": "Há uns 300 anos, pensadores disseram: 'vamos usar a razão e a ciência em vez de só seguir o que sempre foi dito'. Eles defendiam a liberdade, a tolerância e direitos para as pessoas.",
-    "countryId": "franca",
+    "countryId": "reino-da-franca",
     "personalityId": "voltaire",
     "religions": [],
     "regions": []
@@ -4177,8 +3990,6 @@
     "description": "Síntese de livre mercado, privatizações e disciplina fiscal com valores tradicionais, lei e ordem e orgulho nacional, sob democracia parlamentar. Associada a Thatcher e Aznar, enfrenta sindicatos e o Estado de bem-estar.",
     "phrase": "Quero mercado livre, privatizações e impostos baixos, com sindicatos enfraquecidos, lei e ordem, família e orgulho nacional sob um Parlamento soberano.",
     "eli5": "Essas pessoas querem que o governo gaste pouco, venda as empresas que tem e deixe o mercado funcionar livre. Ao mesmo tempo, querem regras firmes, polícia forte, família tradicional e muito orgulho do país. Margaret Thatcher, no Reino Unido, é o exemplo mais famoso.",
-    "countryId": "reino-unido",
-    "personalityId": "jose-maria-aznar",
     "religions": [
       "catholic",
       "protestant",
@@ -4245,7 +4056,6 @@
     "phrase": "Quero uma economia planejada a serviço do povo trabalhador, com setores estratégicos em mãos públicas, reforma agrária, bem-estar universal e tributação dos mais ricos.",
     "eli5": "É a esquerda do Brasil, que junta várias ideias parecidas. Eles querem dividir terras grandes entre quem trabalha nelas, saúde e escola para todos, que o governo cuide de coisas importantes como petróleo e energia, e que quem é rico pague mais impostos.",
     "countryId": "brasil",
-    "personalityId": "carlos-marighella",
     "religions": [],
     "regions": [
       "latam"
@@ -4258,8 +4068,6 @@
     "description": "Nacionalismo que une identidade nacional e religião, vendo a nação como guardiã da fé, com missão histórica de guiar outros povos, e que combina Estado forte, assimilação cultural, expansão de influência e economia dirigida ao destino nacional.",
     "phrase": "Quero uma nação que se sinta escolhida para uma missão histórica e de fé, com Estado forte, assimilação cultural, influência crescente e economia dirigida.",
     "eli5": "Essas pessoas acham que seu país foi escolhido por Deus ou pela história para uma missão especial: guiar e ensinar os outros povos. Por isso querem um governo forte, todos com a mesma cultura e fé, e o país espalhando sua influência pelo mundo.",
-    "countryId": "japao-meiji",
-    "personalityId": "theodore-roosevelt",
     "religions": [
       "catholic",
       "protestant",
@@ -4302,8 +4110,6 @@
     "description": "Liberalismo que defende a democracia, o mercado livre, o Estado laico e as liberdades individuais como valores cívicos comuns, exigindo que a imigração se assimile a eles, com nação definida pela cidadania e não pela etnia ou pela religião.",
     "phrase": "Quero democracia liberal, mercado livre e Estado laico, com valores cívicos comuns assimilados por todos e cidadania acima de etnia e religião.",
     "eli5": "Essas pessoas acham que o que une um país não é a cor da pele nem a religião, mas regras que todos aceitam: votar, ser livre, falar o que pensa e um governo sem religião oficial. Quem chega de fora é bem-vindo, desde que aceite essas regras também.",
-    "countryId": "estonia",
-    "personalityId": "pim-fortuyn",
     "religions": [],
     "regions": []
   },
@@ -4314,8 +4120,6 @@
     "description": "Conservadorismo que confia a gestão do Estado a especialistas e a uma administração meritocrática, preservando ordem, família e fé tradicional, com mercado regulado, segurança forte e modernização técnica sem ruptura.",
     "phrase": "Quero um Estado gerido por especialistas e mérito, que preserve ordem, família e fé, com mercado regulado e modernização sem ruptura.",
     "eli5": "Essas pessoas querem que o país seja governado por especialistas que estudaram muito, e não por políticos populares. Querem ordem, família e religião como sempre foram, e mudar as coisas devagar, usando a tecnologia para melhorar sem bagunçar nada.",
-    "countryId": "jordania",
-    "personalityId": "castelo-branco",
     "religions": [
       "catholic",
       "protestant",
@@ -4337,7 +4141,6 @@
     "phrase": "Quero um Estado que oriente o mercado com planos, grandes projetos e campeões nacionais, protegendo a indústria com uma elite técnica.",
     "eli5": "As empresas continuam sendo das pessoas, mas o governo age como um técnico de time: diz para onde a economia deve ir, faz grandes obras como trens e usinas e ajuda algumas empresas do país a virarem gigantes. A França fez muito isso depois da Segunda Guerra.",
     "countryId": "franca",
-    "personalityId": "friedrich-list",
     "religions": [],
     "regions": []
   },
@@ -4442,7 +4245,6 @@
     "phrase": "Quero uma sociedade que diga não a todas as perguntas, onde a recusa total é o único programa e o desprezo é a única política.",
     "eli5": "Essa ideologia não quer construir nada. Ela só diz 'não' para tudo e para todos. Não tem plano, não tem promessa, só rejeição de tudo. É como uma criança que diz não para todas as brincadeiras.",
     "vector": null,
-    "countryId": null,
     "personalityId": "hatred",
     "religions": [],
     "regions": []
@@ -4512,8 +4314,6 @@
     "description": "Combina governo de especialistas, livre mercado sem intervenção, comércio e fronteiras abertos e cosmopolitismo, com uma economia pós-industrial movida por software e plataformas e desconfiança das paixões das massas.",
     "phrase": "Quero um governo de especialistas, com mercado livre, fronteiras abertas e comércio global, numa economia movida por software e plataformas.",
     "eli5": "Essas pessoas acham que o mundo deve ser guiado por gente muito inteligente e pela tecnologia. Querem mercado livre, fronteiras abertas e países conectados, com a economia girando em torno de aplicativos, internet e computadores. Desconfiam de decisões tomadas só pela emoção da multidão.",
-    "countryId": "eua-california",
-    "personalityId": "ray-kurzweil",
     "religions": [],
     "regions": []
   },
@@ -4524,8 +4324,6 @@
     "description": "Fusão de distributismo e nacionalismo que defende pequenas propriedades familiares e cooperativas de trabalhadores, reunidas em corporações de ofício que regulam o mercado e barram monopólios, contra o capitalismo financeiro e o comunismo, com identidade nacional e fé cristã.",
     "phrase": "Quero uma nação de famílias proprietárias e comunidades enraizadas, de fé cristã e ordem corporativa, contra o grande capital e o comunismo.",
     "eli5": "Essas pessoas querem que muitas famílias tenham seu próprio pedacinho, como uma loja, uma fazenda ou uma oficina, em vez de poucos ricos serem donos de tudo. Os trabalhadores de cada profissão se juntam em grupos que combinam as regras. E tudo isso com muito amor à pátria e à fé cristã.",
-    "countryId": "austria-corporativista",
-    "personalityId": "engelbert-dollfuss",
     "religions": [
       "catholic",
       "protestant",
@@ -4540,8 +4338,6 @@
     "description": "Vertente de esquerda do distributismo, inspirada na doutrina social da Igreja, que defende a propriedade distribuída entre cooperativas de trabalhadores, sindicatos e comunidades, com democracia, Estado de bem-estar e freio aos monopólios.",
     "phrase": "Quero oficinas, terras e cooperativas nas mãos de quem trabalha, com sindicatos, democracia local e proteção social contra monopólios e latifúndios.",
     "eli5": "Inspiradas nos ensinamentos da Igreja Católica, essas pessoas querem que as coisas sejam de muita gente junta: trabalhadores donos da empresa onde trabalham, cooperativas e comunidades. Também querem voto, sindicatos fortes, ajuda do governo para quem precisa e nenhuma empresa grande demais.",
-    "countryId": "pais-basco",
-    "personalityId": "peter-maurin",
     "religions": [
       "catholic",
       "protestant",
@@ -4556,8 +4352,6 @@
     "description": "Síntese de monarquismo e distributismo que defende um rei cristão como protetor de famílias proprietárias, guildas e comunidades autônomas, unindo realeza social e subsidiariedade à ampla distribuição da propriedade contra o grande capital e o Estado socialista.",
     "phrase": "Quero um rei cristão, pai do povo, protegendo famílias proprietárias, guildas e comunidades autônomas contra o grande capital e a burocracia do Estado.",
     "eli5": "Essas pessoas querem um rei cristão que proteja as famílias, para que cada uma tenha sua casa, sua terra ou seu negócio. As vilas e os grupos de artesãos resolvem quase tudo sozinhos, e o rei impede que grandes empresas ou o governo fiquem donos de tudo.",
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -4642,8 +4436,6 @@
     "category": "Direita",
     "description": "Corrente e sistema que organiza o campo como negócio: terra privada, trabalho assalariado ou arrendamento e produção para o mercado e a exportação. Remonta à Inglaterra do fim da Idade Média e tende ao conservadorismo rural.",
     "phrase": "Quero um campo de família e fé, com a propriedade protegida pela lei e fazendas que produzam para o mercado e exportem sem amarras.",
-    "countryId": "goias",
-    "personalityId": "ronaldo-caiado",
     "religions": [
       "catholic",
       "protestant",
@@ -4664,7 +4456,7 @@
     "category": "Esquerda",
     "description": "Corrente britânica da Sociedade Fabiana (1884), de Sidney e Beatrice Webb e Bernard Shaw: socialismo gradual e sem revolução, por reformas, propriedade pública, bem-estar e administração por especialistas. Influenciou o Partido Trabalhista.",
     "phrase": "Quero uma sociedade instruída que chegue ao socialismo sem revolução, pelo voto, com reformas graduais, especialistas e propriedade pública.",
-    "countryId": "reino-unido",
+    "countryId": "reino-unido-de-lloyd-george",
     "personalityId": "sidney-webb",
     "religions": [],
     "eli5": "Ir mudando a sociedade aos poucos, com leis e boas ideias de especialistas, até que as coisas importantes sejam de todos, sem revolução.",
@@ -4728,7 +4520,7 @@
     "description": "Corrente libertária criada por Samuel Edward Konkin III no Manifesto Neolibertário (1980), que propõe esvaziar o Estado pela contraeconomia: mercados negros e cinzentos, sem impostos, sem partidos e sem eleições.",
     "phrase": "Quero esvaziar o Estado por mercados negros e cinzentos, sem impostos, partidos nem eleições, vivendo a contraeconomia que o torna irrelevante.",
     "eli5": "Em vez de votar ou fazer revolução, a ideia é simplesmente ignorar o governo: comprar, vender e trabalhar por fora, sem pagar imposto. Se todo mundo fizer isso, o Estado fica sem dinheiro e vai sumindo sozinho.",
-    "countryId": "eua-new-hampshire",
+    "countryId": "estados-unidos",
     "personalityId": "konkin",
     "religions": [],
     "regions": []
@@ -4752,7 +4544,7 @@
     "description": "Anarquismo norte-americano de Josiah Warren, Lysander Spooner e Benjamin Tucker, que defende soberania individual, mercado livre sem monopólios, crédito e moeda mútuos e propriedade pela ocupação e pelo trabalho, sem Estado.",
     "phrase": "Quero indivíduos soberanos e sem Estado, com mercado livre sem monopólios, crédito e moeda mútuos e terra pertencendo a quem a ocupa e trabalha.",
     "eli5": "Cada pessoa é dona de si mesma e ninguém manda em ninguém: nem governo, nem patrão, nem igreja. As pessoas vivem do próprio trabalho e trocam coisas livremente, só fazendo acordos quando querem.",
-    "countryId": "eua-massachusetts",
+    "countryId": "estados-unidos",
     "personalityId": "benjamin-tucker",
     "religions": [],
     "regions": []
@@ -4831,7 +4623,6 @@
     "eli5": "Cada indústria é cuidada por uma grande associação dos próprios trabalhadores, que decide como trabalhar. Ninguém é só empregado de um patrão, e o governo fica pequeno, cuidando do interesse de quem compra.",
     "vector": null,
     "countryId": "reino-unido",
-    "personalityId": "bertrand-russell",
     "religions": [],
     "regions": []
   },
@@ -4843,7 +4634,7 @@
     "phrase": "Quero um Estado acionista que comande os setores estratégicos, dispute o mercado pelo lucro e submeta o capital privado ao plano nacional.",
     "eli5": "Existe mercado e as empresas querem lucro, mas o governo é dono das maiores, como as de petróleo, bancos e energia. Ele usa esse dinheiro e esse poder para fazer o que acha melhor para o país.",
     "vector": null,
-    "countryId": "china",
+    "countryId": "china-de-deng-xiaoping",
     "personalityId": "deng-xiaoping",
     "religions": [],
     "regions": []
@@ -4873,7 +4664,7 @@
     "phrase": "Quero superar a velhice e os limites do corpo pela ciência, numa sociedade aberta em que cada um escolhe como se transformar.",
     "eli5": "A ciência pode nos deixar viver muito mais, ficar mais inteligentes e até deixar de envelhecer. Cada pessoa decide o que fazer com o próprio corpo, e o futuro vai ser cada vez melhor.",
     "vector": null,
-    "countryId": "eua-california",
+    "countryId": "estados-unidos",
     "personalityId": "max-more",
     "religions": [],
     "regions": []
@@ -4886,7 +4677,6 @@
     "phrase": "Quero famílias donas do próprio sustento, sem privilégios a monopólios, com mercado livre, impostos baixos e poder local.",
     "eli5": "Quer que muitas famílias tenham sua própria lojinha, fazenda ou oficina, mas sem o governo tirar de uns para dar a outros. Basta acabar com as regras e ajudas que protegem as empresas gigantes.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "wilhelm-ropke",
     "religions": [
       "catholic",
@@ -4902,8 +4692,6 @@
     "description": "Corrente ligada a Peter Thiel, Elon Musk e Palmer Luckey: livre mercado, Estado enxuto e desregulação, com liderança de fundadores e engenheiros e aposta na tecnologia, na indústria e na defesa para renovar a civilização.",
     "phrase": "Quero fundadores construindo o futuro: mercado livre, Estado enxuto, menos burocracia e tecnologia forte o bastante para nos defender.",
     "eli5": "Imagine que os inventores e construtores mandam no ritmo do país: o governo é pequeno e não atrapalha com papelada, e as pessoas criam máquinas, foguetes e computadores incríveis. A tecnologia é o que deixa o país rico e forte para se proteger.",
-    "countryId": "eua-california",
-    "personalityId": "palmer-luckey",
     "religions": [],
     "regions": []
   },
@@ -4915,7 +4703,7 @@
     "phrase": "Quero uma Índia unida pela civilização hindu, forte na defesa, firme na ordem e fiel às suas tradições.",
     "eli5": "Imagine uma grande família que acha que o que une todos em casa são as mesmas festas, histórias e tradições antigas. Para essa ideia, a Índia é assim: um país unido pela cultura hindu, com um governo forte que protege suas fronteiras e seus costumes.",
     "countryId": "india",
-    "personalityId": "yogi-adityanath",
+    "personalityId": "vd-savarkar",
     "religions": [
       "hinduism",
       "only"
@@ -4931,8 +4719,6 @@
     "description": "Liberalismo voltado a modernizar e fortalecer a nação: Estado unitário e democrático, mercado pragmático, reindustrialização, aposta na tecnologia, defesa forte, rigor contra o crime e política secular com costumes moderadamente conservadores.",
     "phrase": "Quero modernizar o país: mercado para crescer, indústria e tecnologia para ter força, e um Estado que faça a lei valer.",
     "eli5": "Imagine um país que quer deixar de ser atrasado: deixa as empresas crescerem, constrói fábricas, investe em tecnologia e cuida para que a lei valha para todo mundo. Ele também quer polícia e defesa fortes, para que a casa fique segura enquanto se moderniza.",
-    "countryId": "coreia-do-sul",
-    "personalityId": "renan-santos",
     "religions": [],
     "regions": []
   },
@@ -4944,7 +4730,6 @@
     "phrase": "Quero um Japão fiel ao imperador, aos ancestrais e aos santuários, unido pela tradição e soberano para se defender.",
     "eli5": "No Japão, essa ideia diz que o imperador é sagrado e une todo o povo, como o centro de uma grande família. As pessoas devem honrar os antepassados, cuidar dos santuários e da natureza e seguir as tradições antigas. O país deve saber se defender sozinho e desconfiar de ideias vindas de fora.",
     "countryId": "imperio-do-japao",
-    "personalityId": "sohei-kamiya",
     "religions": [
       "other",
       "only"
@@ -4961,8 +4746,6 @@
     "phrase": "Quero uma nação de cidadãos livres, com Estado de bem-estar forte, comércio aberto e defesa firme da soberania, sustentada por forças armadas capazes.",
     "eli5": "Amar o seu país e cuidar de todo mundo que vive nele: escola, hospital e voto para todos, portas abertas para quem chega e para o comércio, e um exército forte para ninguém de fora mandar no país.",
     "vector": null,
-    "countryId": "taiwan",
-    "personalityId": "bob-hawke",
     "religions": [],
     "regions": []
   },
@@ -4974,8 +4757,6 @@
     "phrase": "Quero um povo livre e armado, governado em assembleias e federações, sem Estado nem patrões, que defende sua terra e sua cultura contra as máquinas.",
     "eli5": "Nada de governo nem de chefes: cada comunidade se governa sozinha e se junta às outras quando quer. Mas o povo defende junto, com as próprias armas, a sua terra e a sua cultura, sem achar que uma raça vale mais que outra.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "nestor-makhno",
     "religions": [],
     "regions": []
   },
@@ -4986,8 +4767,6 @@
     "description": "Republicanismo de Estado laico e instituições representativas que mantém costumes conservadores: virtude cívica, família, escola pública e dever patriótico, com reformas graduais, no molde de Juárez, Giolitti e da Terceira República Francesa.",
     "phrase": "Quero uma república laica de cidadãos, com escola pública, família e dever cívico, que reforme aos poucos e proteja sua economia.",
     "vector": null,
-    "countryId": "terceira-republica-francesa",
-    "personalityId": "giovanni-giolitti",
     "religions": [],
     "regions": [],
     "eli5": "O país é uma república: ninguém nasce rei e as pessoas escolhem quem governa. Mas o governo também quer ensinar bons costumes, valorizar a família e o amor à pátria, e muda as coisas devagar, um passo de cada vez."
@@ -4999,8 +4778,6 @@
     "description": "Doutrina de Francisco Pi y Margall e dos republicanos federais do século XIX: república laica em que a soberania sobe por pactos de municípios e estados, com sufrágio universal, liberdades civis, reforma social e abolição de privilégios.",
     "phrase": "Quero uma república pactuada de baixo para cima, com municípios e estados soberanos, liberdades plenas, paz e justiça para quem trabalha.",
     "vector": null,
-    "countryId": "segunda-republica-espanhola",
-    "personalityId": "rosselli",
     "religions": [],
     "regions": [],
     "eli5": "Não tem rei, e o poder começa de baixo: cada cidade e cada região se governa e faz acordos com as outras para formar o país. Todo mundo vota, ninguém tem privilégio especial e o governo ajuda quem trabalha."
@@ -5012,8 +4789,6 @@
     "description": "Corrente que vê no cidadão armado e nas forças armadas um motor de progresso: nação democrática e laica, modernização, direitos sociais, proteção da economia nacional e integração cívica, na tradição dos voluntários republicanos de Garibaldi.",
     "phrase": "Quero um povo de cidadãos-soldados que defenda a república laica, modernize a nação e garanta direitos e trabalho a todos.",
     "vector": null,
-    "countryId": "reino-de-italia",
-    "personalityId": "giuseppe-garibaldi",
     "religions": [],
     "regions": [],
     "eli5": "O exército e os cidadãos que sabem se defender ajudam o país a ficar moderno. O povo escolhe o governo, a religião fica fora da política, e todos ganham direitos, trabalho e um lugar na nação."
@@ -5026,7 +4801,6 @@
     "phrase": "Quero bem-estar e sindicatos fortes dentro de uma nação segura, com defesa robusta, fronteiras controladas e integração exigida.",
     "vector": null,
     "countryId": "dinamarca",
-    "personalityId": "helmut-schmidt",
     "religions": [],
     "regions": [],
     "eli5": "O governo cuida de todo mundo com escola, médico e ajuda, e os trabalhadores têm sindicatos fortes. Ao mesmo tempo, o país guarda bem as fronteiras, tem polícia e defesa firmes e pede que quem chega aprenda a viver como os daqui."
@@ -5038,8 +4812,6 @@
     "description": "Socialismo do cidadão-soldado: redistribuição de terra e riqueza, propriedade pública dos setores estratégicos, participação popular e um povo armado e disciplinado para defender a nação, dos irmãos Graco ao trabalhismo pioneiro de Ben-Gurion.",
     "phrase": "Quero terra e riqueza repartidas entre cidadãos armados e disciplinados, que decidam juntos e defendam a nação que constroem.",
     "vector": null,
-    "countryId": "israel",
-    "personalityId": "david-ben-gurion",
     "religions": [],
     "regions": [],
     "eli5": "A terra e a riqueza são divididas entre todos, e as coisas mais importantes do país pertencem ao povo. Em troca, cada cidadão aprende a ser soldado, com disciplina, para proteger a nação que construíram juntos."
@@ -5065,7 +4837,6 @@
     "phrase": "Quero minha terra mandando em si mesma, com cultura e indústria próprias protegidas, e o direito de seguir sozinha se preciso.",
     "vector": null,
     "countryId": "flandres",
-    "personalityId": "leonel-brizola",
     "religions": [],
     "regions": [],
     "eli5": "Minha região tem um povo, uma língua e uma cultura próprios, e quer mandar em si mesma, talvez até virar um país. O governo daqui deve ajudar as fábricas e os negócios locais a crescer para o nosso povo."

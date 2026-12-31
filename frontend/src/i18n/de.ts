@@ -844,6 +844,7 @@ export const de: DeepPartial<Strings> = {
   aboutIdeology: (ideology) => `Über ${ideology}`,
   eli5Title: 'Erklär es mir, als wäre ich 5',
   knowMoreAbout: (name) => `Mehr über ${name} erfahren`,
+  viewProfile: 'Profil ansehen',
   showLess: 'Weniger anzeigen',
   matchTopKicker: 'Beste Übereinstimmung',
   dimensionsTitleShort: 'Auch nah, nach Dimension',

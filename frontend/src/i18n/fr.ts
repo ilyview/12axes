@@ -836,6 +836,7 @@ export const fr: DeepPartial<Strings> = {
     allAxesOn: 'Activer tous les axes'
   },
   knowMoreAbout: (name) => `En savoir plus sur ${name}`,
+  viewProfile: 'Voir le profil',
   showLess: 'Voir moins',
   matchTopKicker: 'Le plus compatible',
   dimensionsTitleShort: 'Aussi proches, par dimension',

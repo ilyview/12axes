@@ -848,6 +848,7 @@ export const ru: Strings = {
     allAxesOn: 'Включить все оси'
   },
   knowMoreAbout: (name) => `Подробнее: ${name}`,
+  viewProfile: 'Открыть профиль',
   showLess: 'Свернуть',
   matchTopKicker: 'Наиболее совместимая',
   dimensionsTitleShort: 'Также близки, по измерениям',

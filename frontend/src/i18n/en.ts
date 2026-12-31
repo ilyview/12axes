@@ -845,6 +845,7 @@ export const en: Strings = {
   aboutIdeology: (ideology) => `About ${ideology}`,
   eli5Title: "Explain like I'm 5",
   knowMoreAbout: (name) => `Learn more about ${name}`,
+  viewProfile: 'View profile',
   showLess: 'Show less',
   matchTopKicker: 'Most compatible',
   dimensionsTitleShort: 'Also close, by dimension',

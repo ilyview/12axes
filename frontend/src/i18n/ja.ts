@@ -845,6 +845,7 @@ export const ja: Strings = {
     allAxesOn: 'すべての軸をオンにする'
   },
   knowMoreAbout: (name) => `${name}について詳しく`,
+  viewProfile: 'プロフィールを見る',
   showLess: '閉じる',
   matchTopKicker: '最も一致',
   dimensionsTitleShort: '次元別で近いもの',

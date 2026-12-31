@@ -832,6 +832,7 @@ export const pt: Strings = {
   aboutIdeology: (ideology) => `Sobre o ${ideology}`,
   eli5Title: 'Explique como se eu tivesse 5 anos',
   knowMoreAbout: (name) => `Saber mais sobre ${name}`,
+  viewProfile: 'Ver perfil',
   showLess: 'Mostrar menos',
   matchTopKicker: 'Mais compatível',
   dimensionsTitleShort: 'Também próximos, por dimensão',

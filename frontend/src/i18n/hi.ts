@@ -824,6 +824,7 @@ export const hi: Strings = {
     allAxesOn: 'सभी अक्ष चालू करें'
   },
   knowMoreAbout: (name) => `${name} के बारे में और जानें`,
+  viewProfile: 'प्रोफ़ाइल देखें',
   showLess: 'कम दिखाएँ',
   matchTopKicker: 'सबसे अनुकूल',
   dimensionsTitleShort: 'आयाम के हिसाब से भी क़रीब',

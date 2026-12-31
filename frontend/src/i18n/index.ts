@@ -603,6 +603,7 @@ export interface Strings {
   aboutIdeology: (ideology: string) => string;
   eli5Title: string;
   knowMoreAbout: (name: string) => string;
+  viewProfile: string;
   showLess: string;
   matchTopKicker: string;
   dimensionsTitleShort: string;
